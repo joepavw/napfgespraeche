@@ -1,0 +1,81 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+}
+const { title, description } = Astro.props;
+const nav = [
+  { href: '/', label: 'Home' },
+  { href: '/ueber-uns', label: 'Über uns' },
+  { href: '/blog', label: 'Blog' },
+];
+const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
+---
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="/" class="brand">
+        <img src="/images/logo.svg" alt="" width="44" height="44" />
+        <span>Napfgespräche</span>
+      </a>
+      <nav aria-label="Hauptnavigation">
+        {nav.map((n) => (
+          <a href={n.href} aria-current={current === n.href.replace(/\/$/, '') || (n.href === '/' && current === '/') ? 'page' : undefined}>{n.label}</a>
+        ))}
+      </nav>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <span>© {new Date().getFullYear()} Napfgespräche · anicare</span>
+      <div><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .site-header {
+    display: flex; align-items: center; justify-content: space-between; gap: var(--space-6);
+    padding: var(--space-4) var(--gutter);
+    border-bottom: 1px solid var(--color-divider);
+    position: sticky; top: 0; background: var(--color-bg); z-index: 10;
+  }
+  .brand {
+    display: flex; align-items: center; gap: var(--space-3);
+    text-decoration: none; color: var(--color-text);
+    font-family: var(--font-heading); font-size: 24px; font-weight: 600;
+  }
+  .brand img { width: 44px; height: 44px; border-radius: 50%; flex: none; }
+  nav { display: flex; gap: var(--space-6); font-size: 15px; }
+  nav a { color: var(--color-text); text-decoration: none; padding-bottom: 2px; border-bottom: 1px solid transparent; }
+  nav a[aria-current="page"], nav a:hover { border-bottom-color: var(--color-accent); color: var(--color-text); }
+
+  .site-footer {
+    border-top: 1px solid var(--color-divider);
+    padding: var(--space-6) var(--gutter);
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-4);
+    font-size: 14px; color: var(--color-neutral-700);
+  }
+  .site-footer div { display: flex; gap: var(--space-6); }
+
+  @media (max-width: 480px) {
+    .brand span { font-size: 20px; }
+    nav { gap: var(--space-4); }
+  }
+</style>
