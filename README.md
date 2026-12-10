@@ -1,6 +1,6 @@
 # Napfgespräche – Website
 
-Astro-Seite zum Podcast „Napfgespräche“. Jeder Push auf `main` baut die Seite und lädt sie per FTP zu All-Inkl hoch – **das Zielverzeichnis wird dabei komplett überschrieben** (alles, was nicht aus dem Build stammt, wird gelöscht).
+Astro-Seite zum Podcast „Napfgespräche“. Jeder Push auf `main` baut die Seite und lädt sie per FTP zu All-Inkl hoch – dabei werden nur neue bzw. geänderte Dateien übertragen (alte Dateien bleiben liegen).
 
 ## Einmalig: GitHub-Secrets anlegen
 

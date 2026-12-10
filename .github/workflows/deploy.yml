@@ -30,7 +30,7 @@ jobs:
       - name: Build
         run: npm run build
 
-      # Lädt dist/ ins FTP-Zielverzeichnis und LÖSCHT dort alles, was nicht aus dem Build stammt.
+      # Lädt dist/ ins FTP-Zielverzeichnis (nur geänderte Dateien, alte bleiben liegen).
       - name: Deploy via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
@@ -40,4 +40,4 @@ jobs:
           protocol: ftps
           local-dir: ./dist/
           server-dir: ./
-          dangerous-clean-slate: true
+          dangerous-clean-slate: false
