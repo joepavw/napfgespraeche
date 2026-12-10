@@ -1,11 +1,19 @@
 ---
 import Base from '../layouts/Base.astro';
 import { site } from '../content/site';
+import { fetchLatestEpisode } from '../lib/podigee';
 
-const { episode, steps, phases, sources, faqs } = site;
+const { steps, phases, sources, faqs } = site;
 
-const pu = (episode.podigeeUrl ?? '').trim().replace(/\/+$/, '');
-const playerSrc = pu ? (/\/embed/.test(pu) ? pu : pu + '/embed?context=external') : '';
+// Neueste Folge beim Build aus dem Podigee-Feed; Fallback: site.ts
+const live = await fetchLatestEpisode();
+const fb = site.episode;
+const fbPu = (fb.podigeeUrl ?? '').trim().replace(/\/+$/, '');
+const episode = live ?? {
+  number: fb.number, title: fb.title, teaser: fb.teaser, body: fb.body, topics: [] as string[], link: fbPu,
+  playerSrc: fbPu ? (/\/embed/.test(fbPu) ? fbPu : fbPu + '/embed?context=external') : '',
+};
+const playerSrc = episode.playerSrc;
 ---
 <Base title="Napfgespräche – Die Folge ist vorbei. Deine Fragen nicht!" description="Der KI-Assistent zum Napfgespräche-Podcast: Frag alles zu den Sendungen rund um die Ernährung von Hund und Katze – fundiert nach NRC und Meyer/Zentek, ohne Anmeldung.">
 
@@ -48,8 +56,8 @@ const playerSrc = pu ? (/\/embed/.test(pu) ? pu : pu + '/embed?context=external'
     </div>
     <article class="episode__grid">
       <div class="episode__meta">
-        <div class="episode__number">#{episode.number}</div>
-        <h3>{episode.title}</h3>
+        {episode.number && <div class="episode__number">#{episode.number}</div>}
+        <h3>{episode.link ? <a href={episode.link} class="episode__link">{episode.title}</a> : episode.title}</h3>
         <p class="episode__teaser">{episode.teaser}</p>
         <div class="player">
           {playerSrc ? (
@@ -57,13 +65,19 @@ const playerSrc = pu ? (/\/embed/.test(pu) ? pu : pu + '/embed?context=external'
           ) : (
             <div class="player__placeholder">
               <strong>Podigee Player</strong>
-              <span>Episoden-URL in <code>src/content/site.ts</code> eintragen.</span>
+              <span>Feed gerade nicht erreichbar – beim nächsten Build erscheint hier die aktuelle Folge.</span>
             </div>
           )}
         </div>
       </div>
       <div class="episode__body" lang="de">
         {episode.body.map((html) => <p set:html={html} />)}
+        {episode.topics.length > 0 && (
+          <div class="episode__topics">
+            <strong>Themen im Gespräch</strong>
+            <ul>{episode.topics.map((t) => <li set:html={t} />)}</ul>
+          </div>
+        )}
       </div>
     </article>
   </section>
@@ -229,6 +243,8 @@ const playerSrc = pu ? (/\/embed/.test(pu) ? pu : pu + '/embed?context=external'
   .episode__number { font-family: var(--font-heading); font-size: 72px; line-height: 1; color: var(--color-accent); font-variant-numeric: tabular-nums; }
   .episode__meta h3 { font-weight: 600; font-size: 30px; line-height: 1.15; }
   .episode__teaser { font-style: italic; line-height: 1.55; }
+  .episode__link { color: inherit; text-decoration: none; }
+  .episode__link:hover { color: var(--color-accent-700); }
   .player { margin-top: var(--space-2); border: 1px solid var(--color-divider); border-radius: var(--radius-lg); overflow: hidden; background: #fff; }
   .player iframe { width: 100%; height: 180px; border: 0; display: block; }
   .player__placeholder {
@@ -238,6 +254,10 @@ const playerSrc = pu ? (/\/embed/.test(pu) ? pu : pu + '/embed?context=external'
   .player__placeholder strong { color: #c2216d; }
   .episode__body { column-width: 300px; column-gap: var(--space-8); text-align: justify; hyphens: auto; line-height: 1.65; font-size: 16px; }
   .episode__body p { margin: 0 0 var(--space-3); }
+  .episode__topics { break-inside: avoid; text-align: left; }
+  .episode__topics strong { display: block; margin-bottom: var(--space-2); color: var(--color-accent-700); }
+  .episode__topics ul { margin: 0; padding-left: 1.2em; }
+  .episode__topics li { margin-bottom: var(--space-1); }
 
   /* Steps */
   .steps { background: #141a2c; }

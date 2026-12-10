@@ -25,8 +25,8 @@ npm run build    # Ergebnis in dist/
 
 ## Inhalte pflegen
 
-- **Aktuelle Folge, Schritte, FAQ, Lebensphasen, Quellen:** `src/content/site.ts`
-- **Podigee-Player:** in `site.ts` bei `episode.podigeeUrl` die Episoden-URL eintragen
+- **Aktuelle Folge:** kommt automatisch beim Build aus dem Podigee-Feed (`src/lib/podigee.ts`). Der Workflow läuft zusätzlich täglich um 06:17 Uhr, damit neue Folgen ohne Push erscheinen. `episode` in `site.ts` ist nur der Fallback, falls der Feed nicht erreichbar ist.
+- **Schritte, FAQ, Lebensphasen, Quellen:** `src/content/site.ts`
 - **Bilder:** `public/images/` – `hero.svg`, `joe-rahn.svg`, `sabine.svg`, `logo.svg` sind Platzhalter; echte Fotos als JPG/WebP ablegen und die Dateinamen in `src/pages/index.astro` bzw. `src/layouts/Base.astro` anpassen
 - **Unterseiten:** `src/pages/*.astro` (Über uns, Blog, Kontakt, Impressum, Datenschutz sind noch Platzhalter)
 - **Farben & Schrift:** `src/styles/global.css`
