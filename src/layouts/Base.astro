@@ -46,7 +46,57 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
 
     <!-- Elfsight AI Chatbot | Napfgespräche Bot -->
     <script is:inline src="https://elfsightcdn.com/platform.js" async></script>
-    <div class="elfsight-app-149e4cb3-0223-4ea2-afd6-97d79786bf71" data-elfsight-app-lazy></div>
+    <div id="wissenschat" class="elfsight-app-149e4cb3-0223-4ea2-afd6-97d79786bf71"></div>
+    <script is:inline>
+      // Open the existing Elfsight launcher; never create a second chatbot.
+      (() => {
+        let pending = false;
+        const root = document.getElementById('wissenschat');
+        const visible = (el) => !!el && el.getClientRects().length > 0 &&
+          getComputedStyle(el).visibility !== 'hidden';
+        const launcherSelector = 'button[aria-label="Open chatbot window" i], button[aria-label="Chatbot-Fenster öffnen" i], button[aria-label="Chatfenster öffnen" i], button[aria-label="Chat öffnen" i]';
+        function findLauncher() {
+          const scoped = root?.querySelector(launcherSelector);
+          if (visible(scoped)) return scoped;
+          // Elfsight may render the launcher in a portal outside its mount.
+          const matches = [...document.querySelectorAll(launcherSelector)].filter(visible);
+          return matches.length === 1 ? matches[0] : null;
+        }
+        document.addEventListener('click', async (event) => {
+          const trigger = event.target instanceof Element && event.target.closest('a[href="#wissenschat"]');
+          if (!trigger) return;
+          event.preventDefault();
+          if (pending) return;
+          pending = true;
+          const previous = document.getElementById('napfchat-status');
+          previous?.remove();
+          const status = document.createElement('span');
+          status.id = 'napfchat-status';
+          status.setAttribute('role', 'status');
+          status.style.cssText = 'display:block;width:100%;font-size:0.9rem;color:var(--color-text)';
+          trigger.insertAdjacentElement('afterend', status);
+          status.textContent = 'Wissenschat wird geöffnet …';
+          try {
+            for (let attempt = 0; attempt < 30; attempt++) {
+              if (visible(document.querySelector('.es-window-body'))) {
+                status.remove();
+                return;
+              }
+              const launcher = findLauncher();
+              if (launcher) {
+                launcher.click();
+                status.remove();
+                return;
+              }
+              await new Promise(resolve => setTimeout(resolve, 200));
+            }
+            status.textContent = 'Der Elfsight-Wissenschat ist gerade nicht erreichbar. Bitte versuche es später erneut.';
+          } finally {
+            pending = false;
+          }
+        });
+      })();
+    </script>
 
     <footer class="site-footer">
       <span>© {new Date().getFullYear()} Napfgespräche · anicare</span>
