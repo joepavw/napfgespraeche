@@ -51,7 +51,8 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
       <div class="chat-heading"><strong>Napfgespräche Wissenschat</strong><button type="button" id="napf-chat-close" class="chat-close" aria-label="Chat schließen">×</button></div>
       <button type="button" class="btn btn-primary" id="napf-chat-load">Chat laden</button>
       <p id="napf-chat-notice" class="chat-notice">Beim Laden wird eine Verbindung zum externen Anbieter Elfsight hergestellt. Bitte keine persönlichen Gesundheitsdaten eingeben. <a href="/datenschutz">Datenschutz</a></p>
-      <div id="napf-chat-mount" aria-live="polite"></div>
+      <p id="napf-chat-status" role="status" class="chat-notice"></p>
+      <div id="napf-chat-mount"><div class="elfsight-app-149e4cb3-0223-4ea2-afd6-97d79786bf71"></div></div>
       </div>
     </aside>
     <script>
@@ -64,19 +65,25 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
       document.querySelectorAll<HTMLAnchorElement>('a[href="#wissenschat"], a[href="/#wissenschat"]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); setOpen(true); }));
       if (location.hash === '#wissenschat') setOpen(true);
       const trigger = document.querySelector<HTMLButtonElement>('#napf-chat-load');
+      const status = document.getElementById('napf-chat-status');
       trigger?.addEventListener('click', () => {
-        const mount = document.getElementById('napf-chat-mount');
-        if (!mount || mount.querySelector('.elfsight-app-149e4cb3-0223-4ea2-afd6-97d79786bf71')) return;
-        const widget = document.createElement('div');
-        widget.className = 'elfsight-app-149e4cb3-0223-4ea2-afd6-97d79786bf71';
-        widget.setAttribute('data-elfsight-app-lazy', '');
-        mount.append(widget);
+        if (document.getElementById('napf-elfsight-platform')) return;
         const script = document.createElement('script');
+        script.id = 'napf-elfsight-platform';
         script.src = 'https://elfsightcdn.com/platform.js';
         script.async = true;
         trigger.disabled = true;
-        script.onload = () => { trigger.hidden = true; if (panel) panel.hidden = false; };
-        script.onerror = () => { widget.remove(); script.remove(); trigger.disabled = false; trigger.textContent = 'Chat erneut laden'; };
+        if (status) status.textContent = 'Elfsight wird geladen …';
+        script.onload = () => {
+          trigger.hidden = true;
+          if (status) status.textContent = 'Der Chat wird initialisiert. Falls kein Chat erscheint, prüfe bitte die Browser-Inhaltsblocker oder öffne die Seite erneut.';
+        };
+        script.onerror = () => {
+          script.remove();
+          trigger.disabled = false;
+          trigger.textContent = 'Chat erneut laden';
+          if (status) status.textContent = 'Elfsight konnte nicht geladen werden. Bitte prüfe deine Verbindung oder Inhaltsblocker.';
+        };
         document.head.append(script);
       });
     </script>
