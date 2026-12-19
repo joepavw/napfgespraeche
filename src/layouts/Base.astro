@@ -42,6 +42,30 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
       <slot />
     </main>
 
+    <aside class="chat-entry" aria-label="Napfgespräche Wissenschat">
+      <button type="button" class="btn btn-primary" id="napf-chat-load">Fragen zu den Folgen?</button>
+      <p id="napf-chat-notice" class="chat-notice">Beim Laden wird eine Verbindung zum externen Anbieter Elfsight hergestellt. Bitte keine persönlichen Gesundheitsdaten eingeben. <a href="/datenschutz">Datenschutz</a></p>
+      <div id="napf-chat-mount" aria-live="polite"></div>
+    </aside>
+    <script>
+      const trigger = document.querySelector<HTMLButtonElement>('#napf-chat-load');
+      trigger?.addEventListener('click', () => {
+        const mount = document.getElementById('napf-chat-mount');
+        if (!mount || mount.querySelector('.elfsight-app-149e4cb3-0223-4ea2-afd6-97d79786bf71')) return;
+        const widget = document.createElement('div');
+        widget.className = 'elfsight-app-149e4cb3-0223-4ea2-afd6-97d79786bf71';
+        widget.setAttribute('data-elfsight-app-lazy', '');
+        mount.append(widget);
+        const script = document.createElement('script');
+        script.src = 'https://elfsightcdn.com/platform.js';
+        script.async = true;
+        trigger.disabled = true;
+        script.onload = () => { trigger.hidden = true; };
+        script.onerror = () => { widget.remove(); script.remove(); trigger.disabled = false; trigger.textContent = 'Chat erneut laden'; };
+        document.head.append(script);
+      });
+    </script>
+
     <footer class="site-footer">
       <span>© {new Date().getFullYear()} Napfgespräche · anicare</span>
       <div><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></div>
@@ -50,6 +74,9 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
 </html>
 
 <style>
+  .chat-entry { position: relative; padding: var(--space-4) var(--gutter); border-top: 1px solid var(--color-divider); }
+  .chat-notice { margin-top: var(--space-2); font-size: 13px; color: var(--color-neutral-700); }
+
   .site-header {
     display: flex; align-items: center; justify-content: space-between; gap: var(--space-6);
     padding: var(--space-4) var(--gutter);
