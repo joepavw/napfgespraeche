@@ -46,11 +46,23 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
     </main>
 
     <aside id="wissenschat" class="chat-entry" aria-label="Napfgespräche Wissenschat">
-      <button type="button" class="btn btn-primary" id="napf-chat-load">Fragen zu den Folgen?</button>
+      <button type="button" class="btn btn-primary chat-launch" id="napf-chat-toggle" aria-expanded="false" aria-controls="napf-chat-panel"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.5-4A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8 11.5h8"/></svg><span>Chat</span></button>
+      <div id="napf-chat-panel" class="chat-panel" hidden>
+      <div class="chat-heading"><strong>Napfgespräche Wissenschat</strong><button type="button" id="napf-chat-close" class="chat-close" aria-label="Chat schließen">×</button></div>
+      <button type="button" class="btn btn-primary" id="napf-chat-load">Chat laden</button>
       <p id="napf-chat-notice" class="chat-notice">Beim Laden wird eine Verbindung zum externen Anbieter Elfsight hergestellt. Bitte keine persönlichen Gesundheitsdaten eingeben. <a href="/datenschutz">Datenschutz</a></p>
       <div id="napf-chat-mount" aria-live="polite"></div>
+      </div>
     </aside>
     <script>
+      const toggle = document.querySelector<HTMLButtonElement>('#napf-chat-toggle');
+      const panel = document.getElementById('napf-chat-panel');
+      const setOpen = (open: boolean) => { if (!panel || !toggle) return; panel.hidden = !open; toggle.setAttribute('aria-expanded', String(open)); if (open) document.getElementById('napf-chat-close')?.focus(); else toggle.focus(); };
+      toggle?.addEventListener('click', () => setOpen(!!panel?.hidden));
+      document.getElementById('napf-chat-close')?.addEventListener('click', () => setOpen(false));
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && panel && !panel.hidden) setOpen(false); });
+      document.querySelectorAll<HTMLAnchorElement>('a[href="#wissenschat"], a[href="/#wissenschat"]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); setOpen(true); }));
+      if (location.hash === '#wissenschat') setOpen(true);
       const trigger = document.querySelector<HTMLButtonElement>('#napf-chat-load');
       trigger?.addEventListener('click', () => {
         const mount = document.getElementById('napf-chat-mount');
@@ -63,7 +75,7 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
         script.src = 'https://elfsightcdn.com/platform.js';
         script.async = true;
         trigger.disabled = true;
-        script.onload = () => { trigger.hidden = true; };
+        script.onload = () => { trigger.hidden = true; if (panel) panel.hidden = false; };
         script.onerror = () => { widget.remove(); script.remove(); trigger.disabled = false; trigger.textContent = 'Chat erneut laden'; };
         document.head.append(script);
       });
@@ -77,7 +89,14 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
 </html>
 
 <style>
-  .chat-entry { position: relative; padding: var(--space-4) var(--gutter); border-top: 1px solid var(--color-divider); }
+  .chat-entry { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 100; display: flex; flex-direction: column-reverse; align-items: flex-end; gap: 12px; }
+  .chat-launch { background: var(--color-accent); color: var(--color-bg); border: 0; border-radius: 999px; padding: 12px 19px; box-shadow: 0 4px 20px #0006; min-height: 48px; }
+  .chat-launch:hover { background: var(--color-accent-700); color: var(--color-bg); }
+  .chat-panel { width: min(390px, calc(100vw - 32px)); max-height: min(72dvh, 640px); overflow: auto; padding: var(--space-4); background: var(--color-surface); border: 1px solid var(--color-divider); border-radius: 12px; box-shadow: 0 8px 32px #0008; }
+  .chat-panel[hidden] { display: none; }
+  .chat-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+  .chat-close { font: inherit; font-size: 24px; color: var(--color-text); background: transparent; border: 0; cursor: pointer; min-width: 44px; min-height: 44px; }
+  #napf-chat-mount { margin-top: 12px; }
   .chat-notice { margin-top: var(--space-2); font-size: 13px; color: var(--color-neutral-700); }
 
   .site-header {
