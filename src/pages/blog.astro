@@ -1,9 +1,32 @@
 ---
 import Base from '../layouts/Base.astro';
+import { fetchEpisodes } from '../lib/podigee';
+const episodes = await fetchEpisodes();
 ---
-<Base title="Blog – Napfgespräche" description="Blog der Napfgespräche">
-  <section class="section container">
-    <h1 class="h-display">Blog</h1>
-    <p style="margin-top:var(--space-4);font-size:17px;color:var(--color-neutral-700)">Inhalt folgt.</p>
-  </section>
+<Base title="Folgenarchiv und Wissen – Napfgespräche" description="Durchsuche die veröffentlichten Napfgespräche-Folgen und stelle Fragen zur Tierernährung.">
+<section class="section container">
+  <h1 class="h-display">Folgenarchiv &amp; Wissen</h1>
+  <p style="margin:18px 0">Finde Themen aus den Napfgesprächen und höre die Originalsendung. Geprüfte Fachartikel werden hier ergänzt, sobald sie vorliegen.</p>
+  <label for="episode-search">Thema oder Folgennummer suchen</label>
+  <input id="episode-search" class="input" type="search" placeholder="z. B. Darm, Calcium, 109" />
+  <p id="episode-count" aria-live="polite" style="margin:18px 0">{episodes.length} Folgen im Feed</p>
+  {episodes.length === 0 && <p>Der Feed ist vorübergehend nicht erreichbar. <a href="https://napfgespraeche.podigee.io/">Zum Podcastarchiv bei Podigee</a>.</p>}
+  <div style="display:grid;gap:18px">
+  {episodes.map(e => <article class="card" data-episode data-search={[`#${e.number ?? ''}`,e.title,e.teaser,...e.topics].join(' ').toLocaleLowerCase('de')}>
+    <p class="kicker">{e.number ? `Folge #${e.number}` : 'Napfgespräche'}</p><h2>{e.title}</h2><p>{e.teaser}</p>
+    <div style="display:flex;gap:14px;flex-wrap:wrap"><a class="btn btn-primary" href={e.link}>Folge hören</a><a class="btn btn-primary" href="#wissenschat">Frage stellen</a></div>
+  </article>)}
+  </div>
+</section>
 </Base>
+<script>
+const input = document.querySelector<HTMLInputElement>('#episode-search');
+const cards = [...document.querySelectorAll<HTMLElement>('[data-episode]')];
+const count = document.getElementById('episode-count');
+input?.addEventListener('input', () => {
+  const q = input.value.toLocaleLowerCase('de').trim();
+  let n = 0;
+  cards.forEach(card => {const visible = (card.dataset.search || '').includes(q); card.style.display = visible ? '' : 'none'; if(visible) n++;});
+  if(count) count.textContent = n + ' passende Folgen';
+});
+</script>

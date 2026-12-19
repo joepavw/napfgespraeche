@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Futtermenge berechnen – Napfgespräche" description="Rechne einen bekannten täglichen Energiebedarf in Gramm Futter um.">
+<section class="section container" style="max-width:780px">
+<h1 class="h-display">Futtermenge berechnen</h1>
+<p style="margin:18px 0">Erster Baustein des Rationsrechners: Rechne den bereits bekannten täglichen Energiebedarf und die Energieangabe deines Futters in eine Futtermenge um.</p>
+<form id="ration-form" class="card">
+<label for="energy">Täglicher Energiebedarf (kcal)</label><input id="energy" class="input" type="number" min="1" max="20000" step="any" required />
+<label for="density">Energiegehalt des Futters (kcal pro 100 g)</label><input id="density" class="input" type="number" min="1" max="900" step="any" required />
+<button class="btn btn-primary" type="submit">Futtermenge berechnen</button>
+<output id="ration-result" aria-live="polite"></output>
+</form>
+<p style="margin:18px 0">Die Umrechnung ist keine Bedarfsbestimmung oder vollständige Rationsbilanz. Sie prüft weder Aminosäuren noch Vitamine oder Mineralstoffe. Für Wachstum, Erkrankungen, Gewichtsmanagement und selbst zusammengestellte Rationen empfehlen wir eine individuelle Fachberatung.</p>
+<a href="/kontakt" class="btn btn-primary">Fachberatung anfragen</a>
+</section>
+</Base>
+<script>
+const form = document.querySelector<HTMLFormElement>('#ration-form');
+form?.addEventListener('submit', e => {
+  e.preventDefault();
+  const energy = document.querySelector<HTMLInputElement>('#energy')?.valueAsNumber ?? NaN;
+  const density = document.querySelector<HTMLInputElement>('#density')?.valueAsNumber ?? NaN;
+  const out = document.querySelector<HTMLOutputElement>('#ration-result');
+  if (!out || !Number.isFinite(energy) || !Number.isFinite(density) || energy <= 0 || density <= 0) return;
+  out.textContent = new Intl.NumberFormat('de-DE',{maximumFractionDigits:1}).format(100*energy/density) + ' g Futter pro Tag (rechnerisch)';
+});
+</script>

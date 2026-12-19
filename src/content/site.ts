@@ -21,18 +21,18 @@ export const site = {
 
   steps: [
     { title: 'Folge hören', text: 'Sabine Thöne-Groß und Joe Rahn erklären ein Thema.' },
-    { title: 'Frage stellen', text: 'Der Assistent kennt die Inhalte der Folgen und antwortet mit Bezug zur Sendung.' },
+    { title: 'Frage stellen', text: 'Stelle deine Frage im Wissenschat und prüfe die Antwort anhand der verlinkten Quellen.' },
     { title: 'Tierdaten eintippen', text: 'Tierart, Gewicht, Alter, Aktivität – einfach per Auswahl oder als Zahl.' },
     { title: 'Ergebnis erhalten', text: 'Übersichtliche Ergebniskarte – und bei Bedarf der Weg zur persönlichen Beratung.' },
     { title: 'Individuelle Beratung', text: 'Buche ein individuelles, kostenpflichtiges Beratungsgespräch.' },
   ],
 
   phases: [
-    { title: 'Welpe & Kitten', text: 'Energie und Calcium im Wachstum – abhängig von Alter und erwartetem Endgewicht.', cta: 'Wachstum berechnen', href: '#' },
-    { title: 'Erwachsen – Adult', text: 'Erhaltungsbedarf im Alltag – ob Fertigfutter, selbst gekocht oder BARF.', cta: 'Futtermenge berechnen', href: '#' },
-    { title: 'Gewicht managen', text: 'Realistisch abnehmen, ohne dass Nährstoffe auf der Strecke bleiben.', cta: 'Reduktion planen', href: '#' },
-    { title: 'Senior', text: 'Weniger Energie, gleicher Nährstoffbedarf – die Ration behutsam anpassen.', cta: 'Seniorbedarf berechnen', href: '#' },
-    { title: 'Krankheit & Diät', text: 'Einordnen, was die Diagnose für den Napf bedeutet – mit Blick aufs ganze Tier.', cta: 'Frage stellen', href: '#' },
+    { title: 'Welpe & Kitten', text: 'Energie und Calcium im Wachstum – abhängig von Alter und erwartetem Endgewicht.', cta: 'Beratung anfragen', href: '/kontakt' },
+    { title: 'Erwachsen – Adult', text: 'Erhaltungsbedarf im Alltag – ob Fertigfutter, selbst gekocht oder BARF.', cta: 'Futtermenge berechnen', href: '/rechner' },
+    { title: 'Gewicht managen', text: 'Realistisch abnehmen, ohne dass Nährstoffe auf der Strecke bleiben.', cta: 'Beratung anfragen', href: '/kontakt' },
+    { title: 'Senior', text: 'Weniger Energie, gleicher Nährstoffbedarf – die Ration behutsam anpassen.', cta: 'Beratung anfragen', href: '/kontakt' },
+    { title: 'Krankheit & Diät', text: 'Einordnen, was die Diagnose für den Napf bedeutet – mit Blick aufs ganze Tier.', cta: 'Frage stellen', href: '/#wissenschat' },
   ],
 
   sources: [
@@ -43,10 +43,10 @@ export const site = {
   ],
 
   faqs: [
-    { q: 'Woher kennt der Assistent die Inhalte?', a: 'Aus den Sendungen und Shownotes der Napfgespräche. Mit jeder neuen Folge wächst sein Wissen – er nennt dir, auf welche Folge er sich bezieht.' },
+    { q: 'Woher kennt der Assistent die Inhalte?', a: 'Der Wissenschat soll auf freigegebenen Sendungsinhalten und Fachartikeln basieren. Die Vollständigkeit und Aktualität seiner Wissensbasis wird noch geprüft.' },
     { q: 'Wie genau sind die Berechnungen?', a: 'Es sind Richtwerte nach anerkannten Formeln (NRC, Meyer/Zentek). Der tatsächliche Bedarf eines Tieres kann um 20–30 % abweichen – Gewicht und Figur sind der beste Kontrollwert.' },
     { q: 'Ersetzt der Chat eine Ernährungsberatung?', a: 'Nein. Er hilft beim Verstehen und Einordnen. Für eine vollständige, bilanzierte Ration oder bei Erkrankungen ist eine persönliche Beratung richtig.' },
-    { q: 'Was passiert mit meinen Angaben?', a: 'Du brauchst kein Konto. Dein Gesprächsverlauf wird nur in deinem Browser gespeichert und lässt sich mit „Neu“ jederzeit löschen.' },
+    { q: 'Was passiert mit meinen Angaben?', a: 'Der Chat wird erst nach deinem Klick über Elfsight geladen. Bitte gib keine personenbezogenen Daten ein. Angaben zur Verarbeitung durch den Anbieter findest du in dessen Datenschutzhinweisen.' },
     { q: 'Kann ich ein Thema für eine Folge vorschlagen?', a: 'Sehr gern – schreib Joe und Sabine über das Kontaktformular. Viele Folgen entstehen aus Hörerfragen.' },
   ],
 };

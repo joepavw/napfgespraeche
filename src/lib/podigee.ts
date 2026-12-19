@@ -35,7 +35,7 @@ function parseDescription(html: string): { paras: string[]; topics: string[] } {
   return { paras: paras.slice(0, 3).map(esc), topics: topics.slice(0, 6).map(esc) };
 }
 
-export async function fetchLatestEpisode(): Promise<Episode | null> {
+export async function fetchEpisodes(): Promise<Episode[]> {
   try {
     const res = await fetch(FEED_URL, { headers: { 'user-agent': 'napfgespraeche-site-build' } });
     if (!res.ok) throw new Error(`Feed ${res.status}`);
@@ -43,8 +43,8 @@ export async function fetchLatestEpisode(): Promise<Episode | null> {
     const parser = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: '@_' });
     const doc = parser.parse(xml);
     const items = doc?.rss?.channel?.item;
-    const item = Array.isArray(items) ? items[0] : items;
-    if (!item) return null;
+    const list = Array.isArray(items) ? items : items ? [items] : [];
+    return list.flatMap((item) => {
 
     const rawTitle: string = String(item.title ?? '').trim();
     // Folgennummer: itunes:episode oder "… - #109" im Titel
@@ -60,7 +60,9 @@ export async function fetchLatestEpisode(): Promise<Episode | null> {
     const body = paras.filter((t) => t !== esc(teaser));
     const image = item['itunes:image']?.['@_href'] as string | undefined;
 
-    return {
+    if (!title || !/^https:\/\/napfgespraeche\.podigee\.io\//.test(link)) return [];
+    if (item.pubDate && Date.parse(item.pubDate) > Date.now()) return [];
+    return [{
       number,
       title,
       teaser,
@@ -70,9 +72,14 @@ export async function fetchLatestEpisode(): Promise<Episode | null> {
       playerSrc: link ? `${link}/embed?context=external` : '',
       image,
       pubDate: item.pubDate,
-    };
+    }];
+    }).sort((a,b) => (Date.parse(b.pubDate || '') || 0) - (Date.parse(a.pubDate || '') || 0));
   } catch (err) {
     console.warn('[podigee] Feed nicht erreichbar, nutze Fallback:', (err as Error).message);
-    return null;
+    return [];
   }
+}
+
+export async function fetchLatestEpisode(): Promise<Episode | null> {
+  return (await fetchEpisodes())[0] ?? null;
 }

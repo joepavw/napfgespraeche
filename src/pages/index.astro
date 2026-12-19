@@ -23,9 +23,10 @@ const playerSrc = episode.playerSrc;
       <div class="kicker">Für die Hörer des Napfgespräche Podcast</div>
       <h1>Die Folge ist vorbei. <em>Deine Fragen</em> nicht!</h1>
       <p class="lead">Frag unseren KI-Assistenten alles zu den Sendungen – und lass dir ausrechnen, was dein Hund oder deine Katze wirklich braucht.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primary" href="#wissenschat">Fragen zu den Folgen</a><a class="btn btn-primary" href="/rechner">Futtermenge berechnen</a><a class="btn btn-primary" href="/blog">Folgenarchiv</a></div>
       <div class="tags">
         <span class="tag">✓ Wissen aus den Sendungen</span>
-        <span class="tag">✓ Rechnet nach NRC &amp; Meyer/Zentek</span>
+        <span class="tag">✓ Rechner für die Futtermenge</span>
         <span class="tag">✓ Ohne Anmeldung</span>
       </div>
     </div>
@@ -59,6 +60,8 @@ const playerSrc = episode.playerSrc;
         {episode.number && <div class="episode__number">#{episode.number}</div>}
         <h3>{episode.link ? <a href={episode.link} class="episode__link">{episode.title}</a> : episode.title}</h3>
         <p class="episode__teaser">{episode.teaser}</p>
+        <a class="btn btn-primary" href="#wissenschat">Frage zu dieser Folge stellen</a>
+        <a href="/blog">Weitere Folgen und Wissen →</a>
         <div class="player">
           {playerSrc ? (
             <iframe title={`Podigee Player – Folge #${episode.number}`} src={playerSrc} allow="autoplay; encrypted-media" loading="lazy"></iframe>
@@ -87,7 +90,7 @@ const playerSrc = episode.playerSrc;
     <div class="container steps__inner">
       <div class="steps__intro">
         <h2 class="h-display">Von der Folge bis in den Napf</h2>
-        <p>In vier Schritten von der Sendung zur konkreten Antwort für dein Tier.</p>
+        <p>In fünf Schritten von der Sendung zur konkreten Antwort für dein Tier.</p>
       </div>
       <ol class="steps__grid">
         {steps.map((s, i) => (
@@ -126,7 +129,7 @@ const playerSrc = episode.playerSrc;
       <div class="science__text">
         <div class="kicker">Wissenschaftliche Basis</div>
         <h2 class="h-display">Fundiert gerechnet. <em>Verständlich erklärt!</em></h2>
-        <p lang="de">Unser <strong>trainierter</strong> KI-Assistent folgt derselben Haltung wie die Sendung: unabhängig, kritisch, ohne Verkaufsdruck und fachlich fundiert – und er sagt ehrlich, wann eine persönliche Beratung nötig ist.</p>
+        <p lang="de">Der Wissenschat dient der Orientierung. Antworten können fehlerhaft sein; bei Erkrankungen und individuellen Rationen ist eine fachliche Beratung nötig.</p>
         <div class="formula">
           <div class="formula__label">Beispiel: Erhaltungsbedarf Hund</div>
           <div>Stoffwechselgewicht = KM<sup>0,75</sup></div>
@@ -201,6 +204,7 @@ const playerSrc = episode.playerSrc;
     if (!n || !greeting) return;
     greeting.textContent = `Hallo ${n}! Stell dem Assistenten deine Frage.`;
     greeting.hidden = false;
+    document.getElementById("wissenschat")?.scrollIntoView({ behavior: "smooth" });
     try { localStorage.setItem('petName', n); } catch {}
   });
   try {

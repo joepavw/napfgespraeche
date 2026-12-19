@@ -9,7 +9,9 @@ const { title, description } = Astro.props;
 const nav = [
   { href: '/', label: 'Home' },
   { href: '/ueber-uns', label: 'Über uns' },
-  { href: '/blog', label: 'Blog' },
+  { href: '/blog', label: 'Wissen' },
+  { href: '/rechner', label: 'Rechner' },
+  { href: '/#wissenschat', label: 'Chat' },
 ];
 const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
 ---
@@ -43,7 +45,7 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
       <slot />
     </main>
 
-    <aside class="chat-entry" aria-label="Napfgespräche Wissenschat">
+    <aside id="wissenschat" class="chat-entry" aria-label="Napfgespräche Wissenschat">
       <button type="button" class="btn btn-primary" id="napf-chat-load">Fragen zu den Folgen?</button>
       <p id="napf-chat-notice" class="chat-notice">Beim Laden wird eine Verbindung zum externen Anbieter Elfsight hergestellt. Bitte keine persönlichen Gesundheitsdaten eingeben. <a href="/datenschutz">Datenschutz</a></p>
       <div id="napf-chat-mount" aria-live="polite"></div>
@@ -102,8 +104,10 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
   }
   .site-footer div { display: flex; gap: var(--space-6); }
 
-  @media (max-width: 480px) {
+  @media (max-width: 760px) {
+    .site-header { flex-wrap: wrap; gap: var(--space-2); position: static; }
     .brand span { font-size: 20px; }
-    nav { gap: var(--space-4); }
+    nav { width: 100%; gap: var(--space-3); flex-wrap: wrap; }
+    nav a { white-space: nowrap; }
   }
 </style>
