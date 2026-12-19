@@ -35,20 +35,6 @@ const playerSrc = episode.playerSrc;
     </div>
   </section>
 
-  <!-- Name -->
-  <section class="name section--line">
-    <div class="name__inner">
-      <h2>Wie heißt dein Tier?</h2>
-      <p>Fangen wir mit dem Wichtigsten deiner Fellnase an. Dem Namen!</p>
-      <form id="pet-form" class="name__form">
-        <label for="pet-name" class="visually-hidden">Name deines Tieres</label>
-        <input id="pet-name" class="input" name="petName" placeholder="z. B. Bello" autocomplete="off" />
-        <button type="submit" class="btn btn-primary">Los geht’s</button>
-      </form>
-      <p id="pet-greeting" class="name__greeting" aria-live="polite" hidden></p>
-    </div>
-  </section>
-
   <!-- Aktuelle Folge -->
   <section class="section container episode">
     <div>
@@ -194,25 +180,6 @@ const playerSrc = episode.playerSrc;
 
 </Base>
 
-<script>
-  const form = document.getElementById('pet-form') as HTMLFormElement | null;
-  const input = document.getElementById('pet-name') as HTMLInputElement | null;
-  const greeting = document.getElementById('pet-greeting') as HTMLParagraphElement | null;
-  form?.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const n = input?.value.trim();
-    if (!n || !greeting) return;
-    greeting.textContent = `Hallo ${n}! Stell dem Assistenten deine Frage.`;
-    greeting.hidden = false;
-    document.getElementById("wissenschat")?.scrollIntoView({ behavior: "smooth" });
-    try { localStorage.setItem('petName', n); } catch {}
-  });
-  try {
-    const saved = localStorage.getItem('petName');
-    if (saved && input) input.value = saved;
-  } catch {}
-</script>
-
 <style>
   /* Hero */
   .hero {
@@ -226,15 +193,6 @@ const playerSrc = episode.playerSrc;
   .lead { font-size: 18px; line-height: 1.6; max-width: 52ch; text-wrap: pretty; }
   .tags { display: flex; flex-wrap: wrap; gap: var(--space-2); }
   .hero__image { aspect-ratio: 16 / 10; }
-
-  /* Name */
-  .name { border-bottom: 1px solid var(--color-divider); padding: clamp(36px, 5vw, 64px) var(--gutter); }
-  .name__inner { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: var(--space-4); text-align: center; }
-  .name h2 { font-weight: 700; font-size: clamp(32px, 4vw, 48px); }
-  .name p { font-size: 17px; }
-  .name__form { display: flex; gap: var(--space-3); width: 100%; max-width: 520px; flex-wrap: wrap; }
-  .name__form .input { flex: 1 1 240px; }
-  .name__greeting { font-family: var(--font-heading); font-size: 24px; font-style: italic; color: var(--color-accent-700); }
 
   /* Episode */
   .episode { display: flex; flex-direction: column; gap: var(--space-6); }
