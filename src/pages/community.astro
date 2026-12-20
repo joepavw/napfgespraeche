@@ -1,0 +1,315 @@
+---
+import Base from '../layouts/Base.astro';
+
+const episode = {
+  title: 'Darmgesundheit bei Hund & Katze: Mikrobiom, BARF-Mythen & Probiotika',
+  number: 102,
+  duration: '28:42 Min.',
+  url: 'https://napfgespraeche.podigee.io/102-102-darmgesundheit-bei-hund-katze-mikrobiom-barf-mythen-probiotika',
+};
+const modules = [
+  {
+    title: 'Was macht das Mikrobiom?',
+    label: 'Grundlagen',
+    description: 'Mikrobiom und Metabolom sind nicht dasselbe. Lerne, warum nicht nur die Zusammensetzung der Bakterien, sondern auch deren Stoffwechselprodukte interessant sind.',
+    detail: 'Darmmikroorganismen verarbeiten unter anderem Bestandteile der Nahrung. Dabei entstehen verschiedene Stoffwechselprodukte, die mit der Funktion der Darmschleimhaut und des Immunsystems zusammenhängen. Aus der Anzahl einzelner Bakterien allein lässt sich der Gesundheitszustand nicht ableiten.',
+  },
+  {
+    title: 'Futter und Darmbakterien',
+    label: 'Ernährung',
+    description: 'Was passiert mit Eiweiß, Stärke und Ballaststoffen auf dem Weg durch den Darm? Und welche Bestandteile gelangen zu den Mikroorganismen?',
+    detail: 'Viele Nährstoffe werden bereits im Dünndarm verdaut und aufgenommen. Einige unverdaute Futterbestandteile können im Dickdarm fermentiert werden. Dabei entstehen beispielsweise kurzkettige Fettsäuren, darunter Butyrat, das Dickdarmepithelzellen als Energiequelle nutzen können.',
+  },
+  {
+    title: 'Was sagt ein Mikrobiomtest aus?',
+    label: 'Faktencheck',
+    description: 'Messwerte und Werbung kritisch einordnen. Was ist durch Studien gestützt, wo bleiben Fragen offen?',
+    detail: 'Mikrobiomanalysen können Hinweise auf Veränderungen der Darmgemeinschaft liefern. Ob und wie ein Befund klinisch relevant ist, hängt auch von Tierart, Ernährung, Beschwerden und Untersuchungsmethode ab. Ein isolierter Laborwert ersetzt keine tierärztliche Abklärung.',
+  },
+];
+const questions = [
+  {q:'Muss ich Mitglied werden, um Napfgespräche zu hören?', a:'Nein. Der öffentliche Podcast bleibt frei zugänglich. Die geplante Community ergänzt ihn durch vertiefendes Wissen, längere Animationen und moderierten Austausch.'},
+  {q:'Was kostet die Mitgliedschaft?', a:'Der Preis und der Startzeitpunkt stehen noch nicht fest. Die Interessenliste soll später unverbindlich über den Start informieren.'},
+  {q:'Was ist der Unterschied zum Wissenschat?', a:'Der Wissenschat unterstützt bei Fragen zu den Sendungen. Die Community ist als eigener Wissens- und Begegnungsraum mit strukturierten Modulen und moderierten Diskussionen geplant.'},
+  {q:'Kann ich dort die Erkrankung meines Tieres behandeln lassen?', a:'Nein. Die Community dient der Wissensvermittlung und dem Austausch. Sie ersetzt weder tierärztliche Diagnostik oder Behandlung noch eine individuelle diätetische Fachberatung.'},
+];
+---
+<Base title="Napfgespräche Community – Wissen, das über den Podcast hinausgeht" description="Entdecke die geplante Napfgespräche-Community mit Animationsvideos, vertiefenden Wissensmodulen und moderiertem Austausch über die Ernährung und Gesundheit von Hund und Katze.">
+
+  <section class="community-hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> Napfgespräche Community · Vorschau</p>
+        <h1>Die Folge ist vorbei.<br /><span>Dein Wissen wächst weiter.</span></h1>
+        <p class="lead">Für Menschen, die Ernährung und Gesundheit ihrer Tiere wirklich verstehen wollen. Entdecke mehr als einen Podcast: Wissen zum Ansehen, Nachlesen und gemeinsamen Hinterfragen.</p>
+        <div class="hero-actions">
+          <a class="action action-primary" href="#interessenliste">Interesse vormerken</a>
+          <a class="action action-secondary" href="#kostprobe">Kostenlose Kostprobe</a>
+        </div>
+        <p class="microcopy">Die Community ist im Aufbau. Noch kein Abo und keine Zahlung.</p>
+      </div>
+      <div class="hero-media">
+        <div class="media-caption"><span class="media-tag"><span class="dot"></span> Animations-Kostprobe</span><span>Interaktiv</span></div>
+        <div class="visual-demo" id="visual-demo" aria-label="Animiertes Schema: Bakterien verarbeiten unverdaute Futterbestandteile">
+          <div class="visual-top"><span>Futterbestandteile</span><div class="fiber"><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="visual-middle"><span class="microbe m1"></span><span class="microbe m2"></span><span class="microbe m3"></span><span class="microbe m4"></span><span class="microbe m5"></span><div class="visual-callout">Darmbakterien<br/><small>Fermentation</small></div></div>
+          <div class="visual-products"><span>Kurzkettige Fettsäuren</span><div class="molecules"><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="cell-wall"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <button class="visual-control" type="button" id="visual-control" aria-pressed="false">Animation pausieren</button>
+        </div>
+        <div class="media-footer"><div><strong>Was macht das Futter im Darm?</strong><p>Vereinfachte Web-Animation · Mikrobiom und Verdauung</p></div><div class="media-type" aria-hidden="true">▶</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section community-offer" id="mitgliedschaft">
+    <div class="section-heading">
+      <p class="eyebrow">Deine Mitgliedschaft</p>
+      <h2>Mehr als eine weitere Podcast-App.</h2>
+      <p>Die geplante Community führt zusammen, was oft fehlt: verständliche Erklärungen, wissenschaftliche Einordnung und Austausch auf Augenhöhe.</p>
+    </div>
+    <div class="offer-grid">
+      <article class="offer">
+        <div class="offer-icon" aria-hidden="true"><span class="book-icon">▤</span></div>
+        <h3>Wissensmodule</h3>
+        <p>Vertiefende Themen zu unseren Sendungen, mit übersichtlichen Erklärungen, Quellen und praktischen Denkfragen.</p>
+      </article>
+      <article class="offer">
+        <div class="offer-icon" aria-hidden="true"><span class="play-icon">▶</span></div>
+        <h3>Animationen</h3>
+        <p>Sieh dir an, was im Körper passiert – vom Futternapf über die Verdauung bis zu den Stoffwechselprodukten.</p>
+      </article>
+      <article class="offer">
+        <div class="offer-icon" aria-hidden="true"><span class="chat-icon">···</span></div>
+        <h3>Moderierter Austausch</h3>
+        <p>Diskutiere mit anderen Tierhaltern, stelle fachbezogene Fragen und teile Erfahrungen in einem respektvollen Umfeld.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sample-section" id="kostprobe">
+    <div class="container section">
+      <div class="sample-heading">
+        <div><p class="eyebrow">Eine kostenlose Kostprobe</p><h2>Vom Podcast zum Wissensmodul</h2></div>
+        <span class="topic-chip">Themenwelt · Darm &amp; Ernährung</span>
+      </div>
+      <div class="episode-panel">
+        <div class="episode-text">
+          <p class="eyebrow">Podcast · Folge {episode.number} · {episode.duration}</p>
+          <h3>{episode.title}</h3>
+          <p>Joe und Sabine hinterfragen verbreitete Aussagen über Rohfütterung, Darmflora und Probiotika. Höre die komplette Folge kostenlos – und entdecke anschließend die Themen, die wir in der Community vertiefen möchten.</p>
+          <a class="text-link" href={episode.url} target="_blank" rel="noopener noreferrer">Originalfolge bei Podigee öffnen</a>
+        </div>
+        <div class="audio-panel">
+          <p class="audio-label">Jetzt anhören</p>
+          <iframe title="Podigee-Audioplayer – Folge 102" src={episode.url + '/embed?context=external'} allow="autoplay; encrypted-media" loading="lazy"></iframe>
+          <p class="audio-note">Der Podcast bleibt auch ohne Mitgliedschaft kostenlos.</p>
+        </div>
+      </div>
+      <div class="module-heading"><h3>So geht es nach dem Hören weiter.</h3><span>Beispiele aus der geplanten Wissenswelt</span></div>
+      <div class="module-grid">
+        {modules.map((m) => (
+          <details class="module">
+            <summary>
+              <span class="module-label">{m.label}</span>
+              <h4>{m.title}</h4>
+              <p>{m.description}</p>
+              <span class="module-toggle">Wissenskostprobe <span aria-hidden="true">+</span></span>
+            </summary>
+            <div class="module-detail">
+              <p>{m.detail}</p>
+              <a class="text-link" href="https://doi.org/10.1111/vcp.13031" target="_blank" rel="noopener noreferrer">Fachquelle zur Einordnung</a>
+            </div>
+          </details>
+        ))}
+      </div>
+      <p class="source-note">Fachliche Grundlage der Kostproben: Suchodolski, J. S., <a href="https://doi.org/10.1111/vcp.13031" target="_blank" rel="noopener noreferrer">Analysis of the gut microbiome in dogs and cats</a>, Veterinary Clinical Pathology. Die Beispiele dienen der Orientierung, nicht der Diagnose oder Fütterungsempfehlung für ein einzelnes Tier.</p>
+    </div>
+  </section>
+
+  <section class="container section difference">
+    <div class="difference-intro">
+      <p class="eyebrow">Ein Podcast. Zwei Möglichkeiten.</p>
+      <h2>Du entscheidest, wie tief du einsteigen möchtest.</h2>
+      <p>Wir wollen das freie Podcast-Angebot erhalten und in der Community einen zusätzlichen Raum für Menschen schaffen, die sich intensiver mit den Themen auseinandersetzen möchten.</p>
+    </div>
+    <div class="compare">
+      <article class="compare-free">
+        <h3>Öffentlicher Podcast</h3>
+        <p class="compare-title">Kostenlos hören</p>
+        <ul><li>Alle öffentlichen Podcastfolgen</li><li>Kostenlose Animations-Kostproben</li><li>Folgenarchiv und bestehende Website</li></ul>
+        <a class="action action-secondary" href="/blog">Folgen entdecken</a>
+      </article>
+      <article class="compare-member">
+        <h3>Community-Mitgliedschaft</h3>
+        <p class="compare-title">Wissen vertiefen</p>
+        <ul><li>Thematisch strukturierte Wissensmodule</li><li>Weiterführende Erklärtexte und Animationen</li><li>Moderierter, fachbezogener Austausch</li></ul>
+        <a class="action action-primary" href="#interessenliste">Interesse vormerken</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="join-section" id="interessenliste">
+    <div class="container join-inner">
+      <div>
+        <p class="eyebrow">Die Community entsteht</p>
+        <h2>Sei dabei, wenn wir starten.</h2>
+        <p>Du möchtest mehr erfahren? Die geplante Interessenliste soll dich unverbindlich informieren, sobald der Start und die Konditionen feststehen.</p>
+        <p class="microcopy">Noch keine verbindliche Anmeldung, kein Kauf und keine Zahlung.</p>
+      </div>
+      <div class="join-card">
+        <h3>Unverbindliche Interessenliste</h3>
+        <p class="preview-notice"><strong>Formularvorschau:</strong> Bitte verwende nur eine Testadresse. Wir erheben und speichern hier noch keine Daten.</p>
+        <form id="community-form">
+          <label for="community-email">E-Mail-Adresse (Testadresse)</label>
+          <input id="community-email" class="input" type="email" placeholder="beispiel@example.org" required autocomplete="off" />
+          <label class="consent"><input type="checkbox" required /><span>Ich möchte in der späteren Live-Version Informationen zum Community-Start erhalten.</span></label>
+          <button type="submit" class="action action-primary">Interesse vormerken (Test)</button>
+        </form>
+        <p id="community-result" class="result" role="status" hidden></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container section faq-section">
+    <h2>Häufige Fragen</h2>
+    <div class="faq-list">
+      {questions.map((f) => <details><summary>{f.q}<span aria-hidden="true">+</span></summary><p>{f.a}</p></details>)}
+    </div>
+    <p class="legal-note">Napfgespräche mit Joe Rahn und Sabine Thöne-Groß. Wissen und Austausch ersetzen keine tierärztliche Behandlung.</p>
+  </section>
+</Base>
+
+<script>
+  const visual = document.getElementById('visual-demo');
+  const control = document.getElementById('visual-control');
+  control?.addEventListener('click', () => {
+    const paused = visual?.classList.toggle('paused') ?? false;
+    control.setAttribute('aria-pressed', String(paused));
+    control.textContent = paused ? 'Animation fortsetzen' : 'Animation pausieren';
+  });
+  const form = document.getElementById('community-form') as HTMLFormElement | null;
+  const result = document.getElementById('community-result');
+  form?.addEventListener('submit', (event) => {
+    event.preventDefault();
+    form.reset();
+    if (result) {
+      result.hidden = false;
+      result.textContent = 'Das Formular wurde erfolgreich getestet. Es wurde keine E-Mail verschickt und du wurdest nicht in eine Liste eingetragen.';
+    }
+  });
+</script>
+
+<style>
+  :global(html) { scroll-padding-top: 95px; }
+  .community-hero { position: relative; overflow: hidden; background: radial-gradient(ellipse at 76% 32%, #3b142c 0%, #17101c 34%, #0b0a0c 72%); border-bottom: 1px solid var(--color-divider); }
+  .hero-inner { display: grid; grid-template-columns: 1.03fr 1fr; gap: clamp(32px, 5vw, 72px); padding: clamp(48px, 7vw, 100px) var(--gutter); align-items: center; }
+  .hero-copy { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+  .eyebrow { font-size: 13px; font-weight: 600; color: var(--color-accent-700); letter-spacing: .10em; text-transform: uppercase; }
+  .dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; background: var(--color-accent); margin: 0 7px 2px 0; }
+  h1 { font-size: clamp(40px, 4.7vw, 66px); line-height: 1.09; letter-spacing: -.045em; font-weight: 700; }
+  h1 span { color: var(--color-accent); }
+  .lead { font-size: clamp(17px, 1.5vw, 19px); color: #e4dfe5; line-height: 1.65; max-width: 47ch; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .action { display: inline-flex; cursor: pointer; font: 600 15px/1.35 var(--font-body); text-decoration: none; align-items: center; justify-content: center; text-align:center; min-height: 48px; padding: 13px 20px; border-radius: 7px; border: 1px solid transparent; transition: background .2s, color .2s; }
+  .action-primary { background: var(--color-accent); color: #100a10; border-color: var(--color-accent); }
+  .action-primary:hover { background: #fa86ba; color: #100a10; }
+  .action-secondary { border-color: #72616f; background: rgba(15,10,16,.22); color: #fff; }
+  .action-secondary:hover { color: #fff; border-color: var(--color-accent); background: rgba(238,75,151,.1); }
+  .microcopy { font-size: 13px; color: var(--color-neutral-700); }
+  .hero-media { border: 1px solid #633a54; border-radius: 16px; overflow: hidden; background: #1b1220; box-shadow: 0 20px 70px #0007; min-width: 0; }
+  .media-caption { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 15px 20px; color: #d3c4d2; font-size: 13px; }
+  .media-tag { color: #ffe6f4; font-weight: 600; }
+  .visual-demo { display:grid; position:relative; gap:0; min-height:310px; padding: 18px 22px 54px; overflow:hidden; background:radial-gradient(ellipse at 70% 50%, #511c47,#1f1220 70%); }
+  .visual-top,.visual-products { position:relative; display:flex; flex-direction:column; align-items:center; gap:8px; color:#f5d9ea; font-size:14px; font-weight:600; }
+  .fiber,.molecules { display:flex; justify-content:center; gap:8px; }
+  .fiber i { display:block; width:12px; height:12px; background:#e9ba62; border-radius:3px; transform:rotate(25deg); animation:drift 2.4s ease-in-out infinite; }
+  .fiber i:nth-child(2n) { animation-delay:-.8s; }
+  .visual-middle { position:relative; min-height:120px; }
+  .microbe { position:absolute; width:61px; height:22px; background:linear-gradient(180deg,#faabd0,#c83782 75%); border-radius:50px; border:1px solid #ee99c7; box-shadow:inset 0 1px 5px #fff5,0 6px 12px #0005; animation:float 3s ease-in-out infinite; }
+  .m1 { left:7%;top:7%;--rot:-22deg; }.m2 { left:29%;top:51%;--rot:31deg; animation-delay:-1s; background:linear-gradient(180deg,#fbd68b,#bb813b);border-color:#f6cb73; }.m3 { right:6%;top:13%;--rot:-42deg;animation-delay:-.8s; }.m4 { right:18%;bottom:10%;--rot:13deg;animation-delay:-1.6s; background:linear-gradient(180deg,#fbd68b,#bb813b);border-color:#f6cb73; }.m5 { left:4%;bottom:12%;--rot:15deg;animation-delay:-1.1s; }
+  .visual-callout { position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center; font-size:14px;font-weight:600;color:#fff;z-index:1; text-shadow:0 2px 6px #000; }.visual-callout small { font-size:12px;color:#e8c1da;font-weight:500; }
+  .molecules i { width:9px;height:9px;border-radius:50%;background:#ffc578;box-shadow:0 0 14px #fbaa60;animation:drift 1.8s ease-in-out infinite; }.molecules i:nth-child(2n) { animation-delay:-1s; }
+  .cell-wall { margin-top:14px; display:flex;justify-content:center;gap:4px; }.cell-wall span { width:32px;height:43px;border-radius:9px 9px 3px 3px;border:1px solid #cf7aa3;background:linear-gradient(150deg,#ec90b7,#9e4b7f);box-shadow:inset 0 0 7px #ffc1dc7c; }
+  .visual-control { position:absolute;right:13px;bottom:12px;font:500 12px var(--font-body);color:#fff;background:#1a1021;border:1px solid #aa779e;padding:7px 10px;border-radius:5px;cursor:pointer; }.visual-demo.paused * { animation-play-state:paused !important; }
+  @keyframes float { 0%,100% { transform:translateY(-3px) rotate(var(--rot)); } 50% { transform:translateY(4px) rotate(calc(var(--rot) + 10deg)); } }
+  @keyframes drift { 0%,100% { opacity:1;transform:translateY(0); } 50% { opacity:.5;transform:translateY(8px); } }
+  @media(prefers-reduced-motion:reduce) { .visual-demo * { animation:none !important; } }
+  video { display: block; width: 100%; aspect-ratio: 16/9; object-fit: contain; background: #100a13; }
+  .media-footer { padding: 17px 20px 20px; display: flex; gap: 14px; align-items: center; justify-content: space-between; }
+  .media-footer strong { font-size: 17px; }
+  .media-footer p { font-size: 13px; color: #c3b4c4; margin-top: 3px; }
+  .media-type { flex: 0 0 42px; height: 42px; border-radius: 50%; display: grid; place-items:center; background:#ee4b9722; color:var(--color-accent-700); font-size:16px; }
+  .section-heading { max-width: 720px; margin-bottom: 32px; }
+  h2 { font-size: clamp(31px, 4vw, 49px); letter-spacing: -.035em; line-height: 1.17; }
+  .section-heading h2, .difference-intro h2, .join-inner h2 { margin: 10px 0 16px; }
+  .section-heading > p:last-child, .difference-intro > p:last-child, .join-inner > div > p:not(.eyebrow) { font-size: 17px; color: #c8c0c9; line-height: 1.65; }
+  .offer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .offer { background: linear-gradient(160deg, #211824, #151116); padding: 26px; border: 1px solid #44313f; border-radius: 12px; }
+  .offer-icon { width: 52px; height: 52px; background: #ee4b9722; border: 1px solid #a34a7c; border-radius: 12px; color: #fa8ac5; display: grid; place-items: center; margin-bottom: 26px; font-size: 28px; }
+  .chat-icon { border: 2px solid currentColor; border-radius: 5px 5px 5px 0; width: 27px; height: 22px; display: grid; place-content: center; line-height: 1; letter-spacing: 1px; }
+  .play-icon { font-size: 20px; }
+  .offer h3 { font-size: 23px; margin-bottom: 10px; }
+  .offer p, .episode-text p, .module p, .faq-list p { font-size: 16px; color: #c8c0c9; line-height: 1.65; }
+  .sample-section { background: #17121c; border-block: 1px solid #392e40; }
+  .sample-heading { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 20px; margin-bottom: 32px; }
+  .sample-heading h2 { margin-top: 10px; }
+  .topic-chip { color:#f3b4d7; border:1px solid #6f4260; font-size: 13px; padding: 9px 13px; border-radius: 999px; }
+  .episode-panel { display:grid; grid-template-columns: 1.1fr 1fr; gap: 30px; background:#0f0d13; border:1px solid #48364b; padding: clamp(22px, 4vw, 36px); border-radius: 14px; align-items: center; }
+  .episode-text { display:flex; flex-direction:column; gap:14px; align-items:flex-start; }
+  .episode-text .eyebrow { font-size: 13px; color: var(--color-accent-700); line-height:1.5; }
+  .episode-text h3 { font-size: clamp(23px, 3vw, 32px); line-height:1.22; }
+  .text-link { font-size: 15px; font-weight:600; color:#f791c7; }
+  .audio-panel { background:#231926; border:1px solid #4d3e50; border-radius:12px; padding: 18px; min-width:0; }
+  .audio-label { font-weight:600; margin-bottom: 12px; color:#f6e8f4; }
+  iframe { display:block; width:100%; min-width:0; height:180px; border:0; background:#fff; border-radius:6px; }
+  .audio-note { font-size:13px; margin-top:12px; color:#c8b9cd; }
+  .module-heading { display:flex; align-items:end; flex-wrap:wrap; justify-content:space-between; gap:12px; margin:40px 0 20px; }
+  .module-heading h3 { font-size:26px; }
+  .module-heading > span { color:#b5aabc; font-size:14px; }
+  .module-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; align-items:start; }
+  .module { background:#221a28; border:1px solid #47384b; border-radius:11px; overflow:hidden; }
+  .module summary { display:flex; list-style:none; flex-direction:column; cursor:pointer; padding:22px; gap:12px; min-height: 248px; }
+  summary::-webkit-details-marker { display:none; }
+  .module-label { font-size:13px; color:var(--color-accent-700); font-weight:600; }
+  .module h4 { font-size:20px; line-height:1.3; margin:0; }
+  .module-toggle { display:flex; align-items:center; justify-content:space-between; border-top:1px solid #534353; padding-top:14px; margin-top:auto; color:#f7acd5; font-size:14px; font-weight:600; }
+  .module-toggle span, .faq-list summary span { font-size:23px; font-weight:400; line-height:1; }
+  details[open] .module-toggle span, .faq-list details[open] summary span { transform:rotate(45deg); }
+  .module-detail { padding:0 22px 22px; }
+  .module-detail a { display:inline-block; margin-top:14px; }
+  .source-note { margin-top:24px; color:#b8adbd; font-size:13px; line-height:1.65; }
+  .difference { display:grid; grid-template-columns:.75fr 1fr; gap:clamp(32px, 6vw, 70px); align-items:center; }
+  .compare { display:grid; grid-template-columns: repeat(2, 1fr); gap:14px; }
+  .compare article { display:flex; flex-direction:column; align-items:flex-start; border:1px solid #483943; border-radius:12px; padding:22px; gap:14px; }
+  .compare h3 { font-size:15px; color:#dbc7d6; font-weight:500; line-height:1.4; }
+  .compare-title { font-size:23px; font-weight:700; line-height:1.2; }
+  .compare-member { background:#271421; border-color:var(--color-accent) !important; }
+  .compare-member .compare-title { color:#ff98cc; }
+  .compare ul { margin:0; padding:0; list-style:none; color:#d5c9d3; font-size:15px; flex:1; }
+  .compare li { padding:10px 0 10px 21px; position:relative; border-top:1px solid #51404d; }
+  .compare li::before { content:'✓'; position:absolute; left:0; color:var(--color-accent-700); }
+  .compare .action { width:100%; }
+  .join-section { background:radial-gradient(ellipse at 5% 90%, #472139, #201022 64%, #1a111c); border-block:1px solid #613349; }
+  .join-inner { display:grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 7vw, 90px); align-items:center; padding:clamp(48px, 7vw, 85px) var(--gutter); }
+  .join-inner .microcopy { font-size:13px !important; margin-top:18px; }
+  .join-card { background:#140f17; border:1px solid #704361; border-radius:13px; padding:clamp(22px,4vw,32px); }
+  .join-card h3 { font-size:24px; margin-bottom:12px; }
+  .preview-notice { font-size:13px; color:#d0bbcb; line-height:1.6; margin-bottom:20px; padding:10px 12px; border-left:3px solid var(--color-accent); background:#241825; }
+  form { display:flex; flex-direction:column; gap:12px; }
+  form > label { font-size:14px; font-weight:500; }
+  form .input { height:49px; background:#1b1520; border-radius:6px; }
+  .consent { display:flex; align-items:flex-start; gap:10px; color:#c3b7c8; font-size:13px !important; font-weight:400; line-height:1.6; margin:4px 0; cursor:pointer; }
+  .consent input { accent-color:var(--color-accent); width:18px; height:18px; flex:none; margin:2px 0 0; }
+  .result { margin-top:16px; padding:12px; background:#282133; color:#f6d4e9; border-radius:7px; font-size:14px; line-height:1.5; }
+  .faq-section { max-width:900px; }
+  .faq-section h2 { margin-bottom:24px; }
+  .faq-list { border-top:1px solid var(--color-divider); }
+  .faq-list details { border-bottom:1px solid var(--color-divider); }
+  .faq-list summary { display:flex; justify-content:space-between; align-items:center; gap:16px; cursor:pointer; list-style:none; font-size:18px; font-weight:500; padding:20px 0; }
+  .faq-list summary span { color:var(--color-accent); flex:none; }
+  .faq-list p { padding-bottom:22px; max-width:68ch; }
+  .legal-note { margin-top:32px; color:#b7aebc; font-size:13px; }
+  @media(max-width: 900px) { .hero-inner, .episode-panel, .difference, .join-inner { grid-template-columns:1fr; } .hero-copy { max-width: 700px; } .hero-media { max-width:680px; } .offer-grid, .module-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media(max-width:600px) { :global(html) { scroll-padding-top:20px; } .hero-inner { gap:28px; } h1 { font-size: clamp(37px,10vw,50px); } .hero-actions { flex-direction:column; width:100%; } .offer-grid, .module-grid, .compare { grid-template-columns:1fr; } .module summary { min-height:0; } .media-caption, .media-footer { padding:13px; } .episode-panel { padding:17px; } .audio-panel { padding:10px; } .sample-heading { align-items:flex-start; } }
+</style>
