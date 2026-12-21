@@ -1,0 +1,69 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../content/site';
+
+const url = site.calendlyUrl;
+---
+<Base title="Termin buchen – Napfgespräche" description="Buche ein Beratungsgespräch mit Joe Rahn und Sabine Thöne-Groß: Termin direkt online auswählen.">
+<section class="section container booking">
+  <div class="booking__intro">
+    <div class="kicker">Individuelle Beratung</div>
+    <h1 class="h-display">Termin buchen</h1>
+    <p>Wähle einen freien Termin für dein Beratungsgespräch. Du bekommst sofort eine Bestätigung per E-Mail – mit Kalendereintrag und allen Details.</p>
+  </div>
+
+  {url ? (
+    <div id="calendly-box" class="booking__box" data-url={url}>
+      <div id="calendly-consent" class="booking__consent">
+        <p><strong>Terminkalender von Calendly</strong></p>
+        <p>Der Kalender wird von Calendly (USA) bereitgestellt. Erst wenn du ihn lädst, werden Daten an Calendly übertragen. Details stehen in unserer <a href="/datenschutz">Datenschutzerklärung</a>.</p>
+        <button type="button" id="calendly-load" class="btn btn-primary">Kalender laden</button>
+      </div>
+      <div id="calendly-widget" class="calendly-inline-widget" style="min-width:320px;height:760px" hidden></div>
+    </div>
+  ) : (
+    <div class="booking__box booking__consent">
+      <p><strong>Kalender wird eingerichtet.</strong></p>
+      <p>Bis dahin erreichst du uns über das <a href="/kontakt">Kontaktformular</a>.</p>
+    </div>
+  )}
+
+  <p class="booking__note">Du kommst nicht weiter oder brauchst einen Termin außerhalb der angezeigten Zeiten? <a href="/kontakt">Schreib uns</a> – wir finden eine Lösung.</p>
+</section>
+</Base>
+
+<script>
+  const box = document.getElementById('calendly-box');
+  const btn = document.getElementById('calendly-load');
+  const widget = document.getElementById('calendly-widget');
+  const consent = document.getElementById('calendly-consent');
+
+  function load() {
+    if (!box || !widget || !consent) return;
+    const url = box.dataset.url || '';
+    // Hintergrund/Farben an die Seite anpassen (Calendly-Parameter)
+    const params = new URLSearchParams({ background_color: '0b0a0c', text_color: 'ffffff', primary_color: 'ee4b97', hide_gdpr_banner: '1' });
+    widget.dataset.url = url + (url.includes('?') ? '&' : '?') + params.toString();
+    consent.hidden = true;
+    widget.hidden = false;
+    const s = document.createElement('script');
+    s.src = 'https://assets.calendly.com/assets/external/widget.js';
+    s.async = true;
+    document.body.appendChild(s);
+    try { localStorage.setItem('calendlyConsent', '1'); } catch {}
+  }
+
+  btn?.addEventListener('click', load);
+  try { if (localStorage.getItem('calendlyConsent') === '1') load(); } catch {}
+</script>
+
+<style>
+  .booking { max-width: 1000px; display: flex; flex-direction: column; gap: var(--space-6); }
+  .booking__intro { max-width: 640px; }
+  .booking__intro .kicker { margin-bottom: var(--space-2); }
+  .booking__intro p { margin-top: var(--space-3); font-size: 17px; line-height: 1.6; }
+  .booking__box { border: 1px solid var(--color-divider); border-radius: var(--radius-lg); overflow: hidden; background: var(--color-surface); }
+  .booking__consent { padding: clamp(24px, 5vw, 48px); display: flex; flex-direction: column; gap: var(--space-3); align-items: flex-start; max-width: 60ch; }
+  .booking__consent p { line-height: 1.6; }
+  .booking__note { font-size: 14px; color: var(--color-neutral-700); }
+</style>

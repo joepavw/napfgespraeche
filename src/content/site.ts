@@ -5,6 +5,8 @@
 export const site = {
   /** Ziel des „Hier klicken“-Buttons im Kontakt-Abschnitt */
   contactUrl: '/kontakt',
+  /** Calendly-Link (Event oder Profil), z. B. https://calendly.com/napfgespraeche/beratung – leer = Platzhalter auf /termin */
+  calendlyUrl: '',
 
   episode: {
     number: 104,
@@ -24,7 +26,7 @@ export const site = {
     { title: 'Frage stellen', text: 'Stelle deine Frage im Wissenschat und prüfe die Antwort anhand der verlinkten Quellen.' },
     { title: 'Tierdaten eintippen', text: 'Tierart, Gewicht, Alter, Aktivität – einfach per Auswahl oder als Zahl.' },
     { title: 'Ergebnis erhalten', text: 'Übersichtliche Ergebniskarte – und bei Bedarf der Weg zur persönlichen Beratung.' },
-    { title: 'Individuelle Beratung', text: 'Buche ein individuelles, kostenpflichtiges Beratungsgespräch.' },
+    { title: 'Individuelle Beratung', text: 'Buche ein individuelles, kostenpflichtiges Beratungsgespräch – direkt online.' },
   ],
 
   sources: [
