@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import HeroTour from '../components/HeroTour.astro';
 import { site } from '../content/site';
 import { fetchLatestEpisode } from '../lib/podigee';
 
@@ -30,9 +31,7 @@ const playerSrc = episode.playerSrc;
         <span class="tag">✓ Ohne Anmeldung</span>
       </div>
     </div>
-    <div class="plate hero__image">
-      <picture><source srcset="/images/hero.webp" type="image/webp" /><img src="/images/hero.jpg" alt="Sabine Thöne-Groß und Joe Rahn im Studio der Napfgespräche" loading="eager" /></picture>
-    </div>
+    <div class="hero__tour"><HeroTour /></div>
   </section>
 
   <!-- Aktuelle Folge -->
@@ -173,8 +172,7 @@ const playerSrc = episode.playerSrc;
   .hero h1 em { color: var(--color-accent); }
   .lead { font-size: 18px; line-height: 1.6; max-width: 52ch; text-wrap: pretty; }
   .tags { display: flex; flex-wrap: wrap; gap: var(--space-2); }
-  .hero__image { aspect-ratio: 4 / 3; }
-  .hero__image img { object-position: center 45%; }
+  .hero__tour { min-width: 0; }
 
   /* Episode */
   .episode { display: flex; flex-direction: column; gap: var(--space-6); }

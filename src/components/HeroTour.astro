@@ -1,0 +1,259 @@
+---
+// Animierte Tour durch die Seite – läuft im Hero statt eines Bildes
+---
+<div class="tour" id="tour">
+  <div class="screen" id="screen">
+    <div class="bar"><b></b><b></b><b></b><span class="url">napfgespraeche.anicare.vet</span></div>
+
+    <!-- Szene 1: Intro -->
+    <section class="scene s1 on" data-dur="6000">
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <div class="tkicker a d1">Für die Hörer des Podcasts</div>
+        <h2 class="a d2">Die Folge ist vorbei. <em>Deine Fragen</em> nicht!</h2>
+        <p class="p a d3">Frag unseren KI-Assistenten alles zu den Sendungen – und lass dir ausrechnen, was dein Hund oder deine Katze braucht.</p>
+        <div class="tags a d4"><span class="tag">✓ Wissen aus den Sendungen</span><span class="tag">✓ Rechnet nach NRC &amp; FEDIAF</span><span class="tag">✓ Ohne Anmeldung</span></div>
+      </div>
+      <div class="hero a d3">Joe &amp; Sabine im Studio</div>
+    </section>
+
+    <!-- Szene 2: Folge hören -->
+    <section class="scene s2" data-dur="6500">
+      <div>
+        <div class="tkicker a d1">Schritt 1 · Folge hören</div>
+        <div class="num a d2">#104</div>
+        <h3 class="a d2">Das Calcium-Phosphor-Verhältnis bei Hund und Katze</h3>
+        <div class="player a d3"><div class="pl">▶</div><div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span style="font-size:12px">26:32</span></div>
+      </div>
+      <p class="txt a d4">Die aktuelle Folge kommt automatisch aus dem Podcast-Feed auf die Startseite – mit Player, Beschreibung und <b>„Themen im Gespräch“</b>. Jede Sendung wird außerdem Teil des Wissens, das der Assistent kennt.</p>
+    </section>
+
+    <!-- Szene 3: Frage stellen -->
+    <section class="scene s3" data-dur="9000">
+      <div class="guide">
+        <div class="tkicker a d1">Schritt 2 · Frage stellen</div>
+        <h2 class="a d2" style="font-size:clamp(16px,2.6cqw,30px)">Klick auf <em>„Frag die Napfgespräche“</em></h2>
+        <p class="p a d3">Unten rechts wartet der Wissenschat. Kein Konto, keine Anmeldung – einfach tippen, was du nach der Folge noch wissen willst.</p>
+      </div>
+      <div class="pill a d1"><span class="dot"></span>Frag die Napfgespräche</div>
+      <div class="cursor s3cursor"></div>
+      <div class="chat">
+        <div class="ch"><img src="/images/logo.png" alt="" width="20" height="20">Napfgespräche Bot</div>
+        <div class="body">
+          <div class="bub bot">Hallo! Stell mir deine Frage zu den Sendungen.</div>
+          <div class="bub me" id="q"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Szene 4: Antwort mit Folgenbezug -->
+    <section class="scene s4" data-dur="10000">
+      <div class="guide">
+        <div class="tkicker a d1">Schritt 3 · Antwort mit Folgenbezug</div>
+        <h2 class="a d2" style="font-size:clamp(16px,2.6cqw,30px)">Wissen aus der <em>Sendung</em>, nicht aus der Werbung</h2>
+        <p class="p a d3">Der Assistent antwortet mit dem, was Joe und Sabine in den Folgen erklärt haben – und nennt, auf welche Folge er sich bezieht.</p>
+        <p class="p a d6">Er sagt auch ehrlich, wann eine persönliche Beratung nötig ist.</p>
+      </div>
+      <div class="chat">
+        <div class="ch"><img src="/images/logo.png" alt="" width="20" height="20">Napfgespräche Bot</div>
+        <div class="body">
+          <div class="bub me">Warum ist das Calcium-Phosphor-Verhältnis beim Welpen so wichtig?</div>
+          <div class="bub bot typing" id="typing"><i></i><i></i><i></i></div>
+          <div class="bub bot ans" id="ans">Weil Knochen nur dann stabil wachsen, wenn Calcium und Phosphor im richtigen Verhältnis zueinander stehen – etwa 1,2 : 1. Zu viel oder zu wenig Calcium stört die Mineralisierung, besonders bei Welpen großer Rassen. „Einfach etwas Calcium dazugeben“ ist deshalb keine gute Strategie.<br><span class="src">▶ Quelle: Folge #104</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Szene 5: Rechner & Termin -->
+    <section class="scene s5" data-dur="8000">
+      <div class="tkicker a d1">Schritt 4 · Rechnen und buchen</div>
+      <h2 class="a d1" style="font-size:clamp(16px,2.6cqw,30px)">Vom Wissen zur <em>konkreten Zahl</em></h2>
+      <div class="tcards">
+        <div class="tcard a d2">
+          <h4>Rationsrechner</h4>
+          <p class="p">Gewicht, Rasse, Lebensphase, Aktivität, Kastration – nach NRC &amp; FEDIAF, mit Rechenweg.</p>
+          <div class="tile"><div>Energiebedarf<b>1.040</b>kcal/Tag</div><div>Futtermenge<b>281</b>g/Tag</div></div>
+        </div>
+        <div class="tcard a d3">
+          <h4>Beratungstermin</h4>
+          <p class="p">Wenn es individuell werden soll: Termin online wählen, Bestätigung kommt sofort.</p>
+          <div class="cal"><span>Mo</span><span>Di</span><span>Mi</span><span>Do</span><span>Fr</span><span>Sa</span><span>So</span><span>1</span><span class="free">2</span><span>3</span><span class="free">4</span><span class="pick">5</span><span>6</span><span>7</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Szene 6: Outro -->
+    <section class="scene s6" data-dur="6000">
+      <div>
+        <img class="logo a d1" src="/images/logo.png" alt="Napfgespräche-Logo">
+        <h2 class="a d2">Hören. Fragen. <em>Verstehen.</em></h2>
+        <p class="p a d3" style="margin-top:10px">Folge hören → Frage stellen → Antwort mit Folgenbezug → Bedarf berechnen → Beratung buchen</p>
+        <div class="tbtn a d4" style="margin-top:18px">napfgespraeche.anicare.vet</div>
+      </div>
+    </section>
+  </div>
+
+  <div class="ctrl">
+    <button class="play" id="play" aria-label="Abspielen oder pausieren">⏸</button>
+    <button id="prev" aria-label="Vorherige Szene">‹</button>
+    <button id="next" aria-label="Nächste Szene">›</button>
+    <div class="prog" id="prog" aria-hidden="true"></div>
+    <button id="restart" aria-label="Von vorn">↺</button>
+  </div>
+  <div class="cap" id="cap" aria-live="polite"></div>
+</div>
+
+<script is:inline>
+(() => {
+  const scenes = [...document.querySelectorAll('.scene')];
+  const caps = [
+    'Startseite: Der Podcast bekommt einen Assistenten, der die Sendungen kennt.',
+    'Schritt 1: Die aktuelle Folge liegt auf der Startseite – hören, Themen lesen.',
+    'Schritt 2: Unten rechts „Frag die Napfgespräche“ anklicken und die Frage eintippen.',
+    'Schritt 3: Die Antwort kommt aus den Sendungen – mit Angabe der Folge.',
+    'Schritt 4: Rationsrechner für die Zahl, Terminbuchung für die persönliche Beratung.',
+    'Hören. Fragen. Verstehen.'
+  ];
+  const prog = document.getElementById('prog');
+  scenes.forEach(() => { const s = document.createElement('span'); s.innerHTML = '<i></i>'; prog.appendChild(s); });
+  const bars = [...prog.children];
+  const playBtn = document.getElementById('play');
+  const cap = document.getElementById('cap');
+  const question = 'Warum ist das Calcium-Phosphor-Verhältnis beim Welpen so wichtig?';
+  let i = 0, timer = null, playing = true, typeTimer = null, ansTimer = null;
+
+  function restartAnims(el) {
+    el.querySelectorAll('.a').forEach((a) => { a.style.animation = 'none'; void a.offsetWidth; a.style.animation = ''; });
+    const c = el.querySelector('.s3cursor'); if (c) { c.style.animation = 'none'; void c.offsetWidth; c.style.animation = ''; }
+  }
+  function typeQuestion() {
+    const q = document.getElementById('q'); q.textContent = '';
+    let k = 0; clearInterval(typeTimer);
+    typeTimer = setInterval(() => { if (!playing) return; q.textContent = question.slice(0, ++k); if (k >= question.length) clearInterval(typeTimer); }, 45);
+  }
+  function showAnswer() {
+    const t = document.getElementById('typing'), a = document.getElementById('ans');
+    t.hidden = false; a.classList.remove('show'); clearTimeout(ansTimer);
+    ansTimer = setTimeout(() => { t.hidden = true; a.classList.add('show'); }, 2200);
+  }
+  function show(n) {
+    i = (n + scenes.length) % scenes.length;
+    scenes.forEach((s, k) => s.classList.toggle('on', k === i));
+    restartAnims(scenes[i]);
+    if (i === 2) setTimeout(typeQuestion, 3000);
+    if (i === 3) showAnswer();
+    bars.forEach((b, k) => { b.classList.toggle('done', k < i); b.classList.toggle('cur', k === i); const f = b.firstChild; f.style.transition = 'none'; f.style.width = k < i ? '100%' : '0'; });
+    cap.textContent = caps[i];
+    schedule();
+  }
+  function schedule() {
+    clearTimeout(timer);
+    if (!playing) return;
+    const dur = Number(scenes[i].dataset.dur) || 6000;
+    const f = bars[i].firstChild;
+    requestAnimationFrame(() => { f.style.transition = `width ${dur}ms linear`; f.style.width = '100%'; });
+    timer = setTimeout(() => show(i + 1), dur);
+  }
+  playBtn.addEventListener('click', () => {
+    playing = !playing;
+    playBtn.textContent = playing ? '⏸ Pause' : '▶ Abspielen';
+    document.getElementById('screen').style.setProperty('--ps', playing ? 'running' : 'paused');
+    scenes[i].querySelectorAll('.a, .wave i, .s3cursor, .dot, .typing i').forEach((a) => a.style.animationPlayState = playing ? 'running' : 'paused');
+    if (playing) schedule(); else { clearTimeout(timer); const f = bars[i].firstChild; const w = getComputedStyle(f).width; f.style.transition = 'none'; f.style.width = w; }
+  });
+  document.getElementById('prev').addEventListener('click', () => show(i - 1));
+  document.getElementById('next').addEventListener('click', () => show(i + 1));
+  document.getElementById('restart').addEventListener('click', () => { playing = true; playBtn.textContent = '⏸ Pause'; show(0); });
+  show(0);
+})();
+</script>
+
+<style is:global>.tour .screen{container-type:inline-size}
+.tour{display:flex;flex-direction:column;gap:10px;--bg:#0b0a0c;--surface:#1a191c;--surface2:#242327;--text:#fff;--muted:#b5b3b8;--accent:#ee4b97;--accent2:#f47bb5;--line:rgba(255,255,255,.16)}
+.tour .tkicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2)}
+.tour h2{font-family:var(--font-heading)}
+.tour .stage{width:min(100%,960px);display:flex;flex-direction:column;gap:18px}
+.tour .head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.tour .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:20px}
+.tour .tkicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2)}
+/* Bildschirm */
+.tour .screen{position:relative;aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.tour .bar{height:34px;background:#141316;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px;padding:0 14px;font-size:12px;color:var(--muted)}
+.tour .bar b{display:inline-block;width:10px;height:10px;border-radius:50%;background:#3a383d}
+.tour .bar .url{margin-left:12px;flex:1;background:#0b0a0c;border-radius:6px;padding:4px 10px;font-size:11px;color:#8a888d}
+.tour .scene{position:absolute;inset:34px 0 0 0;padding:clamp(14px,3cqw,32px);opacity:0;pointer-events:none;transition:opacity .5s}
+.tour .scene.on{opacity:1;pointer-events:auto}
+.tour .scene.on .a{animation-play-state:running}
+.tour .a{opacity:0;animation:up .6s ease forwards;animation-play-state:paused}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.tour .d1{animation-delay:.2s}.tour .d2{animation-delay:.9s}.tour .d3{animation-delay:1.6s}.tour .d4{animation-delay:2.4s}.tour .d5{animation-delay:3.2s}.tour .d6{animation-delay:4s}.tour .d7{animation-delay:4.8s}
+.tour h2{font-size:clamp(20px,3.4cqw,40px);line-height:1.1;margin:0;font-weight:700}
+.tour h2 em{font-style:normal;color:var(--accent)}
+.tour .p{color:var(--muted);font-size:clamp(12px,1.6cqw,16px);line-height:1.5;margin:0}
+.tour .tbtn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--accent);color:var(--accent);border-radius:6px;padding:8px 14px;font-size:clamp(11px,1.4cqw,14px);font-weight:600}
+.tour .pill{position:absolute;right:clamp(14px,3cqw,32px);bottom:clamp(14px,3cqw,32px);background:var(--accent);color:var(--bg);border-radius:999px;padding:10px 18px;font-weight:600;font-size:clamp(11px,1.5cqw,15px);display:flex;align-items:center;gap:8px;box-shadow:0 10px 30px rgba(238,75,151,.4)}
+.tour .pill .dot{width:8px;height:8px;border-radius:50%;background:var(--bg);animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.2}}
+/* Steuerung */
+.tour .ctrl{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tour .ctrl button{font:inherit;cursor:pointer;background:transparent;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 14px;min-height:40px}
+.tour .ctrl button:hover{border-color:var(--accent)}
+.tour .ctrl .play{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:600}
+.tour .prog{flex:1;min-width:160px;display:flex;gap:6px}
+.tour .prog span{flex:1;height:6px;border-radius:3px;background:var(--line);overflow:hidden;position:relative}
+.tour .prog span i{position:absolute;inset:0;width:0;background:var(--accent)}
+.tour .prog span.done i{width:100%}
+.tour .prog span.cur i{transition:width linear}
+.tour .cap{font-size:14px;color:var(--muted);min-height:1.4em}
+.tour .s1{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
+.tour .s1 .tags{display:flex;gap:8px;flex-wrap:wrap}
+.tour .s1 .tag{border:1px solid var(--accent);color:var(--accent);border-radius:4px;padding:3px 10px;font-size:clamp(9px,1.2cqw,12px)}
+.tour .s1 .hero{aspect-ratio:16/10;border:6px solid var(--surface2);background:linear-gradient(135deg,#2a2830,#141316);border-radius:4px;display:grid;place-items:center;color:var(--muted);font-size:clamp(10px,1.3cqw,13px)}
+.tour .s2{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.tour .s2 .num{font-size:clamp(36px,6cqw,72px);line-height:1;color:var(--accent);font-weight:600}
+.tour .s2 h3{margin:0;font-size:clamp(14px,2.2cqw,26px);line-height:1.15}
+.tour .player{margin-top:10px;background:#fff;color:#1a191c;border-radius:8px;padding:12px;display:flex;align-items:center;gap:12px}
+.tour .player .pl{width:40px;height:40px;border-radius:50%;background:var(--accent);display:grid;place-items:center;color:#fff;flex:none}
+.tour .wave{flex:1;display:flex;align-items:center;gap:3px;height:28px}
+.tour .wave i{flex:1;background:#c2216d;border-radius:2px;height:30%;animation:wave 1s ease-in-out infinite;animation-play-state:paused}
+.tour .scene.on .wave i{animation-play-state:running}
+.tour .wave i:nth-child(2n){animation-delay:.15s}.tour .wave i:nth-child(3n){animation-delay:.3s}.tour .wave i:nth-child(5n){animation-delay:.45s}
+@keyframes wave{50%{height:100%}}
+.tour .s2 .txt{color:var(--muted);font-size:clamp(10px,1.4cqw,14px);line-height:1.55}
+.tour .s2 .txt b{color:var(--text)}
+.tour .s3 .cursor{position:absolute;width:22px;height:22px;border-radius:50%;border:2px solid #fff;background:rgba(238,75,151,.5);right:0;bottom:0;animation:move 2.6s ease forwards;animation-play-state:paused;opacity:0}
+.tour .scene.on .s3cursor{animation-play-state:running}
+@keyframes move{0%{opacity:0;transform:translate(-300px,-200px)}20%{opacity:1}70%{transform:translate(-60px,-30px)}80%{transform:translate(-60px,-30px) scale(.8)}100%{transform:translate(-60px,-30px) scale(1);opacity:0}}
+.tour .chat{position:absolute;right:clamp(14px,3cqw,32px);bottom:clamp(14px,3cqw,32px);width:min(62%,360px);background:#141316;border:1px solid var(--line);border-radius:14px;overflow:hidden;opacity:0;transform:translateY(20px) scale(.96);transition:opacity .5s,transform .5s}
+.tour .scene.on .chat{opacity:1;transform:none;transition-delay:2.6s}
+.tour .chat .ch{background:var(--accent);color:var(--bg);padding:10px 14px;font-weight:600;font-size:clamp(11px,1.4cqw,14px);display:flex;align-items:center;gap:8px}
+.tour .chat .body{padding:12px;display:flex;flex-direction:column;gap:8px;font-size:clamp(10px,1.3cqw,13px);line-height:1.45}
+.tour .bub{max-width:88%;padding:8px 12px;border-radius:12px;background:var(--surface2)}
+.tour .bub.me{align-self:flex-end;background:var(--accent);color:var(--bg);border-bottom-right-radius:3px}
+.tour .bub.bot{border-bottom-left-radius:3px}
+.tour .src{display:inline-flex;align-items:center;gap:6px;margin-top:6px;border:1px solid var(--accent);color:var(--accent2);border-radius:999px;padding:2px 10px;font-size:clamp(9px,1.1cqw,11px)}
+.tour .typing i{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--muted);margin-right:3px;animation:blink 1s infinite}
+.tour .typing i:nth-child(2){animation-delay:.2s}.tour .typing i:nth-child(3){animation-delay:.4s}
+.tour .s3 .guide{max-width:46%;display:flex;flex-direction:column;gap:12px}
+.tour .s4 .chat{opacity:1;transform:none;width:min(66%,420px)}
+.tour .s4 .chat .body{min-height:120px}
+.tour .s4 .guide{max-width:42%;display:flex;flex-direction:column;gap:12px}
+.tour .s4 .ans{opacity:0;transition:opacity .4s}
+.tour .s4 .ans.show{opacity:1}
+.tour .s5{display:flex;flex-direction:column;gap:14px}
+.tour .tcards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tour .tcard{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.tour .tcard h4{margin:0;font-size:clamp(13px,1.8cqw,18px)}
+.tour .tcard .p{font-size:clamp(10px,1.3cqw,13px)}
+.tour .tile{display:flex;gap:10px;margin-top:4px}
+.tour .tile div{flex:1;background:var(--bg);border-radius:6px;padding:8px;font-size:clamp(9px,1.1cqw,11px);color:var(--muted)}
+.tour .tile b{display:block;color:var(--accent);font-size:clamp(14px,2cqw,22px);font-weight:700}
+.tour .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:4px}
+.tour .cal span{aspect-ratio:1;border-radius:4px;background:var(--bg);font-size:clamp(8px,1cqw,10px);display:grid;place-items:center;color:var(--muted)}
+.tour .cal span.free{color:var(--accent2);border:1px solid var(--accent)}
+.tour .cal span.pick{background:var(--accent);color:var(--bg);font-weight:700}
+.tour .s6{display:grid;place-items:center;text-align:center}
+.tour .s6 .logo{width:clamp(72px,11cqw,120px);height:auto;margin:0 auto 14px;display:block}
+.tour .ctrl button{padding:6px 12px;min-height:36px;font-size:14px}
+.tour .cap{font-size:13px}
+.tour .prog{min-width:120px}
+@media (prefers-reduced-motion:reduce){.tour *,.tour *::before,.tour *::after{animation:none!important;transition:none!important}}</style>
