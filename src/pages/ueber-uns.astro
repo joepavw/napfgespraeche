@@ -1,9 +1,122 @@
 ---
 import Base from '../layouts/Base.astro';
 ---
-<Base title="Über uns – Napfgespräche" description="Über uns der Napfgespräche">
-  <section class="section container">
-    <h1 class="h-display">Über uns</h1>
-    <p style="margin-top:var(--space-4);font-size:17px;color:var(--color-neutral-700)">Inhalt folgt.</p>
+<Base title="Über uns – Napfgespräche" description="Joe Rahn und Sabine Thöne-Groß: Wer hinter den Napfgesprächen steht, wie der Podcast in der Corona-Zeit entstand und warum Wissensvermittlung und Tierhalter-Perspektive zusammengehören.">
+<section class="section container about">
+
+  <div class="about__intro">
+    <div class="kicker">Über uns</div>
+    <h1 class="h-display">Zwei Stimmen, ein Napf.</h1>
+    <p class="lead">Die Napfgespräche verbinden Wissensvermittlung und Tierhalter-Perspektive: <strong>Joe Rahn</strong> ordnet ein, erklärt und deckt auf. <strong>Sabine Thöne-Groß</strong> stellt die Fragen, die Tierhalterinnen und Tierhalter wirklich beschäftigen. So wird Fachexpertise nicht belehrt, sondern nachvollziehbar.</p>
+  </div>
+
+  <div class="plate about__studio">
+    <picture><source srcset="/images/hero.webp" type="image/webp" /><img src="/images/hero.jpg" alt="Joe Rahn und Sabine Thöne-Groß im Studio der Napfgespräche" loading="eager" /></picture>
+  </div>
+
+  <!-- Joe -->
+  <article class="person">
+    <div class="plate person__image"><picture><source srcset="/images/joe-rahn.webp" type="image/webp" /><img src="/images/joe-rahn.jpg" alt="Porträt Joe Rahn" loading="lazy" width="1000" height="1000" /></picture></div>
+    <div class="person__text" lang="de">
+      <div class="kicker">Host · Wissensvermittlung</div>
+      <h2>Joe Rahn</h2>
+      <p class="person__role">Tierpsychologe, Diätetiker und Ernährungsexperte für Hunde und Katzen · investigativer Journalist und Podcaster</p>
+      <p><strong>Joe Rahn</strong> übernimmt in den Napfgesprächen den analytischen, wissensvermittelnden Part: Er ordnet wissenschaftliche Studien ein, deckt Interessenkonflikte in der Futtermittelindustrie auf und erklärt komplexe Zusammenhänge rund um Mikrobiom, Darmgesundheit und Ernährungsphysiologie. Seine Rolle ist die des Experten, der Hintergründe beleuchtet und kritisch hinterfragt.</p>
+      <p>Seine Ausbildung in Tierpsychologie, Diätetik und Tierernährungsberatung hat er um Fortbildungen in Mikrobiomforschung, Entgiftungstherapien und Allergiediagnostik erweitert. Als Berater begleitet er Tierhalter mit chronisch kranken Hunden und Katzen – als Dozent und Webinargestalter vermittelt er dasselbe Wissen an Fachhandel und Kolleginnen: BARF versus vegetarisch, Darmgesundheit, Embryonalentwicklung bei Hund, Katze und Pferd.</p>
+      <p>Journalismus versteht er nicht als Informationsvermittlung, sondern als Aufklärung und Verantwortung. Viele Tierhalter treffen Entscheidungen auf Basis von Werbung, nicht von Wissenschaft. Sein Anspruch: komplexe Zusammenhänge einfach und glaubwürdig vermitteln, Missstände sichtbar machen und Alternativen aufzeigen, die Tier, Mensch und Umwelt gleichermaßen dienen. Neben den Napfgesprächen moderiert er weitere Tier-Podcast-Formate und arbeitet mit Verbänden wie dem ZZF und der WZF zusammen.</p>
+      <p class="person__quote">„Wer das Futter versteht, versteht den Hund.“</p>
+    </div>
+  </article>
+
+  <!-- Sabine -->
+  <article class="person person--flip">
+    <div class="plate person__image"><picture><source srcset="/images/sabine.webp" type="image/webp" /><img src="/images/sabine.jpg" alt="Porträt Sabine Thöne-Groß" loading="lazy" width="1000" height="1000" /></picture></div>
+    <div class="person__text" lang="de">
+      <div class="kicker">Co-Host · Die Stimme der Tierhalter</div>
+      <h2>Sabine Thöne-Groß</h2>
+      <p class="person__role">Ernährungsberaterin für Hunde und Katzen · Beuteküche · über 15 Jahre direkte Tierhalterbetreuung</p>
+      <p><strong>Sabine Thöne-Groß</strong> ist die Stimme der Tierhalter in den Napfgesprächen. Sie fragt nicht aus journalistischer Distanz, sondern aus jahrelanger Nähe zu den Menschen, die täglich am Napf stehen. Als Ernährungsberaterin für Hunde und Katzen begleitet sie seit über 15 Jahren Tierhalter – in Beratungsgesprächen, Hotline-Anfragen, Schulungen für zoologische Fachbetriebe und Unternehmen.</p>
+      <p><strong>Ihr Kernformat ist die Beuteküche</strong> – die Arbeit auf der Fläche, direkt vor Menschen. In Fachmärkten, auf Messen, vor Live-Publikum zeigt sie, wie man frisches Futter für Hunde und Katzen zubereitet. Keine theoretische Ernährungsberatung, sondern praktische Vermittlung: Fleisch zerlegen, Rationen wiegen, BARF erlebbar machen. In Video-Formaten, Webinaren für Zoofachhändler und Seminaren macht sie aus einem oft ideologisch aufgeladenen Thema etwas Greifbares, Nachvollziehbares, Machbares.</p>
+      <p>Im Podcast macht sie das, was sie auf der Fläche seit Jahren tut: Sie vertritt die Perspektive der Tierhalterinnen und Tierhalter – ihre Fragen, Zweifel und Wahrnehmungen im Spannungsfeld zwischen Informationsflut, Werbeversprechen und individueller Verantwortung. Ihre Rolle ist bewusst nicht die der Expertin im klassischen Sinne, sondern die der reflektierenden, hinterfragenden und lebensnahen Stimme. <strong>Ihre Stärke liegt darin, komplexe Zusammenhänge aus der Sicht der Betroffenen zu betrachten</strong> – ohne Vereinfachung, ohne Ideologie, ohne vorgefertigte Lösung.</p>
+      <p class="person__quote">„Was bedeutet das konkret für meinen Hund?“</p>
+    </div>
+  </article>
+
+  <!-- Entstehung -->
+  <section class="story" lang="de">
+    <div class="story__text">
+      <div class="kicker">Wie die Napfgespräche entstanden</div>
+      <h2>Was als Notlösung begann, ist zur wertvollen Ergänzung geworden.</h2>
+      <p><strong>Corona veränderte Sabines Arbeit grundlegend.</strong> Die Fläche war nicht mehr zugänglich, Live-Events fielen aus, persönlicher Kontakt war nicht mehr möglich. Die Beuteküche verlagerte sich ins Digitale – Online-Seminare ersetzten die Arbeit vor Ort. Nicht aus Wahl, sondern aus Notwendigkeit.</p>
+      <p><strong>In dieser Zeit entstanden die Napfgespräche</strong> – als Corona-sichere Möglichkeit, das zu tun, was Sabine auf der Fläche jahrelang gemacht hatte: Menschen erreichen, ihre Fragen hören, Orientierung geben. Gemeinsam mit Joe Rahn entstand ein Podcast, der Wissensvermittlung und Tierhalter-Perspektive miteinander verbindet.</p>
+      <p><strong>Durch diese Rollenverteilung entsteht ein Dialog auf Augenhöhe:</strong> Joe liefert Wissen und Analyse, Sabine stellt die Fragen, die Tierhalter wirklich beschäftigen. So finden Tierhalter einen Raum, in dem sie sich wiederfinden können – und Fachwissen, das sie am Napf tatsächlich anwenden können.</p>
+    </div>
+    <div class="story__facts">
+      <div class="fact"><b>110+</b><span>Folgen seit der ersten Sendung</span></div>
+      <div class="fact"><b>2</b><span>Perspektiven: Wissen und Alltag</span></div>
+      <div class="fact"><b>0</b><span>Verkaufsdruck – unabhängig, kritisch, fundiert</span></div>
+    </div>
   </section>
+
+  <!-- Haltung -->
+  <section class="values">
+    <div class="kicker">Wofür wir stehen</div>
+    <div class="values__grid">
+      <div class="card"><h3>Wissenschaft statt Werbung</h3><p>Studien einordnen, Interessenkonflikte benennen, Deklarationen lesen – damit Entscheidungen am Napf auf Wissen beruhen, nicht auf Versprechen.</p></div>
+      <div class="card"><h3>Vom Tier aus denken</h3><p>Nicht das Konzept steht im Vordergrund, sondern das einzelne Tier und der Alltag seiner Halter. Es gibt verschiedene Wege – nicht den einen richtigen.</p></div>
+      <div class="card"><h3>Einordnen statt belehren</h3><p>Nachhaltige Entscheidungen entstehen dort, wo Wissen verständlich eingeordnet wird. Deshalb: klare Denkmodelle, Rechenwege, alltagsnahe Beispiele.</p></div>
+      <div class="card"><h3>Ehrlich über Grenzen</h3><p>Der Podcast, der Wissenschat und die Rechner geben Orientierung. Wo eine Diagnose oder eine bilanzierte Ration nötig ist, sagen wir das – und helfen persönlich weiter.</p></div>
+    </div>
+  </section>
+
+  <div class="about__cta">
+    <h2>Du hast eine Frage an uns?</h2>
+    <p>Themenidee, individuelle Ernährungsberatung oder eine Frage zu deinem Tier – wir melden uns persönlich.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a href="/termin" class="btn btn-primary">Beratungstermin buchen</a>
+      <a href="/kontakt" class="btn btn-primary">Kontakt</a>
+      <a href="#wissenschat" class="btn">Den Wissenschat fragen</a>
+    </div>
+  </div>
+</section>
 </Base>
+
+<style>
+  .about { max-width: 1100px; display: flex; flex-direction: column; gap: clamp(40px, 6vw, 80px); }
+  .about__intro { max-width: 760px; }
+  .about__intro .kicker { margin-bottom: var(--space-2); }
+  .about__intro .lead { margin-top: var(--space-4); font-size: 18px; line-height: 1.65; }
+  .about__studio { aspect-ratio: 16 / 9; }
+  .about__studio { aspect-ratio: 3 / 2; }
+  .about__studio img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+
+  .person { display: grid; grid-template-columns: minmax(220px, 2fr) 3fr; gap: clamp(24px, 4vw, 56px); align-items: start; }
+  .person--flip .person__image { order: 2; }
+  .person__image { aspect-ratio: 1; position: sticky; top: 100px; }
+  .person__image img { width: 100%; height: 100%; object-fit: cover; }
+  .person__text { display: flex; flex-direction: column; gap: var(--space-3); line-height: 1.65; text-align: justify; hyphens: auto; }
+  .person__text h2 { font-weight: 700; font-size: clamp(30px, 4vw, 44px); text-align: left; }
+  .person__role { font-size: 14px; color: var(--color-accent-700); text-align: left; }
+  .person__quote { font-family: var(--font-heading); font-size: 24px; font-style: italic; border-top: 1px solid var(--color-accent); padding-top: var(--space-3); text-align: left; }
+  @media (max-width: 700px) { .person { grid-template-columns: 1fr; } .person--flip .person__image { order: 0; } .person__image { position: static; max-width: 360px; } }
+
+  .story { border-top: 1px solid var(--color-divider); padding-top: clamp(32px, 5vw, 56px); display: grid; grid-template-columns: 3fr 2fr; gap: clamp(24px, 4vw, 56px); align-items: start; }
+  .story__text { display: flex; flex-direction: column; gap: var(--space-3); line-height: 1.65; }
+  .story__text h2 { font-weight: 700; font-size: clamp(26px, 3.5vw, 38px); line-height: 1.1; margin-bottom: var(--space-2); }
+  .story__facts { display: flex; flex-direction: column; gap: var(--space-3); }
+  .fact { border: 1px solid var(--color-divider); border-radius: var(--radius-md); padding: var(--space-4); display: flex; align-items: baseline; gap: var(--space-3); }
+  .fact b { font-family: var(--font-heading); font-size: 40px; color: var(--color-accent); line-height: 1; font-variant-numeric: tabular-nums; }
+  .fact span { font-size: 15px; color: var(--color-neutral-700); }
+  @media (max-width: 760px) { .story { grid-template-columns: 1fr; } }
+
+  .values { border-top: 1px solid var(--color-divider); padding-top: clamp(32px, 5vw, 56px); display: flex; flex-direction: column; gap: var(--space-4); }
+  .values__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: var(--space-4); }
+  .values h3 { font-weight: 600; font-size: 20px; }
+  .values p { font-size: 15px; line-height: 1.55; }
+
+  .about__cta { background: var(--color-accent); color: #0b0a0c; border-radius: var(--radius-lg); padding: clamp(28px, 5vw, 56px); display: flex; flex-direction: column; gap: var(--space-4); }
+  .about__cta h2 { font-weight: 700; font-size: clamp(26px, 3.5vw, 40px); }
+  .about__cta p { font-size: 17px; max-width: 60ch; }
+  .about__cta .btn { background: #0b0a0c; color: #fff; border-color: #0b0a0c; border-radius: 999px; padding: 0 24px; }
+  .about__cta .btn:hover { background: #2a2830; color: #fff; }
+</style>
