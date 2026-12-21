@@ -23,7 +23,9 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="robots" content="noindex, nofollow" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
@@ -31,7 +33,7 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
   <body>
     <header class="site-header">
       <a href="/" class="brand">
-        <img src="/images/logo.svg" alt="" width="44" height="44" />
+        <img src="/images/logo.png" alt="" width="44" height="44" />
         <span>Napfgespräche</span>
       </a>
       <nav aria-label="Hauptnavigation">
@@ -130,7 +132,7 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
     text-decoration: none; color: var(--color-text);
     font-family: var(--font-heading); font-size: 24px; font-weight: 600;
   }
-  .brand img { width: 44px; height: 44px; border-radius: 50%; flex: none; }
+  .brand img { width: 44px; height: 44px; flex: none; }
   nav { display: flex; gap: var(--space-6); font-size: 15px; }
   nav a { color: var(--color-text); text-decoration: none; padding-bottom: 2px; border-bottom: 1px solid transparent; }
   nav a[aria-current="page"], nav a:hover { border-bottom-color: var(--color-accent); color: var(--color-text); }
