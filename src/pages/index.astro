@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import HeroTour from '../components/HeroTour.astro';
 import { site } from '../content/site';
 import { fetchLatestEpisode } from '../lib/podigee';
+import { people, podcastSeries, faqSchema } from '../content/people';
 
 const { steps, sources, faqs } = site;
 
@@ -15,8 +16,10 @@ const episode = live ?? {
   playerSrc: fbPu ? (/\/embed/.test(fbPu) ? fbPu : fbPu + '/embed?context=external') : '',
 };
 const playerSrc = episode.playerSrc;
+const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
+  ...(live ? [{ '@type': 'PodcastEpisode', name: live.title, url: live.link, episodeNumber: live.number, datePublished: live.pubDate ? new Date(live.pubDate).toISOString().slice(0, 10) : undefined, description: live.teaser, partOfSeries: { '@id': 'https://napfgespraeche.de/#podcast' } }] : [])];
 ---
-<Base title="Napfgespräche – Die Folge ist vorbei. Deine Fragen nicht!" description="Der KI-Assistent zum Napfgespräche-Podcast: Frag alles zu den Sendungen rund um die Ernährung von Hund und Katze – fundiert nach NRC und Meyer/Zentek, ohne Anmeldung.">
+<Base title="Napfgespräche – Die Folge ist vorbei. Deine Fragen nicht!" description="Der KI-Assistent zum Napfgespräche-Podcast: Frag alles zu den Sendungen rund um die Ernährung von Hund und Katze – fundiert nach NRC und Meyer/Zentek, ohne Anmeldung." schema={schema}>
 
   <!-- Hero -->
   <section class="hero container">

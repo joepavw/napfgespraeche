@@ -1,8 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
+const schema = [{ '@type': 'WebApplication', name: 'Energiebedarf- und Futtermengenrechner für Hund und Katze', description: 'Berechnet den täglichen Energiebedarf nach NRC 2006 und FEDIAF und rechnet ihn in Gramm Futter um.', applicationCategory: 'HealthApplication', operatingSystem: 'Web', isAccessibleForFree: true, inLanguage: 'de', offers: { '@type': 'Offer', price: 0, priceCurrency: 'EUR' }, provider: { '@id': 'https://napfgespraeche.de/#organization' } }];
 import { dogGroups, catGroups } from '../content/breeds';
 ---
-<Base title="Energiebedarf & Futtermenge berechnen – Napfgespräche" description="Berechne den täglichen Energiebedarf deines Hundes oder deiner Katze nach NRC 2006 und FEDIAF – mit Gewicht, Körperkondition, Lebensphase, Aktivität und Kastration – und rechne ihn in Gramm Futter um.">
+<Base title="Energiebedarf & Futtermenge berechnen – Napfgespräche" description="Berechne den täglichen Energiebedarf deines Hundes oder deiner Katze nach NRC 2006 und FEDIAF – mit Gewicht, Körperkondition, Lebensphase, Aktivität und Kastration – und rechne ihn in Gramm Futter um." schema={schema}>
 <section class="section container calc">
   <div class="calc__intro">
     <div class="kicker">Rationsrechner · Baustein 1</div>

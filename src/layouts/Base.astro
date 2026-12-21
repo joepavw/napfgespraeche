@@ -4,8 +4,28 @@ import '../styles/global.css';
 interface Props {
   title: string;
   description: string;
+  /** Schema.org-Objekte (JSON-LD), werden zusätzlich zu Organization/WebSite ausgegeben */
+  schema?: Record<string, unknown>[];
+  ogImage?: string;
+  ogType?: string;
 }
-const { title, description } = Astro.props;
+const { title, description, schema = [], ogImage = '/images/og.jpg', ogType = 'website' } = Astro.props;
+const siteUrl = (Astro.site?.toString() ?? 'https://napfgespraeche.de/').replace(/\/$/, '');
+const canonical = siteUrl + (Astro.url.pathname.replace(/\/$/, '') || '') + (Astro.url.pathname === '/' ? '/' : '/');
+const org = {
+  '@type': 'Organization', '@id': siteUrl + '/#organization', name: 'Napfgespräche', url: siteUrl + '/',
+  logo: { '@type': 'ImageObject', url: siteUrl + '/images/logo.png' },
+  email: 'podcast@napfgespraeche.de',
+  founder: [{ '@id': siteUrl + '/ueber-uns/#joe' }, { '@id': siteUrl + '/ueber-uns/#sabine' }],
+};
+const website = { '@type': 'WebSite', '@id': siteUrl + '/#website', url: siteUrl + '/', name: 'Napfgespräche', inLanguage: 'de', publisher: { '@id': siteUrl + '/#organization' } };
+const crumbs = Astro.url.pathname === '/' ? null : {
+  '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl + '/' },
+    { '@type': 'ListItem', position: 2, name: title.replace(/\s+[–-]\s+Napfgespräche$/, ''), item: canonical },
+  ],
+};
+const jsonLd = { '@context': 'https://schema.org', '@graph': [org, website, ...(crumbs ? [crumbs] : []), ...schema] };
 const nav = [
   { href: '/', label: 'Home' },
   { href: '/ueber-uns', label: 'Über uns' },
@@ -25,6 +45,23 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="robots" content="noindex, nofollow" />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:site_name" content="Napfgespräche" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={siteUrl + ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={siteUrl + ogImage} />
+    <link rel="alternate" type="application/rss+xml" title="Napfgespräche Podcast" href="https://napfgespraeche.podigee.io/feed/mp3" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
     <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64" />
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

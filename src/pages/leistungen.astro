@@ -1,8 +1,19 @@
 ---
 import Base from '../layouts/Base.astro';
 import { services, steps, faqs } from '../content/leistungen';
+import { people, faqSchema } from '../content/people';
+const priceNum = (p: string) => { const m = p.match(/(\d+)/); return m ? Number(m[1]) : undefined; };
+const schema = [faqSchema(faqs), people.joe, people.sabine, {
+  '@type': 'Service', '@id': 'https://napfgespraeche.de/leistungen/#service', name: 'Ernährungsberatung für Hunde und Katzen',
+  serviceType: 'Tierernährungsberatung', areaServed: ['DE', 'AT', 'CH'], availableChannel: { '@type': 'ServiceChannel', serviceUrl: 'https://napfgespraeche.de/termin/', availableLanguage: 'de' },
+  provider: { '@id': 'https://napfgespraeche.de/#organization' },
+  hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Leistungen', itemListElement: services.map((s) => ({
+    '@type': 'Offer', name: s.title, description: s.priceNote, url: 'https://napfgespraeche.de/leistungen/#' + s.id,
+    ...(priceNum(s.price) !== undefined ? { price: priceNum(s.price), priceCurrency: 'EUR' } : {}),
+  })) },
+}];
 ---
-<Base title="Leistungen & Preise – Napfgespräche" description="Ernährungsberatung für Hunde und Katzen: Erstberatung, Rationscheck, individueller Futterplan, Diätplan bei Erkrankung, Plananpassung und Schulungen für den Zoofachhandel – unabhängig, nach NRC und FEDIAF.">
+<Base title="Leistungen & Preise – Napfgespräche" description="Ernährungsberatung für Hunde und Katzen: Erstberatung, Rationscheck, individueller Futterplan, Diätplan bei Erkrankung, Plananpassung und Schulungen für den Zoofachhandel – unabhängig, nach NRC und FEDIAF." schema={schema}>
 <section class="section container services">
   <div class="services__intro">
     <div class="kicker">Leistungen &amp; Preise</div>

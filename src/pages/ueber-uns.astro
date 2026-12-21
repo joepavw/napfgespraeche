@@ -1,7 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
+import { people, podcastSeries } from '../content/people';
+const schema = [{ '@type': 'AboutPage', name: 'Über uns – Napfgespräche', mainEntity: { '@id': 'https://napfgespraeche.de/#organization' } }, people.joe, people.sabine, podcastSeries];
 ---
-<Base title="Über uns – Napfgespräche" description="Joe Rahn und Sabine Thöne-Groß: Wer hinter den Napfgesprächen steht, wie der Podcast in der Corona-Zeit entstand und warum Wissensvermittlung und Tierhalter-Perspektive zusammengehören.">
+<Base title="Über uns – Napfgespräche" description="Joe Rahn und Sabine Thöne-Groß: Wer hinter den Napfgesprächen steht, wie der Podcast in der Corona-Zeit entstand und warum Wissensvermittlung und Tierhalter-Perspektive zusammengehören." schema={schema} ogType="profile">
 <section class="section container about">
 
   <div class="about__intro">

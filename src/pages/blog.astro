@@ -2,8 +2,10 @@
 import Base from '../layouts/Base.astro';
 import { fetchEpisodes } from '../lib/podigee';
 const episodes = await fetchEpisodes();
+import { podcastSeries } from '../content/people';
+const schema = [podcastSeries, { '@type': 'ItemList', name: 'Napfgespräche – alle Folgen', numberOfItems: episodes.length, itemListElement: episodes.slice(0, 50).map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: e.link, name: e.number ? `#${e.number} ${e.title}` : e.title })) }];
 ---
-<Base title="Folgenarchiv und Wissen – Napfgespräche" description="Durchsuche die veröffentlichten Napfgespräche-Folgen und stelle Fragen zur Tierernährung.">
+<Base title="Folgenarchiv und Wissen – Napfgespräche" description="Durchsuche die veröffentlichten Napfgespräche-Folgen und stelle Fragen zur Tierernährung." schema={schema}>
 <section class="section container">
   <h1 class="h-display">Folgenarchiv &amp; Wissen</h1>
   <p style="margin:18px 0">Finde Themen aus den Napfgesprächen und höre die Originalsendung. Geprüfte Fachartikel werden hier ergänzt, sobald sie vorliegen.</p>

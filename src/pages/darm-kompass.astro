@@ -1,11 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
+const schema = [{ '@type': 'WebApplication', name: 'Darm-Kompass für Hund und Katze', description: 'Ordnet Anzeichen von Darmproblemen ein und verweist auf passende Podcast-Folgen.', applicationCategory: 'HealthApplication', operatingSystem: 'Web', isAccessibleForFree: true, inLanguage: 'de', offers: { '@type': 'Offer', price: 0, priceCurrency: 'EUR' }, provider: { '@id': 'https://napfgespraeche.de/#organization' } }];
 import { symptoms, consequences, conditions, episodes } from '../content/darm';
 
 const cons = Object.fromEntries(consequences.map((c) => [c.id, c]));
 const data = JSON.stringify({ symptoms, consequences, conditions, episodes });
 ---
-<Base title="Darm-Kompass – Napfgespräche" description="Darmprobleme bei Hund und Katze einordnen: Anzeichen auswählen, mögliche Ursachen und Folgeerkrankungen sehen – und die passende Napfgespräche-Folge finden.">
+<Base title="Darm-Kompass – Napfgespräche" description="Darmprobleme bei Hund und Katze einordnen: Anzeichen auswählen, mögliche Ursachen und Folgeerkrankungen sehen – und die passende Napfgespräche-Folge finden." schema={schema}>
 <section class="section container kompass">
   <div class="kompass__intro">
     <div class="kicker">Querschnitt aus {conditions.length} Themen und über 60 Folgen</div>
