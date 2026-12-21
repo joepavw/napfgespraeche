@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { dogGroups, catGroups } from '../content/breeds';
 ---
 <Base title="Energiebedarf & Futtermenge berechnen – Napfgespräche" description="Berechne den täglichen Energiebedarf deines Hundes oder deiner Katze nach NRC 2006 und FEDIAF – mit Gewicht, Körperkondition, Lebensphase, Aktivität und Kastration – und rechne ihn in Gramm Futter um.">
 <section class="section container calc">
@@ -53,13 +54,37 @@ import Base from '../layouts/Base.astro';
           <small>Bei Übergewicht rechnen wir mit dem geschätzten Idealgewicht, nicht mit dem aktuellen.</small>
         </div>
         <div class="field" data-only="dog">
-          <label for="breedtype">Rassetyp (Hund)</label>
+          <label for="breed-dog">Rasse (Hund)</label>
+          <select id="breed-dog" class="input" data-breeds>
+            <option value="">– Rasse wählen –</option>
+            {dogGroups.map((g) => (
+              <optgroup label={g.label}>
+                {g.breeds.map((r) => <option value={r.name} data-min={r.min} data-max={r.max} data-factor={r.factor}>{r.name}{r.max ? ` (${r.min}–${r.max} kg)` : ''}</option>)}
+              </optgroup>
+            ))}
+          </select>
+          <small>Setzt Stoffwechseltyp und – bei Welpen – das erwartete Endgewicht vor. Beides kannst du anschließend ändern.</small>
+        </div>
+        <div class="field" data-only="cat">
+          <label for="breed-cat">Rasse (Katze)</label>
+          <select id="breed-cat" class="input" data-breeds>
+            <option value="">– Rasse wählen –</option>
+            {catGroups.map((g) => (
+              <optgroup label={g.label}>
+                {g.breeds.map((r) => <option value={r.name} data-min={r.min} data-max={r.max} data-factor={r.factor}>{r.name}{r.max ? ` (${r.min}–${r.max} kg)` : ''}</option>)}
+              </optgroup>
+            ))}
+          </select>
+          <small>Bei Kitten wird das erwartete Endgewicht aus der Rasse vorbelegt.</small>
+        </div>
+        <div class="field" data-only="dog">
+          <label for="breedtype">Stoffwechseltyp (Hund)</label>
           <select id="breedtype" class="input">
             <option value="1">normal</option>
-            <option value="0.85">sparsamer Stoffwechsel – z. B. Neufundländer, Labrador, Nordische, Bulldoggen</option>
-            <option value="1.15">hoher Stoffwechsel – z. B. Doggen, Windhunde, Terrier, Hütehunde</option>
+            <option value="0.85">sparsam – z. B. Neufundländer, Labrador, Molosser, Bulldoggen (−15 %)</option>
+            <option value="1.15">hoch – z. B. Doggen, Windhunde, Terrier, Hütehunde (+15 %)</option>
           </select>
-          <small>Rassen unterscheiden sich im Energiebedarf um bis zu ±20 % (NRC). Grobe Einordnung – das Gewicht bleibt der beste Kontrollwert.</small>
+          <small>Rassen unterscheiden sich im Energiebedarf um bis zu ±20 % (NRC 2006). Wird von der Rasse vorbelegt.</small>
         </div>
       </div>
     </fieldset>
@@ -102,10 +127,10 @@ import Base from '../layouts/Base.astro';
         <div class="field" data-stage="adult senior">
           <label for="activity">Aktivität</label>
           <select id="activity" class="input">
-            <option value="low">wenig – kurze Spaziergänge, viel Ruhe / Wohnungskatze</option>
+            <option value="low">wenig – unter 1 Stunde Bewegung am Tag / Wohnungskatze</option>
             <option value="normal" selected>normal – 1–3 Stunden Bewegung / Freigängerkatze</option>
-            <option value="high">hoch – Sport, lange Touren, viel Spiel</option>
-            <option value="work" data-only="dog">Arbeitshund – Hüten, Jagd, Zughund</option>
+            <option value="high">hoch – 3–6 Stunden, Sport, lange Touren</option>
+            <option value="work" data-only="dog">Arbeitshund – Hüten, Jagd, Zughund, über 6 Stunden</option>
           </select>
         </div>
       </div>
@@ -130,6 +155,18 @@ import Base from '../layouts/Base.astro';
           <small>Steht meist als „ME“ oder „umsetzbare Energie“ auf der Packung. Ohne Angabe rechnen wir mit dem Richtwert.</small>
         </div>
       </div>
+      <details class="analysis">
+        <summary>Keine Energieangabe auf der Packung? Aus den analytischen Bestandteilen berechnen</summary>
+        <div class="grid">
+          <div class="field"><label for="a-moist">Feuchtigkeit (%)</label><input id="a-moist" class="input" type="number" min="0" max="95" step="0.1" placeholder="Trocken ≈ 8–10, Nass ≈ 75–82" /></div>
+          <div class="field"><label for="a-cp">Rohprotein (%)</label><input id="a-cp" class="input" type="number" min="0" max="100" step="0.1" /></div>
+          <div class="field"><label for="a-cf">Rohfett (%)</label><input id="a-cf" class="input" type="number" min="0" max="100" step="0.1" /></div>
+          <div class="field"><label for="a-cfib">Rohfaser (%)</label><input id="a-cfib" class="input" type="number" min="0" max="50" step="0.1" /></div>
+          <div class="field"><label for="a-ash">Rohasche (%)</label><input id="a-ash" class="input" type="number" min="0" max="30" step="0.1" /></div>
+          <div class="field"><button type="button" id="a-calc" class="btn btn-primary">Energiegehalt berechnen</button><small id="a-out"></small></div>
+        </div>
+        <small>Modifizierte Atwater-Faktoren (FEDIAF/NRC): 3,5 kcal/g Protein, 8,5 kcal/g Fett, 3,5 kcal/g NfE. Das Ergebnis wird oben ins Feld „Energiegehalt“ übernommen.</small>
+      </details>
     </fieldset>
 
     <div class="calc__actions">
@@ -192,10 +229,42 @@ import Base from '../layouts/Base.astro';
     $<HTMLSelectElement>('sex').options[1].textContent = sp === 'dog' ? 'Hündin' : 'Kätzin';
   }
   species.addEventListener('change', sync);
+
+  // Rasse → Stoffwechseltyp und (im Wachstum) Endgewicht vorbelegen
+  function breedPick() {
+    const sel = (species.value === 'dog' ? $<HTMLSelectElement>('breed-dog') : $<HTMLSelectElement>('breed-cat'));
+    const opt = sel.selectedOptions[0];
+    if (!opt || !opt.value) return;
+    const factor = opt.dataset.factor || '1';
+    if (species.value === 'dog') $<HTMLSelectElement>('breedtype').value = factor;
+    const min = Number(opt.dataset.min), max = Number(opt.dataset.max);
+    const aw = $<HTMLInputElement>('adultweight');
+    if (max > 0) {
+      const mid = Math.round(((min + max) / 2) * 10) / 10;
+      aw.placeholder = `${min}–${max} kg`;
+      if (stage.value === 'growth' && !aw.dataset.user) aw.value = String(mid);
+    }
+  }
+  $<HTMLSelectElement>('breed-dog').addEventListener('change', breedPick);
+  $<HTMLSelectElement>('breed-cat').addEventListener('change', breedPick);
+  $<HTMLInputElement>('adultweight').addEventListener('input', (e) => { (e.target as HTMLInputElement).dataset.user = '1'; });
+  stage.addEventListener('change', breedPick);
   stage.addEventListener('change', sync);
   foodtype.addEventListener('change', () => { if (foodtype.value && !density.value) density.placeholder = foodtype.value; });
   form.addEventListener('reset', () => setTimeout(() => { sync(); $('calc-result').hidden = true; }, 0));
   sync();
+
+  // Energiegehalt aus analytischen Bestandteilen (modifizierte Atwater-Faktoren)
+  $('a-calc').addEventListener('click', () => {
+    const moist = num('a-moist'), cp = num('a-cp'), cf = num('a-cf'), cfib = num('a-cfib'), ash = num('a-ash');
+    const out = $('a-out');
+    if ([moist, cp, cf, cfib, ash].some((v) => !Number.isFinite(v))) { out.textContent = 'Bitte alle fünf Werte eintragen.'; return; }
+    const nfe = 100 - moist - cp - cf - cfib - ash;
+    if (nfe < 0) { out.textContent = 'Die Werte ergeben über 100 % – bitte prüfen.'; return; }
+    const me = 3.5 * cp + 8.5 * cf + 3.5 * nfe; // kcal je 100 g
+    density.value = String(Math.round(me));
+    out.textContent = `NfE = ${fmt(nfe, 1)} % → ${fmt(me)} kcal/100 g (übernommen)`;
+  });
 
   function fail(msg: string) {
     const e = $('calc-error'); e.textContent = msg; e.hidden = false; $('calc-result').hidden = true;
@@ -216,6 +285,14 @@ import Base from '../layouts/Base.astro';
 
     const steps: string[] = [];
     const notes: string[] = [];
+    const breedSel = sp === 'dog' ? $<HTMLSelectElement>('breed-dog') : $<HTMLSelectElement>('breed-cat');
+    const breedName = breedSel.value && !/nicht aufgeführt/.test(breedSel.value) ? breedSel.value : '';
+    const bo = breedSel.selectedOptions[0];
+    if (breedName && bo && Number(bo.dataset.max) > 0 && st !== 'growth') {
+      const bmin = Number(bo.dataset.min), bmax = Number(bo.dataset.max);
+      if (bw > bmax * 1.15) notes.push(`${fmt(bw, 1)} kg liegt deutlich über dem üblichen Gewicht für ${breedName} (${bmin}–${bmax} kg). Prüfe die Körperkondition – ggf. ist ein höherer BCS realistisch.`);
+      else if (bw < bmin * 0.85) notes.push(`${fmt(bw, 1)} kg liegt unter dem üblichen Gewicht für ${breedName} (${bmin}–${bmax} kg). Bei Zweifeln bitte tierärztlich abklären.`);
+    }
 
     // 1) Rechengewicht: bei Übergewicht Idealgewicht schätzen (je BCS-Punkt über 5 ≈ +10 % Körpermasse)
     let w = bw; let weightNote = 'aktuelles Gewicht';
@@ -241,12 +318,16 @@ import Base from '../layouts/Base.astro';
         if (!(aw > 0)) return fail('Bitte das erwartete Endgewicht eingeben.');
         if (!(aw >= bw)) return fail('Das Endgewicht sollte mindestens dem aktuellen Gewicht entsprechen.');
         const p = bw / aw;
-        const f = 3.2 * (Math.exp(-0.87 * p) - 0.1);
-        kcal = 130 * Math.pow(bw, 0.75) * f;
+        const mwp = Math.pow(bw, 0.75);
+        const fedFactor = 254.1 - 135 * p;
+        kcal = fedFactor * mwp;
+        const nrc = 130 * mwp * 3.2 * (Math.exp(-0.87 * p) - 0.1);
+        range = [kcal, nrc];
         title = 'Energiebedarf im Wachstum';
         steps.push(`Wachstumsanteil p = ${fmt(bw, 1)} kg ÷ ${fmt(aw, 1)} kg = <strong>${fmt(p, 2)}</strong> (erreichter Anteil des Endgewichts)`);
-        steps.push(`Wachstumsfaktor = 3,2 × (e<sup>−0,87 × ${fmt(p, 2)}</sup> − 0,1) = <strong>${fmt(f, 2)}</strong> (NRC 2006)`);
-        steps.push(`Energie = 130 × ${fmt(bw, 1)}<sup>0,75</sup> × ${fmt(f, 2)} = <strong>${fmt(kcal)} kcal/Tag</strong>`);
+        steps.push(`Faktor = 254,1 − 135 × ${fmt(p, 2)} = <strong>${fmt(fedFactor, 1)}</strong> kcal je kg<sup>0,75</sup> (FEDIAF 2021, Tab. VII-8b)`);
+        steps.push(`Energie = ${fmt(fedFactor, 1)} × ${fmt(bw, 1)}<sup>0,75</sup> = <strong>${fmt(kcal)} kcal/Tag</strong>`);
+        steps.push(`Zum Vergleich NRC 2006: 130 × ${fmt(bw, 1)}<sup>0,75</sup> × 3,2 × (e<sup>−0,87 × ${fmt(p, 2)}</sup> − 0,1) = ${fmt(nrc)} kcal – die NRC-Formel liegt bei jungen Welpen deutlich höher; Studien an Privathunden (LMU München) zeigen, dass sie den Bedarf eher überschätzt.`);
         if (age && age <= 2) notes.push('In den ersten Lebenswochen bestimmt die Mutter die Versorgung; die Formel gilt ab dem Absetzen.');
         notes.push('Welpen großer Rassen bitte nicht „hochhungern“: lieber am unteren Rand füttern, schlank halten und das Calcium-Phosphor-Verhältnis exakt bilanzieren (siehe Folge #104).');
       } else if (st === 'gestation') {
@@ -270,10 +351,10 @@ import Base from '../layouts/Base.astro';
         notes.push('In der Hochlaktation (3.–4. Woche) ist der Bedarf oft 2–3× so hoch wie normal – energiedichtes Futter, mehrere Mahlzeiten, Wasser immer verfügbar. Ab Woche 5 sinkt der Bedarf mit dem Zufüttern der Welpen.');
       } else {
         // Adult / Senior
-        const base: Record<string, number> = { low: 95, normal: 130, high: 150, work: 175 };
-        let factor = base[activity] ?? 130;
-        const label: Record<string, string> = { low: 'wenig aktiv', normal: 'normal aktiv', high: 'sehr aktiv', work: 'Arbeitshund' };
-        steps.push(`Ausgangsfaktor für „${label[activity]}“: <strong>${factor}</strong> kcal je kg<sup>0,75</sup> (NRC 2006 / FEDIAF)`);
+        const base: Record<string, number> = { low: 95, normal: 110, high: 125, work: 160 };
+        let factor = base[activity] ?? 110;
+        const label: Record<string, string> = { low: 'wenig aktiv (< 1 h)', normal: 'normal aktiv (1–3 h)', high: 'sehr aktiv (3–6 h)', work: 'Arbeitshund' };
+        steps.push(`Ausgangsfaktor für „${label[activity]}“: <strong>${factor}</strong> kcal je kg<sup>0,75</sup> (FEDIAF 2021; NRC 2006 nennt 95–130 für Haushunde, Studien an Privathunden liegen eher am unteren Rand)`);
         if (st === 'senior') { factor *= 0.9; steps.push(`Senior: × 0,9 → <strong>${fmt(factor, 1)}</strong> (geringere Aktivität, weniger Muskelmasse)`); }
         if (neutered) { factor *= 0.9; steps.push(`Kastriert: × 0,9 → <strong>${fmt(factor, 1)}</strong> (Kastration senkt den Bedarf um 10–20 %)`); }
         if (breed !== 1) { factor *= breed; steps.push(`Rassetyp: × ${fmt(breed, 2)} → <strong>${fmt(factor, 1)}</strong>`); }
@@ -340,9 +421,9 @@ import Base from '../layouts/Base.astro';
     else notes.push('Für die Futtermenge bitte Futterart wählen oder den Energiegehalt vom Etikett eintragen.');
 
     // Ausgabe
-    $('r-title').textContent = title;
+    $('r-title').textContent = breedName ? `${title} – ${breedName}` : title;
     $('r-kcal').textContent = fmt(kcal);
-    $('r-range').textContent = range ? `realistische Spanne ${fmt(range[0])}–${fmt(range[1])} kcal` : 'Richtwert – Gewicht wöchentlich kontrollieren';
+    $('r-range').textContent = range ? (st === 'growth' ? `Spanne FEDIAF–NRC: ${fmt(range[0])}–${fmt(range[1])} kcal` : `realistische Spanne ${fmt(range[0])}–${fmt(range[1])} kcal`) : 'Richtwert – Gewicht wöchentlich kontrollieren';
     $('r-grams').textContent = Number.isFinite(grams) ? fmt(grams) : '–';
     const meals = st === 'growth' ? (sp === 'dog' ? 3 : 4) : st === 'lactation' ? 3 : 2;
     $('r-meals').textContent = Number.isFinite(grams) ? `≈ ${fmt(grams / meals)} g je Mahlzeit bei ${meals} Mahlzeiten` : '';
@@ -370,6 +451,10 @@ import Base from '../layouts/Base.astro';
   .field[hidden] { display: none; }
   select.input { appearance: auto; background: var(--color-surface); color: var(--color-text); }
   select.input option { background: var(--color-surface); color: var(--color-text); }
+  .analysis { border: 1px dashed var(--color-divider); border-radius: var(--radius-md); padding: var(--space-3) var(--space-4); }
+  .analysis summary { cursor: pointer; font-size: 14px; color: var(--color-accent-700); }
+  .analysis .grid { margin-top: var(--space-3); }
+  .analysis > small { display: block; margin-top: var(--space-3); font-size: 12px; color: var(--color-neutral-700); }
   .calc__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
   .calc__error { color: var(--color-accent-700); font-weight: 600; }
 
