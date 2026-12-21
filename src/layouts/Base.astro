@@ -38,7 +38,10 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
         <img src="/images/logo.png" alt="" width="44" height="44" />
         <span class="brand__name">Napfgespräche<small>Beuteküche</small></span>
       </a>
-      <nav aria-label="Hauptnavigation">
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" aria-label="Hauptnavigation">
         {nav.map((n) => (
           <a href={n.href} aria-current={current === n.href.replace(/\/$/, '') || (n.href === '/' && current === '/') ? 'page' : undefined}>{n.label}</a>
         ))}
@@ -115,6 +118,17 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
       })();
     </script>
 
+    <script is:inline>
+      (() => {
+        const btn = document.getElementById('nav-toggle'), nav = document.getElementById('site-nav');
+        if (!btn || !nav) return;
+        const set = (open) => { btn.setAttribute('aria-expanded', String(open)); btn.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen'); document.body.classList.toggle('nav-open', open); };
+        btn.addEventListener('click', () => set(btn.getAttribute('aria-expanded') !== 'true'));
+        nav.addEventListener('click', (e) => { if (e.target.closest('a')) set(false); });
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') set(false); });
+      })();
+    </script>
+
     <footer class="site-footer">
       <span>© {new Date().getFullYear()} Napfgespräche · Beuteküche</span>
       <div><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></div>
@@ -149,10 +163,19 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
   }
   .site-footer div { display: flex; gap: var(--space-6); }
 
-  @media (max-width: 760px) {
-    .site-header { flex-wrap: wrap; gap: var(--space-2); position: static; }
-    .brand span { font-size: 20px; }
-    nav { width: 100%; gap: var(--space-3); flex-wrap: wrap; }
-    nav a { white-space: nowrap; }
+  .nav-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--color-divider); border-radius: var(--radius-md); background: transparent; cursor: pointer; padding: 10px; flex-direction: column; justify-content: space-between; }
+  .nav-toggle span { display: block; height: 2px; background: var(--color-text); border-radius: 2px; transition: transform .25s, opacity .25s; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(10px) rotate(45deg); }
+  .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-10px) rotate(-45deg); }
+
+  @media (max-width: 900px) {
+    .brand .brand__name { font-size: 20px; }
+    .nav-toggle { display: flex; }
+    nav { position: absolute; left: 0; right: 0; top: 100%; background: var(--color-bg); border-bottom: 1px solid var(--color-divider); flex-direction: column; gap: 0; padding: var(--space-2) var(--gutter) var(--space-4); display: none; }
+    :global(body.nav-open) nav { display: flex; }
+    nav a { padding: 14px 0; font-size: 18px; border-bottom: 1px solid var(--color-divider); }
+    nav a[aria-current="page"], nav a:hover { border-bottom-color: var(--color-divider); color: var(--color-accent-700); }
+    nav a:last-child { border-bottom: 0; }
   }
 </style>
