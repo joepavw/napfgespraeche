@@ -173,8 +173,8 @@ export const episodes: Record<number, { t: string; l: string }> = {
   108: { t: "Immunsystem beim Hund: Was bringen Supplemente im Winter?", l: "https://napfgespraeche.podigee.io/108-immunsystem-beim-hund-was-bringen-supplemente-im-winter-108" },
   109: { t: "Zahnstein und Mundgeruch: Zahnhygiene beim Hund", l: "https://napfgespraeche.podigee.io/109-zahnstein-und-mundgeruch-zahnhygiene-beim-hund-109" },  20: { t: "Katzen richtig BARFen", l: "https://napfgespraeche.podigee.io/20-20-katzen-richtig-barfen" },
   28: { t: "Entgiftung für Hunde: Warum das Ausleiten von Toxinen so wichtig ist", l: "https://napfgespraeche.podigee.io/28-28-entgiftung-fur-hunde-warum-das-ausleiten-von-toxinen-so-wichtig-ist" },
-  51: { t: "Vitamine für Hunde", l: "https://napfgespraeche.podigee.io/51-51-vitamine-fur-hunde-folge-4-v-6" },
+  51: { t: "Vitamine für Hunde", l: "https://napfgespraeche.podigee.io/51-51-vitamine-fur-hunde-folge-4" },
   60: { t: "Fütterungsfehler beim Hund", l: "https://napfgespraeche.podigee.io/60-60-futterungsfehler-beim-hund" },
-  66: { t: "Heilung ist kein Notfallknopf – Keine Magie, nur Biologie!", l: "https://napfgespraeche.podigee.io/66-66-heilung-ist-kein-notallknopf-keine-magie-nur-biologie" },
-  105: { t: "Hanfsamen für Hund und Katze: Was bringen sie fürs Fell?", l: "https://napfgespraeche.podigee.io/105-105-hanfsamen-fur-hund-und-katze-was-bringen-sie-furs-fell" },
+  66: { t: "Heilung ist kein Notfallknopf – Keine Magie, nur Biologie!", l: "https://napfgespraeche.podigee.io/66-66-heilung-ist-kein-notallknopf" },
+  105: { t: "Hanfsamen für Hund und Katze: Was bringen sie fürs Fell?", l: "https://napfgespraeche.podigee.io/105-neue-episode" },
 };
