@@ -7,7 +7,7 @@ import { services, steps, faqs } from '../content/leistungen';
   <div class="services__intro">
     <div class="kicker">Leistungen &amp; Preise</div>
     <h1 class="h-display">Beratung, die im Napf ankommt.</h1>
-    <p>Unabhängig, ohne eigene Futtermarke, gerechnet nach NRC und FEDIAF: Wir prüfen, was dein Tier bekommt, und erstellen Pläne, die sich im Alltag umsetzen lassen – ob BARF, gekocht, Fertigfutter oder Kombination. Für gesunde Tiere, für erkrankte Tiere in Abstimmung mit der Tierarztpraxis, und für den Zoofachhandel.</p>
+    <p>Was wir im Podcast erklären, machen wir in der Beratung konkret: Joe bringt Tierpsychologie, Diätetik und seinen Schwerpunkt Darm, Mikrobiom und Allergie ein – Sabine 15 Jahre Beuteküche, BARF-Praxis und Fachhandelsberatung. Unabhängig, ohne eigene Futtermarke, gerechnet nach NRC und FEDIAF – und mit der Ehrlichkeit zu sagen, wann zuerst der Tierarzt dran ist.</p>
   </div>
 
   <div class="services__grid">
@@ -15,6 +15,7 @@ import { services, steps, faqs } from '../content/leistungen';
       <article class={`svc ${s.highlight ? 'svc--top' : ''}`} id={s.id}>
         <div class="svc__kicker">{s.kicker}</div>
         <h2>{s.title}</h2>
+        <div class="svc__who">{s.who}</div>
         <div class="svc__price"><b>{s.price}</b>{s.priceNote && <span>{s.priceNote}</span>}</div>
         <p class="svc__for">{s.for}</p>
         <ul>{s.includes.map((i) => <li>{i}</li>)}</ul>
@@ -41,7 +42,7 @@ import { services, steps, faqs } from '../content/leistungen';
   <section class="who">
     <div class="who__col">
       <h3>Für Tierhalter</h3>
-      <p>Welpe, Senior, Allergie, Darm, Übergewicht, Niere – du bekommst keine Ideologie, sondern einen Plan mit Rechenweg und einen Ansprechpartner, der sagt, wann es in die Praxis gehört.</p>
+      <p>Darm, Allergie, Verhalten, Welpe, Senior, BARF – du bekommst keine Ideologie, sondern einen Plan mit Rechenweg und zwei Menschen, die sagen, wann es in die Praxis gehört.</p>
     </div>
     <div class="who__col">
       <h3>Für den Zoofachhandel</h3>
@@ -87,6 +88,7 @@ import { services, steps, faqs } from '../content/leistungen';
   .svc--top { border-color: var(--color-accent); background: rgba(238,75,151,.05); }
   .svc__kicker { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--color-accent-700); }
   .svc h2 { font-weight: 600; font-size: 24px; line-height: 1.15; }
+  .svc__who { font-size: 13px; color: var(--color-neutral-700); margin-top: -6px; }
   .svc__price { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
   .svc__price b { font-family: var(--font-heading); font-size: 32px; color: var(--color-accent); font-variant-numeric: tabular-nums; }
   .svc__price span { font-size: 13px; color: var(--color-neutral-700); }
