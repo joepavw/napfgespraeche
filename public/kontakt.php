@@ -7,7 +7,7 @@ declare(strict_types=1);
 
 $to        = 'podcast@napfgespraeche.de';                       // Empfänger
 $fromName  = 'Napfgespräche Website';
-$fromMail  = 'podcast@napfgespraeche.de';       // Absenderadresse (sollte zur Domain gehören, damit Mails nicht im Spam landen)
+$fromMail  = 'website@anicare.vet';   // Absender MUSS auf einer Domain im All-Inkl-Account liegen, sonst wird die Mail verworfen
 $subjectPrefix = '[Napfgespräche] ';
 
 header('Content-Type: application/json; charset=utf-8');
