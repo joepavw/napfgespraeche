@@ -3,8 +3,7 @@
 ---
 <div class="tour" id="tour">
   <div class="screen" id="screen">
-    <div class="bar"><b></b><b></b><b></b><span class="url">napfgespraeche.anicare.vet</span></div>
-
+    
     <!-- Szene 1: Intro -->
     <section class="scene s1 on" data-dur="6000">
       <div style="display:flex;flex-direction:column;gap:14px">
@@ -62,9 +61,28 @@
       </div>
     </section>
 
-    <!-- Szene 5: Rechner & Termin -->
+    <!-- Szene 5: Darm-Kompass -->
+    <section class="scene s5k" data-dur="9000">
+      <div class="guide">
+        <div class="tkicker a d1">Schritt 4 · Darm-Kompass</div>
+        <h2 class="a d2" style="font-size:clamp(16px,2.6cqw,30px)">Vom Symptom zur <em>richtigen Folge</em></h2>
+        <p class="p a d3">Anzeichen anklicken – der Kompass zeigt mögliche Darmprobleme, Folgeerkrankungen und die Sendungen dazu.</p>
+      </div>
+      <div class="kbox">
+        <label class="kchk a d2"><i></i>Explosiver, wässriger Durchfall</label>
+        <label class="kchk a d3"><i></i>Heißhunger, Kotfressen</label>
+        <label class="kchk a d4"><i></i>Gewichtsverlust trotz Appetit</label>
+        <div class="kres a d6">
+          <strong>SIBO &amp; BAM</strong> <span>3 von 5 Anzeichen</span>
+          <div class="kchips"><span>Nährstoffmängel</span><span>Verhalten</span><span>Immunschwäche</span></div>
+          <div class="keps">▶ Folgen #67 · #68 · #70</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Szene 6: Rechner & Termin -->
     <section class="scene s5" data-dur="8000">
-      <div class="tkicker a d1">Schritt 4 · Rechnen und buchen</div>
+      <div class="tkicker a d1">Schritt 5 · Rechnen und buchen</div>
       <h2 class="a d1" style="font-size:clamp(16px,2.6cqw,30px)">Vom Wissen zur <em>konkreten Zahl</em></h2>
       <div class="tcards">
         <div class="tcard a d2">
@@ -85,7 +103,7 @@
       <div>
         <img class="logo a d1" src="/images/logo.png" alt="Napfgespräche-Logo">
         <h2 class="a d2">Hören. Fragen. <em>Verstehen.</em></h2>
-        <p class="p a d3" style="margin-top:10px">Folge hören → Frage stellen → Antwort mit Folgenbezug → Bedarf berechnen → Beratung buchen</p>
+        <p class="p a d3" style="margin-top:10px">Hören → Fragen → Antwort mit Folgenbezug → Darm-Kompass → Rechner → Beratung</p>
         <div class="tbtn a d4" style="margin-top:18px">napfgespraeche.anicare.vet</div>
       </div>
     </section>
@@ -109,7 +127,8 @@
     'Schritt 1: Die aktuelle Folge liegt auf der Startseite – hören, Themen lesen.',
     'Schritt 2: Unten rechts „Frag die Napfgespräche“ anklicken und die Frage eintippen.',
     'Schritt 3: Die Antwort kommt aus den Sendungen – mit Angabe der Folge.',
-    'Schritt 4: Rationsrechner für die Zahl, Terminbuchung für die persönliche Beratung.',
+    'Schritt 4: Darm-Kompass – Anzeichen anklicken, Einordnung und passende Folgen bekommen.',
+    'Schritt 5: Rationsrechner für die Zahl, Terminbuchung für die persönliche Beratung.',
     'Hören. Fragen. Verstehen.'
   ];
   const prog = document.getElementById('prog');
@@ -179,7 +198,7 @@
 .tour .bar{height:34px;background:#141316;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px;padding:0 14px;font-size:12px;color:var(--muted)}
 .tour .bar b{display:inline-block;width:10px;height:10px;border-radius:50%;background:#3a383d}
 .tour .bar .url{margin-left:12px;flex:1;background:#0b0a0c;border-radius:6px;padding:4px 10px;font-size:11px;color:#8a888d}
-.tour .scene{position:absolute;inset:34px 0 0 0;padding:clamp(14px,3cqw,32px);opacity:0;pointer-events:none;transition:opacity .5s}
+.tour .scene{position:absolute;inset:0;padding:clamp(14px,3cqw,32px);opacity:0;pointer-events:none;transition:opacity .5s}
 .tour .scene.on{opacity:1;pointer-events:auto}
 .tour .scene.on .a{animation-play-state:running}
 .tour .a{opacity:0;animation:up .6s ease forwards;animation-play-state:paused}
@@ -261,4 +280,19 @@
 .tour .ctrl button{padding:6px 12px;min-height:36px;font-size:14px}
 .tour .cap{font-size:13px}
 .tour .prog{min-width:120px}
-@media (prefers-reduced-motion:reduce){.tour *,.tour *::before,.tour *::after{animation:none!important;transition:none!important}}</style>
+@media (prefers-reduced-motion:reduce){.tour *,.tour *::before,.tour *::after{animation:none!important;transition:none!important}}
+.tour .s5k{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,3cqw,28px);align-items:center}
+.tour .s5k .guide{display:flex;flex-direction:column;gap:10px}
+.tour .kbox{display:flex;flex-direction:column;gap:8px;background:#141316;border:1px solid var(--line);border-radius:12px;padding:clamp(10px,2cqw,16px)}
+.tour .kchk{display:flex;align-items:center;gap:8px;font-size:clamp(10px,1.4cqw,13px);padding:6px 8px;border-radius:6px;background:var(--surface2)}
+.tour .kchk i{width:14px;height:14px;border:1.5px solid var(--accent);border-radius:3px;flex:none;position:relative}
+.tour .scene.on .kchk i{animation:tick .3s ease forwards}
+.tour .scene.on .kchk.d2 i{animation-delay:1.2s}.tour .scene.on .kchk.d3 i{animation-delay:2s}.tour .scene.on .kchk.d4 i{animation-delay:2.8s}
+@keyframes tick{to{background:var(--accent);box-shadow:inset 0 0 0 2px #141316}}
+.tour .kres{margin-top:4px;border:1px solid var(--accent);border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:6px;font-size:clamp(10px,1.4cqw,13px)}
+.tour .kres strong{font-size:clamp(13px,1.9cqw,18px);color:var(--accent2)}
+.tour .kres>span{color:var(--muted);font-size:clamp(9px,1.2cqw,11px)}
+.tour .kchips{display:flex;flex-wrap:wrap;gap:4px}
+.tour .kchips span{border:1px solid var(--line);border-radius:999px;padding:2px 8px;font-size:clamp(9px,1.1cqw,11px)}
+.tour .keps{color:var(--accent2)}
+</style>

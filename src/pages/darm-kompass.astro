@@ -1,0 +1,195 @@
+---
+import Base from '../layouts/Base.astro';
+import { symptoms, consequences, conditions, episodes } from '../content/darm';
+
+const cons = Object.fromEntries(consequences.map((c) => [c.id, c]));
+const data = JSON.stringify({ symptoms, consequences, conditions, episodes });
+---
+<Base title="Darm-Kompass – Napfgespräche" description="Darmprobleme bei Hund und Katze einordnen: Anzeichen auswählen, mögliche Ursachen und Folgeerkrankungen sehen – und die passende Napfgespräche-Folge finden.">
+<section class="section container kompass">
+  <div class="kompass__intro">
+    <div class="kicker">Querschnitt aus {conditions.length} Themen und über 60 Folgen</div>
+    <h1 class="h-display">Darm-Kompass</h1>
+    <p>Der Darm ist das Organ, über das Joe und Sabine am häufigsten sprechen – weil fast alles dort beginnt: Haut, Immunsystem, Verhalten, Gewicht. Wähle aus, was du bei deinem Tier beobachtest. Der Kompass zeigt, welche Darmprobleme dazu passen, welche Folgeerkrankungen daraus entstehen können und in welchen Folgen du die Erklärung findest.</p>
+  </div>
+
+  <form id="k-form" class="card kompass__form">
+    <div class="kompass__species" role="radiogroup" aria-label="Tierart">
+      <label class="chip"><input type="radio" name="species" value="dog" checked /> Hund</label>
+      <label class="chip"><input type="radio" name="species" value="cat" /> Katze</label>
+    </div>
+    <fieldset>
+      <legend>Was beobachtest du?</legend>
+      <div class="kompass__symptoms" id="k-symptoms">
+        {symptoms.map((s) => (
+          <label class="sym" data-species={s.species} data-red={s.redFlag ? '1' : undefined}>
+            <input type="checkbox" name="sym" value={s.id} /> <span>{s.label}</span>
+          </label>
+        ))}
+      </div>
+    </fieldset>
+    <div class="kompass__actions">
+      <button type="submit" class="btn btn-primary">Einordnung anzeigen</button>
+      <button type="reset" class="btn">Zurücksetzen</button>
+      <span id="k-count" class="kompass__count"></span>
+    </div>
+  </form>
+
+  <div id="k-red" class="redflag" role="alert" hidden>
+    <strong>Bitte nicht abwarten.</strong> Blut im Kot, eine Katze, die länger als 24 Stunden nicht frisst, ein apathischer Welpe oder Durchfall über 48 Stunden gehören in die tierärztliche Praxis – der Kompass hilft danach beim Einordnen und bei der Fütterung.
+  </div>
+
+  <section id="k-result" class="result" aria-live="polite" hidden>
+    <div class="kicker">Passende Einordnung</div>
+    <div id="k-list" class="result__list"></div>
+  </section>
+
+  <section class="matrix">
+    <div class="kicker">Der Querschnitt</div>
+    <h2>Darmproblem → mögliche Folgeerkrankung</h2>
+    <p class="matrix__lead">Was in den Folgen immer wieder auftaucht: Ein kranker Darm bleibt selten ein Darmproblem. Die Tabelle zeigt, welche Folgen die Sendungen welchen Ursachen zuordnen.</p>
+    <div class="matrix__scroll">
+      <table lang="de">
+        <thead>
+          <tr><th>Darmproblem</th>{consequences.map((c) => <th><span>{c.label}</span></th>)}</tr>
+        </thead>
+        <tbody>
+          {conditions.map((k) => (
+            <tr>
+              <th scope="row">{k.title} <small>{k.species === 'dog' ? 'Hund' : k.species === 'cat' ? 'Katze' : 'Hund & Katze'} · Folgen {k.episodes.map((n) => `#${n}`).join(', ')}</small></th>
+              {consequences.map((c) => <td class={k.consequences.includes(c.id) ? 'on' : ''}>{k.consequences.includes(c.id) ? '●' : ''}</td>)}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <div class="matrix__cons">
+      {consequences.map((c) => (
+        <div class="cons">
+          <h3>{c.label}</h3>
+          <p>{c.text}</p>
+          <div class="eps">{c.episodes.filter((n) => episodes[n]).map((n) => <a href={episodes[n].l} target="_blank" rel="noopener">#{n} {episodes[n].t}</a>)}</div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <div class="kompass__disclaimer">
+    <p>Der Darm-Kompass ist eine Orientierung auf Basis der Napfgespräche-Folgen – keine Diagnose. Er ersetzt weder die tierärztliche Untersuchung (Kotprobe, Blutbild, Ultraschall) noch eine individuelle Rationsprüfung. Nutze ihn, um die richtige Folge zu finden, die richtigen Fragen zu stellen und zu entscheiden, wann du Hilfe brauchst.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a href="#wissenschat" class="btn btn-primary">Frage an den Wissenschat</a>
+      <a href="/termin" class="btn btn-primary">Beratungstermin buchen</a>
+      <a href="/rechner" class="btn">Zum Rechner</a>
+    </div>
+  </div>
+</section>
+</Base>
+
+<script is:inline define:vars={{ data }}>
+  const D = JSON.parse(data);
+  const form = document.getElementById('k-form');
+  const list = document.getElementById('k-list');
+  const result = document.getElementById('k-result');
+  const red = document.getElementById('k-red');
+  const count = document.getElementById('k-count');
+  const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+
+  function species() { return form.querySelector('input[name=species]:checked').value; }
+  function syncSpecies() {
+    const sp = species();
+    document.querySelectorAll('#k-symptoms .sym').forEach((l) => {
+      const ok = l.dataset.species === 'both' || l.dataset.species === sp;
+      l.hidden = !ok; if (!ok) l.querySelector('input').checked = false;
+    });
+    updateCount();
+  }
+  function selected() { return [...form.querySelectorAll('input[name=sym]:checked')].map((i) => i.value); }
+  function updateCount() { const n = selected().length; count.textContent = n ? `${n} ausgewählt` : ''; }
+  form.addEventListener('change', (e) => { if (e.target.name === 'species') syncSpecies(); else updateCount(); });
+  form.addEventListener('reset', () => setTimeout(() => { syncSpecies(); result.hidden = true; red.hidden = true; }, 0));
+  syncSpecies();
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const sel = selected(); const sp = species();
+    if (!sel.length) { list.innerHTML = '<p class="hint">Wähle mindestens ein Anzeichen aus.</p>'; result.hidden = false; return; }
+    red.hidden = !sel.some((id) => D.symptoms.find((s) => s.id === id)?.redFlag);
+    const scored = D.conditions
+      .filter((k) => k.species === 'both' || k.species === sp)
+      .map((k) => { const hit = k.signs.filter((s) => sel.includes(s)); const redHits = hit.filter((id) => D.symptoms.find((s) => s.id === id)?.redFlag).length; return { k, hit, score: hit.length / k.signs.length + hit.length * 0.15 + redHits * 0.2 + (k.species === sp ? 0.1 : 0) }; })
+      .filter((x) => x.hit.length > 0)
+      .sort((a, b) => b.score - a.score);
+    if (!scored.length) { list.innerHTML = '<p class="hint">Dazu gibt es keine passende Darm-Einordnung in den Folgen – stell die Frage dem Wissenschat oder buche eine Beratung.</p>'; result.hidden = false; return; }
+    const top = scored.slice(0, 4);
+    list.innerHTML = top.map(({ k, hit }, i) => `
+      <article class="cond ${i === 0 ? 'cond--top' : ''}">
+        <div class="cond__head">
+          <h3>${esc(k.title)}</h3>
+          <span class="cond__match">${hit.length} von ${k.signs.length} Anzeichen passen</span>
+        </div>
+        <p>${esc(k.summary)}</p>
+        <div class="cond__tip"><strong>Erster Schritt laut Sendung:</strong> ${esc(k.tip)}</div>
+        <div class="cond__cons"><strong>Mögliche Folgeerkrankungen:</strong> ${k.consequences.map((c) => `<span class="tag">${esc(D.consequences.find((x) => x.id === c)?.label || c)}</span>`).join(' ')}</div>
+        <div class="cond__eps"><strong>Folgen dazu:</strong> ${k.episodes.filter((n) => D.episodes[n]).map((n) => `<a href="${D.episodes[n].l}" target="_blank" rel="noopener">#${n} ${esc(D.episodes[n].t)}</a>`).join('')}</div>
+        <a href="#wissenschat" class="btn btn-primary cond__ask">Dazu den Wissenschat fragen</a>
+      </article>`).join('');
+    result.hidden = false; result.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+</script>
+
+<style>
+  .kompass { max-width: 1000px; display: flex; flex-direction: column; gap: var(--space-8); }
+  .kompass__intro { max-width: 720px; }
+  .kompass__intro .kicker { margin-bottom: var(--space-2); }
+  .kompass__intro p { margin-top: var(--space-3); font-size: 17px; line-height: 1.6; }
+  .kompass__form { gap: var(--space-6); }
+  .kompass__species { display: flex; gap: var(--space-2); }
+  .chip { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--color-divider); border-radius: 999px; padding: 8px 16px; cursor: pointer; min-height: 44px; }
+  .chip:has(input:checked) { border-color: var(--color-accent); color: var(--color-accent-700); }
+  .chip input { accent-color: var(--color-accent); }
+  fieldset { border: 0; padding: 0; margin: 0; }
+  legend { font-family: var(--font-heading); font-weight: 600; font-size: 20px; color: var(--color-accent-700); margin-bottom: var(--space-3); }
+  .kompass__symptoms { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 8px 16px; }
+  .sym { display: flex; align-items: flex-start; gap: 10px; padding: 8px 10px; border-radius: var(--radius-md); cursor: pointer; line-height: 1.4; font-size: 15px; min-height: 44px; }
+  .sym:hover { background: rgba(255,255,255,.04); }
+  .sym:has(input:checked) { background: rgba(238,75,151,.12); }
+  .sym input { margin-top: 4px; accent-color: var(--color-accent); flex: none; }
+  .sym[data-red] span::after { content: ' ⚠'; color: var(--color-accent-700); }
+  .sym[hidden] { display: none; }
+  .kompass__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; }
+  .kompass__count { font-size: 14px; color: var(--color-neutral-700); }
+  .redflag { border: 1px solid var(--color-accent); border-radius: var(--radius-md); padding: var(--space-4); line-height: 1.6; background: rgba(238,75,151,.08); }
+  .result { border-top: 1px solid var(--color-accent); padding-top: var(--space-6); display: flex; flex-direction: column; gap: var(--space-4); scroll-margin-top: 90px; }
+  .result__list { display: flex; flex-direction: column; gap: var(--space-4); }
+  .hint { color: var(--color-neutral-700); }
+  :global(.cond) { border: 1px solid var(--color-divider); border-radius: var(--radius-md); padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3); line-height: 1.6; }
+  :global(.cond--top) { border-color: var(--color-accent); }
+  :global(.cond__head) { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--space-2); }
+  :global(.cond h3) { font-weight: 600; font-size: 24px; }
+  :global(.cond__match) { font-size: 13px; color: var(--color-accent-700); }
+  :global(.cond__tip) { border-left: 2px solid var(--color-accent); padding-left: var(--space-3); }
+  :global(.cond__cons .tag) { margin: 2px 4px 2px 0; }
+  :global(.cond__eps) { display: flex; flex-direction: column; gap: 4px; }
+  :global(.cond__eps a) { font-size: 15px; }
+  :global(.cond__ask) { align-self: flex-start; }
+  .matrix { display: flex; flex-direction: column; gap: var(--space-4); border-top: 1px solid var(--color-divider); padding-top: var(--space-8); }
+  .matrix h2 { font-weight: 700; font-size: clamp(26px, 3.5vw, 40px); }
+  .matrix__lead { font-size: 16px; line-height: 1.6; max-width: 70ch; }
+  .matrix__scroll { overflow-x: auto; border: 1px solid var(--color-divider); border-radius: var(--radius-md); }
+  table { border-collapse: collapse; font-size: 13px; min-width: 900px; width: 100%; }
+  th, td { border-bottom: 1px solid var(--color-divider); padding: 10px 8px; text-align: left; vertical-align: top; }
+  thead th { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--color-neutral-700); }
+  thead th { vertical-align: bottom; }
+  thead th span { display: block; max-width: 96px; hyphens: auto; overflow-wrap: anywhere; line-height: 1.3; }
+  tbody th { font-weight: 600; min-width: 220px; }
+  tbody th small { display: block; font-weight: 400; color: var(--color-neutral-700); font-size: 11px; margin-top: 2px; }
+  td { text-align: center; color: var(--color-accent); font-size: 16px; }
+  td.on { background: rgba(238,75,151,.1); }
+  .matrix__cons { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: var(--space-4); }
+  .cons { border: 1px solid var(--color-divider); border-radius: var(--radius-md); padding: var(--space-4); display: flex; flex-direction: column; gap: var(--space-2); }
+  .cons h3 { font-weight: 600; font-size: 18px; }
+  .cons p { font-size: 14px; line-height: 1.55; flex: 1; }
+  .eps { display: flex; flex-direction: column; gap: 3px; font-size: 13px; }
+  .kompass__disclaimer { display: flex; flex-direction: column; gap: var(--space-4); border-top: 1px solid var(--color-divider); padding-top: var(--space-6); }
+  .kompass__disclaimer p { font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); max-width: 72ch; }
+</style>
