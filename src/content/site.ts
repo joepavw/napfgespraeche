@@ -27,14 +27,6 @@ export const site = {
     { title: 'Individuelle Beratung', text: 'Buche ein individuelles, kostenpflichtiges Beratungsgespräch.' },
   ],
 
-  phases: [
-    { title: 'Welpe & Kitten', text: 'Energie und Calcium im Wachstum – abhängig von Alter und erwartetem Endgewicht.', cta: 'Beratung anfragen', href: '/kontakt' },
-    { title: 'Erwachsen – Adult', text: 'Erhaltungsbedarf im Alltag – ob Fertigfutter, selbst gekocht oder BARF.', cta: 'Futtermenge berechnen', href: '/rechner' },
-    { title: 'Gewicht managen', text: 'Realistisch abnehmen, ohne dass Nährstoffe auf der Strecke bleiben.', cta: 'Beratung anfragen', href: '/kontakt' },
-    { title: 'Senior', text: 'Weniger Energie, gleicher Nährstoffbedarf – die Ration behutsam anpassen.', cta: 'Beratung anfragen', href: '/kontakt' },
-    { title: 'Krankheit & Diät', text: 'Einordnen, was die Diagnose für den Napf bedeutet – mit Blick aufs ganze Tier.', cta: 'Frage stellen', href: '/#wissenschat' },
-  ],
-
   sources: [
     { title: 'NRC 2006', text: 'Internationale Referenz für den Nährstoffbedarf von Hund und Katze.' },
     { title: 'Meyer/Zentek', text: 'Das Standardwerk der Tierernährung im deutschsprachigen Raum.' },
