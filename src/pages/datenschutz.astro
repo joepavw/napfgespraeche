@@ -1,9 +1,51 @@
 ---
 import Base from '../layouts/Base.astro';
+import { provider as p } from '../content/legal';
+// Entwurf auf Basis der Datenschutzerklärung von joerahn.com, angepasst an die hier eingesetzten Dienste. Vor dem Livegang rechtlich prüfen lassen.
 ---
-<Base title="Datenschutz – Napfgespräche" description="Datenschutz der Napfgespräche">
-  <section class="section container">
-    <h1 class="h-display">Datenschutz</h1>
-    <p style="margin-top:var(--space-4);font-size:17px;color:var(--color-neutral-700)">Inhalt folgt.</p>
+<Base title="Datenschutz – Napfgespräche" description="Datenschutzerklärung der Website napfgespraeche.de.">
+  <section class="section container legal">
+    <h1 class="h-display">Datenschutzerklärung</h1>
+
+    <h2>1. Verantwortlicher</h2>
+    <p>{p.firma}<br />{p.strasse}, {p.plz} {p.ort}<br />Telefon: {p.telefon.anzeige}<br />E-Mail: <a href={`mailto:${p.email}`}>{p.email}</a></p>
+
+    <h2>2. Kurz gesagt</h2>
+    <p>Diese Website setzt keine Tracking-Cookies und bindet keine Analyse- oder Werbedienste ein. Drei Dienste von Drittanbietern werden genutzt: der KI-Wissenschat (Elfsight), die Terminbuchung (Calendly) und der Podcast-Player (Podigee). Calendly wird erst nach deinem Klick geladen. Außerdem gibt es ein Kontaktformular.</p>
+
+    <h2>3. Hosting und Server-Logdateien</h2>
+    <p>Die Website wird bei der ALL-INKL.COM – Neue Medien Münnich, Hauptstraße 68, 02742 Friedersdorf, gehostet. Beim Aufruf einer Seite verarbeitet der Server technisch notwendige Daten: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, übertragene Datenmenge, Browser und Betriebssystem. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; das berechtigte Interesse liegt im sicheren und stabilen Betrieb der Website. Mit dem Hoster besteht ein Vertrag zur Auftragsverarbeitung.</p>
+
+    <h2>4. Schriften</h2>
+    <p>Die Schrift Poppins wird von Google Fonts (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland) geladen. Dabei wird deine IP-Adresse an Google übermittelt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (einheitliche Darstellung). Google kann Daten in die USA übertragen; Google ist nach dem EU-US Data Privacy Framework zertifiziert.</p>
+
+    <h2>5. KI-Wissenschat (Elfsight)</h2>
+    <p>Der Wissenschat ist ein KI-Chatbot des Anbieters Elfsight (Elfsight LLC). Beim Aufruf der Seite wird das Chat-Skript von Elfsight-Servern geladen; dabei wird deine IP-Adresse übertragen. Was du im Chat eingibst, wird an Elfsight übermittelt, dort verarbeitet und zur Antwort an ein KI-Sprachmodell weitergegeben. Gespräche werden bei Elfsight gespeichert, damit wir Fragen auswerten und die Wissensbasis verbessern können. Bitte gib im Chat keine personenbezogenen Daten ein. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (Bereitstellung eines Wissensangebots zum Podcast) bzw. deine Einwilligung durch die aktive Nutzung des Chats (Art. 6 Abs. 1 lit. a DSGVO). Datenschutzhinweise: <a href="https://elfsight.com/privacy-policy/" rel="noopener">elfsight.com/privacy-policy</a>.</p>
+
+    <h2>6. Terminbuchung (Calendly)</h2>
+    <p>Für die Buchung von Beratungsterminen nutzen wir Calendly (Calendly LLC, 271 17th St NW, Atlanta, GA 30363, USA). Der Kalender wird erst geladen, wenn du auf der Seite „Termin“ zustimmst. Dann werden IP-Adresse und die von dir eingegebenen Daten (Name, E-Mail, Wunschtermin, Anmerkungen) an Calendly übertragen. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) sowie die Vertragsanbahnung (Art. 6 Abs. 1 lit. b DSGVO). Calendly ist nach dem EU-US Data Privacy Framework zertifiziert. Datenschutzhinweise: <a href="https://calendly.com/privacy" rel="noopener">calendly.com/privacy</a>.</p>
+
+    <h2>7. Podcast-Player (Podigee)</h2>
+    <p>Die aktuelle Folge wird über einen Player der Podigee GmbH, Schlesische Straße 20, 10997 Berlin, eingebunden. Beim Laden des Players wird deine IP-Adresse an Podigee übertragen; beim Abspielen werden anonymisierte Abrufstatistiken erhoben. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (Bereitstellung des Podcasts). Datenschutzhinweise: <a href="https://www.podigee.com/de/datenschutz" rel="noopener">podigee.com/de/datenschutz</a>.</p>
+
+    <h2>8. Kontaktformular, E-Mail und Telefon</h2>
+    <p>Wenn du uns über das Kontaktformular schreibst, werden Name, E-Mail-Adresse, Thema, Angaben zu deinem Tier und deine Nachricht per E-Mail an uns übermittelt und zur Beantwortung gespeichert. Das Formular enthält einen Spam-Schutz ohne Cookies. Gleiches gilt für Anfragen per E-Mail oder Telefon. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Anfrage zu einer Beratung) oder lit. f DSGVO (sonstige Anfragen). Die Daten werden gelöscht, sobald sie nicht mehr benötigt werden und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
+
+    <h2>9. Rechner und Darm-Kompass</h2>
+    <p>Alle Eingaben in Rechner und Darm-Kompass werden ausschließlich in deinem Browser verarbeitet und nicht an uns oder Dritte übertragen.</p>
+
+    <h2>10. Lokale Speicherung</h2>
+    <p>Deine Zustimmung zum Laden von Calendly wird im lokalen Speicher deines Browsers (localStorage) abgelegt, damit du sie nicht bei jedem Besuch erneut erteilen musst. Das ist technisch notwendig (§ 25 Abs. 2 TDDDG) und enthält keine personenbezogenen Daten. Du kannst den Eintrag jederzeit über die Browsereinstellungen löschen.</p>
+
+    <h2>11. Links zu anderen Websites</h2>
+    <p>Die Seite verlinkt unter anderem auf Podigee, Spotify, Apple Podcasts und Websites unserer Partner. Erst wenn du einen solchen Link anklickst, werden Daten an den jeweiligen Anbieter übertragen. Für dessen Datenverarbeitung gilt dessen Datenschutzerklärung.</p>
+
+    <h2>12. Deine Rechte</h2>
+    <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Eine erteilte Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel bei der Landesbeauftragten für den Datenschutz Niedersachsen.</p>
   </section>
 </Base>
+<style>
+  .legal h2 { margin-top: var(--space-5); font-size: 20px; }
+  .legal p { margin-top: var(--space-2); max-width: 72ch; line-height: 1.6; }
+  .legal a { color: var(--color-accent); }
+</style>

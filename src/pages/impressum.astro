@@ -1,9 +1,32 @@
 ---
 import Base from '../layouts/Base.astro';
+import { provider as p } from '../content/legal';
 ---
-<Base title="Impressum – Napfgespräche" description="Impressum der Napfgespräche">
-  <section class="section container">
+<Base title="Impressum – Napfgespräche" description="Impressum der Website napfgespraeche.de – Pet & VoiceWorker UG (haftungsbeschränkt), Hesel.">
+  <section class="section container legal">
     <h1 class="h-display">Impressum</h1>
-    <p style="margin-top:var(--space-4);font-size:17px;color:var(--color-neutral-700)">Inhalt folgt.</p>
+    <h2>Angaben gemäß § 5 DDG</h2>
+    <p>{p.firma}<br />{p.strasse}<br />{p.plz} {p.ort}</p>
+    <h2>Vertreten durch</h2>
+    <p>Geschäftsführer: {p.vertreter}</p>
+    <h2>Kontakt</h2>
+    <p>Telefon: <a href={`tel:${p.telefon.link}`}>{p.telefon.anzeige}</a><br />E-Mail: <a href={`mailto:${p.email}`}>{p.email}</a></p>
+    <h2>Registereintrag</h2>
+    <p>Eintragung im Handelsregister<br />Registergericht: {p.registergericht}<br />Registernummer: {p.registernummer}</p>
+    <h2>Umsatzsteuer-ID</h2>
+    <p>Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz: {p.ustId}</p>
+    <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+    <p>{p.verantwortlich}, Anschrift wie oben</p>
+    <h2>Podcast</h2>
+    <p>Die Napfgespräche werden von Joe Rahn und Sabine Thöne-Groß produziert und über Podigee (Podigee GmbH, Berlin) ausgeliefert.</p>
+    <h2>Verbraucherstreitbeilegung</h2>
+    <p>Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+    <h2>Hinweis zu Inhalten</h2>
+    <p>Alle Inhalte dieser Website, des Wissenschats, des Rechners und des Darm-Kompasses dienen der Information und ersetzen keine tierärztliche Diagnose oder Behandlung.</p>
   </section>
 </Base>
+<style>
+  .legal h2 { margin-top: var(--space-5); font-size: 20px; }
+  .legal p { margin-top: var(--space-2); max-width: 72ch; line-height: 1.6; }
+  .legal a { color: var(--color-accent); }
+</style>
