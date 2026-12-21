@@ -54,13 +54,23 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
         const root = document.getElementById('wissenschat');
         const visible = (el) => !!el && el.getClientRects().length > 0 &&
           getComputedStyle(el).visibility !== 'hidden';
-        const launcherSelector = 'button[aria-label="Open chatbot window" i], button[aria-label="Chatbot-Fenster öffnen" i], button[aria-label="Chatfenster öffnen" i], button[aria-label="Chat öffnen" i]';
+        const launcherText = /frag die napfgespräche|chat öffnen|open chat/i;
+        const ownerPanel = (el) => !!el.closest('[class*="owner" i], [class*="panel" i]') && /edit widget/i.test(el.closest('[class*="owner" i], [class*="panel" i]').textContent || '');
         function findLauncher() {
-          const scoped = root?.querySelector(launcherSelector);
-          if (visible(scoped)) return scoped;
-          // Elfsight may render the launcher in a portal outside its mount.
-          const matches = [...document.querySelectorAll(launcherSelector)].filter(visible);
-          return matches.length === 1 ? matches[0] : null;
+          // 1) Button mit dem Launcher-Text (Elfsight rendert ihn ggf. in einem Portal außerhalb des Mounts)
+          const clickable = [...document.querySelectorAll('button, [role="button"], a')].filter(visible).filter((el) => !ownerPanel(el));
+          const byText = clickable.find((el) => launcherText.test((el.getAttribute('aria-label') || '') + ' ' + (el.textContent || '')));
+          if (byText) return byText;
+          // 2) Erster sichtbarer Button im Elfsight-Container oder in Elfsight-eigenen Elementen
+          const scoped = root ? [...root.querySelectorAll('button, [role="button"]')].filter(visible) : [];
+          if (scoped.length) return scoped[0];
+          const es = [...document.querySelectorAll('[class*="elfsight-app"] button, [class*="eapps"] button, [class*="es-"] button, [class*="eapps"] [role="button"], [class*="es-"] [role="button"]')].filter(visible).filter((el) => !ownerPanel(el));
+          return es.length ? es[0] : null;
+        }
+        function ensurePlatform() {
+          if (window.eapps || document.querySelector('script[src*="elfsightcdn.com/platform.js"]')) return;
+          const s = document.createElement('script'); s.src = 'https://elfsightcdn.com/platform.js'; s.async = true;
+          document.body.appendChild(s);
         }
         document.addEventListener('click', async (event) => {
           const trigger = event.target instanceof Element && event.target.closest('a[href="#wissenschat"]');
@@ -76,9 +86,11 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
           status.style.cssText = 'display:block;width:100%;font-size:0.9rem;color:var(--color-text)';
           trigger.insertAdjacentElement('afterend', status);
           status.textContent = 'Wissenschat wird geöffnet …';
+          ensurePlatform();
           try {
-            for (let attempt = 0; attempt < 30; attempt++) {
-              if (visible(document.querySelector('.es-window-body'))) {
+            // Bis zu 20 s warten – das Widget lädt asynchron nach platform.js
+            for (let attempt = 0; attempt < 100; attempt++) {
+              if (visible(document.querySelector('.es-window-body, [class*="chatbot-window" i], [class*="es-window" i]'))) {
                 status.remove();
                 return;
               }
@@ -90,7 +102,7 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
               }
               await new Promise(resolve => setTimeout(resolve, 200));
             }
-            status.textContent = 'Der Elfsight-Wissenschat ist gerade nicht erreichbar. Bitte versuche es später erneut.';
+            status.textContent = 'Der Chat lädt noch – klick unten rechts auf „Frag die Napfgespräche“.';
           } finally {
             pending = false;
           }
