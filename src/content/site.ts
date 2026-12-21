@@ -6,7 +6,7 @@ export const site = {
   /** Ziel des „Hier klicken“-Buttons im Kontakt-Abschnitt */
   contactUrl: '/kontakt',
   /** Calendly-Link (Event oder Profil), z. B. https://calendly.com/napfgespraeche/beratung – leer = Platzhalter auf /termin */
-  calendlyUrl: '',
+  calendlyUrl: 'https://calendly.com/joerahn/napfgespraeche-termin',
 
   episode: {
     number: 104,
