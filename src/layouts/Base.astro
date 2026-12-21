@@ -64,16 +64,25 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
           getComputedStyle(el).visibility !== 'hidden';
         const launcherText = /frag die napfgespräche|chat öffnen|open chat/i;
         const ownerPanel = (el) => !!el.closest('[class*="owner" i], [class*="panel" i]') && /edit widget/i.test(el.closest('[class*="owner" i], [class*="panel" i]').textContent || '');
+        // Elfsight rendert den Launcher in verschachtelten Shadow-DOMs – deshalb alle Shadow-Roots durchsuchen.
+        function deepAll(selector) {
+          const out = [];
+          const walk = (node) => {
+            node.querySelectorAll(selector).forEach((el) => out.push(el));
+            node.querySelectorAll('*').forEach((el) => { if (el.shadowRoot) walk(el.shadowRoot); });
+          };
+          walk(document);
+          return out;
+        }
         function findLauncher() {
-          // 1) Button mit dem Launcher-Text (Elfsight rendert ihn ggf. in einem Portal außerhalb des Mounts)
-          const clickable = [...document.querySelectorAll('button, [role="button"], a')].filter(visible).filter((el) => !ownerPanel(el));
-          const byText = clickable.find((el) => launcherText.test((el.getAttribute('aria-label') || '') + ' ' + (el.textContent || '')));
-          if (byText) return byText;
-          // 2) Erster sichtbarer Button im Elfsight-Container oder in Elfsight-eigenen Elementen
-          const scoped = root ? [...root.querySelectorAll('button, [role="button"]')].filter(visible) : [];
-          if (scoped.length) return scoped[0];
-          const es = [...document.querySelectorAll('[class*="elfsight-app"] button, [class*="eapps"] button, [class*="es-"] button, [class*="eapps"] [role="button"], [class*="es-"] [role="button"]')].filter(visible).filter((el) => !ownerPanel(el));
-          return es.length ? es[0] : null;
+          const buttons = deepAll('button, [role="button"]').filter(visible).filter((el) => !ownerPanel(el));
+          // 1) Elfsight-Floating-Button (Klassenname), 2) Button mit Launcher-Text
+          const floating = buttons.find((el) => /FloatingButton/i.test(String(el.className)) || el.closest('[class*="FloatingButton" i]'));
+          if (floating) return floating;
+          return buttons.find((el) => launcherText.test((el.getAttribute('aria-label') || '') + ' ' + (el.textContent || ''))) || null;
+        }
+        function chatOpen() {
+          return deepAll('textarea, input[type="text"]').some((el) => visible(el) && /nachricht|message/i.test(el.placeholder || ''));
         }
         function ensurePlatform() {
           if (window.eapps || document.querySelector('script[src*="elfsightcdn.com/platform.js"]')) return;
@@ -98,7 +107,7 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
           try {
             // Bis zu 20 s warten – das Widget lädt asynchron nach platform.js
             for (let attempt = 0; attempt < 100; attempt++) {
-              if (visible(document.querySelector('.es-window-body, [class*="chatbot-window" i], [class*="es-window" i]'))) {
+              if (chatOpen()) {
                 status.remove();
                 return;
               }
