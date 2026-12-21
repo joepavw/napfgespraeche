@@ -1,28 +1,392 @@
 ---
 import Base from '../layouts/Base.astro';
 ---
-<Base title="Futtermenge berechnen – Napfgespräche" description="Rechne einen bekannten täglichen Energiebedarf in Gramm Futter um.">
-<section class="section container" style="max-width:780px">
-<h1 class="h-display">Futtermenge berechnen</h1>
-<p style="margin:18px 0">Erster Baustein des Rationsrechners: Rechne den bereits bekannten täglichen Energiebedarf und die Energieangabe deines Futters in eine Futtermenge um.</p>
-<form id="ration-form" class="card">
-<label for="energy">Täglicher Energiebedarf (kcal)</label><input id="energy" class="input" type="number" min="1" max="20000" step="any" required />
-<label for="density">Energiegehalt des Futters (kcal pro 100 g)</label><input id="density" class="input" type="number" min="1" max="900" step="any" required />
-<button class="btn btn-primary" type="submit">Futtermenge berechnen</button>
-<output id="ration-result" aria-live="polite"></output>
-</form>
-<p style="margin:18px 0">Die Umrechnung ist keine Bedarfsbestimmung oder vollständige Rationsbilanz. Sie prüft weder Aminosäuren noch Vitamine oder Mineralstoffe. Für Wachstum, Erkrankungen, Gewichtsmanagement und selbst zusammengestellte Rationen empfehlen wir eine individuelle Fachberatung.</p>
-<a href="/kontakt" class="btn btn-primary">Fachberatung anfragen</a>
+<Base title="Energiebedarf & Futtermenge berechnen – Napfgespräche" description="Berechne den täglichen Energiebedarf deines Hundes oder deiner Katze nach NRC 2006 und FEDIAF – mit Gewicht, Körperkondition, Lebensphase, Aktivität und Kastration – und rechne ihn in Gramm Futter um.">
+<section class="section container calc">
+  <div class="calc__intro">
+    <div class="kicker">Rationsrechner · Baustein 1</div>
+    <h1 class="h-display">Energiebedarf &amp; Futtermenge</h1>
+    <p>Wie viele Kalorien braucht dein Tier am Tag – und wie viel Gramm Futter sind das? Gerechnet nach <strong>NRC 2006</strong> und <strong>FEDIAF</strong>, mit sichtbarem Rechenweg.</p>
+  </div>
+
+  <form id="calc-form" class="card calc__form" novalidate>
+
+    <fieldset>
+      <legend>Dein Tier</legend>
+      <div class="grid">
+        <div class="field">
+          <label for="species">Tierart</label>
+          <select id="species" class="input" required>
+            <option value="dog">Hund</option>
+            <option value="cat">Katze</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="sex">Geschlecht</label>
+          <select id="sex" class="input">
+            <option value="m">männlich</option>
+            <option value="f">weiblich</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="neutered">Kastriert / sterilisiert</label>
+          <select id="neutered" class="input">
+            <option value="no">nein</option>
+            <option value="yes">ja</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="weight">Aktuelles Körpergewicht (kg)</label>
+          <input id="weight" class="input" type="number" min="0.3" max="120" step="0.1" placeholder="z. B. 24,5" required />
+        </div>
+        <div class="field">
+          <label for="bcs">Körperkondition (BCS 1–9)</label>
+          <select id="bcs" class="input">
+            <option value="3">3 – zu dünn (Rippen deutlich sichtbar)</option>
+            <option value="4">4 – schlank</option>
+            <option value="5" selected>5 – ideal (Rippen leicht fühlbar, Taille sichtbar)</option>
+            <option value="6">6 – leicht übergewichtig</option>
+            <option value="7">7 – übergewichtig</option>
+            <option value="8">8 – stark übergewichtig</option>
+            <option value="9">9 – adipös</option>
+          </select>
+          <small>Bei Übergewicht rechnen wir mit dem geschätzten Idealgewicht, nicht mit dem aktuellen.</small>
+        </div>
+        <div class="field" data-only="dog">
+          <label for="breedtype">Rassetyp (Hund)</label>
+          <select id="breedtype" class="input">
+            <option value="1">normal</option>
+            <option value="0.85">sparsamer Stoffwechsel – z. B. Neufundländer, Labrador, Nordische, Bulldoggen</option>
+            <option value="1.15">hoher Stoffwechsel – z. B. Doggen, Windhunde, Terrier, Hütehunde</option>
+          </select>
+          <small>Rassen unterscheiden sich im Energiebedarf um bis zu ±20 % (NRC). Grobe Einordnung – das Gewicht bleibt der beste Kontrollwert.</small>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Lebensphase</legend>
+      <div class="grid">
+        <div class="field">
+          <label for="stage">Lebensphase</label>
+          <select id="stage" class="input">
+            <option value="growth">Welpe / Kitten (im Wachstum)</option>
+            <option value="adult" selected>Erwachsen</option>
+            <option value="senior">Senior</option>
+            <option value="gestation">Trächtig</option>
+            <option value="lactation">Säugend (Laktation)</option>
+          </select>
+        </div>
+        <div class="field" data-stage="growth">
+          <label for="adultweight">Erwartetes Endgewicht (kg)</label>
+          <input id="adultweight" class="input" type="number" min="0.5" max="120" step="0.1" placeholder="z. B. 30" />
+          <small>Orientierung: Gewicht der Elterntiere bzw. Rassestandard.</small>
+        </div>
+        <div class="field" data-stage="growth">
+          <label for="age">Alter (Monate)</label>
+          <input id="age" class="input" type="number" min="1" max="24" step="1" placeholder="z. B. 5" />
+        </div>
+        <div class="field" data-stage="gestation">
+          <label for="gestweek">Trächtigkeitswoche</label>
+          <input id="gestweek" class="input" type="number" min="1" max="9" step="1" placeholder="1–9" />
+          <small>Mehrbedarf entsteht erst ab der 5. Woche.</small>
+        </div>
+        <div class="field" data-stage="lactation">
+          <label for="lactweek">Laktationswoche</label>
+          <input id="lactweek" class="input" type="number" min="1" max="8" step="1" placeholder="1–8" />
+        </div>
+        <div class="field" data-stage="lactation">
+          <label for="litter">Anzahl Welpen / Kitten</label>
+          <input id="litter" class="input" type="number" min="1" max="14" step="1" placeholder="z. B. 6" />
+        </div>
+        <div class="field" data-stage="adult senior">
+          <label for="activity">Aktivität</label>
+          <select id="activity" class="input">
+            <option value="low">wenig – kurze Spaziergänge, viel Ruhe / Wohnungskatze</option>
+            <option value="normal" selected>normal – 1–3 Stunden Bewegung / Freigängerkatze</option>
+            <option value="high">hoch – Sport, lange Touren, viel Spiel</option>
+            <option value="work" data-only="dog">Arbeitshund – Hüten, Jagd, Zughund</option>
+          </select>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Futter</legend>
+      <div class="grid">
+        <div class="field">
+          <label for="foodtype">Futterart (setzt einen Richtwert)</label>
+          <select id="foodtype" class="input">
+            <option value="">– bitte wählen –</option>
+            <option value="370">Trockenfutter (ca. 370 kcal/100 g)</option>
+            <option value="100">Nassfutter (ca. 100 kcal/100 g)</option>
+            <option value="150">BARF / Rohfütterung (ca. 150 kcal/100 g)</option>
+            <option value="120">Selbst gekocht (ca. 120 kcal/100 g)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="density">Energiegehalt laut Etikett (kcal pro 100 g)</label>
+          <input id="density" class="input" type="number" min="20" max="900" step="any" placeholder="z. B. 365" />
+          <small>Steht meist als „ME“ oder „umsetzbare Energie“ auf der Packung. Ohne Angabe rechnen wir mit dem Richtwert.</small>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="calc__actions">
+      <button class="btn btn-primary" type="submit">Bedarf berechnen</button>
+      <button class="btn" type="reset">Zurücksetzen</button>
+    </div>
+    <p id="calc-error" class="calc__error" role="alert" hidden></p>
+  </form>
+
+  <section id="calc-result" class="result" aria-live="polite" hidden>
+    <div class="result__head">
+      <div class="kicker">Ergebnis</div>
+      <h2 id="r-title">Täglicher Energiebedarf</h2>
+    </div>
+    <div class="result__tiles">
+      <div class="tile"><div class="tile__label">Energiebedarf</div><div class="tile__value"><span id="r-kcal">–</span> <small>kcal/Tag</small></div><div class="tile__sub" id="r-range"></div></div>
+      <div class="tile"><div class="tile__label">Futtermenge</div><div class="tile__value"><span id="r-grams">–</span> <small>g/Tag</small></div><div class="tile__sub" id="r-meals"></div></div>
+      <div class="tile"><div class="tile__label">Rechengewicht</div><div class="tile__value"><span id="r-weight">–</span> <small>kg</small></div><div class="tile__sub" id="r-weightnote"></div></div>
+    </div>
+    <details class="result__path" open>
+      <summary>Rechenweg anzeigen</summary>
+      <ol id="r-steps"></ol>
+    </details>
+    <div id="r-notes" class="result__notes"></div>
+  </section>
+
+  <div class="calc__disclaimer">
+    <p>Die Berechnung liefert Richtwerte nach anerkannten Formeln (NRC 2006, FEDIAF). Der tatsächliche Bedarf kann um 20–30 % abweichen – Gewicht und Figur sind der beste Kontrollwert: wöchentlich wiegen, nach 2–3 Wochen anpassen. Sie ist keine vollständige Rationsbilanz und prüft weder Aminosäuren noch Vitamine oder Mineralstoffe. Bei Erkrankungen, im Wachstum großer Rassen und für selbst zusammengestellte Rationen empfehlen wir eine individuelle Fachberatung.</p>
+    <a href="/kontakt" class="btn btn-primary">Fachberatung anfragen</a>
+  </div>
 </section>
 </Base>
+
 <script>
-const form = document.querySelector<HTMLFormElement>('#ration-form');
-form?.addEventListener('submit', e => {
-  e.preventDefault();
-  const energy = document.querySelector<HTMLInputElement>('#energy')?.valueAsNumber ?? NaN;
-  const density = document.querySelector<HTMLInputElement>('#density')?.valueAsNumber ?? NaN;
-  const out = document.querySelector<HTMLOutputElement>('#ration-result');
-  if (!out || !Number.isFinite(energy) || !Number.isFinite(density) || energy <= 0 || density <= 0) return;
-  out.textContent = new Intl.NumberFormat('de-DE',{maximumFractionDigits:1}).format(100*energy/density) + ' g Futter pro Tag (rechnerisch)';
-});
+  type Species = 'dog' | 'cat';
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const fmt = (n: number, d = 0) => new Intl.NumberFormat('de-DE', { maximumFractionDigits: d }).format(n);
+  const num = (id: string) => { const v = $<HTMLInputElement>(id).valueAsNumber; return Number.isFinite(v) ? v : NaN; };
+
+  const form = $<HTMLFormElement>('calc-form');
+  const species = $<HTMLSelectElement>('species');
+  const stage = $<HTMLSelectElement>('stage');
+  const foodtype = $<HTMLSelectElement>('foodtype');
+  const density = $<HTMLInputElement>('density');
+
+  // Felder je nach Tierart / Lebensphase ein- und ausblenden
+  function sync() {
+    const sp = species.value as Species;
+    document.querySelectorAll<HTMLElement>('[data-only]').forEach((el) => {
+      const on = el.dataset.only === sp;
+      if (el instanceof HTMLOptionElement) { el.hidden = !on; el.disabled = !on; if (!on && el.selected) (el.parentElement as HTMLSelectElement).value = 'normal'; }
+      else el.hidden = !on;
+    });
+    document.querySelectorAll<HTMLElement>('[data-stage]').forEach((el) => {
+      el.hidden = !(el.dataset.stage || '').split(' ').includes(stage.value);
+    });
+    // Beschriftungen an die Tierart anpassen
+    $<HTMLOptionElement>('stage').querySelector('option[value="growth"]')!.textContent = sp === 'dog' ? 'Welpe (im Wachstum)' : 'Kitten (im Wachstum)';
+    $<HTMLSelectElement>('sex').options[0].textContent = sp === 'dog' ? 'Rüde' : 'Kater';
+    $<HTMLSelectElement>('sex').options[1].textContent = sp === 'dog' ? 'Hündin' : 'Kätzin';
+  }
+  species.addEventListener('change', sync);
+  stage.addEventListener('change', sync);
+  foodtype.addEventListener('change', () => { if (foodtype.value && !density.value) density.placeholder = foodtype.value; });
+  form.addEventListener('reset', () => setTimeout(() => { sync(); $('calc-result').hidden = true; }, 0));
+  sync();
+
+  function fail(msg: string) {
+    const e = $('calc-error'); e.textContent = msg; e.hidden = false; $('calc-result').hidden = true;
+  }
+
+  form.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    $('calc-error').hidden = true;
+
+    const sp = species.value as Species;
+    const neutered = $<HTMLSelectElement>('neutered').value === 'yes';
+    const bcs = Number($<HTMLSelectElement>('bcs').value);
+    const breed = sp === 'dog' ? Number($<HTMLSelectElement>('breedtype').value) : 1;
+    const activity = $<HTMLSelectElement>('activity').value;
+    const st = stage.value;
+    const bw = num('weight');
+    if (!(bw > 0)) return fail('Bitte das aktuelle Körpergewicht eingeben.');
+
+    const steps: string[] = [];
+    const notes: string[] = [];
+
+    // 1) Rechengewicht: bei Übergewicht Idealgewicht schätzen (je BCS-Punkt über 5 ≈ +10 % Körpermasse)
+    let w = bw; let weightNote = 'aktuelles Gewicht';
+    if (bcs > 5 && st !== 'growth') {
+      w = bw / (1 + 0.1 * (bcs - 5));
+      weightNote = `geschätztes Idealgewicht (BCS ${bcs})`;
+      steps.push(`Idealgewicht ≈ ${fmt(bw, 1)} kg ÷ (1 + 0,1 × ${bcs - 5}) = <strong>${fmt(w, 1)} kg</strong> – bei Übergewicht wird mit dem Idealgewicht gerechnet, sonst wird das Übergewicht „mitgefüttert“.`);
+      notes.push('Zur Gewichtsreduktion liegt das Ziel meist bei 60–80 % des so berechneten Erhaltungsbedarfs – bitte nur mit einem vollwertigen Futter und begleitet, damit keine Nährstofflücken entstehen.');
+    } else if (bcs < 5 && st !== 'growth') {
+      notes.push('Dein Tier ist eher zu dünn. Der berechnete Bedarf gilt für das aktuelle Gewicht; zum Zunehmen etwa 10–20 % mehr anbieten und wöchentlich wiegen. Bei unklarem Gewichtsverlust bitte tierärztlich abklären.');
+    }
+
+    // 2) Stoffwechselgewicht
+    const exp = sp === 'dog' ? 0.75 : 0.67;
+    const mw = Math.pow(w, exp);
+    steps.push(`Stoffwechselgewicht = ${fmt(w, 1)}<sup>${sp === 'dog' ? '0,75' : '0,67'}</sup> = <strong>${fmt(mw, 2)}</strong>`);
+
+    let kcal = 0; let range: [number, number] | null = null; let title = 'Täglicher Energiebedarf';
+
+    if (sp === 'dog') {
+      if (st === 'growth') {
+        const aw = num('adultweight'); const age = num('age');
+        if (!(aw > 0)) return fail('Bitte das erwartete Endgewicht eingeben.');
+        if (!(aw >= bw)) return fail('Das Endgewicht sollte mindestens dem aktuellen Gewicht entsprechen.');
+        const p = bw / aw;
+        const f = 3.2 * (Math.exp(-0.87 * p) - 0.1);
+        kcal = 130 * Math.pow(bw, 0.75) * f;
+        title = 'Energiebedarf im Wachstum';
+        steps.push(`Wachstumsanteil p = ${fmt(bw, 1)} kg ÷ ${fmt(aw, 1)} kg = <strong>${fmt(p, 2)}</strong> (erreichter Anteil des Endgewichts)`);
+        steps.push(`Wachstumsfaktor = 3,2 × (e<sup>−0,87 × ${fmt(p, 2)}</sup> − 0,1) = <strong>${fmt(f, 2)}</strong> (NRC 2006)`);
+        steps.push(`Energie = 130 × ${fmt(bw, 1)}<sup>0,75</sup> × ${fmt(f, 2)} = <strong>${fmt(kcal)} kcal/Tag</strong>`);
+        if (age && age <= 2) notes.push('In den ersten Lebenswochen bestimmt die Mutter die Versorgung; die Formel gilt ab dem Absetzen.');
+        notes.push('Welpen großer Rassen bitte nicht „hochhungern“: lieber am unteren Rand füttern, schlank halten und das Calcium-Phosphor-Verhältnis exakt bilanzieren (siehe Folge #104).');
+      } else if (st === 'gestation') {
+        const wk = num('gestweek');
+        if (!(wk >= 1)) return fail('Bitte die Trächtigkeitswoche eingeben.');
+        const base = 130 * mw;
+        if (wk <= 4) { kcal = base; steps.push(`Bis zur 4. Woche gilt der Erhaltungsbedarf: 130 × ${fmt(mw, 2)} = <strong>${fmt(kcal)} kcal/Tag</strong>`); }
+        else { kcal = base + 26 * w; steps.push(`Ab der 5. Woche: 130 × ${fmt(mw, 2)} + 26 × ${fmt(w, 1)} kg = <strong>${fmt(kcal)} kcal/Tag</strong> (NRC 2006)`); }
+        title = 'Energiebedarf in der Trächtigkeit';
+        notes.push('In den letzten Wochen mehrere kleine Mahlzeiten anbieten – der Platz im Bauch wird knapp. Calcium nicht „auf Verdacht“ zulegen, das begünstigt Eklampsie nach der Geburt.');
+      } else if (st === 'lactation') {
+        const wk = num('lactweek'); const n = num('litter');
+        if (!(wk >= 1) || !(n >= 1)) return fail('Bitte Laktationswoche und Anzahl der Welpen eingeben.');
+        const L = [0.75, 0.95, 1.1, 1.2][Math.min(wk, 4) - 1];
+        const perKg = n <= 4 ? 24 * n : 96 + 12 * (n - 4);
+        kcal = 145 * mw + perKg * w * L;
+        title = 'Energiebedarf in der Laktation';
+        steps.push(`Grundbedarf säugend = 145 × ${fmt(mw, 2)} = <strong>${fmt(145 * mw)} kcal</strong>`);
+        steps.push(`Milchleistung = ${perKg} × ${fmt(w, 1)} kg × ${fmt(L, 2)} (Faktor Woche ${Math.min(wk, 4)}) = <strong>${fmt(perKg * w * L)} kcal</strong> (NRC 2006, ${n} Welpen)`);
+        steps.push(`Summe = <strong>${fmt(kcal)} kcal/Tag</strong>`);
+        notes.push('In der Hochlaktation (3.–4. Woche) ist der Bedarf oft 2–3× so hoch wie normal – energiedichtes Futter, mehrere Mahlzeiten, Wasser immer verfügbar. Ab Woche 5 sinkt der Bedarf mit dem Zufüttern der Welpen.');
+      } else {
+        // Adult / Senior
+        const base: Record<string, number> = { low: 95, normal: 130, high: 150, work: 175 };
+        let factor = base[activity] ?? 130;
+        const label: Record<string, string> = { low: 'wenig aktiv', normal: 'normal aktiv', high: 'sehr aktiv', work: 'Arbeitshund' };
+        steps.push(`Ausgangsfaktor für „${label[activity]}“: <strong>${factor}</strong> kcal je kg<sup>0,75</sup> (NRC 2006 / FEDIAF)`);
+        if (st === 'senior') { factor *= 0.9; steps.push(`Senior: × 0,9 → <strong>${fmt(factor, 1)}</strong> (geringere Aktivität, weniger Muskelmasse)`); }
+        if (neutered) { factor *= 0.9; steps.push(`Kastriert: × 0,9 → <strong>${fmt(factor, 1)}</strong> (Kastration senkt den Bedarf um 10–20 %)`); }
+        if (breed !== 1) { factor *= breed; steps.push(`Rassetyp: × ${fmt(breed, 2)} → <strong>${fmt(factor, 1)}</strong>`); }
+        kcal = factor * mw;
+        range = [kcal * 0.85, kcal * 1.15];
+        steps.push(`Energie = ${fmt(factor, 1)} × ${fmt(mw, 2)} = <strong>${fmt(kcal)} kcal/Tag</strong>`);
+        if (st === 'senior') notes.push('Senioren brauchen weniger Energie, aber nicht weniger Nährstoffe – vor allem hochwertiges Protein bleibt wichtig, um Muskelabbau zu bremsen.');
+      }
+    } else {
+      // Katze
+      if (st === 'growth') {
+        const aw = num('adultweight');
+        if (!(aw > 0)) return fail('Bitte das erwartete Endgewicht eingeben.');
+        if (!(aw >= bw)) return fail('Das Endgewicht sollte mindestens dem aktuellen Gewicht entsprechen.');
+        const p = bw / aw;
+        const f = 6.7 * (Math.exp(-0.189 * p) - 0.66);
+        kcal = 100 * Math.pow(bw, 0.67) * f;
+        title = 'Energiebedarf im Wachstum';
+        steps.push(`Wachstumsanteil p = ${fmt(bw, 2)} kg ÷ ${fmt(aw, 1)} kg = <strong>${fmt(p, 2)}</strong>`);
+        steps.push(`Wachstumsfaktor = 6,7 × (e<sup>−0,189 × ${fmt(p, 2)}</sup> − 0,66) = <strong>${fmt(f, 2)}</strong> (NRC 2006)`);
+        steps.push(`Energie = 100 × ${fmt(bw, 2)}<sup>0,67</sup> × ${fmt(f, 2)} = <strong>${fmt(kcal)} kcal/Tag</strong>`);
+        notes.push('Kitten dürfen in den ersten Monaten nach Appetit fressen – mehrere kleine Mahlzeiten; der Bedarf sinkt mit zunehmendem Gewicht deutlich.');
+      } else if (st === 'gestation') {
+        const wk = num('gestweek');
+        if (!(wk >= 1)) return fail('Bitte die Trächtigkeitswoche eingeben.');
+        kcal = 140 * mw;
+        title = 'Energiebedarf in der Trächtigkeit';
+        steps.push(`Trächtige Katze: 140 × ${fmt(mw, 2)} = <strong>${fmt(kcal)} kcal/Tag</strong> (NRC 2006 – Katzen legen anders als Hündinnen von Beginn an zu)`);
+      } else if (st === 'lactation') {
+        const wk = num('lactweek'); const n = num('litter');
+        if (!(wk >= 1) || !(n >= 1)) return fail('Bitte Laktationswoche und Anzahl der Kitten eingeben.');
+        const L = wk <= 2 ? 0.9 : wk <= 4 ? 1.2 : wk <= 6 ? 1.1 : 1.0;
+        const milk = 18 * n * w * L;
+        kcal = 100 * mw + milk;
+        title = 'Energiebedarf in der Laktation';
+        steps.push(`Erhaltung = 100 × ${fmt(mw, 2)} = <strong>${fmt(100 * mw)} kcal</strong>`);
+        steps.push(`Milchleistung = 18 × ${n} Kitten × ${fmt(w, 1)} kg × ${fmt(L, 1)} (Faktor Woche ${wk}) = <strong>${fmt(milk)} kcal</strong> (NRC 2006)`);
+        steps.push(`Summe = <strong>${fmt(kcal)} kcal/Tag</strong>`);
+      } else {
+        if (bcs >= 7) {
+          const mw04 = Math.pow(w, 0.4);
+          kcal = 130 * mw04;
+          steps.push(`Übergewichtige Katze (NRC 2006): 130 × ${fmt(w, 1)}<sup>0,4</sup> = 130 × ${fmt(mw04, 2)} = <strong>${fmt(kcal)} kcal/Tag</strong>`);
+        } else {
+          let factor = neutered || activity === 'low' ? 75 : 100;
+          const why = neutered && activity === 'low' ? 'kastriert und wenig aktiv' : neutered ? 'kastriert' : activity === 'low' ? 'wenig aktiv' : 'intakt und aktiv';
+          steps.push(`Faktor für „${why}“: <strong>${factor}</strong> kcal je kg<sup>0,67</sup> (NRC 2006 / FEDIAF)`);
+          if (activity === 'high' && !neutered) { factor = 110; steps.push(`Sehr aktiv: → <strong>${factor}</strong>`); }
+          if (st === 'senior') { notes.push('Ältere Katzen (ab ca. 11 Jahren) verdauen Fett und Protein schlechter – der Bedarf sinkt daher oft nicht, viele Senioren werden eher zu dünn. Gewicht engmaschig kontrollieren.'); }
+          kcal = factor * mw;
+        }
+        range = [kcal * 0.85, kcal * 1.15];
+        steps.push(`Energie = <strong>${fmt(kcal)} kcal/Tag</strong>`);
+        if (neutered) notes.push('Nach der Kastration sinkt der Energiebedarf, der Appetit meist nicht – deshalb Menge abwiegen statt frei füttern.');
+      }
+    }
+
+    // 3) Futtermenge
+    let d = density.valueAsNumber;
+    let dNote = 'laut Etikett';
+    if (!Number.isFinite(d) || d <= 0) { d = Number(foodtype.value); dNote = 'Richtwert für die gewählte Futterart'; }
+    const grams = d > 0 ? (100 * kcal) / d : NaN;
+    if (d > 0) steps.push(`Futtermenge = ${fmt(kcal)} kcal ÷ ${fmt(d)} kcal/100 g × 100 = <strong>${fmt(grams)} g/Tag</strong> (Energiegehalt ${dNote})`);
+    else notes.push('Für die Futtermenge bitte Futterart wählen oder den Energiegehalt vom Etikett eintragen.');
+
+    // Ausgabe
+    $('r-title').textContent = title;
+    $('r-kcal').textContent = fmt(kcal);
+    $('r-range').textContent = range ? `realistische Spanne ${fmt(range[0])}–${fmt(range[1])} kcal` : 'Richtwert – Gewicht wöchentlich kontrollieren';
+    $('r-grams').textContent = Number.isFinite(grams) ? fmt(grams) : '–';
+    const meals = st === 'growth' ? (sp === 'dog' ? 3 : 4) : st === 'lactation' ? 3 : 2;
+    $('r-meals').textContent = Number.isFinite(grams) ? `≈ ${fmt(grams / meals)} g je Mahlzeit bei ${meals} Mahlzeiten` : '';
+    $('r-weight').textContent = fmt(w, 1);
+    $('r-weightnote').textContent = weightNote;
+    $('r-steps').innerHTML = steps.map((s) => `<li>${s}</li>`).join('');
+    $('r-notes').innerHTML = notes.map((n) => `<p>${n}</p>`).join('');
+    const res = $('calc-result'); res.hidden = false; res.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
 </script>
+
+<style>
+  .calc { max-width: 900px; display: flex; flex-direction: column; gap: var(--space-8); }
+  .calc__intro { max-width: 680px; }
+  .calc__intro .kicker { margin-bottom: var(--space-2); }
+  .calc__intro p { margin-top: var(--space-3); font-size: 17px; line-height: 1.6; }
+
+  .calc__form { gap: var(--space-6); }
+  fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: var(--space-3); }
+  legend { font-family: var(--font-heading); font-weight: 600; font-size: 20px; color: var(--color-accent-700); padding: 0; margin-bottom: var(--space-2); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: var(--space-4); }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field label { font-size: 14px; color: var(--color-neutral-700); }
+  .field small { font-size: 12px; color: var(--color-neutral-700); line-height: 1.45; }
+  .field[hidden] { display: none; }
+  select.input { appearance: auto; background: var(--color-surface); color: var(--color-text); }
+  select.input option { background: var(--color-surface); color: var(--color-text); }
+  .calc__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+  .calc__error { color: var(--color-accent-700); font-weight: 600; }
+
+  .result { border-top: 1px solid var(--color-accent); padding-top: var(--space-6); display: flex; flex-direction: column; gap: var(--space-6); scroll-margin-top: 90px; }
+  .result__head h2 { font-weight: 700; font-size: clamp(26px, 3.5vw, 40px); }
+  .result__tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: var(--space-4); }
+  .tile { border: 1px solid var(--color-divider); border-radius: var(--radius-md); padding: var(--space-4); display: flex; flex-direction: column; gap: 4px; }
+  .tile__label { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--color-accent-700); }
+  .tile__value { font-family: var(--font-heading); font-size: 36px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .tile__value small { font-size: 14px; font-weight: 400; color: var(--color-neutral-700); }
+  .tile__sub { font-size: 13px; color: var(--color-neutral-700); }
+  .result__path summary { cursor: pointer; font-family: var(--font-heading); font-weight: 600; font-size: 18px; padding: var(--space-2) 0; }
+  .result__path ol { margin: var(--space-2) 0 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: var(--space-2); line-height: 1.55; font-variant-numeric: tabular-nums; }
+  .result__path strong { color: var(--color-accent-700); }
+  .result__notes { display: flex; flex-direction: column; gap: var(--space-3); border-left: 2px solid var(--color-accent); padding-left: var(--space-4); line-height: 1.6; }
+  .result__notes:empty { display: none; }
+
+  .calc__disclaimer { display: flex; flex-direction: column; gap: var(--space-4); align-items: flex-start; border-top: 1px solid var(--color-divider); padding-top: var(--space-6); }
+  .calc__disclaimer p { font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); max-width: 70ch; }
+</style>
