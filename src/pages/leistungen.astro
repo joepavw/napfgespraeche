@@ -1,0 +1,126 @@
+---
+import Base from '../layouts/Base.astro';
+import { services, steps, faqs } from '../content/leistungen';
+---
+<Base title="Leistungen & Preise – Napfgespräche" description="Ernährungsberatung für Hunde und Katzen: Erstberatung, Rationscheck, individueller Futterplan, Diätplan bei Erkrankung, Plananpassung und Schulungen für den Zoofachhandel – unabhängig, nach NRC und FEDIAF.">
+<section class="section container services">
+  <div class="services__intro">
+    <div class="kicker">Leistungen &amp; Preise</div>
+    <h1 class="h-display">Beratung, die im Napf ankommt.</h1>
+    <p>Unabhängig, ohne eigene Futtermarke, gerechnet nach NRC und FEDIAF: Wir prüfen, was dein Tier bekommt, und erstellen Pläne, die sich im Alltag umsetzen lassen – ob BARF, gekocht, Fertigfutter oder Kombination. Für gesunde Tiere, für erkrankte Tiere in Abstimmung mit der Tierarztpraxis, und für den Zoofachhandel.</p>
+  </div>
+
+  <div class="services__grid">
+    {services.map((s) => (
+      <article class={`svc ${s.highlight ? 'svc--top' : ''}`} id={s.id}>
+        <div class="svc__kicker">{s.kicker}</div>
+        <h2>{s.title}</h2>
+        <div class="svc__price"><b>{s.price}</b>{s.priceNote && <span>{s.priceNote}</span>}</div>
+        <p class="svc__for">{s.for}</p>
+        <ul>{s.includes.map((i) => <li>{i}</li>)}</ul>
+        <div class="svc__meta">⏱ {s.duration}</div>
+        <a href={s.cta.href} class="btn btn-primary">{s.cta.label}</a>
+      </article>
+    ))}
+  </div>
+
+  <section class="process">
+    <div class="kicker">So läuft es ab</div>
+    <h2>In drei Schritten zum Plan</h2>
+    <ol class="process__steps">
+      {steps.map((st, i) => (
+        <li>
+          <div class="process__n">{String(i + 1).padStart(2, '0')}</div>
+          <h3>{st.title}</h3>
+          <p>{st.text}</p>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="who">
+    <div class="who__col">
+      <h3>Für Tierhalter</h3>
+      <p>Welpe, Senior, Allergie, Darm, Übergewicht, Niere – du bekommst keine Ideologie, sondern einen Plan mit Rechenweg und einen Ansprechpartner, der sagt, wann es in die Praxis gehört.</p>
+    </div>
+    <div class="who__col">
+      <h3>Für den Zoofachhandel</h3>
+      <p>Sabine bringt die Beuteküche auf die Fläche, Joe das Fachwissen in die Schulung: Deklarationen lesen, Bedarf berechnen, Kunden ehrlich beraten – das verkauft nachhaltiger als jedes Versprechen.</p>
+    </div>
+    <div class="who__col">
+      <h3>Für Hersteller &amp; Verbände</h3>
+      <p>Fachliche Begleitung, Webinare, Podcast- und Videoproduktion – mit der Haltung der Napfgespräche: unabhängig, kritisch, fundiert.</p>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>Häufige Fragen</h2>
+    <div class="faq__list">
+      {faqs.map((f, i) => (
+        <details open={i === 0}>
+          <summary><span>{f.q}</span><span class="faq__sign" aria-hidden="true"></span></summary>
+          <p>{f.a}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+
+  <div class="services__cta">
+    <h2>Unsicher, was passt?</h2>
+    <p>Buche die Erstberatung – in 30 Minuten weißt du, ob ein Rationscheck reicht, ein Plan nötig ist oder zuerst der Tierarzt dran ist.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a href="/termin" class="btn">Erstberatung buchen</a>
+      <a href="/kontakt" class="btn">Anfrage schreiben</a>
+    </div>
+  </div>
+</section>
+</Base>
+
+<style>
+  .services { max-width: 1100px; display: flex; flex-direction: column; gap: clamp(40px, 6vw, 72px); }
+  .services__intro { max-width: 760px; }
+  .services__intro .kicker { margin-bottom: var(--space-2); }
+  .services__intro p { margin-top: var(--space-4); font-size: 17px; line-height: 1.65; }
+
+  .services__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: var(--space-4); }
+  .svc { border: 1px solid var(--color-divider); border-radius: var(--radius-md); padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3); scroll-margin-top: 90px; }
+  .svc--top { border-color: var(--color-accent); background: rgba(238,75,151,.05); }
+  .svc__kicker { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--color-accent-700); }
+  .svc h2 { font-weight: 600; font-size: 24px; line-height: 1.15; }
+  .svc__price { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .svc__price b { font-family: var(--font-heading); font-size: 32px; color: var(--color-accent); font-variant-numeric: tabular-nums; }
+  .svc__price span { font-size: 13px; color: var(--color-neutral-700); }
+  .svc__for { line-height: 1.55; }
+  .svc ul { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.5; color: var(--color-neutral-700); flex: 1; }
+  .svc ul li::marker { color: var(--color-accent); }
+  .svc__meta { font-size: 13px; color: var(--color-neutral-700); }
+  .svc .btn { align-self: flex-start; }
+
+  .process { border-top: 1px solid var(--color-divider); padding-top: clamp(32px, 5vw, 56px); display: flex; flex-direction: column; gap: var(--space-4); }
+  .process h2, .faq h2 { font-weight: 700; font-size: clamp(26px, 3.5vw, 40px); }
+  .process__steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); border-top: 1px solid var(--color-divider); }
+  .process__steps li { padding: var(--space-6) var(--space-4) var(--space-4) 0; display: flex; flex-direction: column; gap: var(--space-2); border-bottom: 1px solid var(--color-divider); }
+  .process__n { font-family: var(--font-heading); font-size: 40px; color: var(--color-accent); line-height: 1; }
+  .process h3 { font-weight: 600; font-size: 20px; }
+  .process p { font-size: 15px; line-height: 1.55; }
+
+  .who { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: var(--space-4); }
+  .who__col { border-left: 2px solid var(--color-accent); padding-left: var(--space-4); display: flex; flex-direction: column; gap: var(--space-2); }
+  .who h3 { font-weight: 600; font-size: 20px; }
+  .who p { font-size: 15px; line-height: 1.55; }
+
+  .faq { max-width: 820px; display: flex; flex-direction: column; gap: var(--space-4); }
+  .faq__list { border-top: 1px solid var(--color-divider); }
+  .faq details { border-bottom: 1px solid var(--color-divider); }
+  .faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: var(--space-4); padding: var(--space-4) 0; min-height: 44px; font-family: var(--font-heading); font-size: 20px; font-weight: 600; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq__sign::before { content: '+'; color: var(--color-accent); font-size: 26px; font-weight: 400; }
+  .faq details[open] .faq__sign::before { content: '−'; }
+  .faq details p { margin: 0 0 var(--space-4); line-height: 1.65; max-width: 64ch; }
+
+  .services__cta { background: var(--color-accent); color: #0b0a0c; border-radius: var(--radius-lg); padding: clamp(28px, 5vw, 56px); display: flex; flex-direction: column; gap: var(--space-4); }
+  .services__cta h2 { font-weight: 700; font-size: clamp(26px, 3.5vw, 40px); }
+  .services__cta p { font-size: 17px; max-width: 60ch; }
+  .services__cta .btn { background: #0b0a0c; color: #fff; border-color: #0b0a0c; border-radius: 999px; padding: 0 24px; }
+  .services__cta .btn:hover { background: #2a2830; color: #fff; }
+</style>
