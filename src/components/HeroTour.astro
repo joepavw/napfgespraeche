@@ -9,7 +9,7 @@
       <div style="display:flex;flex-direction:column;gap:14px">
         <div class="tkicker a d1">Für die Hörer des Podcasts</div>
         <h2 class="a d2">Die Folge ist vorbei. <em>Deine Fragen</em> nicht!</h2>
-        <p class="p a d3">Frag unseren KI-Assistenten alles zu den Sendungen – und lass dir ausrechnen, was dein Hund oder deine Katze braucht.</p>
+        <p class="p a d3">Frag unseren KI-Assistenten alles zu den Sendungen – er findet die Stelle wieder und erklärt, was das für dein Tier bedeutet.</p>
         <div class="tags a d4"><span class="tag">✓ Wissen aus den Sendungen</span><span class="tag">✓ Rechnet nach NRC &amp; FEDIAF</span><span class="tag">✓ Ohne Anmeldung</span></div>
       </div>
       <div class="hero a d3"><picture><source srcset="/images/hero.webp" type="image/webp" /><img src="/images/hero.jpg" alt="Sabine Thöne-Groß und Joe Rahn im Studio" loading="eager" /></picture></div>
@@ -229,6 +229,25 @@
 .tour .kmini{display:flex;flex-direction:column;gap:3px;margin-top:4px;background:var(--bg);border-radius:6px;padding:8px;font-size:clamp(9px,1.1cqw,11px);color:var(--muted)}
 .tour .kmini b{color:var(--accent);font-size:clamp(10px,1.3cqw,13px);margin-top:2px}
 .tour .kmini em{font-style:normal;color:var(--accent2)}
+
+@media (max-width: 640px){.tour .screen{aspect-ratio:4/5}}
+@container (max-width: 560px){
+  .tour .scene{padding:14px}
+  .tour .s1{grid-template-columns:1fr;gap:12px;align-content:start}
+  .tour .s1 .hero{max-height:120px;aspect-ratio:auto;height:120px}
+  .tour .s2{grid-template-columns:1fr;gap:10px}
+  .tour .s2 .num{font-size:36px}
+  .tour .s3,.tour .s4,.tour .s5k{grid-template-columns:1fr;align-items:start;align-content:start;gap:10px}
+  .tour .chat{max-width:none;justify-self:stretch}
+  .tour .s3 .pill{bottom:14px;right:14px}
+  .tour .s6 .tcards{grid-template-columns:1fr 1fr;gap:6px}
+  .tour .s6 .tcard:nth-child(3){grid-column:1 / -1}
+  .tour .s6 .tcard .p{display:none}
+  .tour .s6 .cal{display:none}
+  .tour h2{font-size:clamp(16px,5cqw,22px)!important}
+  .tour .p{font-size:12px}
+  .tour .tkicker{font-size:10px;letter-spacing:.1em}
+}
 
 .tour .ctrl button{font:inherit;cursor:pointer;background:transparent;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 14px;min-height:40px}
 .tour .ctrl button:hover{border-color:var(--accent)}
