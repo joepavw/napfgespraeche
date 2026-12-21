@@ -81,18 +81,23 @@
     </section>
 
     <!-- Szene 6: Rechner & Termin -->
-    <section class="scene s5" data-dur="8000">
+    <section class="scene s5 s6" data-dur="9000">
       <div class="tkicker a d1">Schritt 5 · Rechnen und buchen</div>
       <h2 class="a d1" style="font-size:clamp(16px,2.6cqw,30px)">Vom Wissen zur <em>konkreten Zahl</em></h2>
       <div class="tcards">
         <div class="tcard a d2">
           <h4>Rationsrechner</h4>
-          <p class="p">Gewicht, Rasse, Lebensphase, Aktivität, Kastration – nach NRC &amp; FEDIAF, mit Rechenweg.</p>
+          <p class="p">Gewicht, Rasse, Aktivität, Kastration – nach NRC &amp; FEDIAF.</p>
           <div class="tile"><div>Energiebedarf<b>1.040</b>kcal/Tag</div><div>Futtermenge<b>281</b>g/Tag</div></div>
         </div>
         <div class="tcard a d3">
+          <h4>Darm-Kompass</h4>
+          <p class="p">Anzeichen anklicken, Vermutung bekommen.</p>
+          <div class="kmini"><span>✓ explosiver Durchfall</span><span>✓ Heißhunger</span><b>→ Vermutung: SIBO &amp; BAM</b><em>Folgen #67 · #68 · #70</em></div>
+        </div>
+        <div class="tcard a d4">
           <h4>Beratungstermin</h4>
-          <p class="p">Wenn es individuell werden soll: Termin online wählen, Bestätigung kommt sofort.</p>
+          <p class="p">Termin online wählen, Bestätigung sofort.</p>
           <div class="cal"><span>Mo</span><span>Di</span><span>Mi</span><span>Do</span><span>Fr</span><span>Sa</span><span>So</span><span>1</span><span class="free">2</span><span>3</span><span class="free">4</span><span class="pick">5</span><span>6</span><span>7</span></div>
         </div>
       </div>
@@ -213,6 +218,18 @@
 @keyframes blink{50%{opacity:.2}}
 /* Steuerung */
 .tour .ctrl{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.tour .s6 .tcards{grid-template-columns:repeat(3,1fr);gap:8px}
+.tour .s6 .tcard{padding:clamp(8px,1.4cqw,14px);gap:5px}
+.tour .s6 .tcard h4{font-size:clamp(11px,1.6cqw,16px)}
+.tour .s6 .tcard .p{font-size:clamp(9px,1.15cqw,12px);line-height:1.35}
+.tour .s6 .tile div{padding:6px}
+.tour .s6 .cal span{font-size:clamp(7px,.9cqw,9px)}
+@container (max-width: 640px){.tour .s6 .tcard .p{display:none}}
+
+.tour .kmini{display:flex;flex-direction:column;gap:3px;margin-top:4px;background:var(--bg);border-radius:6px;padding:8px;font-size:clamp(9px,1.1cqw,11px);color:var(--muted)}
+.tour .kmini b{color:var(--accent);font-size:clamp(10px,1.3cqw,13px);margin-top:2px}
+.tour .kmini em{font-style:normal;color:var(--accent2)}
+
 .tour .ctrl button{font:inherit;cursor:pointer;background:transparent;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 14px;min-height:40px}
 .tour .ctrl button:hover{border-color:var(--accent)}
 .tour .ctrl .play{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:600}
