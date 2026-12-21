@@ -7,7 +7,7 @@
 
 export type Species = 'dog' | 'cat' | 'both';
 
-export interface Symptom { id: string; label: string; species: Species; redFlag?: boolean }
+export interface Symptom { id: string; label: string; short: string; species: Species; redFlag?: boolean }
 export interface Consequence { id: string; label: string; text: string; episodes: number[] }
 export interface Condition {
   id: string; title: string; species: Species; summary: string;
@@ -18,26 +18,26 @@ export interface Condition {
 }
 
 export const symptoms: Symptom[] = [
-  { id: 'durchfall-akut', label: 'Plötzlicher Durchfall (seit 1–2 Tagen)', species: 'both' },
-  { id: 'durchfall-chronisch', label: 'Wiederkehrender oder chronischer Durchfall (über 2 Wochen)', species: 'both' },
-  { id: 'durchfall-explosiv', label: 'Explosiver, wässriger Durchfall – oft morgens oder nachts', species: 'dog' },
-  { id: 'schleim-blut', label: 'Schleim oder Blut im Kot', species: 'both', redFlag: true },
-  { id: 'kotfarbe', label: 'Auffällige Kotfarbe (gelb, grau, schwarz, grünlich)', species: 'both' },
-  { id: 'fettkot', label: 'Voluminöser, heller, fettig-glänzender Kot', species: 'dog' },
-  { id: 'blaehungen', label: 'Blähungen, Bauchgrummeln, aufgeblähter Bauch', species: 'both' },
-  { id: 'erbrechen', label: 'Erbrechen', species: 'both' },
-  { id: 'gras-sodbrennen', label: 'Gras fressen, Schmatzen, Leerschlucken, Aufstoßen', species: 'dog' },
-  { id: 'analdruesen', label: 'Schlittenfahren, Lecken am After, fischiger Geruch', species: 'dog' },
-  { id: 'juckreiz', label: 'Juckreiz, Pfotenlecken, Ohrenentzündungen', species: 'both' },
-  { id: 'fell', label: 'Stumpfes Fell, Schuppen, Haarausfall', species: 'both' },
-  { id: 'gewicht-minus', label: 'Gewichtsverlust trotz normalem oder großem Appetit', species: 'both' },
-  { id: 'heisshunger', label: 'Heißhunger, Kotfressen', species: 'dog' },
-  { id: 'uebergewicht', label: 'Übergewicht, nimmt leicht zu', species: 'both' },
-  { id: 'verhalten', label: 'Unruhe, Ängstlichkeit, zwanghaftes Lecken oder Beißen', species: 'both' },
-  { id: 'muedigkeit', label: 'Müdigkeit, Infektanfälligkeit, schlechte Wundheilung', species: 'both' },
-  { id: 'appetit-minus', label: 'Frisst seit über 24 Stunden nicht', species: 'cat', redFlag: true },
-  { id: 'speicheln', label: 'Speicheln, Mundgeruch, Zahnprobleme', species: 'both' },
-  { id: 'welpe', label: 'Welpe, Kitten oder Senior', species: 'both' },
+  { id: 'durchfall-akut', label: 'Plötzlicher Durchfall (seit 1–2 Tagen)', species: 'both', short: 'plötzlichem Durchfall' },
+  { id: 'durchfall-chronisch', label: 'Wiederkehrender oder chronischer Durchfall (über 2 Wochen)', species: 'both', short: 'chronischem Durchfall' },
+  { id: 'durchfall-explosiv', label: 'Explosiver, wässriger Durchfall – oft morgens oder nachts', species: 'dog', short: 'explosivem Durchfall' },
+  { id: 'schleim-blut', label: 'Schleim oder Blut im Kot', species: 'both', short: 'Schleim oder Blut im Kot', redFlag: true },
+  { id: 'kotfarbe', label: 'Auffällige Kotfarbe (gelb, grau, schwarz, grünlich)', species: 'both', short: 'auffälliger Kotfarbe' },
+  { id: 'fettkot', label: 'Voluminöser, heller, fettig-glänzender Kot', species: 'dog', short: 'fettigem, hellem Kot' },
+  { id: 'blaehungen', label: 'Blähungen, Bauchgrummeln, aufgeblähter Bauch', species: 'both', short: 'Blähungen' },
+  { id: 'erbrechen', label: 'Erbrechen', species: 'both', short: 'Erbrechen' },
+  { id: 'gras-sodbrennen', label: 'Gras fressen, Schmatzen, Leerschlucken, Aufstoßen', species: 'dog', short: 'Grasfressen und Schmatzen' },
+  { id: 'analdruesen', label: 'Schlittenfahren, Lecken am After, fischiger Geruch', species: 'dog', short: 'Schlittenfahren' },
+  { id: 'juckreiz', label: 'Juckreiz, Pfotenlecken, Ohrenentzündungen', species: 'both', short: 'Juckreiz' },
+  { id: 'fell', label: 'Stumpfes Fell, Schuppen, Haarausfall', species: 'both', short: 'stumpfem Fell' },
+  { id: 'gewicht-minus', label: 'Gewichtsverlust trotz normalem oder großem Appetit', species: 'both', short: 'Gewichtsverlust' },
+  { id: 'heisshunger', label: 'Heißhunger, Kotfressen', species: 'dog', short: 'Heißhunger' },
+  { id: 'uebergewicht', label: 'Übergewicht, nimmt leicht zu', species: 'both', short: 'Übergewicht' },
+  { id: 'verhalten', label: 'Unruhe, Ängstlichkeit, zwanghaftes Lecken oder Beißen', species: 'both', short: 'auffälligem Verhalten' },
+  { id: 'muedigkeit', label: 'Müdigkeit, Infektanfälligkeit, schlechte Wundheilung', species: 'both', short: 'Müdigkeit und Infektanfälligkeit' },
+  { id: 'appetit-minus', label: 'Frisst seit über 24 Stunden nicht', species: 'cat', short: 'Fressverweigerung', redFlag: true },
+  { id: 'speicheln', label: 'Speicheln, Mundgeruch, Zahnprobleme', species: 'both', short: 'Speicheln und Mundgeruch' },
+  { id: 'welpe', label: 'Welpe, Kitten oder Senior', species: 'both', short: 'jungem oder hohem Alter' },
 ];
 
 export const consequences: Consequence[] = [
