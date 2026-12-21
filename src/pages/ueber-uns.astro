@@ -98,7 +98,7 @@ import Base from '../layouts/Base.astro';
   .person__text h2 { font-weight: 700; font-size: clamp(30px, 4vw, 44px); text-align: left; }
   .person__role { font-size: 14px; color: var(--color-accent-700); text-align: left; }
   .person__quote { font-family: var(--font-heading); font-size: 24px; font-style: italic; border-top: 1px solid var(--color-accent); padding-top: var(--space-3); text-align: left; }
-  @media (max-width: 700px) { .person { grid-template-columns: 1fr; } .person--flip .person__image { order: 0; } .person__image { position: static; max-width: 360px; } }
+  @media (max-width: 700px) { .person { grid-template-columns: 1fr; } .person--flip .person__image { order: 0; } .person__image { position: static; max-width: 360px; } .person__text { text-align: left; hyphens: manual; } }
 
   .story { border-top: 1px solid var(--color-divider); padding-top: clamp(32px, 5vw, 56px); display: grid; grid-template-columns: 3fr 2fr; gap: clamp(24px, 4vw, 56px); align-items: start; }
   .story__text { display: flex; flex-direction: column; gap: var(--space-3); line-height: 1.65; }

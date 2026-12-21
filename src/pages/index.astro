@@ -246,6 +246,7 @@ const playerSrc = episode.playerSrc;
   .host h3 { font-weight: 600; font-size: 32px; margin-top: var(--space-2); }
   .host__role { font-size: 14px; color: var(--color-accent-700); }
   .host > p { line-height: 1.6; text-align: justify; hyphens: auto; }
+  @media (max-width: 700px) { .host > p, .episode__body, .science__text > p { text-align: left; hyphens: manual; } }
   .host__quote { font-family: var(--font-heading); font-size: 24px; font-style: italic; border-top: 1px solid var(--color-accent); padding-top: var(--space-3); text-align: left; }
 
   /* FAQ */
