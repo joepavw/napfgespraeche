@@ -55,8 +55,17 @@ import Base from '../layouts/Base.astro';
     <div class="story__facts">
       <div class="fact"><b>110+</b><span>Folgen seit der ersten Sendung</span></div>
       <div class="fact"><b>2</b><span>Perspektiven: Wissen und Alltag</span></div>
-      <div class="fact"><b>0</b><span>Verkaufsdruck – unabhängig, kritisch, fundiert</span></div>
+      <div class="fact"><b>1</b><span>Ziel, das wir mit unseren Sponsoren teilen: dem Tier geht es gut</span></div>
     </div>
+  </section>
+
+  <!-- Sponsoren -->
+  <section class="sponsors" lang="de">
+    <div class="kicker">Unsere Sponsoren</div>
+    <h2>Ja, wir haben Sponsoren. Und sie haben eines im Sinn: <em>Hauptsache, dem Tier geht es gut.</em></h2>
+    <p>Ein Podcast mit über 110 Folgen, Studio, Technik und Recherche kostet Zeit und Geld. Dass wir das leisten können, verdanken wir Partnern, die unsere Haltung teilen – und die wissen, dass wir im Zweifel das sagen, was dem Tier nützt, nicht das, was sich am besten verkauft.</p>
+    <p>Deshalb gilt für jede Folge: Unsere Sponsoren bekommen keinen Einfluss auf Inhalte, Gäste oder Einordnungen. Wo wir über Produkte sprechen, sagen wir, warum – mit Studie, Deklaration und Rechenweg. Und wo etwas nicht hält, was es verspricht, sagen wir das auch.</p>
+    <div class="sponsors__logos" id="sponsor-logos" aria-label="Sponsoren"></div>
   </section>
 
   <!-- Haltung -->
@@ -110,6 +119,12 @@ import Base from '../layouts/Base.astro';
   .fact span { font-size: 15px; color: var(--color-neutral-700); }
   @media (max-width: 760px) { .story { grid-template-columns: 1fr; } }
 
+  .sponsors { border-top: 1px solid var(--color-divider); padding-top: clamp(32px, 5vw, 56px); display: flex; flex-direction: column; gap: var(--space-3); max-width: 820px; line-height: 1.65; }
+  .sponsors h2 { font-weight: 700; font-size: clamp(24px, 3.2vw, 36px); line-height: 1.15; margin-bottom: var(--space-2); }
+  .sponsors h2 em { font-style: normal; color: var(--color-accent); }
+  .sponsors__logos { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; margin-top: var(--space-2); }
+  .sponsors__logos:empty { display: none; }
+  .sponsors__logos img { height: 44px; width: auto; opacity: .85; }
   .values { border-top: 1px solid var(--color-divider); padding-top: clamp(32px, 5vw, 56px); display: flex; flex-direction: column; gap: var(--space-4); }
   .values__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: var(--space-4); }
   .values h3 { font-weight: 600; font-size: 20px; }
