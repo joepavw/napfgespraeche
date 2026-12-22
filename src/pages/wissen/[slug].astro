@@ -53,11 +53,11 @@ const related = (await getCollection('artikel', ({ data, id }) => !data.draft &&
 
     {video && (
       <figure class="art__video">
-        <video controls preload="metadata" playsinline poster={video.poster} crossorigin="anonymous">
+        <video controls preload="metadata" playsinline poster={video.poster}>
           <source src={video.src} type="video/mp4" />
           <track kind="subtitles" src={video.vtt} srclang="de" label="Deutsch" default={!d.video.hasAudio} />
         </video>
-        <figcaption>Erklärvideo in {video.min} Minuten – die Kernaussagen der Folge{!d.video.hasAudio && ' (mit Untertiteln, Vertonung folgt)'}.</figcaption>
+        <figcaption>Erklärvideo in {video.min} Minuten – die Kernaussagen der Folge{!d.video.hasAudio && ' (Untertitel im Player, Vertonung folgt)'}.</figcaption>
       </figure>
     )}
 

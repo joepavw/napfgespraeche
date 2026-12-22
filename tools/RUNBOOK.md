@@ -88,7 +88,7 @@ Commit-Trailer anhängen: `Co-Authored-By: Claude <noreply@anthropic.com>`.
 
 Tabelle: Folge · Artikel-URL · Videolänge · Faktencheck-Korrekturen (1 Zeile je Folge). Dann: wie viele Folgen noch offen.
 Sprechertexte liegen unter `public/videos/<slug>-sprechertext.md` – Joe vertont später selbst; die Videos laufen bis
-dahin mit eingebrannten Untertiteln (`video.hasAudio` bleibt `false`).
+dahin ohne Ton; die Untertitel kommen **nicht** aus dem Bild, sondern als WebVTT-Spur (`.vtt`) im Player und sind standardmäßig eingeschaltet (`video.hasAudio` bleibt `false`).
 
 ## 3. Stolpersteine
 

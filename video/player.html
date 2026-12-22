@@ -183,7 +183,7 @@ window.__seek = function(t){
     });
   }
   const cap = sc.caps.find(c => lt >= c.start && lt < c.end);
-  document.getElementById('cap').textContent = cap ? cap.text : '';
+  document.getElementById('cap').textContent = (window.__burnCaptions && cap) ? cap.text : '';
   document.getElementById('prog').style.width = (100*t/total) + '%';
 };
 window.__load = function(spec){ return build(spec); };
