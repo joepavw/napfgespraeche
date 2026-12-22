@@ -46,6 +46,28 @@ Regeln:
 - `episodeUrl`: der `link` aus `meta`. `pubDate`: heutiges Datum. Slug: `<nr>-<3-6 Schlüsselwörter>`.
 - Der Artikel-Template-Code bindet Community-Einladung, Chat-Prefill, Video und Schema automatisch ein – im Markdown nichts davon.
 
+### 1.2a Humanisierung (Pflicht – Joe: „ganz wichtig“)
+
+Die Texte müssen klingen wie von Joe und Sabine geschrieben, nicht wie von einem Modell. Vor dem Faktencheck einen eigenen
+Lesedurchgang nur dafür machen. Konkrete Regeln:
+
+- **Stimme:** Joe und Sabine sprechen aus der Praxis – „In meiner Beratung sehe ich…“, „Sabine hört den Satz jede Woche“. Haltung zeigen,
+  auch mal zuspitzen oder widersprechen. Ein Artikel darf eine Meinung haben.
+- **Rhythmus:** Satzlängen mischen. Kurze Sätze. Dann wieder ein langer, der etwas erklärt und dabei einen Nebengedanken mitnimmt. Keine
+  drei Sätze hintereinander mit gleichem Bau.
+- **Keine KI-Muster:** keine Dreier-Aufzählungen aus Reflex, keine Doppelpunkt-Pointen am Satzende („Das Ergebnis: …“), keine Gedankenstrich-
+  Kaskaden, kein „Es ist nicht X, sondern Y“ als Dauerfigur, kein „Lass uns…“, kein „Fazit“-Absatz, der alles wiederholt. Keine Floskeln wie
+  „in der heutigen Zeit“, „ganzheitlich betrachtet“, „spannend“, „essenziell“, „nachhaltig“ (außer wörtlich gemeint), „tauchen wir ein“.
+- **Konkret statt abstrakt:** Hund mit Namen, Situation, Uhrzeit, Geruch, Teppich. Zahlen aus der Folge, nicht „viele Studien zeigen“.
+- **Formatierung sparsam:** Fett nur für den einen Begriff, der zählt, nicht für jeden zweiten. Tabellen nur, wo sie wirklich Vergleich
+  oder Fahrplan sind – höchstens zwei pro Artikel. Listen nicht als Ersatz für Absätze. Mehr Fließtext als Struktur.
+- **Überschriften** wie gesprochene Sätze oder Fragen aus der Beratung („Warum Flohsamen es schlimmer machen können“), keine Label-Überschriften.
+- **Unvollkommen erlaubt:** eine Anekdote, ein Nebensatz in Klammern, ein „ehrlich gesagt“ – was Menschen beim Schreiben tun.
+- **Takeaways und FAQ** im selben Ton: Antworten wie am Telefon, nicht wie im Lehrbuch.
+- **Gegenprobe:** Einen Absatz laut gelesen vorstellen – würde Joe das im Podcast so sagen? Wenn nicht, umschreiben.
+
+Das gilt genauso für Video-Sprechertexte (`vo`): gesprochene Sprache, Joe spricht sie selbst ein.
+
 ### 1.3 Faktencheck (Pflicht, vor dem Push)
 
 Für jede konkrete Zahl, Studie, Leitlinie oder Produktangabe im Artikel per Websuche/PubMed prüfen:
