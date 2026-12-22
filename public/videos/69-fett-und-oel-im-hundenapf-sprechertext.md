@@ -1,7 +1,7 @@
 # Sprechertext · Wissen aus Folge #69
 
 **Fett und Öl im Hundenapf: Warum es Fett geben *muss* – und welches**  
-Gesamtlänge geplant: 2:48 min · 435 Wörter
+Gesamtlänge geplant: 2:48 min · 424 Wörter
 
 Timecodes sind die geplante Szenenlänge. Sprich in deinem Tempo – das Video wird nach deiner Aufnahme auf die echten Zeiten geschnitten.
 
@@ -18,7 +18,7 @@ Ein Gramm Fett liefert neun Kilokalorien, ein Gramm Kohlenhydrate vier. Wer Ener
 ## 3. Fett und Verhalten  
 `0:38` – `1:04` (26 s)
 
-Das ist der Teil, der Joe als Tierpsychologen am meisten interessiert. Das Gehirn besteht zu großen Teilen aus Fett. DHA baut Nervenzellen und Synapsen – die Grundlage für Serotonin und Dopamin, also Stimmung und Impulskontrolle. Ein Omega-3-Mangel kann sich als Reizbarkeit, Ängstlichkeit oder Lernprobleme zeigen. Bevor es beim nervösen Hund Beruhigungsmittel gibt, lohnt der Blick auf Lachsöl. Aber mit Geduld: spürbar wird es oft erst nach sechs bis acht Wochen.
+Das Gehirn besteht zu großen Teilen aus Fett. DHA baut Nervenzellen und Synapsen – die Grundlage für Serotonin und Dopamin, also Stimmung und Impulskontrolle. Ein Omega-3-Mangel kann sich als Reizbarkeit, Ängstlichkeit oder Lernprobleme zeigen. Bevor es beim nervösen Hund Beruhigungsmittel gibt, lohnt der Blick auf Lachsöl. Aber mit Geduld: spürbar wird es oft erst nach sechs bis acht Wochen.
 
 ## 4. Fett ist nicht gleich Öl  
 `1:04` – `1:28` (24 s)

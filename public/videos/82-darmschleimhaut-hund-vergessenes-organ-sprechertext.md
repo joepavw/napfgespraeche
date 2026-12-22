@@ -1,7 +1,7 @@
 # Sprechertext · Wissen aus Folge #82
 
 **Die Darmschleimhaut: Warum dein Hund vielleicht kein *Futterproblem* hat**  
-Gesamtlänge geplant: 3:02 min · 416 Wörter
+Gesamtlänge geplant: 3:02 min · 411 Wörter
 
 Timecodes sind die geplante Szenenlänge. Sprich in deinem Tempo – das Video wird nach deiner Aufnahme auf die echten Zeiten geschnitten.
 
@@ -28,7 +28,7 @@ Was lockert die Tore? Stress – Cortisol reduziert die Schleimstoffe. Ein abrup
 ## 5. Der häufigste Denkfehler  
 `1:32` – `1:56` (24 s)
 
-Hier liegt der häufigste Denkfehler. Ist die Schleimhaut geschädigt, kannst du so viele Bakterien zusetzen, wie du willst – sie finden keinen Halt. Und Ballaststoffe wie Flohsamenschalen erhöhen bei gereizter Schleimhaut den Gasdruck: Es blubbert, der Hund hat Krämpfe, muss nachts alle zwei Stunden raus. Die Reihenfolge ist entscheidend: erst die Tore dichten, dann Bakterien ansiedeln, dann Fasern.
+Ist die Schleimhaut geschädigt, kannst du so viele Bakterien zusetzen, wie du willst – sie finden keinen Halt. Und Ballaststoffe wie Flohsamenschalen erhöhen bei gereizter Schleimhaut den Gasdruck: Es blubbert, der Hund hat Krämpfe, muss nachts alle zwei Stunden raus. Die Reihenfolge ist entscheidend: erst die Tore dichten, dann Bakterien ansiedeln, dann Fasern.
 
 ## 6. Die Bausteine  
 `1:56` – `2:18` (22 s)

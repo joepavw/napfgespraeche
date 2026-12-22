@@ -1,7 +1,7 @@
 # Sprechertext · Wissen aus Folge #68
 
 **SIBO & BAM: Explosiver Durchfall – wenn *Gallensäuren* den Dickdarm verätzen**  
-Gesamtlänge geplant: 3:00 min · 421 Wörter
+Gesamtlänge geplant: 3:00 min · 419 Wörter
 
 Timecodes sind die geplante Szenenlänge. Sprich in deinem Tempo – das Video wird nach deiner Aufnahme auf die echten Zeiten geschnitten.
 
@@ -23,7 +23,7 @@ Woran erkennst du es? Am Timing. Explosiver, wässriger, oft gelbgrüner Durchfa
 ## 4. Der Teufelskreis  
 `1:08` – `1:32` (24 s)
 
-Das Perfide: SIBO und BAM halten sich gegenseitig am Leben. Die Fehlkeime bei SIBO dekonjugieren die Gallensäuren – chemisch verändert können sie nicht mehr rückresorbiert werden. Umgekehrt schwächt die Entzündung bei BAM die Ileozäkalklappe, das Ventil zwischen Dünn- und Dickdarm – Dickdarmkeime steigen auf. Wer nur eines behandelt, sieht das andere zurückkommen. Klassisch: Antibiotika gegen SIBO, die Blähungen werden besser – der explosive Durchfall bleibt. Das ist BAM.
+SIBO und BAM halten sich gegenseitig am Leben. Die Fehlkeime bei SIBO dekonjugieren die Gallensäuren – chemisch verändert können sie nicht mehr rückresorbiert werden. Umgekehrt schwächt die Entzündung bei BAM die Ileozäkalklappe, das Ventil zwischen Dünn- und Dickdarm – Dickdarmkeime steigen auf. Wer nur eines behandelt, sieht das andere zurückkommen. Klassisch: Antibiotika gegen SIBO, die Blähungen werden besser – der explosive Durchfall bleibt. Das ist BAM.
 
 ## 5. Diagnostik  
 `1:32` – `1:54` (22 s)

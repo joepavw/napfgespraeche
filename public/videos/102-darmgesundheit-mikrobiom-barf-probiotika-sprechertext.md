@@ -1,7 +1,7 @@
 # Sprechertext · Wissen aus Folge #102
 
 **Mikrobiom: Was BARF und Probiotika *wirklich* im Darm verändern**  
-Gesamtlänge geplant: 2:50 min · 365 Wörter
+Gesamtlänge geplant: 2:50 min · 363 Wörter
 
 Timecodes sind die geplante Szenenlänge. Sprich in deinem Tempo – das Video wird nach deiner Aufnahme auf die echten Zeiten geschnitten.
 
@@ -38,7 +38,7 @@ Noch ein Punkt, den viele überhören: Rohes Fleisch kann resistente Keime trage
 ## 7. Was bleibt  
 `2:12` – `2:38` (26 s)
 
-Was bleibt? Drei Fragen statt drei Mythen. Erstens: Ist die Ration vollständig – egal ob roh, gekocht oder fertig? Zweitens: Geht es dem Tier gut? Kot, Fell, Gewicht und Energie sagen mehr als ein Index im Befund. Drittens: Gibt es ein konkretes Problem? Dann gezielt handeln – Probiotikum bei akutem Durchfall, Diagnostik bei chronischem.
+Drei Fragen statt drei Mythen. Erstens: Ist die Ration vollständig – egal ob roh, gekocht oder fertig? Zweitens: Geht es dem Tier gut? Kot, Fell, Gewicht und Energie sagen mehr als ein Index im Befund. Drittens: Gibt es ein konkretes Problem? Dann gezielt handeln – Probiotikum bei akutem Durchfall, Diagnostik bei chronischem.
 
 ## 8. Das Fazit  
 `2:38` – `2:50` (12 s)
