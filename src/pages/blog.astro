@@ -1,14 +1,17 @@
 ---
 import Base from '../layouts/Base.astro';
 import { fetchEpisodes } from '../lib/podigee';
+import { getCollection } from 'astro:content';
+const artikel = await getCollection('artikel', ({ data }) => !data.draft);
+const artikelByEpisode = new Map(artikel.map((a) => [a.data.episode, a.id]));
 const episodes = await fetchEpisodes();
 import { podcastSeries } from '../content/people';
 const schema = [podcastSeries, { '@type': 'ItemList', name: 'Napfgespräche – alle Folgen', numberOfItems: episodes.length, itemListElement: episodes.slice(0, 50).map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: e.link, name: e.number ? `#${e.number} ${e.title}` : e.title })) }];
 ---
-<Base title="Folgenarchiv und Wissen – Napfgespräche" description="Durchsuche die veröffentlichten Napfgespräche-Folgen und stelle Fragen zur Tierernährung." schema={schema}>
+<Base title="Folgenarchiv – alle Folgen – Napfgespräche" description="Durchsuche die veröffentlichten Napfgespräche-Folgen und stelle Fragen zur Tierernährung." schema={schema}>
 <section class="section container">
-  <h1 class="h-display">Folgenarchiv &amp; Wissen</h1>
-  <p style="margin:18px 0">Finde Themen aus den Napfgesprächen und höre die Originalsendung. Geprüfte Fachartikel werden hier ergänzt, sobald sie vorliegen.</p>
+  <h1 class="h-display">Folgenarchiv</h1>
+  <p style="margin:18px 0">Finde Themen aus den Napfgesprächen und höre die Originalsendung. Zu immer mehr Folgen gibt es einen <a href="/wissen">Fachartikel zum Nachlesen</a>.</p>
   <label for="episode-search">Thema oder Folgennummer suchen</label>
   <input id="episode-search" class="input" type="search" placeholder="z. B. Darm, Calcium, 109" />
   <p id="episode-count" aria-live="polite" style="margin:18px 0">{episodes.length} Folgen im Feed</p>
@@ -16,7 +19,7 @@ const schema = [podcastSeries, { '@type': 'ItemList', name: 'Napfgespräche – 
   <div style="display:grid;gap:18px">
   {episodes.map(e => <article class="card" data-episode data-search={[`#${e.number ?? ''}`,e.title,e.teaser,...e.topics].join(' ').toLocaleLowerCase('de')}>
     <p class="kicker">{e.number ? `Folge #${e.number}` : 'Napfgespräche'}</p><h2>{e.title}</h2><p>{e.teaser}</p>
-    <div style="display:flex;gap:14px;flex-wrap:wrap"><a class="btn btn-primary" href={e.link}>Folge hören</a><a class="btn btn-primary" href="#wissenschat" data-chat-prefill={`Zu Folge${e.number ? ` #${e.number}` : ''} „${e.title}“: `}>Frage stellen</a></div>
+    <div style="display:flex;gap:14px;flex-wrap:wrap"><a class="btn btn-primary" href={e.link}>Folge hören</a>{e.number && artikelByEpisode.has(e.number) && <a class="btn btn-primary" href={`/wissen/${artikelByEpisode.get(e.number)}/`}>Artikel lesen</a>}<a class="btn btn-primary" href="#wissenschat" data-chat-prefill={`Zu Folge${e.number ? ` #${e.number}` : ''} „${e.title}“: `}>Frage stellen</a></div>
   </article>)}
   </div>
 </section>

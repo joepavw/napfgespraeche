@@ -1,0 +1,79 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import CommunityInvite from '../../components/CommunityInvite.astro';
+import { podcastSeries } from '../../content/people';
+
+const posts = (await getCollection('artikel', ({ data }) => !data.draft)).sort((a, b) => b.data.episode - a.data.episode);
+const topics = [...new Set(posts.flatMap((p) => p.data.topics))].sort((a, b) => a.localeCompare(b, 'de'));
+const fmt = (x: Date) => x.toLocaleDateString('de-DE', { day: 'numeric', month: 'short', year: 'numeric' });
+const schema = [podcastSeries, { '@type': 'CollectionPage', name: 'Wissen – Fachartikel zu den Napfgespräche-Folgen', url: 'https://napfgespraeche.de/wissen/',
+  hasPart: posts.map((p) => ({ '@type': 'Article', headline: p.data.title, url: `https://napfgespraeche.de/wissen/${p.id}/` })) }];
+---
+<Base title="Wissen – Fachartikel zu den Folgen – Napfgespräche" description="Jede Folge als Fachartikel: Kernaussagen, Zusammenhänge erklärt, was es für deinen Hund oder deine Katze heißt – mit Quellen und FAQ." schema={schema}>
+  <section class="section container wis">
+    <div class="wis__head">
+      <div class="kicker">Wissen aus den Sendungen</div>
+      <h1 class="h-display">Die Folgen zum Nachlesen.</h1>
+      <p>Zu jeder Folge ein Fachartikel: was Joe und Sabine besprochen haben, warum es so ist und was das konkret für deinen Napf bedeutet. Zum Nachschlagen, Weitergeben – und Nachfragen im Wissenschat.</p>
+    </div>
+
+    <div class="wis__filter" role="group" aria-label="Nach Thema filtern">
+      <button type="button" class="chip" data-topic="" aria-pressed="true">Alle ({posts.length})</button>
+      {topics.map((t) => <button type="button" class="chip" data-topic={t} aria-pressed="false">{t}</button>)}
+    </div>
+
+    <div class="wis__grid" id="wis-grid">
+      {posts.map((p) => (
+        <a class="wcard" href={`/wissen/${p.id}/`} data-topics={p.data.topics.join('|')}>
+          <div class="wcard__top"><span class="kicker">Folge #{p.data.episode}</span><span class="wcard__species">{p.data.species.join(' & ')}</span></div>
+          <h2>{p.data.title}</h2>
+          <p>{p.data.description}</p>
+          <div class="wcard__meta"><time datetime={p.data.pubDate.toISOString()}>{fmt(p.data.pubDate)}</time> · {p.data.readingTime} Min. · {p.data.topics.slice(0, 3).join(' · ')}</div>
+        </a>
+      ))}
+    </div>
+    <p id="wis-empty" hidden>Zu diesem Thema gibt es noch keinen Artikel – frag den Wissenschat, er kennt alle Folgen.</p>
+
+    <p class="wis__archive">Du suchst eine bestimmte Sendung? <a href="/blog">Zum Folgenarchiv mit allen {''}Episoden</a>.</p>
+
+    <CommunityInvite variant="long" />
+  </section>
+</Base>
+
+<script>
+  const chips = document.querySelectorAll<HTMLButtonElement>('.chip');
+  const cards = document.querySelectorAll<HTMLElement>('.wcard');
+  const empty = document.getElementById('wis-empty');
+  function apply(topic: string) {
+    chips.forEach((c) => c.setAttribute('aria-pressed', String((c.dataset.topic || '') === topic)));
+    let n = 0;
+    cards.forEach((c) => { const show = !topic || (c.dataset.topics || '').split('|').includes(topic); c.hidden = !show; if (show) n++; });
+    if (empty) empty.hidden = n > 0;
+    const u = new URL(location.href); if (topic) u.searchParams.set('thema', topic); else u.searchParams.delete('thema'); history.replaceState(null, '', u);
+  }
+  chips.forEach((c) => c.addEventListener('click', () => apply(c.dataset.topic || '')));
+  const initial = new URLSearchParams(location.search).get('thema') || '';
+  if (initial) apply(initial);
+</script>
+
+<style>
+  .wis { display: flex; flex-direction: column; gap: var(--space-6); }
+  .wis__head { max-width: 720px; }
+  .wis__head .kicker { margin-bottom: var(--space-2); }
+  .wis__head p { margin-top: var(--space-3); font-size: 17px; line-height: 1.6; }
+  .wis__filter { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { font: inherit; font-size: 14px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--color-divider); background: none; color: var(--color-text); cursor: pointer; }
+  .chip[aria-pressed="true"], .chip:hover { border-color: var(--color-accent); color: var(--color-accent); background: rgba(245,53,126,.1); }
+  .wis__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: var(--space-4); }
+  .wcard { display: flex; flex-direction: column; gap: 10px; padding: 22px; border: 1px solid var(--color-divider); border-radius: var(--radius-lg); background: var(--color-surface); color: var(--color-text); text-decoration: none; }
+  .wcard:hover { border-color: var(--color-accent); }
+  .wcard__top { display: flex; justify-content: space-between; align-items: center; }
+  .wcard__species { font-size: 12px; color: var(--color-neutral-700); }
+  .wcard h2 { font-size: 20px; line-height: 1.25; }
+  .wcard p { font-size: 15px; line-height: 1.55; color: var(--color-neutral-700); flex: 1; }
+  .wcard__meta { font-size: 13px; color: var(--color-neutral-700); }
+  .wis__archive { font-size: 15px; }
+  .wis__archive a { color: var(--color-accent-700); }
+  [hidden] { display: none !important; }
+</style>

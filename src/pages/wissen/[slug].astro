@@ -1,0 +1,162 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import CommunityInvite from '../../components/CommunityInvite.astro';
+import { people, podcastSeries, faqSchema } from '../../content/people';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('artikel', ({ data }) => !data.draft);
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content, headings } = await render(post);
+const d = post.data;
+const url = `https://napfgespraeche.de/wissen/${post.id}/`;
+const fmt = (x: Date) => x.toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
+const authorIds = d.author.includes('&') ? [people.joe, people.sabine] : d.author.startsWith('Joe') ? [people.joe] : [people.sabine];
+const schema = [
+  { '@type': 'Article', '@id': url + '#article', headline: d.title, description: d.description, url,
+    datePublished: d.pubDate.toISOString().slice(0, 10), dateModified: (d.updated ?? d.pubDate).toISOString().slice(0, 10),
+    inLanguage: 'de', author: authorIds.map((p) => ({ '@id': p['@id'] })), publisher: { '@id': 'https://napfgespraeche.de/#organization' },
+    about: d.topics, image: 'https://napfgespraeche.de/images/og.jpg', isBasedOn: d.episodeUrl, mainEntityOfPage: url },
+  { '@type': 'PodcastEpisode', name: d.episodeTitle, url: d.episodeUrl, episodeNumber: d.episode, partOfSeries: { '@id': 'https://napfgespraeche.de/#podcast' } },
+  podcastSeries, faqSchema(d.faq), ...authorIds,
+];
+const toc = headings.filter((h) => h.depth === 2);
+const related = (await getCollection('artikel', ({ data, id }) => !data.draft && id !== post.id && data.topics.some((t) => d.topics.includes(t)))).slice(0, 3);
+---
+<Base title={`${d.title} – Napfgespräche`} description={d.description} schema={schema} ogType="article">
+  <article class="art container">
+    <header class="art__head">
+      <div class="kicker">Wissen aus Folge #{d.episode} · {d.species.join(' & ')}</div>
+      <h1 class="h-display">{d.title}</h1>
+      <p class="art__lead">{d.description}</p>
+      <div class="art__meta">
+        <span>{d.author}</span>
+        <span>·</span>
+        <time datetime={d.pubDate.toISOString()}>{fmt(d.pubDate)}</time>
+        <span>·</span>
+        <span>{d.readingTime} Min. Lesezeit</span>
+        <span>·</span>
+        <span class="art__topics">{d.topics.map((t) => <a href={`/wissen/?thema=${encodeURIComponent(t)}`}>{t}</a>)}</span>
+      </div>
+      <div class="art__actions">
+        <a class="btn btn-primary" href={d.episodeUrl} rel="noopener">Folge #{d.episode} hören</a>
+        <a class="btn" href="#wissenschat" data-chat-prefill={`Zu Folge #${d.episode} „${d.episodeTitle}“: `}>Frage zur Folge stellen</a>
+      </div>
+    </header>
+
+    <CommunityInvite variant="short" topic={d.topics[0]} />
+
+    <section class="art__takeaways" aria-labelledby="tk">
+      <h2 id="tk">Das Wichtigste in 60 Sekunden</h2>
+      <ul>{d.takeaways.map((t) => <li>{t}</li>)}</ul>
+    </section>
+
+    {toc.length > 2 && (
+      <nav class="art__toc" aria-label="Inhalt">
+        <strong>Inhalt</strong>
+        <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+      </nav>
+    )}
+
+    <div class="art__body prose">
+      <Content />
+    </div>
+
+    <section class="art__faq" aria-labelledby="faq">
+      <h2 id="faq">Häufige Fragen zu diesem Thema</h2>
+      {d.faq.map((f) => (
+        <details>
+          <summary>{f.q}</summary>
+          <p>{f.a}</p>
+        </details>
+      ))}
+    </section>
+
+    {d.sources.length > 0 && (
+      <section class="art__sources" aria-labelledby="src">
+        <h2 id="src">Quellen und Einordnung</h2>
+        <ol>{d.sources.map((s) => <li>{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.note && <span> – {s.note}</span>}</li>)}</ol>
+        <p class="art__disclaimer">Dieser Artikel fasst eine Podcastfolge zusammen und ordnet sie ein. Er ersetzt keine tierärztliche Diagnose oder Behandlung und keine individuelle Rationsberechnung.</p>
+      </section>
+    )}
+
+    <CommunityInvite variant="long" topic={d.topics[0]} />
+
+    <section class="art__episode">
+      <div class="kicker">Die Folge zum Artikel</div>
+      <h2>#{d.episode} – {d.episodeTitle}</h2>
+      <div class="art__actions">
+        <a class="btn btn-primary" href={d.episodeUrl} rel="noopener">Bei Podigee hören</a>
+        <a class="btn" href="/blog">Alle Folgen</a>
+        <a class="btn" href="/termin">Beratung buchen</a>
+      </div>
+    </section>
+
+    {related.length > 0 && (
+      <section class="art__related">
+        <h2>Passt dazu</h2>
+        <div class="art__relgrid">
+          {related.map((r) => (
+            <a class="relcard" href={`/wissen/${r.id}/`}>
+              <span class="kicker">Folge #{r.data.episode}</span>
+              <strong>{r.data.title}</strong>
+              <span>{r.data.description}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+  </article>
+</Base>
+
+<style>
+  .art { max-width: 820px; padding-top: clamp(40px, 6vw, 72px); padding-bottom: clamp(40px, 6vw, 72px); }
+  .art__head .kicker { margin-bottom: var(--space-2); }
+  .art__lead { margin-top: var(--space-4); font-size: 19px; line-height: 1.6; color: var(--color-neutral-700); }
+  .art__meta { margin-top: var(--space-4); display: flex; gap: 8px; flex-wrap: wrap; font-size: 14px; color: var(--color-neutral-700); }
+  .art__topics { display: inline-flex; gap: 6px; flex-wrap: wrap; }
+  .art__topics a { padding: 1px 10px; border: 1px solid var(--color-divider); border-radius: 999px; color: var(--color-text); text-decoration: none; }
+  .art__topics a:hover { border-color: var(--color-accent); }
+  .art__actions { margin-top: var(--space-5); display: flex; gap: 12px; flex-wrap: wrap; }
+  .art__takeaways { margin: var(--space-6) 0; padding: 22px 26px; border-radius: var(--radius-lg); background: var(--color-surface); border: 1px solid var(--color-divider); }
+  .art__takeaways h2 { font-size: 18px; margin-bottom: 10px; color: var(--color-accent); }
+  .art__takeaways ul { padding-left: 20px; display: flex; flex-direction: column; gap: 8px; line-height: 1.55; }
+  .art__toc { margin: var(--space-6) 0; font-size: 15px; }
+  .art__toc ol { margin-top: 8px; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
+  .art__toc a { color: var(--color-neutral-700); text-decoration: none; }
+  .art__toc a:hover { color: var(--color-accent); }
+  .prose :global(h2) { font-size: clamp(24px, 3vw, 30px); margin: var(--space-8) 0 var(--space-3); line-height: 1.2; }
+  .prose :global(h3) { font-size: 20px; margin: var(--space-6) 0 var(--space-2); }
+  .prose :global(p) { margin: 0 0 var(--space-4); font-size: 17px; line-height: 1.7; }
+  .prose :global(ul), .prose :global(ol) { margin: 0 0 var(--space-4); padding-left: 24px; font-size: 17px; line-height: 1.7; }
+  .prose :global(li) { margin-bottom: 6px; }
+  .prose :global(blockquote) { margin: var(--space-5) 0; padding: 14px 22px; border-left: 3px solid var(--color-accent); background: rgba(245,53,126,.06); font-style: italic; }
+  .prose :global(table) { width: 100%; border-collapse: collapse; margin: var(--space-4) 0; font-size: 15px; }
+  .prose :global(th), .prose :global(td) { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--color-divider); vertical-align: top; }
+  .prose :global(th) { color: var(--color-accent); font-weight: 600; }
+  .prose :global(strong) { color: #fff; }
+  .prose :global(a) { color: var(--color-accent-700); }
+  .art__faq { margin-top: var(--space-8); }
+  .art__faq h2 { font-size: 26px; margin-bottom: var(--space-4); }
+  .art__faq details { border-top: 1px solid var(--color-divider); padding: 14px 0; }
+  .art__faq summary { cursor: pointer; font-weight: 600; font-size: 17px; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+  .art__faq summary::after { content: '+'; color: var(--color-accent); }
+  .art__faq details[open] summary::after { content: '−'; }
+  .art__faq p { margin-top: 10px; line-height: 1.65; color: var(--color-neutral-700); }
+  .art__sources { margin-top: var(--space-8); font-size: 15px; }
+  .art__sources h2 { font-size: 22px; margin-bottom: var(--space-3); }
+  .art__sources ol { padding-left: 20px; display: flex; flex-direction: column; gap: 8px; line-height: 1.55; }
+  .art__sources a { color: var(--color-accent-700); }
+  .art__disclaimer { margin-top: var(--space-4); font-size: 13px; color: var(--color-neutral-700); }
+  .art__episode { margin-top: var(--space-6); padding: 24px; border-radius: var(--radius-lg); background: var(--color-surface); border: 1px solid var(--color-divider); }
+  .art__episode h2 { font-size: 22px; margin-top: 6px; }
+  .art__related { margin-top: var(--space-8); }
+  .art__related h2 { font-size: 22px; margin-bottom: var(--space-4); }
+  .art__relgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: var(--space-4); }
+  .relcard { display: flex; flex-direction: column; gap: 6px; padding: 18px; border: 1px solid var(--color-divider); border-radius: var(--radius-lg); background: var(--color-surface); color: var(--color-text); text-decoration: none; font-size: 14px; line-height: 1.5; }
+  .relcard:hover { border-color: var(--color-accent); }
+  .relcard strong { font-size: 16px; }
+</style>

@@ -1,0 +1,44 @@
+---
+/** Einladung in die Community – oben kurz, unten ausführlich */
+import { site } from '../content/site';
+interface Props { variant?: 'short' | 'long'; topic?: string }
+const { variant = 'short', topic } = Astro.props;
+---
+{variant === 'short' ? (
+  <aside class="cinv cinv--short" aria-label="Einladung in die Community">
+    <div>
+      <strong>Dieses Thema geht in der Community weiter.</strong>
+      <span>{topic ? `Zu „${topic}“ ` : 'Zu dieser Folge '}gibt es dort die zweite Ebene: Rechenwege, Studien, eure Fragen – plus regelmäßige Webinare und Educasts mit Joe und Sabine.</span>
+    </div>
+    <a href={site.communityUrl} class="btn btn-primary">Zur Community</a>
+  </aside>
+) : (
+  <aside class="cinv cinv--long" aria-label="Einladung in die Community">
+    <div class="kicker">Die Napfgespräche-Community</div>
+    <h2>Noch Fragen? Genau dafür gibt es die Community.</h2>
+    <p>Eine Folge und ein Artikel können ein Thema öffnen – ausdiskutieren lässt es sich nur im Gespräch. In der Community vertiefen wir {topic ? `„${topic}“` : 'dieses Thema'} mit dem, was hier keinen Platz hatte, und du kannst nachfragen, bis es für dein Tier passt.</p>
+    <ul>
+      <li><strong>Themen vertieft:</strong> Studien, Rechenwege, Rationsbeispiele und die Fragen, die uns nach der Folge erreicht haben.</li>
+      <li><strong>Regelmäßige Webinare:</strong> live mit Joe und Sabine – ein Thema, eine Stunde, deine Fragen. Aufzeichnungen bleiben abrufbar.</li>
+      <li><strong>Educasts:</strong> kurze Lern-Audios zum Mitnehmen – ein Mechanismus, ein Nährstoff, eine Erkrankung in zehn Minuten.</li>
+      <li><strong>Moderierter Austausch:</strong> mit Menschen, die ihr Tier genauso ernst nehmen wie du.</li>
+    </ul>
+    <div class="cinv__actions">
+      <a href={site.communityUrl} class="btn btn-primary">Zur Community</a>
+      <span>Der Podcast bleibt frei – die Community ist das Mehr.</span>
+    </div>
+  </aside>
+)}
+<style>
+  .cinv { border-radius: var(--radius-lg); border: 1px solid var(--color-accent); background: rgba(245,53,126,.08); }
+  .cinv--short { display: flex; gap: var(--space-4); align-items: center; justify-content: space-between; padding: 18px 22px; margin: var(--space-6) 0; }
+  .cinv--short div { display: flex; flex-direction: column; gap: 4px; font-size: 15px; line-height: 1.5; }
+  .cinv--short .btn { flex-shrink: 0; }
+  .cinv--long { padding: clamp(24px, 4vw, 40px); margin: var(--space-8) 0; display: flex; flex-direction: column; gap: var(--space-3); }
+  .cinv--long h2 { font-size: clamp(24px, 3vw, 32px); }
+  .cinv--long p, .cinv--long li { line-height: 1.6; }
+  .cinv--long ul { padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
+  .cinv__actions { display: flex; gap: var(--space-4); align-items: center; flex-wrap: wrap; margin-top: var(--space-2); }
+  .cinv__actions span { font-size: 13px; color: var(--color-neutral-700); }
+  @media (max-width: 640px) { .cinv--short { flex-direction: column; align-items: flex-start; } }
+</style>
