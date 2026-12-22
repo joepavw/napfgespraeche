@@ -51,89 +51,69 @@ sources:
 
 ## „Ich habe doch schon alles gemacht“
 
-Heilung ist kein Notfallknopf – der Satz aus den vorigen Folgen hat einen Nerv getroffen. Denn gerade beim Darm hören Joe und Sabine ständig dasselbe: *Ich habe die Ernährung umgestellt. Ich gebe seit fünf Wochen Probiotika. Ich habe Darmaufbau gemacht. Und trotzdem hat mein Hund immer noch Blähungen, Durchfall oder spuckt häufiger.* Manchmal sogar: *Seit der Darmsanierung ist es schlimmer geworden.*
+Heilung ist kein Notfallknopf. Der Satz aus den vorigen Folgen hat offenbar einen Nerv getroffen, denn gerade beim Darm hören Joe und Sabine seither ständig dieselbe Geschichte. Ich habe die Ernährung umgestellt. Ich gebe seit fünf Wochen Probiotika. Ich habe einen Darmaufbau gemacht. Und mein Hund hat immer noch Blähungen, immer noch Durchfall, spuckt öfter als früher. Manchmal kommt noch ein Satz hinterher, der einen aufhorchen lassen sollte: Seit der Darmsanierung ist es eigentlich schlimmer geworden.
 
-Dann kommt der Punkt, an dem man sich fragt: Übersehe ich etwas? Vielleicht liegt es gar nicht am Futter. Vielleicht nicht mal am Dickdarm. Vielleicht passiert das Problem **weiter oben**.
+Irgendwann fragt man sich dann: Übersehe ich etwas? Vielleicht liegt es gar nicht am Futter. Vielleicht nicht mal am Dickdarm. Vielleicht passiert das Problem weiter oben.
 
-Genau da muss man über **SIBO** sprechen – und darüber, warum eine Darmsanierung nicht greifen kann, wenn das Problem im Dünndarm sitzt. Die Folge erzählt das am Fall von Leo, einem Hund, bei dem alles richtig gemacht wurde und trotzdem nichts richtig war.
+Genau da muss man über SIBO reden, und darüber, warum eine Darmsanierung gar nicht greifen kann, wenn das Problem im Dünndarm sitzt. Die Folge erzählt das am Fall von Leo, einem Hund, bei dem alles richtig gemacht wurde und trotzdem nichts richtig war.
 
-## Was SIBO ist
+## Zu viele Bakterien am falschen Ort
 
-SIBO steht für *Small Intestinal Bacterial Overgrowth* – Dünndarmfehlbesiedlung. Eine besondere Form der Dysbiose: **zu viele Bakterien an der falschen Stelle**, nämlich im Dünndarm (Sabines Wort dafür: „Gekröse“).
+SIBO steht für Small Intestinal Bacterial Overgrowth, auf Deutsch Dünndarmfehlbesiedlung. Eine besondere Form der Dysbiose. Nicht die falschen Bakterien, sondern ganz normale Bakterien, nur eben am falschen Ort, nämlich im Dünndarm. Sabine sagt dazu gern „im Gekröse“.
 
-Das sind ganz normale Bakterien – sie gehören nur nicht dorthin. Dort überwuchern sie, verwerten vor allem Kohlenhydrate, und bei dieser Fermentation entstehen die oft stark riechenden Gase, die massive Beschwerden machen: Blähungen, Aufstoßen, Reflux, Durchfall und Verstopfung im Wechsel.
+Dort gehören sie nicht hin. Dort überwuchern sie, verwerten vor allem Kohlenhydrate, und bei dieser Gärung entstehen die Gase, die so übel riechen und so massive Beschwerden machen: Blähungen, Aufstoßen, Reflux, Durchfall und Verstopfung im Wechsel.
 
-Der Dünndarm ist für die **Resorption** da. Seine Zotten und Mikrovilli – Finger auf Fingern auf Fingern – schaffen eine riesige Oberfläche, auf der Vitamine, Mineralien und Aminosäuren gespalten, aufgenommen und an die Organe verteilt werden. Sitzen dort zu viele Keime, ist das wie eine Blockade: Die Bakterien klauen dem Hund förmlich das Futter, fermentieren es, bilden Gase zwischen den Zotten und Toxine – und schieben das Futter unverwertet in den Dickdarm. Bei Entzündung flachen die Zotten ab, die Nährstoffaufnahme bricht ein.
+Der Dünndarm ist nämlich für etwas ganz anderes gebaut, für die Aufnahme. Seine Zotten und Mikrovilli, Finger auf Fingern auf Fingern, schaffen eine riesige Oberfläche, auf der Vitamine, Mineralien und Aminosäuren gespalten, aufgenommen und an die Organe verteilt werden. Sitzen dort zu viele Keime, ist das wie eine Blockade. Die Bakterien klauen dem Hund förmlich das Futter, vergären es, bilden Gase zwischen den Zotten und Toxine, und schieben den Rest unverwertet in den Dickdarm. Kommt eine Entzündung dazu, flachen die Zotten ab, und die Nährstoffaufnahme bricht ein. Der Hund frisst und frisst und wird trotzdem dünner.
 
-## Drei Schutzsysteme – und was sie lahmlegt
+## Drei Sicherungen, und was sie lahmlegt
 
-Normalerweise fließt der Darminhalt vom Dünndarm Richtung Dickdarm, gesteuert durch die Peristaltik. Ein Teil der Flüssigkeit – mit Enzymen, Gallensäuren, Elektrolyten – kann aber rückwärts diffundieren oder durch segmentale Bewegungen retrograd verschoben werden, meist nachts oder bei gestörter Motilität. Dabei wandern Bakterien aus dem Dickdarm mit zurück. Dagegen hat der Dünndarm drei Sicherungen:
+Normalerweise fließt der Darminhalt in eine Richtung, vom Dünndarm Richtung Dickdarm, gesteuert durch die Peristaltik. Ein Teil der Flüssigkeit, mit Enzymen, Gallensäuren und Elektrolyten, kann allerdings rückwärts diffundieren oder durch segmentale Bewegungen zurückgeschoben werden, meist nachts oder wenn die Motilität gestört ist. Dabei wandern Bakterien aus dem Dickdarm mit zurück. Damit daraus kein Dauerzustand wird, hat der Dünndarm drei Sicherungen.
 
-### 1. Der Darmbesen: MMC
+Die erste nennt Joe den Darmbesen. Fachlich heißt sie Migrating Motor Complex, MMC, wandernder myoelektrischer Komplex. Eine wellenartige Muskelaktivität, die etwa alle 90 bis 120 Minuten in Fastenphasen durch den Dünndarm läuft, zwischen den Mahlzeiten und im Schlaf, und alles Richtung Dickdarm fegt, was nicht verdaut wurde: Speisereste, Schleim, abgestoßene Zellen, lebende und tote Bakterien. Sobald Futter kommt, stoppt der Besen. Erst wenn der Magen ganz leer ist, setzt er wieder ein.
 
-Der **Migrating Motor Complex** (wandernder myoelektrischer Komplex) ist das Reinigungssystem des Dünndarms. Eine wellenartige Muskelaktivität, die etwa **alle 90 bis 120 Minuten in Fastenphasen** abläuft – zwischen den Mahlzeiten und im Schlaf. Sie fegt alles Richtung Dickdarm, was nicht verdaut wurde: Speisereste, Schleim, abgestoßene Zellen, lebende und tote Bakterien. Sobald Nahrung aufgenommen wird, stoppt der MMC; erst nach vollständiger Magenentleerung setzt er wieder ein.
+Und hier liegt eines der größten Probleme im Hundealltag: das Dauer-Snacken. „Fein, Hund, hier ein Leckerchen.“ Alle paar Minuten. Jeder Keks schaltet den Besen ab, und wer den ganzen Tag belohnt, hat einen Dünndarm, der nie gefegt wird. Dazu kommen Medikamente, Opiate, Antidepressiva, Säureblocker. Nervenschäden nach Infekten oder bei Diabetes. Eine Schilddrüsenunterfunktion, die alles verlangsamt. Und Stress und Schlafmangel, die kinderreiche Familie, der Diensthund, der Hund, der nachts wach liegt, weil der Magen übersäuert ist oder die Haut juckt.
 
-Was ihn stört:
+Die zweite Sicherung sind die Gallensäuren. Sie werden in der Leber gebildet, in der Gallenblase gespeichert und bei jeder fetthaltigen Mahlzeit in den Dünndarm abgegeben. Sie emulgieren nicht nur Fett. Sie wirken antimikrobiell, greifen die Zellmembran vieler Bakterien an und halten so die Keimzahl im Jejunum und Ileum niedrig. Bei Gallenstau, fehlender Gallenblase oder gestörter Fettverdauung geht dieser Schutz verloren. Deshalb lässt Joe beim Kotscreening den Gallensäuremarker immer mitbestimmen.
 
-| Störfaktor | Beispiel |
-|---|---|
-| **Dauer-Snacken** | „Fein, Hund – hier ein Leckerchen“, alle paar Minuten. Eines der größten Probleme. |
-| **Medikamente** | Opiate, Antidepressiva, Protonenpumpenhemmer |
-| **Nervenschäden** | nach Infekten, bei Diabetes |
-| **Schilddrüsenunterfunktion** | verlangsamt die Motilität |
-| **Stress und Schlafmangel** | kinderreiche Familie, Diensthund, nächtliches Wachliegen durch Übersäuerung oder Juckreiz |
+Die dritte ist die Magensäure, der Keimschutz von oben. Sie tötet die meisten Keime, die mit dem Futter hereinkommen. Wird die Säure gedrosselt, durch Protonenpumpenhemmer wie Pantoprazol, die bei Gastritis oder Reflux gern verordnet werden, durch Stress, nach Infektionen oder bei Hormonstörungen, rutschen mehr Bakterien in den Dünndarm durch. Eine der Hauptursachen für SIBO überhaupt.
 
-### 2. Gallensäuren
+## Methan, Serotonin und der Hund, der „durch den Wind“ ist
 
-Gallensäuren werden in der Leber gebildet, in der Gallenblase gespeichert und bei jeder fetthaltigen Mahlzeit in den Dünndarm abgegeben. Sie emulgieren nicht nur Fett – sie wirken **antimikrobiell**, schädigen die Zellmembran vieler Bakterien und halten so die Keimzahl im Jejunum und Ileum niedrig. Bei Gallenstau, fehlender Gallenblase oder gestörter Fettverdauung geht dieser Schutz verloren. Deshalb lässt Joe beim Kotscreening immer den Gallensäuremarker mitbestimmen.
+Ein Punkt, der sich oft im Verhalten zeigt. Bei SIBO bilden methanbildende Archaeen Methan, und Methan verlangsamt nachweislich die Darmbewegung. Der Darm wird träge, der Nahrungsbrei bleibt liegen, hängt in Kurven fest und löst dort Entzündungen aus, die wiederum die Überwucherung begünstigen. Ein Kreislauf, aus dem der Hund allein nicht mehr herauskommt.
 
-### 3. Magensäure
+Dazu kommt das Serotonin. Die meisten kennen es als Glückshormon, aber etwa 90 Prozent davon entstehen im Darm, in den enterochromaffinen Zellen der Schleimhaut. Nur fünf bis zehn Prozent im Gehirn. Im Darm steuert es Peristaltik, Sekretion und das Schmerzempfinden im Bauch, im Gehirn Stimmung, Schlaf, Appetit und Temperatur. Methan hemmt die Wirkung des Serotonins auf die Peristaltik. Weniger Bewegung, Verstopfung, Trägheit, noch mehr SIBO.
 
-Die Magensäure ist der Keimschutz von oben, die erste Verteidigungslinie: Sie tötet die meisten Keime, die mit dem Futter kommen. Wird die Säureproduktion reduziert – durch Protonenpumpenhemmer wie Pantoprazol (gern verordnet bei Gastritis oder Reflux), durch Stress, nach Infektionen oder bei Hormonstörungen –, rutschen mehr Bakterien in den Dünndarm durch. **Eine der Hauptursachen für SIBO.**
+Und dann sieht man Hunde, die Joe als „total durch den Wind“ beschreibt. Unkonzentriert, finden keinen Platz, rennen durch die Gegend. Brain Fog. Oder das Gegenteil, Reizbarkeit: Hunde, die schnell ausflippen, viel bellen. Wenn der Darm nicht funktioniert, gerät auch die Serotoninbalance im Kopf aus dem Lot.
 
-## Methan, Serotonin und das Verhalten
+## Leo
 
-Ein Punkt, der sich oft im Verhalten zeigt: Methan, das bei SIBO von **methanogenen Archaeen** gebildet wird, verlangsamt nachweislich die Darmmotilität. Der Darm wird träge, der Nahrungsbrei bleibt liegen, kann in Kurven festgehalten werden und dort Entzündungen auslösen – was wiederum die Überwucherung begünstigt. Ein Teufelskreis.
+Leo ist ein fünfjähriger Mischlingsrüde, auf den ersten Blick topfit. Gutes Gewicht, lebendig, freundlich. Aber mit einem Dauerbrenner im Bauch. Mal Durchfall, mal breiig, dann fest, dann wieder Blähungen, Magenknurren, dieses Quietschen, manchmal Reflux mit Rülpsen und Schmerzhaltung. Seine Halterin hatte wirklich alles gemacht. Futterumstellung, Ausschlussdiät, Probiotika, Heilerde, Darmkur. Nichts wurde stabil.
 
-Dazu kommt das **Serotonin**. Viele kennen es als Glückshormon, aber etwa **90 % des Serotonins** entstehen im Darm, in den enterochromaffinen Zellen der Schleimhaut; nur 5–10 % im Gehirn. Im Darm steuert es Peristaltik, Sekretion und das Schmerzempfinden im Bauchraum; im Gehirn Stimmung, Schlaf, Appetit und Temperaturregulation. Methan hemmt die Wirkung von Serotonin auf die Peristaltik – weniger Motilität, Verstopfung, Trägheit, Verstärkung von SIBO.
+Dann das Labor. Cobalamin, also Vitamin B12, total im Keller. Folsäure leicht erhöht. Das ist die klassische SIBO-Konstellation, und sie hat einen einfachen Grund: Die Bakterien im Dünndarm verbrauchen B12 und produzieren Folsäure. Beides bestimmen lassen, was erstaunlich viele vergessen, dazu das CRP für Entzündungen. Kommen dann Blähungen nach kohlenhydratreichen Mahlzeiten, matschiger Kot, Reflux und diese unstete Verdauung dazu, liegt der Verdacht auf der Hand.
 
-Und es zeigen sich neuropsychiatrische Symptome: **Brain Fog** – Hunde, die unkonzentriert wirken, „total durch den Wind“, die keinen Platz finden und durch die Gegend rennen – oder **Reizbarkeit**: Hunde, die schnell ausflippen, viel bellen. Bei gestörter Darmfunktion leidet auch die Serotoninbalance im zentralen Nervensystem.
+Der erste Schritt war schulmedizinisch, ein im Darm wirkendes Antibiotikum, Metronidazol, zehn Tage lang. Das macht Joe nur bei schwerem Verlauf, und hier auch, um herauszufinden, ob es wirklich daran liegt. Nach drei Tagen war der Kot deutlich besser, die Blähungen gingen zurück. Danach wurde auf pflanzliche Mittel umgestellt.
 
-## Der Fall Leo
+Die eigentlich spannende Frage kam aber erst jetzt: Warum hat Leo überhaupt SIBO entwickelt? Drei Verdächtige. Eine Motilitätsstörung, möglicherweise nach frühen Magen-Darm-Infekten. Eine Verdauungsschwäche im oberen Bereich, zu wenig Magensäure, eine Bauchspeicheldrüse, die nicht ganz rund läuft. Und eine mitochondriale Schwäche nach einer längeren Krankheitsphase mit vielen Medikamenten, die Zellleistung und Darmzotten in Mitleidenschaft gezogen hat. Bei vielen Hunden kommt noch eine Gastritis dazu, und ein fehlender Schleimhautschutz, wenn das sekretorische IgA fehlt, etwa nach Kaiserschnitt oder wenn die Biestmilch nicht gut versorgt hat.
 
-Leo, fünfjähriger Mischlingsrüde, auf den ersten Blick topfit: gutes Gewicht, lebendig. Aber mit einem Dauerbrenner: mal Durchfall, mal breiig, dann fest, dann wieder Blähungen, Magenknurren, Quietschen, manchmal Reflux mit Rülpsen und Schmerzhaltung. Die Halterin hatte alles gemacht – Futterumstellung, Ausschlussdiät, Probiotika, Heilerde, Darmkur. Nichts wurde stabil.
-
-**Das Labor:** Cobalamin (Vitamin B12) total im Keller, Folsäure leicht erhöht. Die klassische SIBO-Konstellation – **Bakterien verbrauchen B12 und produzieren Folsäure.** Beides bestimmen lassen, was viele Ärzte vergessen, dazu das CRP für Entzündungen. Kommen dann Blähungen nach kohlenhydratreicher Mahlzeit, matschiger Kot, Reflux und unstete Verdauung dazu, liegt der Verdacht auf der Hand.
-
-**Der therapeutische Versuch:** Zuerst schulmedizinisch mit einem im Darm wirkenden Antibiotikum (Metronidazol, zehn Tage) – nur bei schwerem Verlauf und um herauszufinden, ob es daran liegt. Nach drei Tagen war der Kot deutlich besser, die Blähungen gingen zurück. Dann Umstellung auf pflanzliche Mittel.
-
-**Die entscheidende Frage:** Warum hat Leo überhaupt SIBO entwickelt? Drei Verdachtsursachen:
-
-1. **Motilitätsstörung** – postinfektiös nach frühen Magen-Darm-Infekten
-2. **Verdauungsschwäche im oberen Bereich** – zu wenig Magensäure, suboptimale Pankreasfunktion
-3. **Mitochondriale Schwäche** – nach einer längeren Krankheitsphase mit vielen Medikamenten, die Zellleistung und Darmzotten beeinträchtigen
-
-Dazu kommt bei vielen Hunden eine Gastritis – und ein fehlender Schleimhautschutz, wenn das sekretorische **IgA** fehlt: durch Kaiserschnittgeburt oder nicht gut versorgte Biestmilch.
-
-## Was Leo bekam
+Was Leo dann bekam, lässt sich in einer Tabelle zeigen, aber dahinter steckt eine Reihenfolge, und die ist wichtiger als jede einzelne Zutat:
 
 | Baustein | Umsetzung |
 |---|---|
-| **Vitamin B12** | hochdosiert, möglichst subkutan – oder oral mit hoher Bioverfügbarkeit |
-| **Kost** | fettarm, hochverdaulich: Huhn, Pute, Kaninchen oder Pferd – **gekocht**, auch für BARFer (niedrig temperiert durchgaren) |
-| **Rohfaser** | wenig; keine schwer fermentierbaren Kohlenhydrate |
-| **Kohlenhydrate** | gegarte, über Nacht abgekühlte Kartoffeln oder Reis → **resistente Stärke**, die den Dünndarm passiert und erst im Dickdarm verarbeitet wird; alternativ Süßkartoffel, Hirse |
-| **Probiotika** | **erst nach der Keimkontrolle**, selektiv: Enterococcus faecium als Starter, später Bifidokulturen – in kleinen Dosen, nicht übertreiben |
-| **Lachsöl** | am Anfang tropfenweise |
+| Vitamin B12 | hochdosiert, möglichst subkutan, sonst oral mit hoher Bioverfügbarkeit |
+| Kost | fettarm, hochverdaulich: Huhn, Pute, Kaninchen oder Pferd, gekocht, auch für BARFer (niedrig temperiert durchgaren) |
+| Rohfaser | wenig, keine schwer fermentierbaren Kohlenhydrate |
+| Kohlenhydrate | Kartoffeln oder Reis gekocht und über Nacht abgekühlt: resistente Stärke, die den Dünndarm passiert; alternativ Süßkartoffel, Hirse |
+| Probiotika | erst nach der Keimkontrolle, selektiv: Enterococcus faecium als Starter, später Bifidokulturen, kleine Dosen |
+| Lachsöl | am Anfang tropfenweise |
 
-Warum resistente Stärke? Normale Stärke wird im Dünndarm zu Zucker – genau das Futter für die Fehlkeime. Resistente Stärke wird durchgeschoben und entlastet den Dünndarm extrem.
+Warum ausgerechnet abgekühlte Kartoffeln? Normale Stärke wird im Dünndarm zu Zucker, und Zucker ist genau das, wovon die Fehlkeime leben. Resistente Stärke rutscht durch und wird erst im Dickdarm verarbeitet. Das entlastet den Dünndarm enorm, und es kostet nichts außer einem Tag Vorlauf.
 
-## Warum die Therapie gegriffen hat
+## Warum es diesmal gehalten hat
 
-Antibiotikum allein wäre Kosmetik gewesen. Nachhaltig wurde es erst, als die Ursache gefunden und die **Funktion** des Dünndarms wiederhergestellt war – Magen, Motilität, Zellleistung, Schleimhautschutz. Das ist die holistische Herangehensweise.
+Das Antibiotikum allein wäre Kosmetik gewesen. Gehalten hat die Therapie erst, als die Ursache gefunden war und die Funktion des Dünndarms wiederhergestellt: Magen, Motilität, Zellleistung, Schleimhautschutz. Das ist das, was Joe und Sabine mit „holistisch“ meinen, und es hat nichts mit Räucherstäbchen zu tun. Es heißt nur, nicht beim Symptom stehen zu bleiben.
 
-Wenn du also einen Hund hast, bei dem die Darmsanierung nicht zu greifen scheint, der trotz Futterumstellung, Aufbaukur und Probiotika nicht auf die Pfoten kommt: **Denk an den Dünndarm. Denk an SIBO.** Und frag dich: Warum können dort überhaupt Keime sein – und wieso bekommen sie die Überhand?
+Wenn du also einen Hund hast, bei dem die Darmsanierung nicht greifen will, der trotz Futterumstellung, Aufbaukur und Probiotika nicht auf die Pfoten kommt: Denk an den Dünndarm. Denk an SIBO. Und frag dich, warum dort überhaupt Keime sein können, und wieso sie die Überhand bekommen.
 
 Die Mitte deines Hundes ist der Schlüssel zum Ganzen.
 
-*Hinweis zur Einordnung: In der Veterinärmedizin wird der Begriff SIBO für den Hund heute oft durch „Dünndarm-Dysbiose“ oder „antibiotika-responsive Diarrhoe“ ersetzt, weil quantitative Kulturen unzuverlässig sind. Das Konzept – zu viele Bakterien im Dünndarm mit den beschriebenen Folgen – bleibt bestehen; die Cobalamin/Folat-Konstellation ist ein etablierter Hinweis, kein Beweis.*
+*Zur Einordnung: In der Veterinärmedizin wird der Begriff SIBO für den Hund heute oft durch „Dünndarm-Dysbiose“ oder „antibiotika-responsive Diarrhoe“ ersetzt, weil quantitative Kulturen unzuverlässig sind. Das Konzept, zu viele Bakterien im Dünndarm mit den beschriebenen Folgen, bleibt bestehen. Die Cobalamin-Folat-Konstellation ist ein etablierter Hinweis, kein Beweis.*

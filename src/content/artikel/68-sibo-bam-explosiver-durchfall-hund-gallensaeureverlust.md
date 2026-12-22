@@ -50,144 +50,79 @@ sources:
 
 ## Die Odyssee
 
-Dein Hund frisst gut, nimmt aber trotzdem ab. Er hat ständig Durchfall, riecht aus dem Maul nach faulen Eiern – und du denkst: Das muss eine Futterunverträglichkeit sein. Dann beginnt die Odyssee: Futterwechsel um Futterwechsel, teure Allergietests, Ausschlussdiäten. Nichts hilft wirklich.
+Dein Hund frisst gut und nimmt trotzdem ab. Er hat ständig Durchfall, riecht aus dem Maul nach faulen Eiern, und du denkst: Das muss eine Futterunverträglichkeit sein. Dann geht es los. Futterwechsel um Futterwechsel, teure Allergietests, Ausschlussdiäten. Nichts hilft wirklich.
 
-Weil das Problem tiefer liegt. Am Ende des Dünndarms.
+Weil das Problem tiefer sitzt. Am Ende des Dünndarms.
 
-In Folge 67 ging es um **SIBO**, die bakterielle Fehlbesiedlung des Dünndarms: Nährstoffklau, Blähungen, Gewichtsverlust trotz Appetit – oft als Futtermittelallergie fehldiagnostiziert. Diese Folge dreht sich um den zweiten Teil des Duos: **BAM**. Und um die fatale Verbindung zwischen beiden.
+In Folge 67 ging es um SIBO, die bakterielle Fehlbesiedlung des Dünndarms, mit Nährstoffklau, Blähungen und Gewichtsverlust trotz Appetit, und darum, wie oft das als Futtermittelallergie fehldiagnostiziert wird. Diese Folge ist der zweite Teil des Duos. Sie dreht sich um BAM, und um die unglückliche Verbindung zwischen beiden.
 
-## Was BAM ist
+## Seife im Aquarium
 
-BAM steht für **Bile Acid Malabsorption** – Gallensäure-Malabsorption. Noch spezieller als SIBO, mindestens so dramatisch für den Hund, und in der Tiermedizin unterdiagnostiziert.
+BAM steht für Bile Acid Malabsorption, Gallensäure-Malabsorption. Noch spezieller als SIBO, mindestens so dramatisch für den Hund, und in der Tiermedizin nach Joes Erfahrung deutlich unterdiagnostiziert.
 
-Zwei Begriffe werden oft synonym verwendet: Die *Gallensäure-Malabsorption* beschreibt den Mechanismus – die Gallensäuren werden im terminalen Ileum, dem letzten Dünndarmabschnitt, nicht mehr ordnungsgemäß rückresorbiert. Das *Gallensäureverlust-Syndrom* beschreibt die klinische Folge: Zu viele Gallensäuren gehen verloren und lösen die typischen Symptome aus.
+Zwei Begriffe laufen dabei oft durcheinander. Die Gallensäure-Malabsorption beschreibt den Mechanismus: Die Gallensäuren werden im terminalen Ileum, dem letzten Abschnitt des Dünndarms, nicht mehr ordentlich rückresorbiert. Das Gallensäureverlust-Syndrom beschreibt, was daraus folgt: Zu viele Gallensäuren gehen verloren und machen die Symptome, um die es hier geht.
 
-### Die Superhelden der Fettverdauung
+Gallensäuren sind die Superhelden der Fettverdauung. Sie werden in der Leber gebaut, in der Gallenblase gelagert und beim Fressen freigesetzt. Ihr Job ist es, Fett zu emulgieren, also Fettklumpen in winzige Tröpfchen zu zerlegen, damit Enzyme überhaupt herankommen. Wie Spülmittel im Abwaschwasser. Ohne Gallensäuren kann ein Hund kein Fett verdauen. Und der Körper ist sparsam damit: Etwa 95 Prozent werden recycelt. Sie tun ihre Arbeit im Dünndarm, werden im Ileum wieder aufgenommen und zur Leber zurücktransportiert.
 
-Gallensäuren werden in der Leber produziert, in der Gallenblase gespeichert und beim Fressen freigesetzt. Ihre Aufgabe: Fette **emulgieren** – Fettklumpen in winzige Tröpfchen zerlegen, damit Enzyme sie verdauen können. Wie Spülmittel im Abwaschwasser. Ohne Gallensäuren kann ein Hund kein Fett verdauen.
+Bei BAM funktioniert genau dieses Recycling nicht. Die Gallensäuren rutschen in den Dickdarm durch. Joes Bild dafür ist drastisch, aber es trifft: Du kippst konzentrierte Seife in ein Aquarium mit empfindlichen Fischen. Im Dickdarm wirken Gallensäuren wie ätzende Chemikalien. Sie reizen die Schleimhaut massiv, lösen explosive, wässrige Durchfälle aus, stellen das Mikrobiom auf den Kopf, verursachen schmerzhafte Entzündungen und können die Darmwand durchlässig machen.
 
-Und der Körper ist sparsam: **Etwa 95 % der Gallensäuren werden recycelt.** Sie tun ihre Arbeit im Dünndarm, werden im Ileum wieder aufgenommen und zur Leber zurücktransportiert.
-
-### Was bei BAM schiefläuft
-
-Genau diese Rückresorption funktioniert nicht. Die Gallensäuren rutschen in den Dickdarm durch. Joes Bild dafür: **Du kippst konzentrierte Seife in ein Aquarium mit empfindlichen Fischen.** Im Dickdarm wirken Gallensäuren wie ätzende Chemikalien – sie reizen die Schleimhaut massiv, lösen explosive wässrige Durchfälle aus, verändern das Mikrobiom dramatisch, verursachen schmerzhafte Entzündungen und können die Darmwand durchlässig machen (Leaky Gut).
-
-### Wie BAM entsteht
-
-| Form | Ursache |
-|---|---|
-| **Primäres BAM** | genetischer Defekt der Gallensäure-Transporter im Ileum (selten) |
-| **Sekundäres BAM** | Entzündungen des Ileums, IBD, Operationen am Dünndarm – und **SIBO** |
-| **SIBO-induziertes BAM** | Die Fehlkeime dekonjugieren die Gallensäuren – verändern sie chemisch –, sodass sie nicht mehr rückresorbiert werden können |
+Wie kommt es dazu? Selten ist es ein genetischer Defekt der Gallensäure-Transporter im Ileum, das wäre ein primäres BAM. Meist ist es sekundär: Entzündungen des Ileums, IBD, Operationen am Dünndarm. Und SIBO. Denn die Fehlkeime dekonjugieren die Gallensäuren, verändern sie chemisch, und so verändert können sie nicht mehr aufgenommen werden.
 
 ## Der Teufelskreis
 
-SIBO löst BAM aus. Und BAM fördert SIBO: Die gereizte Dickdarmschleimhaut und das zerstörte Mikrobiom schwächen die **Ileozäkalklappe**, das Ventil zwischen Dünn- und Dickdarm. Dickdarmbakterien steigen in den Dünndarm auf – und erzeugen dort die Fehlbesiedlung.
+SIBO löst BAM aus. Und BAM füttert SIBO. Die gereizte Dickdarmschleimhaut und das zerstörte Mikrobiom schwächen die Ileozäkalklappe, das Ventil zwischen Dünn- und Dickdarm. Dickdarmbakterien steigen auf und erzeugen oben die Fehlbesiedlung, die unten die Gallensäuren kaputt macht.
 
-SIBO → dekonjugierte Gallensäuren → BAM → Entzündung und Mikrobiomchaos → geschwächtes Ventil → aufsteigende Keime → mehr SIBO.
+Dazu kommen chronische Entzündungen, die das Immunsystem schwächen. Nährstoffmangel, der die Heilung verhindert. Stress durch die Dauerbeschwerden, der die Darmbarriere weiter verschlechtert. Und Motilitätsstörungen, die alles noch begünstigen. Wer nur SIBO behandelt und BAM übersieht, sieht SIBO zurückkommen. Wer nur BAM behandelt, hält es am Laufen. Deshalb gehört beides zusammen untersucht, zusammen oder nacheinander behandelt, und über lange Zeit beobachtet.
 
-Dazu kommen chronische Entzündungen, die das Immunsystem schwächen; Nährstoffmangel, der die Heilung verhindert; Stress durch die Dauerbeschwerden, der die Darmbarriere weiter verschlechtert; und Motilitätsstörungen, die die Fehlbesiedlung begünstigen. **Wer nur SIBO behandelt und BAM übersieht, sieht SIBO zurückkommen. Wer nur BAM behandelt, hält es am Laufen.** Deshalb: kombinierte Diagnostik, sequenzielle oder gleichzeitige Therapie, Langzeitmonitoring.
+Wie häufig BAM beim Hund ist, weiß ehrlich gesagt niemand genau. In der Humanmedizin geht man davon aus, dass ein erheblicher Teil der chronischen Durchfälle gallensäurebedingt ist, Joe nennt in der Folge 30 bis 50 Prozent. Beim Hund gibt es kaum Studien, dafür inzwischen eine Menge praktische Erfahrung. Übersehen wird es, weil die Tests in der Tiermedizin nicht etabliert sind, weil die Symptome anderen Erkrankungen zugeschrieben und entsprechend behandelt werden, und weil viele Berater BAM schlicht nicht kennen. Joes Faustregel ist deshalb einfach: Jeder explosive, wässrige Durchfall beim Hund gehört auf BAM getestet.
 
-## Wie häufig ist BAM?
+## Woran du es erkennst
 
-Niemand weiß es genau. In der Humanmedizin schätzt man, dass ein erheblicher Teil der chronischen Durchfälle gallensäurebedingt ist – Joe nennt 30 bis 50 %. Beim Hund gibt es kaum Studien, aber inzwischen verlässliche praktische Erfahrung. Warum es übersehen wird: Die Tests sind in der Tiermedizin nicht etabliert, die Symptome werden anderen Erkrankungen zugeschrieben und entsprechend medikamentös behandelt, und viele Berater kennen BAM nicht. Joes Faustregel: **Jeder explosive, wässrige Durchfall beim Hund sollte auf BAM getestet werden.**
+Am Timing, vor allem. Der Durchfall kommt ein bis vier Stunden nach dem Fressen, oft im Zwei-Stunden-Bereich, und typischerweise nachts. Er ist explosiv und wässrig, „das platzt hinten raus“, oft gelbgrünlich durch die Gallensäuren. Statt weniger großer Portionen kommen häufige kleine Schübe, mit einer Dringlichkeit, bei der der Hund es nicht halten kann und manchmal selbst erschrickt.
 
-## Woran du BAM erkennst
+Dann der After. Stark gerötet, wund, weil die Gallensäure ätzt. Der Hund fährt Schlitten, und sehr oft heißt es dann „Analdrüsen“. Er leckt und beißt sich exzessiv an der Schwanzwurzel, reißt sich dort Fell aus, und darauf setzen sich Bakterien und Hefen. Im Kot liegt Schleim obenauf, manchmal Blut.
 
-| Merkmal | BAM |
-|---|---|
-| **Konsistenz** | explosiv, wässrig – „das platzt hinten raus“ |
-| **Farbe** | oft gelbgrünlich durch die Gallensäuren |
-| **Timing** | 1–4 Stunden nach dem Fressen, oft im 2-Stunden-Bereich; typischerweise nachts |
-| **Menge** | häufiger, kleinere Schübe statt weniger großer Portionen |
-| **Dringlichkeit** | sehr hoch – der Hund kann es nicht halten und erschrickt manchmal selbst |
-| **After** | stark gerötet, wund (ätzende Gallensäure), Schlittenfahren – oft als „Analdrüsen“ fehlgedeutet |
-| **Verhalten** | exzessives Lecken, Beißen und Fellausreißen an der Schwanzwurzel → Sekundärinfektionen mit Bakterien und Hefen |
-| **Beimengungen** | Schleim über dem Kot, manchmal Blut |
-
-### SIBO vs. BAM
+Was SIBO und BAM unterscheidet, lässt sich kurz fassen:
 
 | | SIBO | BAM |
 |---|---|---|
 | Durchfall | schaumig, fettig | wässrig, explosiv, in Schüben |
 | Im Vordergrund | extreme Blähungen | Timing 1–4 h nach dem Fressen |
-| Geruch | faulig, Eigeruch | gelbgrüne Färbung |
+| Geruch, Farbe | faulig, Eigeruch | gelbgrün |
 | Gewicht | Verlust trotz Appetit | Verlust trotz Appetit |
-| Gemeinsam | chronischer Verlauf, starke Einschränkung der Lebensqualität, oft Fehldiagnose |
 
-**Red Flags für „Double Trouble“:** therapieresistente Durchfälle; Blähungen *und* explosive Durchfälle; wechselnde Symptome; Besserung unter Therapie, die nie komplett wird; schnelle Rückfälle nach Therapieende. Klassisches Beispiel: Der Hund bekommt Antibiotika gegen SIBO, die Blähungen werden besser – der explosive Durchfall bleibt. Das ist BAM.
+Und es gibt Hunde, die beides haben. Therapieresistente Durchfälle. Blähungen und explosive Durchfälle. Wechselnde Symptome. Eine Besserung unter Therapie, die nie ganz ankommt. Schnelle Rückfälle, sobald man aufhört. Das klassische Bild: Der Hund bekommt ein Antibiotikum gegen SIBO, die Blähungen werden besser, der explosive Durchfall bleibt. Das ist BAM.
 
-## Diagnostik
+## Messen oder testen
 
-In der Humanmedizin ist der SeHCAT-Test (Scan mit markierten Gallensäuren) Goldstandard. Beim Hund:
+In der Humanmedizin ist der SeHCAT-Test der Goldstandard, ein Scan mit markierten Gallensäuren. Beim Hund gibt es den nicht, dafür anderes: Gallensäuren im Kot, das Gallensäureverhältnis im Serum, den Fettsäurestatus als Entzündungsmarker, den Ausschluss anderer Ursachen. Und den therapeutischen Test. Bei klarem Verdacht und mit fachlicher Begleitung fünf bis sieben Tage Colestyramin. Wird es deutlich besser, war es BAM.
 
-- **Gallensäuren im Kot** messen
-- **Gallensäureverhältnis im Serum**
-- **Fettsäurestatus** (Omega-6 : Omega-3 : Omega-9) als Entzündungsmarker
-- **Ausschlussdiagnostik** anderer Ursachen
-- **Therapeutischer Test:** Bei klarem Verdacht und fachlicher Begleitung Colestyramin für 5–7 Tage. Deutliche Besserung = bestätigtes BAM.
+Ist das unwissenschaftlich? Sabine stellt die Frage in der Folge selbst. Joes Antwort: Wenn ein Hund seit Monaten leidet, der Mensch mit, und die Diagnosewerkzeuge begrenzt sind, ist ein therapeutischer Test ethisch vertretbar. Aber nur mit Begleitung. Und ohne nebenbei noch fünf andere Dinge auszuprobieren, denn dieses System ist empfindlich, und am Ende weiß sonst niemand, was geholfen hat.
 
-Ist das unwissenschaftlich? Wenn ein Hund seit Monaten leidet, der Mensch mit, und die Diagnosetools begrenzt sind, ist ein therapeutischer Test ethisch vertretbar – aber nur unter Begleitung, und ohne dass nebenbei noch fünf andere Dinge ausprobiert werden. Das System ist empfindlich.
+## Die Therapie
 
-## Therapie
+Das Prinzip ist simpel: die überschüssigen Gallensäuren abfangen, bevor sie Schaden anrichten.
 
-Das Prinzip: **die überschüssigen Gallensäuren abfangen, bevor sie Schaden anrichten.**
+Dafür gibt es Gallensäurebinder, und der Goldstandard heißt Colestyramin, ein Ionenaustauscherharz, das Gallensäuren im Dickdarm wie ein Schwamm aufnimmt. In der Folge wird eine Dosierung von ein bis zwei Gramm je zehn Kilo Körpergewicht zweimal täglich genannt, die legt aber der Therapeut individuell fest. Das kritische Detail ist das Timing: 30 bis 60 Minuten vor dem Fressen, nicht ins Futter gerührt, und ein bis vier Stunden Abstand zu anderen Medikamenten. Colestyramin bindet nämlich alles, nicht nur Gallensäuren. Auch Medikamente, Vitamine, Nährstoffe. Gleichzeitig gegeben macht es andere Mittel wirkungslos, und dasselbe gilt übrigens für Ulmenrinde. Alternativen sind Aktivkohle, natürlicher, aber schwächer und langsamer, Colesevelam, moderner mit weniger Nebenwirkungen, und Colestipol. Nichts davon auf eigene Faust, das gehört mit Tierarzt oder Therapeut besprochen.
 
-### Stufe 1: Gallensäurebinder
+Bei stärkeren Entzündungen muss der Dickdarm zusätzlich beruhigt werden, mit Sulfasalazin, schonender Mesalazin, oder Budesonid als örtlich wirkendes Kortison. Alles verschreibungspflichtig, alles über den Tierarzt. Die Schleimhaut bekommt einen Verband: Sucralfat oder Ulmenrinde legen sich darüber, L-Glutamin füttert die Darmzellen.
 
-**Colestyramin** ist der Goldstandard – ein Ionenaustauscherharz, das Gallensäuren im Dickdarm wie ein Schwamm bindet und so die Schleimhautreizung verhindert. In der Folge genannte Dosierung: 1–2 g pro 10 kg Körpergewicht, zweimal täglich – individuell vom Therapeuten festzulegen.
+Und dann das Mikrobiom. Bei BAM braucht es andere Stämme als bei SIBO, nämlich Dickdarmbakterien. Lactobacillus plantarum, der Gallensäuren verstoffwechseln kann. Bifidobacterium longum, der das Dickdarmmikrobiom stabilisiert. Enterococcus faecium, beim Hund am besten untersucht. Was am Anfang nicht in den Napf gehört: Saccharomyces boulardii, weil die Hefe anfangs zu viel Aktivität freisetzt, und hochdosierte Multistamm-Präparate, die den angegriffenen Darm überfordern.
 
-Das kritische Detail ist das **Timing**: 30–60 Minuten **vor** dem Fressen, nicht ins Futter. Und 1–4 Stunden Abstand zu anderen Medikamenten. Denn Colestyramin bindet alles: Gallensäuren, aber auch Medikamente, Vitamine, Nährstoffe. Gleichzeitig gegeben, macht es andere Mittel wirkungslos (dasselbe gilt für Ulmenrinde/Slippery Elm).
+Der Verlauf, wenn es läuft: In den ersten drei Tagen wird der Durchfall seltener. Ab Tag vier bis sieben normalisiert sich die Konsistenz. In Woche zwei bis drei heilt der After ab. Und zwischen Woche vier und zehn stabilisiert sich das Mikrobiom. Realistisch sind drei bis sechs Monate Therapie.
 
-Alternativen: Aktivkohle (natürlicher, schwächer, langsamer), Colesevelam (moderner, weniger Nebenwirkungen), Colestipol (ähnlich wie Colestyramin). *Nichts davon eigenständig ausprobieren – mit Tierarzt oder Therapeut besprechen.*
+Die häufigsten Fehler kennt Joe auswendig. Nach einer Woche absetzen, weil der Teppich wieder gut aussieht, und BAM ist sofort zurück. Zu niedrig dosieren, denn „weniger ist mehr“ funktioniert hier nicht, lieber ausreichend dosieren und später reduzieren. Den Binder mit dem Futter geben. Und nur eines von beiden behandeln.
 
-### Stufe 2: Dickdarm beruhigen
+## Was in den Napf gehört
 
-Bei stärkeren Entzündungen Sulfasalazin, schonender Mesalazin, oder Budesonid als lokales Kortison mit wenig Nebenwirkungen – alles verschreibungspflichtig und nur über den Tierarzt.
+Keine komplette Diätumstellung, aber ein paar Anpassungen, die enorm helfen. Kleinere, häufigere Mahlzeiten, damit pro Mahlzeit weniger Gallensäure ausgeschüttet wird. Ein mäßiger Fettgehalt, nicht fettfrei, denn die Vitamine müssen ja irgendwie transportiert werden, aber keine fetten Mahlzeiten, die eine Gallensäureflut auslösen. Lösliche Ballaststoffe, Inulin, schleimbildende Samen, Flohsamenschalen, die binden Gallensäuren. Resistente Stärke für den Dickdarm, also Kartoffeln und Reis am Vortag kochen und im Kühlschrank abkühlen lassen. Regelmäßige Fütterungszeiten. Keine Riesenportionen.
 
-### Stufe 3: Schleimhaut schützen
+Und kein extrudiertes Trockenfutter. Das liefert im Dünndarm Glukose und dem Dickdarm keine resistente Stärke. Wenn Fertigfutter, dann echt gebackenes, mit langem Backprozess und langem Abkühlen, nicht das „gebacken“, das auf extrudierten Säcken steht.
 
-Sucralfat legt sich wie ein Verband über die Schleimhaut; Ulmenrinde ebenso. L-Glutamin als Nährstoff für die Darmzellen.
+## Der Dackel
 
-### Stufe 4: Mikrobiom aufbauen
+Ein zehnjähriger Dackel. Konnte fressen, was er wollte, und nahm am laufenden Meter ab. Schlief schlecht, war unruhig, hatte einen roten After und sich die Schwanzwurzel kaputt gebissen. Diagnostiziert worden war etwas ganz anderes. Joe hat erst um die Ecke gedacht und dann den Test gemacht. Gallensäuren auffällig, Leber angeschlagen. Es passte. Und es war behandelbar.
 
-Bei BAM braucht es **andere Stämme als bei SIBO** – nämlich Dickdarmbakterien:
-
-| Stamm | Wirkung |
-|---|---|
-| **Lactobacillus plantarum** | kann Gallensäuren verstoffwechseln |
-| **Bifidobacterium longum** | stabilisiert das Dickdarmmikrobiom |
-| **Enterococcus faecium** | beim Hund am besten untersucht |
-
-**Nicht** bei akutem BAM: Saccharomyces boulardii (setzt anfangs zu viel Aktivität frei) und hochdosierte Multistamm-Präparate – die überfordern den angegriffenen Darm.
-
-### Zeitplan und Stolpersteine
-
-| Wann | Was passiert |
-|---|---|
-| Tag 1–3 | erste Besserung der Durchfallhäufigkeit |
-| Tag 4–7 | Konsistenz normalisiert sich |
-| Woche 2–3 | Afterbereich heilt ab |
-| Woche 4–10 | Mikrobiom stabilisiert sich |
-
-Realistisch sind **drei bis sechs Monate** Therapie. Die häufigsten Fehler: nach einer Woche absetzen („der Teppich sieht wieder gut aus“) – BAM kommt sofort zurück. Zu niedrig dosieren – „weniger ist mehr“ funktioniert bei BAM nicht; lieber ausreichend dosieren und später reduzieren. Binder mit dem Futter geben. Und: nur eines von beiden behandeln.
-
-## Ernährung bei BAM
-
-Keine komplette Diätumstellung, aber Anpassungen, die enorm helfen:
-
-- **Kleinere, häufigere Mahlzeiten** – weniger Gallensäureausschüttung pro Mahlzeit
-- **Mäßiger Fettgehalt** – nicht fettfrei (Vitamintransport!), aber keine fettreichen Mahlzeiten, die eine Gallensäureflut auslösen
-- **Lösliche Ballaststoffe** binden Gallensäuren: Inulin, schleimbildende Samen, Flohsamenschalen
-- **Resistente Stärke** für den Dickdarm: Kartoffeln und Reis am Vortag kochen, im Kühlschrank abkühlen lassen
-- **Kein extrudiertes Trockenfutter** – es liefert im Dünndarm Glukose und dem Dickdarm keine resistente Stärke. Wenn Fertigfutter, dann echt gebackenes (langer Backprozess, langer Abkühlprozess – nicht das „gebacken“ auf extrudierten Säcken)
-- **Regelmäßige Fütterungszeiten** – das hilft dem Darm, sich zu regulieren
-- **Keine zu großen Portionen** auf einmal
-
-## Ein Fall aus der Praxis
-
-Ein zehnjähriger Dackel: konnte fressen, was er wollte, und nahm am laufenden Meter ab. Schlief schlecht, war unruhig, hatte einen roten After und sich die Schwanzwurzel kaputt gebissen. Diagnostiziert worden war etwas ganz anderes. Joe dachte erst um die Ecke, machte dann den Test – Gallensäuren auffällig, Leber angeschlagen. Es passte. Und es war behandelbar.
-
-BAM ist kein Todesurteil. Es ist eine behandelbare Erkrankung, die zu oft übersehen wird. Wenn das Timing der Symptome verdächtig ist: Hak nach. Du bist der Anwalt deines Hundes.
+BAM ist kein Todesurteil. Es ist eine behandelbare Erkrankung, die viel zu oft übersehen wird. Wenn das Timing der Symptome verdächtig ist: Hak nach. Du bist der Anwalt deines Hundes.
 
 *Hinweis: Die in dieser Folge genannten Medikamente und Dosierungen sind Beispiele aus der Praxis, keine Anleitung. Gallensäurebinder, Entzündungshemmer und Kortison gehören in tierärztliche Hand; Dosierung, Timing und Dauer werden individuell festgelegt.*

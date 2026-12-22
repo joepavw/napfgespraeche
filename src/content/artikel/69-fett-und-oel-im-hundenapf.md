@@ -42,101 +42,66 @@ sources:
     note: "Gallensäureverlust-Syndrom (BAM) und warum Fett dann vorsichtig dosiert werden muss."
 ---
 
-## Es muss Fett geben
+## „Heute wird es fettig“
 
-„Heute wird es fettig“, kündigt Joe an – und meint es ernst. Fett ist beim Hund mehr als Geschmacksträger. Es ist der **Hauptenergielieferant**, besonders bei BARF, wo fast keine Kohlenhydrate vorkommen. Es liefert **essenzielle Fettsäuren**, die mitgefressen werden müssen. Es ist Träger der **fettlöslichen Vitamine A, D, E und K** (Merkhilfe: EDEKA ohne das zweite E). Und es sorgt für Zellaufbau und Hormonproduktion.
+So kündigt Joe die Folge an, und er meint das nicht als Witz. Fett hat bei vielen Hundehaltern einen schlechten Ruf, irgendwo zwischen „macht dick“ und „schadet der Bauchspeicheldrüse“. Dabei ist Fett beim Hund der wichtigste Energielieferant überhaupt. Beim BARFen, wo kaum Kohlenhydrate im Napf liegen, ist es praktisch der einzige. Es bringt die essenziellen Fettsäuren mit, die der Hund nicht selbst bauen kann. Es transportiert die fettlöslichen Vitamine A, D, E und K (Sabines Eselsbrücke: EDEKA ohne das zweite E). Und ohne Fett gibt es weder Zellaufbau noch Hormone.
 
-Die Zahl, an der sich alles festmacht: **1 Gramm Fett liefert 9 Kilokalorien, 1 Gramm Kohlenhydrate 4.** Wer Energie will, braucht Fett. Für Diabetikerhunde ist es sogar ideal, weil es Energie liefert, ohne den Blutzucker zu pushen.
+Eine Zahl, an der sich alles festmacht: Ein Gramm Fett liefert neun Kilokalorien, ein Gramm Kohlenhydrate vier. Wer Energie braucht, braucht Fett. Für einen Diabetikerhund ist das sogar die elegantere Lösung, weil Fett Energie liefert, ohne am Blutzucker zu drehen.
 
-### Der Faktencheck zur Verdaulichkeit
-
-Hunde verwerten Fett ausgesprochen gut:
-
-| Fettquelle | Verdaulichkeit |
-|---|---|
-| Gänseschmalz | ~98 % |
-| Kokosfett | ~97 % |
-| Lein-, Maiskeim-, Sojaöl (frisch, nicht erhitzt) | > 96 % |
-| Hochwertige tierische und pflanzliche Öle allgemein | > 95 % |
-| Rindertalg | schwankend – hoher Stearinsäuregehalt, hoher Schmelzpunkt |
-
-Und: Bei gesunden Hunden gibt es laut den in der Folge zitierten Studien **keinen Hinweis**, dass eine hohe Fettzufuhr – selbst bis zu 10 g je kg Körpermasse täglich – Verdauung oder Bauchspeicheldrüse schadet. Erst bei massivem Übergewicht oder Begleiterkrankungen wird Fett zum Problemfaktor. Ein Hinweis noch: Futtermittel mit hohem Calciumgehalt (Tiermehle, Fischmehl) können die Fettaufnahme durch Seifenbildung im Darm stören.
+Und der Hund kann damit umgehen, besser als man denkt. Gänseschmalz verwertet er zu etwa 98 Prozent, Kokosfett zu 97, frische Pflanzenöle zu über 96. Bei gesunden Hunden gibt es laut den Studien, die Joe in der Folge zitiert, bis zu zehn Gramm Fett je Kilo Körpergewicht am Tag keinen Hinweis darauf, dass Verdauung oder Bauchspeicheldrüse Schaden nehmen. Zum Problem wird Fett erst bei massivem Übergewicht oder wenn andere Erkrankungen dazukommen. Eine Randnotiz, die Joe wichtig ist: Futter mit viel Calcium, etwa aus Tiermehl oder Fischmehl, kann die Fettaufnahme stören, weil sich im Darm Seifen bilden. Rindertalg ist wegen seines hohen Stearinsäureanteils der Kandidat, bei dem das am ehesten passiert.
 
 ## Fett ist Nervenfutter
 
-Das ist der Teil, der Joe als Tierpsychologen am meisten interessiert. Fett beeinflusst das Verhalten auf mehreren Ebenen – biochemisch, neurologisch, hormonell.
+Das ist der Teil, bei dem Joe als Tierpsychologe hellwach wird. Fett wirkt auf das Verhalten, und zwar nicht ein bisschen.
 
-Es beginnt im Gehirn, das zu großen Teilen aus Fett besteht. Die Omega-3-Fettsäure **DHA** ist entscheidend für Nervenzellen, Synapsen und die Bildung von Neurotransmittern wie **Serotonin und Dopamin** – also für Stimmung, Impulskontrolle und Motivation. Ein Omega-3-Mangel kann sich in Reizbarkeit, Ängstlichkeit, Lernproblemen oder aggressivem Verhalten äußern. Gleichzeitig dämpfen bestimmte Fettsäuren stille Entzündungen, die die Hirnleistung beeinträchtigen.
+Es fängt im Gehirn an, das selbst zu großen Teilen aus Fett besteht. Die Omega-3-Fettsäure DHA ist Baumaterial für Nervenzellen und Synapsen und steckt in der Bildung von Serotonin und Dopamin, also in Stimmung, Impulskontrolle und Motivation. Fehlt Omega-3, kann sich das in Reizbarkeit zeigen, in Ängstlichkeit, in Lernproblemen, manchmal in Aggression. Gleichzeitig dämpfen bestimmte Fettsäuren die stillen Entzündungen, die die Hirnleistung ausbremsen.
 
-Wer an den Hundeplatz denkt, wo Hunde unbeteiligt herumsitzen, oder an den hochnervösen Auslandshund, den Therapiehund, die Silvesterpanik: Bevor es Beruhigungsmittel gibt, lohnt der Blick auf Lachsöl, etwas gutes Fett und ein Probiotikum. Denn auch das Mikrobiom spielt mit: Einige Fettsäuren fördern butyratproduzierende Bakterien, die über die **Darm-Hirn-Achse** beruhigend auf das Nervensystem wirken und die Stressresilienz verbessern.
+Joe denkt dabei an den Hundeplatz, wo Hunde teilnahmslos herumsitzen. An den hochnervösen Auslandshund. An den Therapiehund, der nicht mehr runterkommt. An Silvester. Bevor da Beruhigungsmittel ins Spiel kommen, lohnt ehrlich gesagt der Blick auf ein gutes Lachsöl, ein bisschen anständiges Fett und ein Probiotikum. Denn das Mikrobiom mischt mit: Manche Fettsäuren fördern die Bakterien, die Butyrat bilden, und die wirken über die Darm-Hirn-Achse beruhigend aufs Nervensystem. Dazu kommt der Effekt auf die Energie. Ein nervöser oder hyperaktiver Hund, der fettreicher und kohlenhydratärmer gefüttert wird, hat keine Blutzuckerschwankungen mehr, und oft wird es dann spürbar ruhiger.
 
-Dazu kommt der stabilisierende Effekt auf die Energie: Bei nervösen oder hyperaktiven Hunden kann eine fettreichere, kohlenhydratärmere Fütterung ohne Blutzuckerschwankungen für deutlich mehr Ruhe sorgen.
+Aber die Erwartung muss stimmen. Das ist keine Tablette, die in zwanzig Minuten wirkt. Erste Veränderungen zeigen sich manchmal nach drei, vier Wochen. Richtig spürbar wird es oft erst nach sechs bis acht, und auch nur, wenn die Menge konstant und hoch genug ist und die Verdauung das Fett überhaupt ins Blut bringt.
 
-**Die Erwartung muss stimmen:** Das ist keine Symptombehandlung von heute auf morgen. Erste Veränderungen zeigen sich manchmal nach drei bis vier Wochen, spürbar wird es oft erst nach sechs bis acht – vorausgesetzt, die Zufuhr ist konstant und hoch genug und die Verdauung bringt das Fett überhaupt ins Blut.
+Bei Epilepsie kann Fett mehr sein als Energie. Studien deuten darauf hin, dass DHA die Erregbarkeit der Nervenzellen senkt, also mehr Ruhe im Kopf schafft, und genau darum geht es bei unkontrollierten Entladungen. MCT-Öl geht einen zweiten Weg: Die mittelkettigen Fettsäuren umgehen die normale Fettverdauung, landen direkt in der Leber und werden dort zu Ketonkörpern. Das ist eine alternative Energiequelle fürs Gehirn, die offenbar stabilisiert, vor allem bei Epilepsien, die auf Medikamente schlecht ansprechen. Derselbe Ansatz wie die ketogene Ernährung beim Menschen. Lachsöl arbeitet langfristig an der Zelle, MCT kurzfristig am Stoffwechsel, und in einzelnen Fällen ist die Kombination ein Wendepunkt gewesen. Zusätzlich zur Medikation, nicht statt ihrer. Beim alten Hund, der geistig abbaut, kann DHA helfen, den Kopf länger beisammenzuhalten.
 
-### Epilepsie und Demenz
+## Kokosöl, der Sonderfall
 
-Für Hunde mit Epilepsie kann Fett mehr sein als Energie. Studien deuten darauf hin, dass DHA die neuronale Erregbarkeit senkt – mehr Ruhe im Kopf, was bei unkontrollierten Entladungen entscheidend ist. **MCT-Öl** geht einen zweiten Weg: Die mittelkettigen Fettsäuren umgehen die klassische Fettverdauung, werden direkt zur Leber transportiert und dort in Ketonkörper umgewandelt – eine alternative Energiequelle fürs Gehirn, die offenbar stabilisierend wirkt, besonders bei therapieresistenter Epilepsie. Derselbe Ansatz wie die ketogene Ernährung beim Menschen. Lachsöl wirkt langfristig zellstabilisierend, MCT kurzfristig über den Stoffwechsel; die Kombination kann in einzelnen Fällen ein Wendepunkt sein – zusätzlich zur Medikation, nicht statt ihrer.
+Kokosöl besteht aus mittelkettigen Fettsäuren, MCT. Die nehmen nicht den üblichen Weg über Enzyme und Lymphe, sondern gehen über die Pfortader direkt in die Leber. Sie brauchen weder Gallensäuren noch Lipase. Das macht Kokosöl zu dem Fett, das noch geht, wenn alle anderen ausfallen.
 
-Beim alten Hund mit kognitivem Abbau kann DHA helfen, die geistige Leistung länger zu erhalten.
-
-## Kokosöl: der Sonderfall
-
-Kokosöl besteht aus mittelkettigen Fettsäuren (MCT). Die nehmen nicht den üblichen Weg über Enzyme und Lymphe, sondern werden direkt über die Pfortader in die Leber geleitet. **Sie brauchen weder Gallensäuren noch Lipase.** Deshalb ist Kokosöl die Lösung für Fälle, in denen alle anderen Fette ausfallen:
-
-- **Bauchspeicheldrüse:** Bei Pankreatitis oder Insuffizienz heißt es „wenig Fett“ – aber ein Hund mit acht Kilo Untergewicht muss zunehmen.
-- **Leber- und Gallenprobleme**
-- **SIBO und BAM** (siehe Folge 68): wenn Gallensäuren verloren gehen
-- **Schilddrüsenunterfunktion** (dazu gleich mehr)
-- **Giardien:** Die Zysten ernähren sich auch von Fetten – MCT steht ihnen im Darm nicht zur Verfügung, deshalb kann man bei magerem Fleisch Kokosöl dazugeben.
-
-Und es ist ein schneller Energielieferant für kranke und alte Hunde.
+Bei der Bauchspeicheldrüse zum Beispiel. Pankreatitis oder Insuffizienz, da heißt es „wenig Fett“, und das stimmt auch. Nur hat Joe dann einen Hund vor sich, der acht Kilo Untergewicht hat und zunehmen muss. Bei Leber- und Gallenproblemen. Bei SIBO und BAM, wenn Gallensäuren verloren gehen (dazu gibt es Folge 68). Bei der Schilddrüsenunterfunktion, dazu gleich mehr. Und bei Giardien, denn deren Zysten ernähren sich auch von Fett, nur MCT können sie im Darm nicht nutzen. Ein Geheimtipp aus der Folge: zum mageren Fleisch einen Löffel Kokosöl. Und für kranke und alte Hunde ist es schlicht schnelle Energie.
 
 ## Fett ist nicht gleich Öl
 
-Fette sind bei Zimmertemperatur fest, Öle flüssig – das liegt an der Fettsäurezusammensetzung.
+Fette sind bei Zimmertemperatur fest, Öle flüssig, und das liegt an den Fettsäuren darin.
 
-**Feste Fette** (Rindertalg, Gänseschmalz, Kokosfett) haben viele gesättigte Fettsäuren: stabil, Energie. Gänseschmalz oder Rindertalg regt obendrein appetitlose Hunde zum Fressen an – aber bewusst dosiert, nicht täglich.
+Feste Fette wie Rindertalg, Gänseschmalz oder Kokosfett haben viele gesättigte Fettsäuren. Sie sind stabil und liefern Energie. Ein Löffel Gänseschmalz bringt obendrein einen appetitlosen Hund zum Fressen, aber bewusst dosiert und nicht jeden Tag.
 
-**Flüssige Öle** (Lein-, Lachsöl) haben viele ungesättigte Fettsäuren: essenziell, aber **instabil – sie oxidieren leicht.** Deshalb braunes Glas, fest verschlossen, kühl lagern, und nur mit **Vitamin E** oder einem anderen Antioxidans geschützt füttern. Das ist ein Qualitätskriterium beim Kauf. Ungeschützte, oxidierte Fette (Lipidperoxidation) schädigen Zellen und fördern massiv Entzündungen – in der Folge wird eine Bauchspeicheldrüsenentzündung als häufige Konsequenz genannt.
+Flüssige Öle wie Lein- oder Lachsöl haben viele ungesättigte Fettsäuren. Die sind essenziell, aber empfindlich. Sie oxidieren leicht. Deshalb gehören sie in braunes Glas, fest verschlossen, kühl gelagert, und nur mit Vitamin E oder einem anderen Antioxidans geschützt in den Napf. Steht das nicht auf dem Etikett, ist das ein Grund, das Öl stehen zu lassen. Oxidiertes Fett, Lipidperoxidation heißt das, schädigt Zellen und befeuert Entzündungen. In der Folge fällt dazu das Wort Bauchspeicheldrüsenentzündung, und zwar nicht als Ausnahme.
 
-Kurz: **Fette für die Power, Öle für die Balance.**
+Kurz gesagt: Fette für die Power, Öle für die Balance.
 
-### Das Omega-Verhältnis
+Und bei der Balance geht es um das Verhältnis von Omega-3 zu Omega-6. Omega-3 hemmt Entzündung, Omega-6 fördert sie, beide braucht der Körper. Das Problem ist das Fleisch. Hund und Katze fressen überwiegend Fleisch, und Fleisch aus Kraftfuttermast hat ein völlig verschobenes Verhältnis: etwa 1 zu 13 beim Rind. Ziel in der Ration sind 1 zu 2 bis 1 zu 4. Deshalb gezielt Lachs-, Lein- oder Algenöl dazugeben. Und bitte kein Sonnenblumen-, Soja- oder Maiskeimöl, das sind Omega-6-Bomben und obendrein hoch verarbeitet.
 
-Omega-3 wirkt entzündungshemmend, Omega-6 entzündungsfördernd – beide sind essenziell. Das Problem: Hund und Katze fressen überwiegend Fleisch, und Fleisch aus Massentierhaltung hat ein komplett verschobenes Verhältnis.
+Noch ein Detail, das viele nicht wissen: EPA und DHA, die beiden Omega-3-Fettsäuren, um die es eigentlich geht, stecken nur in Fisch- und Algenöl. Leinöl liefert Alpha-Linolensäure, und die kann der Hund nur eingeschränkt in EPA und DHA umbauen. Die Katze gar nicht. Öle mit viel GLA, also Borretsch, Nachtkerze, Hanf, haben wieder eine andere Aufgabe: Sie stärken die Hautbarriere und können bei Allergien, Gelenkproblemen und im alternden Nervensystem Entzündungsreaktionen bremsen.
 
-| | Omega-3 : Omega-6 |
-|---|---|
-| **Ziel** | 1 : 2 bis 1 : 4 |
-| Rind aus Kraftfuttermast | etwa 1 : 13 |
+## Wenn die Schilddrüse den Fettstoffwechsel ausbremst
 
-Deshalb gezielt **Lachs-, Lein- oder Algenöl** dazu – und **kein Sonnenblumen-, Soja- oder Maiskeimöl**: das sind Omega-6-Bomben und obendrein stark verarbeitet.
+Fehlt T3, das aktive Schilddrüsenhormon, oder fehlt die Schilddrüse ganz, läuft der ganze Organismus langsamer. Weniger Grundumsatz, weniger Wärme, trägere Verdauung, und auch das Fett wird anders verarbeitet. Ohne genug T3 wird weniger Gallensäure gebildet, und Gallensäuren braucht es, um Fett zu emulgieren. Das ist der Grund, warum Hunde mit Schilddrüsenunterfunktion so oft Verdauungsprobleme haben und fettigen, gelbgrünen Kot absetzen. Auch der Kreislauf zwischen Darm und Leber leidet, und im Mikrobiom werden die Butyratbildner weniger.
 
-EPA wirkt entzündungshemmend, DHA ist wichtig für Gehirn, Nerven und Netzhaut. **Beide kommen nur in Fisch- oder Algenölen vor, nicht in Pflanzenölen.** Leinöl liefert Alpha-Linolensäure, die der Hund nur eingeschränkt umwandeln kann – die Katze gar nicht.
+Was hilft: MCT-Öle, weil sie Energie liefern, ohne den Gallensäureweg zu brauchen. Faserarme, gut verdauliche Fette aus Geflügel oder Kokos. Und natürlich die richtig eingestellte Schilddrüsenmedikation, ohne die geht gar nichts. Die Ernährung lindert hier Symptome. Hormone ersetzt sie nicht.
 
-Öle mit hohem Linolsäure- oder GLA-Gehalt (Borretsch-, Nachtkerzen-, Hanföl) fördern die Hautbarriere und können Entzündungsreaktionen bei Allergien, Gelenkerkrankungen und neurodegenerativen Prozessen modulieren – nicht nur Energiequelle, sondern therapeutisch.
+## Ein paar Dinge, die gern vergessen werden
 
-## Fett und die Schilddrüse
+Ballaststoffe bremsen Fett. Faserstoffe aus Gemüsemischungen oder Trockenkräutern senken die Fettverdaulichkeit. Wer Fett als Energiequelle nutzt, also beim Sport-, Jagd-, Dienst- oder Blindenführhund, der neben der Bewegung auch noch enorme Kopfarbeit leistet, sollte mit Ballaststoffen sparsamer sein.
 
-Fehlt T3 – das aktive Schilddrüsenhormon – oder die Schilddrüse ganz, verlangsamt sich der gesamte Organismus: weniger Grundumsatz, weniger Wärme, langsamere Verdauung, veränderte Fettverarbeitung. Ohne ausreichend T3 wird **weniger Gallensäure** produziert; Gallensäuren sind aber nötig, um Fette zu emulgieren. Das erklärt, warum Hunde mit Schilddrüsenunterfunktion oft Verdauungsprobleme und fettigen, gelbgrünen Kot zeigen. Auch der enterohepatische Kreislauf leidet, das Mikrobiom verschiebt sich hin zu weniger Butyratbildnern.
+Fett im Trockenfutter wird nach dem Extrudieren aufgesprüht, weil die Hitze vorher zu viel kaputt macht. Dieses Fett oxidiert schnell, vor allem im offenen Sack. Ranziges Fett ist Zellgift. Also luftdicht lagern und kleinere Gebinde kaufen.
 
-Was hilft: MCT-Öle, um Energie bereitzustellen, ohne den Gallensäureweg zu belasten; faserarme, gut verdauliche Fette aus Geflügel oder Kokos – und natürlich die angepasste Schilddrüsenmedikation. Ohne die geht es nicht. Die Ernährung kann Symptome lindern, nicht die Hormone ersetzen.
+Rund die Hälfte der Hunde in Deutschland gilt als zu dick. Fett ist wichtig, aber die Kalorienbilanz muss trotzdem stimmen. „Heute mal ein bisschen mehr“ summiert sich.
 
-## Was sonst noch zählt
+Bei chronischer Nierenerkrankung ist Fett der Weg, Energie und Geschmack in den Napf zu bringen, ohne die Nieren mit Eiweiß zu belasten.
 
-**Ballaststoffe bremsen Fett.** Faserstoffe aus Gemüsemischungen oder Trockenkräutern senken die Fettverdaulichkeit. Wer Fett zur Energiegewinnung nutzt – Sport-, Jagd-, Dienst- oder Blindenführhunde, die neben der Bewegung enorme Hirnleistung bringen –, sollte Ballaststoffe reduzieren.
+Sind die Blutfette zehn bis zwölf Stunden nach der Mahlzeit noch erhöht, spricht man von Hyperlipidämie. Die kann genetisch sein oder Folge von Cushing, Schilddrüsenunterfunktion, Diabetes oder Übergewicht. Dann wird Fett gezielt eingesetzt, nicht nach Gefühl.
 
-**Fett im Trockenfutter.** Bei extrudiertem Futter wird das Fett nachträglich aufgesprüht, weil die Extrusion Nährstoffe zerstört. Das oxidiert schnell, besonders bei offenen Säcken. Ranziges Fett ist Zellgift. Also: luftdicht lagern, auf kurze Haltbarkeit achten.
+Und zum Schluss ein Blick auf den Anfang: Hundemilch enthält elf bis vierzehn Prozent Fett und deckt damit über sechzig Prozent des Energiebedarfs eines Welpen. Deutlicher kann die Natur eigentlich nicht sagen, wie wichtig Fett für die Entwicklung ist.
 
-**Übergewicht.** Rund die Hälfte der Hunde in Deutschland gilt als zu dick. Fett ist wichtig, aber die Kalorienbilanz muss stimmen – nicht „heute mal ein bisschen mehr“.
+## Fett ist kein Feind
 
-**Niere.** Bei chronischer Nierenerkrankung ist Fett entscheidend, um Energie zu liefern und das Futter schmackhaft zu machen, ohne mit Eiweiß die Nieren zu belasten.
-
-**Hyperlipidämie.** Sind die Blutfette 10–12 Stunden nach der Mahlzeit noch erhöht, spricht man von Hyperlipidämie – genetisch oder sekundär durch Cushing, Hypothyreose, Diabetes, Adipositas. Dann Fett gezielt und abgestimmt einsetzen, nicht beliebig.
-
-**Welpen.** Hundemilch enthält 11–14 % Fett; das deckt über 60 % des Energiebedarfs des Welpen. Deutlicher kann der Hinweis nicht sein, wie wichtig Fett für die Entwicklung ist.
-
-## Das Fazit der Folge
-
-Fett ist kein Feind, sondern ein starker Verbündeter – wenn du weißt, wie du es einsetzt. Energieträger, Zellschutz, Entzündungsmodulator, Geschmacksbooster. Nur das richtige Fett im richtigen Napf macht den Unterschied. Und wer bei auffälligem Verhalten, Haut- oder Darmproblemen genauer hinschauen will: Das komplette Fettsäurespektrum lässt sich über das Blut bestimmen – frag uns danach.
+Es ist ein Verbündeter, wenn du weißt, welches du wofür einsetzt. Energieträger, Zellschutz, Entzündungsbremse, und nebenbei der Grund, warum der Napf überhaupt schmeckt. Wer bei auffälligem Verhalten, Haut- oder Darmproblemen genauer hinschauen will: Das komplette Fettsäurespektrum lässt sich im Blut bestimmen. Frag uns danach.

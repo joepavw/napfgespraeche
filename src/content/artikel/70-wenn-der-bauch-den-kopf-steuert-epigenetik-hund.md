@@ -48,74 +48,60 @@ sources:
 
 ## „Der war früher nie so“
 
-Du holst einen Hund vom Züchter, aus dem Auslandstierschutz, aus dem Tierheim oder aus schlechter Haltung. Er ist endlich in Sicherheit. Und nach Wochen oder Monaten merkst du: Unsicherheit, Ängste, Reizbarkeit, plötzliche Aggression. *Am Anfang war er doch so lieb – was ist passiert?*
+Du holst einen Hund. Vom Züchter, aus dem Auslandstierschutz, aus dem Tierheim, aus schlechter Haltung. Er ist endlich in Sicherheit, und die ersten Wochen sind wunderbar. Und dann, nach Wochen oder Monaten, merkst du etwas. Unsicherheit. Ängste. Er wird reizbar, schnappt plötzlich. Und du fragst dich: Am Anfang war er doch so lieb, was ist passiert?
 
-Joe hat diesen Fall in der Tierpsychologie so oft erlebt, dass er irgendwann aufgehört hat, an Korrektur zu glauben, wenn die Biochemie dagegen arbeitet. Sein Satz dazu: **Verhalten ist keine Frage des Gehorsams, sondern der Versorgung. Wer das Futter versteht, versteht den Hund.**
+Joe hat diesen Fall in der Tierpsychologie so oft auf dem Tisch gehabt, dass er irgendwann aufgehört hat, an Korrektur zu glauben, solange die Biochemie dagegenarbeitet. Sein Satz dazu, und der zieht sich durch die ganze Folge: Verhalten ist keine Frage des Gehorsams, sondern der Versorgung. Wer das Futter versteht, versteht den Hund.
 
-Sabine kennt die andere Seite aus dem Beratungsalltag: SIBO und BAM klingen nach komplizierter Diagnostik, zeigen sich aber ganz banal – Blähbauch, Durchfall, Reizbarkeit, nervöse und vor allem unsichere Hunde. Und das bleibt nicht im Bauch. Es formt das Verhalten.
+Sabine kennt dieselbe Geschichte aus der Ernährungsberatung, nur von der anderen Seite. SIBO und BAM klingen nach komplizierter Diagnostik, zeigen sich aber ganz banal. Blähbauch, Durchfall, Reizbarkeit, nervöse und vor allem unsichere Hunde. Und das bleibt nicht im Bauch. Es formt das Verhalten.
 
-## Die stille Kaskade: vom Blähbauch zum Angsthund
+## Vom Blähbauch zum Angsthund
 
-In den Folgen davor ging es um **SIBO** (bakterielle Fehlbesiedlung des Dünndarms) und **BAM** (gestörte Gallensäure-Rückführung). Beide bringen das Mikrobiom aus dem Gleichgewicht. Das ist aber erst der Anfang.
+In den Folgen davor ging es um SIBO, die bakterielle Fehlbesiedlung des Dünndarms, und um BAM, die gestörte Rückführung der Gallensäuren. Beide bringen das Mikrobiom aus dem Gleichgewicht. Das ist aber erst der Anfang einer Kette, die Joe die stille Kaskade nennt.
 
-1. **Falsche Bakterien, falsche Stoffe.** Die Fehlbesiedlung produziert Substanzen, die nur in Maßen gut sind – kurzkettige Fettsäuren am falschen Ort, vor allem aber **Lipopolysaccharide (LPS)**, Bestandteile der Zellwand gramnegativer Bakterien.
-2. **Leaky Gut.** Durch die durchlässig gewordene Darmwand gelangen diese Stoffe ins Blut – und über die Darm-Hirn-Achse bis ins Gehirn.
-3. **Zytokine.** Das Immunsystem reagiert mit Botenstoffen. Zytokine steuern Entzündungsprozesse und kommunizieren zwischen Immunzellen. Dauerhaft erhöht, feuern sie wie kleine Brandherde ins Nervensystem.
-4. **Neuroinflammation.** Die **Mikroglia** – die Putzzellen des Gehirns – reagieren über. Es entsteht eine stille Entzündung im Gehirn.
-5. **Verschobene Balance.** Die **Amygdala**, das Angstzentrum, steht unter Dauerstrom. Der **präfrontale Cortex**, zuständig für Impulskontrolle, wird gehemmt.
+Die falschen Bakterien produzieren Stoffe, die nur in Maßen gut sind. Kurzkettige Fettsäuren am falschen Ort, vor allem aber Lipopolysaccharide, kurz LPS, Bestandteile der Zellwand bestimmter Bakterien. Ist die Darmwand durchlässig geworden, das bekannte Leaky Gut, gelangen diese Stoffe ins Blut und über die Darm-Hirn-Achse bis ins Gehirn.
 
-Und genau hier zeigt sich das Verhalten: ängstlich, schreckhaft, schnell reizbar. Aggressive Ausbrüche, die vorher nie da waren. Oder das Gegenteil – Rückzug, Lethargie, Apathie.
+Das Immunsystem antwortet mit Zytokinen. Das sind Botenstoffe, die Entzündungen steuern und zwischen Immunzellen vermitteln. Sind sie dauerhaft erhöht, feuern sie wie kleine Brandherde ins Nervensystem. Dort reagieren die Mikroglia, die Putzzellen des Gehirns, über, und es entsteht eine stille Entzündung im Kopf, eine Neuroinflammation.
 
-Dann kommt der Satz, den beide ständig hören: *Der war früher nie so. Was stimmt nicht mehr mit dem Hund?* Und die typische Reaktion: Trainer holen, zurück in die Hundeschule, „der muss mal wieder Unterordnung lernen“. Solange die Kaskade läuft, hat Erziehung oft keine Chance.
+Und die verschiebt die Balance. Die Amygdala, das Angstzentrum, steht unter Dauerstrom. Der präfrontale Cortex, zuständig für Impulskontrolle, wird gehemmt. Genau da zeigt sich dann das Verhalten: ängstlich, schreckhaft, schnell gereizt. Aggressive Ausbrüche, die es vorher nie gab. Oder das Gegenteil, Rückzug, Lethargie, ein Hund, der nur noch daliegt.
 
-## Epigenetik: der Aktenschrank
+Dann kommt der Satz, den beide ständig hören. Der war früher nie so, was stimmt nicht mehr mit ihm? Und die übliche Reaktion: Trainer holen, zurück in die Hundeschule, der muss mal wieder Unterordnung lernen. Solange die Kaskade läuft, hat Erziehung oft keine Chance. Das ist keine Kritik an Trainern. Es ist eine Frage der Reihenfolge.
 
-Hier kommt ein Thema ins Spiel, das viele Hundehalter noch gar nicht auf dem Schirm haben.
+## Der Apothekerschrank
 
-Stell dir das Erbgut wie einen großen **Apothekerschrank** vor. Unzählige Schubladen – jede steht für ein Gen. Die DNA selbst, die Schubladen und ihr Inhalt, bleiben grundsätzlich gleich. **Die Epigenetik entscheidet, welche Schubladen geöffnet und welche verschlossen sind.** Offen heißt: Das Gen wird abgelesen und umgesetzt. Verschlossen heißt: Das Gen bleibt stumm.
+Jetzt kommt ein Begriff ins Spiel, den viele Halter noch gar nicht auf dem Schirm haben: Epigenetik. Joe erklärt sie mit einem Bild.
 
-Was öffnet und schließt die Schubladen?
+Stell dir das Erbgut wie einen großen Apothekerschrank vor. Unzählige Schubladen, jede steht für ein Gen. Die Schubladen und ihr Inhalt bleiben ein Leben lang gleich. Die Epigenetik entscheidet, welche Schubladen offen sind und welche verschlossen bleiben. Offen heißt, das Gen wird abgelesen und umgesetzt. Verschlossen heißt, es bleibt stumm.
 
-| Einflussfaktor | Beispiele |
-|---|---|
-| **Umwelt & Körper** | Ernährung, Stress, Umweltgifte, Bewegung, Sozialverhalten, Mikrobiom |
-| **Erfahrung** | Bindung, frühe Prägung, das, was Mutter- und Vatertier mitgeben |
+Und was öffnet und schließt die Schubladen? Ernährung. Stress. Umweltgifte. Bewegung. Sozialverhalten. Das Mikrobiom. Die Bindung, die frühe Prägung, das, was Mutter- und Vatertier mitgeben. Diese Schlösser hören sehr genau auf die Umwelt, sie können sich im Laufe des Lebens verändern, und manchmal gehen sie an die nächste Generation weiter.
 
-Das Besondere: Diese epigenetischen Schlösser können sich im Laufe des Lebens verändern – und manchmal an die nächste Generation weitergegeben werden. Sie hören sehr genau auf die Umwelt.
+Für Hunde heißt das etwas Unbequemes: Dauerhafte Darmprobleme wie bei SIBO und BAM können solche Schalter umlegen. Die Stressachsen werden anders justiert, die Amygdala reagiert über, der präfrontale Cortex wird gebremst. Und plötzlich erklärt sich, warum dieser Hund nicht einfach mehr Erziehung braucht, sondern zuerst biologische Hilfe. Über die Ernährung. Über die Nährstoffe, die ihm gerade fehlen, weil sein Mikrobiom aus dem Takt ist.
 
-Für Hunde heißt das: **Dauerhafte Darmprobleme wie bei SIBO und BAM können epigenetische Marker setzen.** Die Stressachsen werden anders justiert, die Amygdala reagiert über, der präfrontale Cortex wird gehemmt. Und plötzlich erklärt sich, warum der Hund nicht einfach mehr Erziehung braucht, sondern **zuerst biologische Hilfe** – über Ernährung und über die Nährstoffe, die ihm gerade fehlen, weil das Mikrobiom aus dem Gleichgewicht ist.
+## Warum manche Zuchtlinien auffallen
 
-## Über Generationen: warum Zuchtlinien auffallen
+Noch heftiger wird es, wenn man über Generationen schaut. Epigenetische Veränderungen können vererbt werden, man spricht von transgenerationaler Epigenetik.
 
-Noch heftiger wird es im Blick auf die Generationen. Epigenetische Veränderungen können vererbt werden – **transgenerationale Epigenetik**.
+Eine gestresste Hündin gibt ihre Erfahrung über die Steuerung der Genaktivität an die Welpen weiter. Dazu kommt ein ganz handfester Mechanismus aus Folge 68: Hat die Hündin selbst zu wenig sekretorisches IgA, den Schutzstoff der Schleimhaut, dann kommt er über die Biestmilch auch nicht beim Welpen an. Der baut seinen Schleimhautschutz von vornherein schwächer auf. Der Schleimhaut fehlt etwas, bevor das Leben richtig angefangen hat.
 
-Ein gestresstes Muttertier gibt seine Erfahrung über die Steuerung der Genaktivität an die Welpen weiter. Dazu kommt ein ganz konkreter Mechanismus aus Folge 68: Hat die Hündin selbst zu wenig **sekretorisches IgA** – den Schleimhautschützer –, geht es über die Biestmilch auch nicht an den Welpen. Der baut seinen Schleimhautschutz dann von vornherein schwächer auf. Der Schleimhaut fehlt etwas, bevor das Leben richtig begonnen hat.
+Das ist für Joe die Erklärung, warum bestimmte Zuchtlinien immer wieder mit Verhaltensproblemen auffallen, obwohl genetisch angeblich alles in Ordnung ist. Vieles, was als Rassedisposition durchgeht, ist Genexpression, und die ist geformt durch Epigenetik.
 
-Das erklärt, warum bestimmte Zuchtlinien immer wieder mit Verhaltensproblemen auffallen, obwohl genetisch „alles in Ordnung“ scheint. Vieles, was als Rassedisposition gilt, ist Genexpression – geformt durch Epigenetik.
+Die ersten Lebenswochen nennt er deshalb das epigenetische Fenster. Hier werden die Weichen gestellt für Resilienz, Sozialkompetenz, Stressverarbeitung. Was in dieser Zeit zählt: gute Ernährung, stabile Bindung, Ruhepausen, eine sichere Umwelt, gesunde Muttertiere. Und, das sagt Joe ausdrücklich dazu, sorgfältig ausgesuchte Deckrüden.
 
-Joe nennt die **ersten Lebenswochen** das epigenetische Fenster: Hier werden die Weichen gestellt für Resilienz, Sozialkompetenz und Stressverarbeitung. Was dafür zählt: gute Ernährung, stabile Bindung, Ruhepausen, sichere Umwelt, gesunde Muttertiere – und sorgfältig ausgesuchte Deckrüden.
+## Die Kaskade ist kein Schicksal
 
-## Die Kaskade lässt sich beeinflussen
+Hier schließt sich der Kreis zu SIBO und BAM, und hier wird es praktisch.
 
-Hier schließt sich der Kreis zu SIBO und BAM. Die Kaskade ist kein Schicksal.
+Hochverdauliche Ernährung, damit die Fehlkeime im Dünndarm weniger zu fressen finden. Resistente Stärke, also zum Beispiel Kartoffeln oder Reis, die gekocht und über Nacht abgekühlt wurden, weil die erst im Dickdarm fermentiert wird, dort, wo die richtigen Bakterien sitzen. Präbiotische Ballaststoffe, die Butyrat fördern, den Treibstoff der Darmzellen. Omega-3-Fettsäuren gegen die Entzündung, wobei das ganze Fettsäuremuster zählt, nicht nur ein Löffel Lachsöl. Mikronährstoffe wie B12, Zink und Cholin als Bausteine für Nerven und Schleimhaut.
 
-| Hebel | Was es bewirkt |
-|---|---|
-| **Hochverdauliche Ernährung** | Weniger unverdautes Substrat für Fehlkeime im Dünndarm |
-| **Resistente Stärke** | Wird erst im Dickdarm fermentiert – dort, wo die richtigen Bakterien sitzen |
-| **Präbiotische Ballaststoffe** | Fördern Butyrat, den Treibstoff der Darmzellen |
-| **Omega-3-Fettsäuren** | Entzündungshemmend und -modulierend; das Fettsäuremuster zählt |
-| **Mikronährstoffe** | B12, Zink, Cholin – Bausteine für Nerven und Schleimhaut |
-| **Stressreduktion im Alltag** | Damit Adrenalin, Noradrenalin, Serotonin und Dopamin wieder reguliert werden können |
+Und weniger Stress im Alltag. Das klingt nach Floskel, ist aber Biochemie: Ein Hund, der das Gefühl hat, dass ihm alles zu viel wird, kann seine Erregung nicht mehr herunterregeln, weil sein Gehirn gerade nicht mitspielt. Adrenalin, Noradrenalin, Serotonin, Dopamin müssen erst wieder in ein Gleichgewicht kommen. Da hilft kein Kommando. Da hilft Entlastung.
 
-Wo der Hund das Gefühl hat „das wird mir zu viel“, kann er seine Erregung nicht mehr herunterregeln – das Gehirn spielt nicht richtig mit. Hier hilft kein Kommando, sondern Entlastung.
+Und bitte nicht zu spät damit anfangen. Je länger die Kaskade läuft, desto fester brennen sich die Muster ein.
 
-Und: **nicht zu spät eingreifen.** Je länger die Kaskade läuft, desto fester brennen sich die epigenetischen Muster ein.
+Wie sieht das im Alltag aus? Sabine beschreibt es so: Bevor jemand mit einem Hund, der „plötzlich so komisch geworden ist“, die dritte Hundeschule bucht, lohnt ein Blick auf den Kot. Wechselt er zwischen weich und fest, riecht er säuerlich oder faulig, gibt es Blähungen, Bauchgrummeln, Schmatzen in der Nacht? Dann zuerst ein Kotprofil, bei Verdacht mit den Markern für SIBO und BAM, dann die Ernährung in Ordnung bringen, dann die fehlenden Nährstoffe auffüllen. Und erst auf dieser Grundlage wieder trainieren. Nicht, weil Training unwichtig wäre. Sondern weil ein Hund mit Dauerentzündung im Kopf schlicht nicht lernen kann, was man ihm beibringen will. Viele Halter erleben dann etwas, womit sie nicht gerechnet haben: Der Hund wird ruhiger, bevor überhaupt jemand ein Kommando geübt hat.
 
 ## Gene sind ein Angebot
 
-Die Forschung steht hier am Anfang. Aber sie zeigt schon jetzt, dass Rasseverhalten viel weniger genetisch fixiert ist als gedacht. Die meisten Verhaltensunterschiede entstehen durch Prägung, nicht durch DNA. Oder, wie Joe es sagt: **Gene sind ein Angebot. Die Umwelt entscheidet, was daraus wird.**
+Die Forschung steht hier am Anfang, das sagen Joe und Sabine selbst. Aber sie zeigt schon jetzt, dass Rasseverhalten viel weniger genetisch festgelegt ist, als lange gedacht. Die meisten Verhaltensunterschiede entstehen durch Prägung, nicht durch DNA. Oder, wie Joe es am Ende der Folge sagt: Gene sind ein Angebot. Die Umwelt entscheidet, was daraus wird. Und die Umwelt beginnt im Napf.
 
-In der nächsten Folge gehen Joe und Sabine einen Schritt weiter: wie industrielle Fütterung, Hochverarbeitung und falsche Diätetik diese toxischen Kaskaden überhaupt erst lostreten – und warum so viele medizinische Diätfutter das Problem langfristig verfestigen.
+In der nächsten Folge gehen die beiden einen Schritt weiter: wie industrielle Fütterung, Hochverarbeitung und falsche Diätetik diese Kaskaden überhaupt erst lostreten, und warum so viele medizinische Diätfutter das Problem auf Dauer eher festigen als lösen.
 
-*Einordnung: Die Kaskade Dysbiose → LPS → Zytokine → Neuroinflammation → Verhalten ist beim Menschen und im Tiermodell gut belegt; beim Hund gibt es bislang vor allem Korrelationsstudien (siehe Quellen). Die Übertragung ist ein Arbeitsmodell aus der Praxis, keine abgeschlossene Beweiskette.*
+*Zur Einordnung: Die Kette Dysbiose, LPS, Zytokine, Neuroinflammation, Verhalten ist beim Menschen und im Tiermodell gut belegt. Beim Hund gibt es bislang vor allem Korrelationsstudien (siehe Quellen). Die Übertragung ist ein Arbeitsmodell aus der Praxis, keine abgeschlossene Beweiskette.*
