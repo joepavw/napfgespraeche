@@ -11,7 +11,7 @@ export interface Service {
 export const services: Service[] = [
   {
     id: 'erstgespraech', kicker: 'Einstieg', title: 'Erstberatung', who: 'Joe oder Sabine',
-    price: '59 €', priceNote: '30 Minuten · Telefon oder Video',
+    price: '49 €', priceNote: '30 Minuten · Telefon oder Video · Festpreis, keine Minutenabrechnung',
     for: 'Du willst wissen, was bei deinem Tier eigentlich los ist – und was davon Futter, Darm oder Verhalten ist. Bevor du Geld in Pläne, Supplemente oder Diagnostik steckst.',
     includes: ['Wir hören uns deine Situation an und ordnen sie fachlich ein', 'Du bekommst eine klare Reihenfolge: Was jetzt, was abwarten, was zum Tierarzt', 'Einschätzung, welches Paket – wenn überhaupt – sinnvoll ist', 'Kurzes Protokoll per E-Mail'],
     duration: '30 Minuten', cta: { label: 'Termin buchen', href: '/termin' }, highlight: true,
