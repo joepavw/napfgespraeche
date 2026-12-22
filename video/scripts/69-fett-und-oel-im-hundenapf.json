@@ -1,0 +1,51 @@
+{
+  "episodeLabel": "Wissen aus Folge #69",
+  "posterAt": 3,
+  "scenes": [
+    {"dur": 14, "kicker": "Napfgespräche · Erklärvideo", "title": "Fett und Öl im Hundenapf: Warum es Fett geben *muss* – und welches", "sub": "Energieträger, Nervenfutter, Entzündungsbremse", "visual": {"type": "title", "hosts": true},
+     "vo": "Fett hat einen schlechten Ruf. Dabei ist es beim Hund der wichtigste Energielieferant, Träger der Vitamine A, D, E und K – und Nervenfutter. Drei Minuten über das richtige Fett im richtigen Napf.",
+     "captions": ["Fett hat einen schlechten Ruf.", "Dabei ist es beim Hund der wichtigste Energielieferant, Träger der Vitamine A, D, E und K –", "und Nervenfutter. Drei Minuten über das richtige Fett im richtigen Napf."]},
+    {"dur": 24, "kicker": "Die Zahlen", "title": "Fett ist Energie – und der Hund verwertet es *fast vollständig*", "visual": {"type": "stats", "items": [
+      {"value": "9 <small>vs.</small> 4", "label": "kcal pro Gramm: Fett gegen Kohlenhydrate", "tone": ""},
+      {"value": "98 %", "label": "Verdaulichkeit von Gänseschmalz – Kokosfett 97 %, frische Pflanzenöle über 96 %", "tone": "good"},
+      {"value": "10 g", "label": "Fett je kg Körpergewicht täglich: bis hierhin kein Hinweis auf Schaden beim gesunden Hund", "tone": ""}]},
+     "vo": "Ein Gramm Fett liefert neun Kilokalorien, ein Gramm Kohlenhydrate vier. Wer Energie braucht – Sport-, Jagd-, Diensthund – braucht Fett. Bei BARF ist es praktisch der einzige Energieträger. Und der Hund verwertet es hervorragend: Gänseschmalz zu 98 Prozent, Kokosfett zu 97, frische Pflanzenöle über 96. Bei gesunden Hunden gibt es bis zu zehn Gramm Fett je Kilo Körpergewicht keinen Hinweis auf Schaden an Verdauung oder Bauchspeicheldrüse. Die Grenze setzen Übergewicht und Begleiterkrankungen.",
+     "captions": ["Ein Gramm Fett liefert neun Kilokalorien, ein Gramm Kohlenhydrate vier.", "Wer Energie braucht – Sport-, Jagd-, Diensthund – braucht Fett.", "Bei BARF ist es praktisch der einzige Energieträger.", "Der Hund verwertet es hervorragend: Gänseschmalz zu 98 Prozent, Pflanzenöle über 96.", "Bis zu zehn Gramm Fett je Kilo gibt es beim gesunden Hund keinen Hinweis auf Schaden.", "Die Grenze setzen Übergewicht und Begleiterkrankungen."]},
+    {"dur": 26, "kicker": "Fett und Verhalten", "title": "Das Gehirn besteht aus Fett – und *reagiert* darauf", "visual": {"type": "list", "stagger": 0.8, "items": [
+      "**DHA** baut Nervenzellen und Synapsen – Grundlage für Serotonin und Dopamin",
+      "Omega-3-Mangel kann sich als **Reizbarkeit, Ängstlichkeit, Lernprobleme** zeigen",
+      "Fettsäuren dämpfen **stille Entzündungen**, die die Hirnleistung bremsen",
+      "Über das Mikrobiom: Butyratbildner beruhigen über die **Darm-Hirn-Achse**",
+      "Geduld: erste Effekte nach 3–4, spürbar nach **6–8 Wochen**"]},
+     "vo": "Das ist der Teil, der Joe als Tierpsychologen am meisten interessiert. Das Gehirn besteht zu großen Teilen aus Fett. DHA baut Nervenzellen und Synapsen – die Grundlage für Serotonin und Dopamin, also Stimmung und Impulskontrolle. Ein Omega-3-Mangel kann sich als Reizbarkeit, Ängstlichkeit oder Lernprobleme zeigen. Bevor es beim nervösen Hund Beruhigungsmittel gibt, lohnt der Blick auf Lachsöl. Aber mit Geduld: spürbar wird es oft erst nach sechs bis acht Wochen.",
+     "captions": ["Das ist der Teil, der Joe als Tierpsychologen am meisten interessiert.", "Das Gehirn besteht zu großen Teilen aus Fett. DHA baut Nervenzellen und Synapsen –", "die Grundlage für Serotonin und Dopamin, also Stimmung und Impulskontrolle.", "Ein Omega-3-Mangel kann sich als Reizbarkeit, Ängstlichkeit oder Lernprobleme zeigen.", "Bevor es beim nervösen Hund Beruhigungsmittel gibt, lohnt der Blick auf Lachsöl.", "Aber mit Geduld: spürbar wird es oft erst nach sechs bis acht Wochen."]},
+    {"dur": 24, "kicker": "Fett ist nicht gleich Öl", "title": "Fette für die *Power*, Öle für die *Balance*", "visual": {"type": "versus",
+      "left": {"h": "Feste Fette", "items": ["Rindertalg, Gänseschmalz, Kokos", "gesättigt, stabil, Energie", "Appetitanreger – bewusst dosiert"]},
+      "right": {"h": "Flüssige Öle", "items": ["Lein-, Lachs-, Algenöl", "ungesättigt, essenziell – oxidieren leicht", "nur mit Vitamin E geschützt, dunkel und kühl lagern"]}},
+     "vo": "Fett ist nicht gleich Öl. Feste Fette wie Rindertalg, Gänseschmalz oder Kokos sind stabil und liefern Energie. Flüssige Öle wie Lein- oder Lachsöl liefern die essenziellen Fettsäuren – oxidieren aber leicht. Oxidiertes Fett ist Zellgift und ein Treiber von Entzündungen bis zur Pankreatitis. Deshalb: braunes Glas, kühl lagern, und nur mit Vitamin E geschützt füttern. Das ist ein Qualitätskriterium beim Kauf.",
+     "captions": ["Fett ist nicht gleich Öl.", "Feste Fette wie Rindertalg, Gänseschmalz oder Kokos sind stabil und liefern Energie.", "Flüssige Öle wie Lein- oder Lachsöl liefern essenzielle Fettsäuren – oxidieren aber leicht.", "Oxidiertes Fett ist Zellgift und ein Treiber von Entzündungen bis zur Pankreatitis.", "Deshalb: braunes Glas, kühl lagern, nur mit Vitamin E geschützt füttern."]},
+    {"dur": 24, "kicker": "Das Verhältnis", "title": "Omega-3 zu Omega-6: Ziel *1 : 2 bis 1 : 4*", "visual": {"type": "stats", "items": [
+      {"value": "1 : 13", "label": "Rind aus Kraftfuttermast – komplett verschoben", "tone": "hot"},
+      {"value": "1 : 2–4", "label": "das Ziel in der Ration", "tone": "good"},
+      {"value": "0", "label": "EPA und DHA in Pflanzenölen – nur in Fisch- und Algenöl", "tone": ""}]},
+     "sub": "Kein Sonnenblumen-, Soja- oder Maiskeimöl: Omega-6-Bomben.",
+     "vo": "Omega-3 wirkt entzündungshemmend, Omega-6 entzündungsfördernd – beide sind nötig, aber das Verhältnis muss stimmen. Rind aus Kraftfuttermast liegt bei etwa eins zu dreizehn. Ziel sind eins zu zwei bis eins zu vier. Deshalb Lachs-, Lein- oder Algenöl dazu – und kein Sonnenblumen-, Soja- oder Maiskeimöl. Wichtig: EPA und DHA stecken nur in Fisch- und Algenöl. Leinöl liefert Alpha-Linolensäure, die der Hund kaum umwandelt – die Katze gar nicht.",
+     "captions": ["Omega-3 wirkt entzündungshemmend, Omega-6 entzündungsfördernd –", "beide sind nötig, aber das Verhältnis muss stimmen.", "Rind aus Kraftfuttermast liegt bei etwa eins zu dreizehn. Ziel sind eins zu zwei bis eins zu vier.", "Deshalb Lachs-, Lein- oder Algenöl dazu – kein Sonnenblumen-, Soja- oder Maiskeimöl.", "EPA und DHA stecken nur in Fisch- und Algenöl.", "Leinöl liefert Alpha-Linolensäure, die der Hund kaum umwandelt – die Katze gar nicht."]},
+    {"dur": 26, "kicker": "Der Sonderfall", "title": "*Kokosöl*: Fett ohne Galle und Lipase", "visual": {"type": "list", "stagger": 0.7, "mode": "ok", "items": [
+      "MCT gehen direkt über die Pfortader in die Leber – ohne Gallensäuren, ohne Lipase",
+      "**Bauchspeicheldrüse**: Energie, ohne das Organ zu fordern",
+      "**Leber, Galle, SIBO und BAM**: wenn Gallensäuren fehlen",
+      "**Schilddrüsenunterfunktion**: weniger Gallensäure – fettiger, gelber Kot",
+      "**Epilepsie**: Ketonkörper als alternative Energie fürs Gehirn",
+      "**Giardien**: MCT stehen den Parasiten im Darm nicht zur Verfügung"]},
+     "vo": "Der Sonderfall Kokosöl: Seine mittelkettigen Fettsäuren brauchen weder Gallensäuren noch Lipase und gehen direkt in die Leber. Das macht es zur Lösung, wenn andere Fette ausfallen – bei Bauchspeicheldrüsenproblemen, bei Leber und Galle, bei SIBO und BAM, bei Schilddrüsenunterfunktion. Bei Epilepsie liefert es dem Gehirn über Ketonkörper eine zweite Energiequelle. Und Giardien können MCT im Darm nicht nutzen.",
+     "captions": ["Der Sonderfall Kokosöl:", "Seine mittelkettigen Fettsäuren brauchen weder Gallensäuren noch Lipase und gehen direkt in die Leber.", "Die Lösung, wenn andere Fette ausfallen – Bauchspeicheldrüse, Leber, Galle, SIBO und BAM,", "Schilddrüsenunterfunktion.", "Bei Epilepsie liefert es dem Gehirn über Ketonkörper eine zweite Energiequelle.", "Und Giardien können MCT im Darm nicht nutzen."]},
+    {"dur": 18, "kicker": "Was sonst zählt", "title": "Vier Dinge, die oft vergessen werden", "visual": {"type": "check", "stagger": 0.6, "yes": [0,1,2,3], "items": [
+      "Ballaststoffe bremsen die Fettverdauung – beim Sporthund reduzieren", "Fett im Trockenfutter ist aufgesprüht und wird schnell ranzig – luftdicht lagern", "Rund die Hälfte der Hunde ist zu dick – Kalorienbilanz rechnen", "Blutfette 10–12 Stunden nach dem Fressen noch hoch? Hyperlipidämie abklären"]},
+     "vo": "Vier Dinge, die oft vergessen werden: Ballaststoffe bremsen die Fettverdauung. Fett im Trockenfutter ist aufgesprüht und wird schnell ranzig – luftdicht lagern. Rund die Hälfte der Hunde ist zu dick – die Kalorienbilanz muss stimmen. Und sind die Blutfette zwölf Stunden nach dem Fressen noch hoch, gehört das abgeklärt.",
+     "captions": ["Vier Dinge, die oft vergessen werden: Ballaststoffe bremsen die Fettverdauung.", "Fett im Trockenfutter ist aufgesprüht und wird schnell ranzig – luftdicht lagern.", "Rund die Hälfte der Hunde ist zu dick – die Kalorienbilanz muss stimmen.", "Sind die Blutfette zwölf Stunden nach dem Fressen noch hoch, gehört das abgeklärt."]},
+    {"dur": 12, "kicker": "Das Fazit", "title": "Fett ist kein Feind – *wenn du weißt, welches*", "sub": "Fettsäurestatus im Blut messen lassen? Frag uns. Der ganze Artikel: napfgespraeche.de/wissen", "visual": {"type": "title", "url": "napfgespraeche.de/wissen"},
+     "vo": "Fett ist kein Feind, sondern ein starker Verbündeter – wenn du weißt, welches. Das komplette Fettsäurespektrum lässt sich im Blut messen. Frag uns danach.",
+     "captions": ["Fett ist kein Feind, sondern ein starker Verbündeter – wenn du weißt, welches.", "Das komplette Fettsäurespektrum lässt sich im Blut messen. Frag uns danach."]}
+  ]
+}

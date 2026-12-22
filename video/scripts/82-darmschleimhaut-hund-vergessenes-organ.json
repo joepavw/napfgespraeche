@@ -1,0 +1,113 @@
+{
+  "episodeLabel": "Wissen aus Folge #82",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Die Darmschleimhaut: Warum dein Hund vielleicht kein *Futterproblem* hat",
+      "sub": "… sondern ein Schleimhautproblem",
+      "visual": {"type": "title", "hosts": true},
+      "vo": "Dreimal das Futter gewechselt, Probiotika gegeben – und es grummelt immer noch? Dann hat dein Hund vielleicht gar kein Futterproblem. Sondern ein Schleimhautproblem. Drei Minuten, die das erklären.",
+      "captions": ["Dreimal das Futter gewechselt, Probiotika gegeben – und es grummelt immer noch?", "Dann hat dein Hund vielleicht gar kein Futterproblem.", "Sondern ein Schleimhautproblem. Drei Minuten, die das erklären."]
+    },
+    {
+      "dur": 30,
+      "kicker": "Das Bild der Folge",
+      "title": "Die Darmwand ist eine *Schleusenwand*",
+      "sub": "Zwischen den Segmenten sitzen Tore. Wenn sie offen stehen, kommt herein, was draußen bleiben sollte.",
+      "visual": {"type": "wall", "cells": 7, "openAt": 21},
+      "vo": "Die Darmwand ist keine glatte Tapete. Sie ist eine Schleusenwand aus vielen Segmenten – den Enterozyten, den Darmzellen. Sie entscheiden, welche Nährstoffe in den Körper kommen. Zwischen den Segmenten sitzen winzige Schleusentore: die Tight Junctions. Solange sie dicht sind, hält die Wand jeden Druck aus. Stehen sie offen, drücken Bakterienbestandteile, unverdaute Futterpartikel und Entzündungsstoffe durch. Das nennt man Leaky Gut.",
+      "captions": ["Die Darmwand ist keine glatte Tapete.", "Sie ist eine Schleusenwand aus vielen Segmenten – den Enterozyten, den Darmzellen.", "Sie entscheiden, welche Nährstoffe in den Körper kommen.", "Zwischen den Segmenten sitzen winzige Schleusentore: die Tight Junctions.", "Solange sie dicht sind, hält die Wand jeden Druck aus.", "Stehen sie offen, drücken Bakterienbestandteile, Futterpartikel und Entzündungsstoffe durch.", "Das nennt man Leaky Gut."]
+    },
+    {
+      "dur": 24,
+      "kicker": "Der Schleusenwärter",
+      "title": "*Zonulin* öffnet die Tore – im Kotbefund steht, wie weit",
+      "visual": {"type": "stats", "items": [
+        {"value": "600–1.200", "label": "Zonulin bei vielen Hunden im Befund – die Tore stehen weit offen", "tone": "hot"},
+        {"value": "100–150", "label": "nach dem Schleimhautaufbau – das Ziel", "tone": "good"},
+        {"value": "< 50", "label": "der beste Wert in Joes Praxis", "tone": "good"}
+      ]},
+      "vo": "Der Schleusenwärter heißt Zonulin. Ein körpereigenes Protein, das die Tore kurz und kontrolliert öffnet – zum Beispiel für größere Moleküle. Problematisch wird es, wenn Gluten, Fehlkeime, Entzündung oder Stresshormone die Zonulinproduktion dauerhaft hochtreiben. Dann bleiben die Schleusen offen. Im Kotbefund sieht man das: Werte von 600 bis 1.200 sind keine Seltenheit. Nach einem Aufbau liegen die meisten Hunde bei 100 bis 150.",
+      "captions": ["Der Schleusenwärter heißt Zonulin.", "Ein körpereigenes Protein, das die Tore kurz und kontrolliert öffnet.", "Problematisch wird es, wenn Gluten, Fehlkeime, Entzündung oder Stresshormone", "die Zonulinproduktion dauerhaft hochtreiben. Dann bleiben die Schleusen offen.", "Im Kotbefund sieht man das: Werte von 600 bis 1.200 sind keine Seltenheit.", "Nach einem Aufbau liegen die meisten Hunde bei 100 bis 150."]
+    },
+    {
+      "dur": 24,
+      "kicker": "Was die Tore lockert",
+      "title": "Fünf Auslöser, die fast jeder Hund kennt",
+      "visual": {"type": "list", "stagger": 0.7, "items": [
+        "**Stress** – Cortisol reduziert die Schleimstoffe",
+        "**Abrupter Futterwechsel** – die geschädigte Wand braucht Anpassungszeit",
+        "**Antibiotika** – verlangsamen die Regeneration",
+        "**Überschüssige Magensäure, Reflux** – der obere Dünndarm reagiert sofort",
+        "**Mikroentzündungen** – Überreaktionen der gereizten Schleimhaut, keine Allergie"
+      ]},
+      "vo": "Was lockert die Tore? Stress – Cortisol reduziert die Schleimstoffe. Ein abrupter Futterwechsel – nicht, weil das Futter schlecht wäre, sondern weil die geschädigte Wand Zeit braucht. Antibiotika. Überschüssige Magensäure und Reflux. Und Mikroentzündungen, die keine Allergie sind, sondern Überreaktionen einer gereizten Schleimhaut. Viele Verdauungsprobleme sind in Wahrheit Schleusenprobleme.",
+      "captions": ["Was lockert die Tore? Stress – Cortisol reduziert die Schleimstoffe.", "Ein abrupter Futterwechsel – nicht, weil das Futter schlecht wäre,", "sondern weil die geschädigte Wand Zeit braucht.", "Antibiotika. Überschüssige Magensäure und Reflux.", "Und Mikroentzündungen – keine Allergie, sondern Überreaktionen der Schleimhaut.", "Viele Verdauungsprobleme sind in Wahrheit Schleusenprobleme."]
+    },
+    {
+      "dur": 24,
+      "kicker": "Der häufigste Denkfehler",
+      "title": "Warum Probiotika und Flohsamen oft *nichts* bringen",
+      "visual": {"type": "versus",
+        "left": {"h": "Bei gereizter Schleimhaut", "items": ["Probiotika finden keinen Halt", "Ballaststoffe erhöhen den Gasdruck", "Blubbern, Krämpfe, nachts alle zwei Stunden raus"]},
+        "right": {"h": "Die richtige Reihenfolge", "items": ["Erst die Tore dichten", "Dann Bakterien ansiedeln", "Dann Fasern zuführen"]}},
+      "vo": "Hier liegt der häufigste Denkfehler. Ist die Schleimhaut geschädigt, kannst du so viele Bakterien zusetzen, wie du willst – sie finden keinen Halt. Und Ballaststoffe wie Flohsamenschalen erhöhen bei gereizter Schleimhaut den Gasdruck: Es blubbert, der Hund hat Krämpfe, muss nachts alle zwei Stunden raus. Die Reihenfolge ist entscheidend: erst die Tore dichten, dann Bakterien ansiedeln, dann Fasern.",
+      "captions": ["Hier liegt der häufigste Denkfehler.", "Ist die Schleimhaut geschädigt, finden zugesetzte Bakterien keinen Halt.", "Und Ballaststoffe wie Flohsamenschalen erhöhen den Gasdruck:", "Es blubbert, der Hund hat Krämpfe, muss nachts alle zwei Stunden raus.", "Die Reihenfolge ist entscheidend:", "Erst die Tore dichten, dann Bakterien ansiedeln, dann Fasern."]
+    },
+    {
+      "dur": 22,
+      "kicker": "Die Bausteine",
+      "title": "Womit die Schleusenwand repariert wird",
+      "visual": {"type": "table", "stagger": 0.7, "head": ["Baustein", "Wirkung", "Wann"], "rows": [
+        ["Leinsamengel", "Mucilagen legen einen Schutzfilm über die Schleimhaut", "von Anfang an"],
+        ["Knochen- oder Fleischbrühe", "Gelatine und Glycin für die Regeneration", "von Anfang an"],
+        ["Apfelpektin", "beruhigt, bindet, füttert die Schleimhautzellen", "von Anfang an"],
+        ["Akazienfaser", "präbiotisch – erst wenn die Reizung abklingt", "ab Phase 2, messerspitzenweise"],
+        ["Omega-3", "nimmt Entzündung heraus", "begleitend"]
+      ]},
+      "vo": "Womit dichtet man die Tore? Mit Leinsamengel: fein gemahlene Leinsamen in Wasser gequollen – die Schleimstoffe legen sich wie ein Film über die Schleimhaut. Mit selbstgekochter Brühe, deren Gelatine und Glycin die Regeneration füttern. Mit Apfelpektin. Akazienfaser kommt erst später dazu, messerspitzenweise. Und Omega-3 nimmt begleitend die Entzündung heraus.",
+      "captions": ["Womit dichtet man die Tore? Mit Leinsamengel:", "Fein gemahlene Leinsamen in Wasser gequollen – ein Schutzfilm über der Schleimhaut.", "Mit selbstgekochter Brühe, deren Gelatine und Glycin die Regeneration füttern.", "Mit Apfelpektin. Akazienfaser kommt erst später dazu, messerspitzenweise.", "Und Omega-3 nimmt begleitend die Entzündung heraus."]
+    },
+    {
+      "dur": 22,
+      "kicker": "Joes Fahrplan",
+      "title": "Vier Phasen bis zur Vollration",
+      "visual": {"type": "flow", "stagger": 0.8, "items": [
+        {"t": "Entlastung", "p": "Tag 1–5: Brühe, Leinsamengel, Apfelpektin. Kleine Portionen, wenig Fett."},
+        {"t": "Stabilisierung", "p": "Tag 7–14: Geflügel, milde Kohlenhydrate, Akazienfaser ab Messerspitze."},
+        {"t": "Refeeding", "p": "7 Tage: gewohnte Ballaststoffe ab 10–20 % der Zielmenge."},
+        {"t": "Vollration", "p": "Normal füttern. Kauartikel erst jetzt – und leicht verdauliche."}
+      ]},
+      "vo": "Der Fahrplan hat vier Phasen. Eins, Entlastung: fünf Tage Brühe mit Leinsamengel und Apfelpektin, kleine Portionen, wenig Fett. Zwei, Stabilisierung: leicht verdauliches Geflügel, milde Kohlenhydrate, Akazienfaser ab einer Messerspitze. Drei, Refeeding: die gewohnten Ballaststoffe langsam zurück, beginnend mit zehn bis zwanzig Prozent. Vier, Vollration – und erst jetzt wieder Kauartikel.",
+      "captions": ["Der Fahrplan hat vier Phasen.", "Eins, Entlastung: fünf Tage Brühe mit Leinsamengel und Apfelpektin.", "Zwei, Stabilisierung: Geflügel, milde Kohlenhydrate, Akazienfaser ab Messerspitze.", "Drei, Refeeding: die Ballaststoffe langsam zurück, ab zehn bis zwanzig Prozent.", "Vier, Vollration – und erst jetzt wieder Kauartikel."]
+    },
+    {
+      "dur": 12,
+      "kicker": "Der Selbsttest",
+      "title": "Acht Fragen – zwei Mal „Ja“ reicht",
+      "visual": {"type": "check", "stagger": 0.45, "yes": [0, 2, 3], "items": [
+        "Bauchgrummeln, vor allem morgens oder nachts",
+        "Kot wechselt zwischen hart, weich und breiig",
+        "Schlechter nach Stress",
+        "Überempfindlich bei Futterwechseln",
+        "Schleim im Kot, manchmal helles Blut",
+        "Unerklärliche Blähungen",
+        "Bauchempfindlich: Gebetsstellung, liegt lieber auf der Seite",
+        "Schlechter, wenn Ballaststoffe dazukommen"
+      ]},
+      "vo": "Der Selbsttest: Bauchgrummeln, wechselnder Kot, schlechter nach Stress, empfindlich bei Futterwechseln, Schleim im Kot, Blähungen, Bauchempfindlichkeit, schlechter mit Ballaststoffen. Zwei Mal Ja – dann arbeitet die Schleusenwand nicht optimal.",
+      "captions": ["Der Selbsttest: Bauchgrummeln, wechselnder Kot, schlechter nach Stress,", "empfindlich bei Futterwechseln, Schleim im Kot, Blähungen, Bauchempfindlichkeit,", "schlechter mit Ballaststoffen. Zwei Mal Ja – dann arbeitet die Schleusenwand nicht optimal."]
+    },
+    {
+      "dur": 10,
+      "kicker": "Das Fazit",
+      "title": "Schleimhaut aufbauen. *Nicht* das Futter wechseln.",
+      "sub": "Den ganzen Artikel mit Selbsttest, Fahrplan und Quellen: napfgespraeche.de/wissen",
+      "visual": {"type": "title", "logo": true, "url": "napfgespraeche.de/wissen"},
+      "vo": "Das heißt nicht krank. Es heißt: Schleimhaut aufbauen – nicht das Futter wechseln. Es ist kein Futterversagen, kein Darmversagen, nicht die Rasse. Es ist ein Schleusenproblem. Und das lässt sich reparieren.",
+      "captions": ["Das heißt nicht krank. Es heißt: Schleimhaut aufbauen – nicht das Futter wechseln.", "Kein Futterversagen, kein Darmversagen, nicht die Rasse.", "Es ist ein Schleusenproblem. Und das lässt sich reparieren."]
+    }
+  ]
+}

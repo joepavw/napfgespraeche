@@ -19,6 +19,7 @@ const artikel = defineCollection({
     takeaways: z.array(z.string()),
     faq: z.array(z.object({ q: z.string(), a: z.string() })),
     sources: z.array(z.object({ title: z.string(), url: z.string().url().optional(), note: z.string().optional() })).default([]),
+    video: z.object({ duration: z.number(), hasAudio: z.boolean().default(false) }).optional(),
     draft: z.boolean().default(false),
   }),
 });

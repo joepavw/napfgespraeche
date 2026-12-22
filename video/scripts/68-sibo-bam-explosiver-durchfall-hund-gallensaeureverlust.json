@@ -1,0 +1,52 @@
+{
+  "episodeLabel": "Wissen aus Folge #68",
+  "posterAt": 3,
+  "scenes": [
+    {"dur": 14, "kicker": "Napfgespräche · Erklärvideo", "title": "SIBO & BAM: Explosiver Durchfall – wenn *Gallensäuren* den Dickdarm verätzen", "sub": "Die Erkrankung, die jahrelang übersehen wird", "visual": {"type": "title", "hosts": true},
+     "vo": "Dein Hund frisst gut und nimmt trotzdem ab. Explosiver Durchfall, wunder After, und alle Allergietests sind negativ. Dann könnte es BAM sein – das Gallensäureverlust-Syndrom. Drei Minuten über eine Erkrankung, die jahrelang übersehen wird.",
+     "captions": ["Dein Hund frisst gut und nimmt trotzdem ab.", "Explosiver Durchfall, wunder After, und alle Allergietests sind negativ.", "Dann könnte es BAM sein – das Gallensäureverlust-Syndrom.", "Drei Minuten über eine Erkrankung, die jahrelang übersehen wird."]},
+    {"dur": 28, "kicker": "Was BAM ist", "title": "Seife im *Aquarium*", "visual": {"type": "flow", "stagger": 1, "items": [
+      {"t": "Normal", "p": "Gallensäuren emulgieren Fett im Dünndarm. 95 % werden im Ileum rückresorbiert und recycelt."},
+      {"t": "Bei BAM", "p": "Die Rückresorption versagt. Die Gallensäuren rutschen in den Dickdarm."},
+      {"t": "Die Folge", "p": "Dort wirken sie wie Seife im Aquarium: Schleimhautreizung, wässriger Durchfall, Mikrobiom zerstört, Leaky Gut."}]},
+     "vo": "Gallensäuren sind die Superhelden der Fettverdauung: Sie emulgieren Fett wie Spülmittel im Abwaschwasser. Der Körper ist sparsam und recycelt 95 Prozent davon im letzten Dünndarmabschnitt, dem Ileum. Bei BAM – Bile Acid Malabsorption – versagt diese Rückresorption. Die Gallensäuren rutschen in den Dickdarm. Und dort wirken sie wie konzentrierte Seife im Aquarium: Sie reizen die Schleimhaut, lösen explosive wässrige Durchfälle aus, zerstören das Mikrobiom und machen die Darmwand durchlässig.",
+     "captions": ["Gallensäuren sind die Superhelden der Fettverdauung:", "Sie emulgieren Fett wie Spülmittel im Abwaschwasser.", "Der Körper recycelt 95 Prozent davon im letzten Dünndarmabschnitt, dem Ileum.", "Bei BAM – Bile Acid Malabsorption – versagt diese Rückresorption.", "Die Gallensäuren rutschen in den Dickdarm. Dort wirken sie wie Seife im Aquarium:", "Schleimhautreizung, explosive Durchfälle, zerstörtes Mikrobiom, durchlässige Darmwand."]},
+    {"dur": 26, "kicker": "Woran du es erkennst", "title": "Das *Timing* verrät BAM", "visual": {"type": "table", "stagger": 0.7, "head": ["Merkmal", "BAM"], "rows": [
+      ["Konsistenz", "explosiv, wässrig – „das platzt hinten raus“"],
+      ["Farbe", "oft gelbgrünlich"],
+      ["Timing", "1–4 Stunden nach dem Fressen, typisch nachts"],
+      ["Menge", "kleine Schübe, häufig, hohe Dringlichkeit"],
+      ["After", "gerötet, wund, Schlittenfahren – oft als Analdrüsen fehlgedeutet"],
+      ["Begleitend", "Schleim, manchmal Blut; Lecken und Beißen an der Schwanzwurzel"]]},
+     "vo": "Woran erkennst du es? Am Timing. Explosiver, wässriger, oft gelbgrüner Durchfall – ein bis vier Stunden nach dem Fressen, typischerweise nachts. Kleine Schübe, hohe Dringlichkeit – der Hund erschrickt manchmal selbst. Dazu ein geröteter, wunder After, Schlittenfahren – oft als Analdrüsenproblem fehlgedeutet –, Schleim im Kot, manchmal Blut, und Beißen an der Schwanzwurzel.",
+     "captions": ["Woran erkennst du es? Am Timing.", "Explosiver, wässriger, oft gelbgrüner Durchfall – ein bis vier Stunden nach dem Fressen.", "Kleine Schübe, hohe Dringlichkeit – der Hund erschrickt manchmal selbst.", "Dazu ein geröteter, wunder After, Schlittenfahren – oft als Analdrüsenproblem fehlgedeutet –,", "Schleim im Kot, manchmal Blut, und Beißen an der Schwanzwurzel."]},
+    {"dur": 24, "kicker": "Der Teufelskreis", "title": "SIBO macht BAM – und BAM macht *SIBO*", "visual": {"type": "versus",
+      "left": {"h": "SIBO → BAM", "items": ["Fehlkeime dekonjugieren Gallensäuren", "veränderte Gallensäuren werden nicht rückresorbiert", "sie landen im Dickdarm"]},
+      "right": {"h": "BAM → SIBO", "items": ["Entzündung schwächt die Ileozäkalklappe", "Dickdarmkeime steigen in den Dünndarm auf", "wer nur eines behandelt, sieht das andere zurückkommen"]}},
+     "vo": "Das Perfide: SIBO und BAM halten sich gegenseitig am Leben. Die Fehlkeime bei SIBO dekonjugieren die Gallensäuren – chemisch verändert können sie nicht mehr rückresorbiert werden. Umgekehrt schwächt die Entzündung bei BAM die Ileozäkalklappe, das Ventil zwischen Dünn- und Dickdarm – Dickdarmkeime steigen auf. Wer nur eines behandelt, sieht das andere zurückkommen. Klassisch: Antibiotika gegen SIBO, die Blähungen werden besser – der explosive Durchfall bleibt. Das ist BAM.",
+     "captions": ["Das Perfide: SIBO und BAM halten sich gegenseitig am Leben.", "Die Fehlkeime bei SIBO dekonjugieren die Gallensäuren – sie werden nicht mehr rückresorbiert.", "Umgekehrt schwächt die Entzündung bei BAM das Ventil zwischen Dünn- und Dickdarm.", "Wer nur eines behandelt, sieht das andere zurückkommen.", "Klassisch: Antibiotika gegen SIBO, die Blähungen werden besser – der Durchfall bleibt. Das ist BAM."]},
+    {"dur": 22, "kicker": "Diagnostik", "title": "Messen – oder *therapeutisch testen*", "visual": {"type": "list", "stagger": 0.8, "items": [
+      "**Gallensäuren im Kot**, Gallensäureverhältnis im Serum",
+      "**Fettsäurestatus** als Entzündungsmarker",
+      "Andere Ursachen ausschließen",
+      "**Therapeutischer Test**: Gallensäurebinder 5–7 Tage – deutliche Besserung bestätigt BAM",
+      "Nur bei klarem Verdacht und mit fachlicher Begleitung – und ohne fünf andere Dinge parallel"]},
+     "vo": "Diagnostik beim Hund: Gallensäuren im Kot, das Verhältnis im Serum, der Fettsäurestatus, Ausschluss anderer Ursachen. Und pragmatisch der therapeutische Test: fünf bis sieben Tage Gallensäurebinder. Wird es deutlich besser, war es BAM. Aber nur bei klarem Verdacht, mit Begleitung – und ohne nebenbei fünf andere Dinge auszuprobieren.",
+     "captions": ["Diagnostik beim Hund: Gallensäuren im Kot, das Verhältnis im Serum,", "der Fettsäurestatus, Ausschluss anderer Ursachen.", "Und pragmatisch der therapeutische Test: fünf bis sieben Tage Gallensäurebinder.", "Wird es deutlich besser, war es BAM.", "Nur bei klarem Verdacht, mit Begleitung – und ohne nebenbei fünf andere Dinge auszuprobieren."]},
+    {"dur": 30, "kicker": "Therapie", "title": "Die überschüssigen Gallensäuren *abfangen*", "visual": {"type": "flow", "stagger": 0.9, "items": [
+      {"t": "Binder", "p": "Colestyramin – 30–60 Min. vor dem Fressen, 1–4 h Abstand zu Medikamenten. Es bindet alles."},
+      {"t": "Beruhigen", "p": "Bei starker Entzündung Mesalazin oder Budesonid – nur über den Tierarzt."},
+      {"t": "Schützen", "p": "Sucralfat oder Ulmenrinde als Verband, L-Glutamin für die Darmzellen."},
+      {"t": "Aufbauen", "p": "Dickdarmstämme: L. plantarum, B. longum, E. faecium. Keine Multistamm-Hochdosis."}]},
+     "vo": "Die Therapie fängt die Gallensäuren ab, bevor sie Schaden anrichten. Erstens der Binder, Colestyramin: 30 bis 60 Minuten vor dem Fressen, mit Abstand zu anderen Medikamenten – denn es bindet alles, auch Vitamine und Wirkstoffe. Zweitens bei starker Entzündung beruhigen, nur über den Tierarzt. Drittens die Schleimhaut schützen: Sucralfat, Ulmenrinde, L-Glutamin. Viertens aufbauen – mit Dickdarmstämmen wie Lactobacillus plantarum und Bifidobacterium longum. Keine Multistamm-Hochdosis, das überfordert den angegriffenen Darm.",
+     "captions": ["Die Therapie fängt die Gallensäuren ab, bevor sie Schaden anrichten.", "Erstens der Binder, Colestyramin: 30 bis 60 Minuten vor dem Fressen,", "mit Abstand zu anderen Medikamenten – denn es bindet alles, auch Vitamine und Wirkstoffe.", "Zweitens bei starker Entzündung beruhigen, nur über den Tierarzt.", "Drittens die Schleimhaut schützen: Sucralfat, Ulmenrinde, L-Glutamin.", "Viertens aufbauen – mit Dickdarmstämmen wie Lactobacillus plantarum und Bifidobacterium longum.", "Keine Multistamm-Hochdosis, das überfordert den angegriffenen Darm."]},
+    {"dur": 24, "kicker": "Geduld und Napf", "title": "Die häufigsten *Fehler*", "visual": {"type": "check", "stagger": 0.5, "yes": [0,1,2,3,4,5], "items": [
+      "Nach einer Woche absetzen – BAM kommt sofort zurück", "Zu niedrig dosieren – „weniger ist mehr“ gilt hier nicht", "Binder ins Futter mischen", "Nur SIBO oder nur BAM behandeln", "Fettreiche, große Mahlzeiten – Gallensäureflut", "Extrudiertes Trockenfutter statt resistenter Stärke"]},
+     "sub": "Realistisch: 3–6 Monate. Kleine, häufige Mahlzeiten, mäßig Fett, lösliche Fasern, Kartoffeln und Reis vom Vortag.",
+     "vo": "Die häufigsten Fehler: nach einer Woche absetzen, weil der Teppich wieder gut aussieht. Zu niedrig dosieren. Den Binder ins Futter mischen. Nur eines von beiden behandeln. Realistisch sind drei bis sechs Monate. Im Napf: kleine, häufige Mahlzeiten, mäßig Fett, lösliche Ballaststoffe – und Kartoffeln oder Reis vom Vortag als resistente Stärke statt extrudiertem Trockenfutter.",
+     "captions": ["Die häufigsten Fehler: nach einer Woche absetzen, weil der Teppich wieder gut aussieht.", "Zu niedrig dosieren. Den Binder ins Futter mischen. Nur eines von beiden behandeln.", "Realistisch sind drei bis sechs Monate.", "Im Napf: kleine, häufige Mahlzeiten, mäßig Fett, lösliche Ballaststoffe –", "und Kartoffeln oder Reis vom Vortag als resistente Stärke statt extrudiertem Trockenfutter."]},
+    {"dur": 12, "kicker": "Das Fazit", "title": "BAM ist kein Todesurteil – es wird nur *übersehen*", "sub": "Alle Hörerfragen, Studien und der Fall des Dackels: napfgespraeche.de/wissen", "visual": {"type": "title", "url": "napfgespraeche.de/wissen"},
+     "vo": "BAM ist kein Todesurteil. Es ist behandelbar – es wird nur übersehen. Wenn das Timing der Symptome verdächtig ist: Hak nach. Du bist der Anwalt deines Hundes.",
+     "captions": ["BAM ist kein Todesurteil. Es ist behandelbar – es wird nur übersehen.", "Wenn das Timing der Symptome verdächtig ist: Hak nach. Du bist der Anwalt deines Hundes."]}
+  ]
+}

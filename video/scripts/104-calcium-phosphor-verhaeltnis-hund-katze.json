@@ -1,0 +1,47 @@
+{
+  "episodeLabel": "Wissen aus Folge #104",
+  "posterAt": 3,
+  "scenes": [
+    {"dur": 14, "kicker": "Napfgespräche · Erklärvideo", "title": "Calcium und Phosphor: Warum die *Menge* vor dem Verhältnis kommt", "sub": "Zwei Mineralstoffe, die ohne einander nicht können", "visual": {"type": "title", "hosts": true},
+     "vo": "Calcium und Phosphor – zwei Mineralstoffe, die ohne einander nicht können und sich trotzdem das Leben schwer machen. Alle reden vom Verhältnis. Fast niemand von der Menge. Drei Minuten, die das geraderücken.",
+     "captions": ["Calcium und Phosphor – zwei Mineralstoffe, die ohne einander nicht können.", "Alle reden vom Verhältnis. Fast niemand von der Menge.", "Drei Minuten, die das geraderücken."]},
+    {"dur": 24, "kicker": "Der Denkfehler", "title": "Ein Verhältnis sagt nicht, ob die *Zahlen* stimmen", "visual": {"type": "stats", "items": [
+      {"value": "0,5 : 0,4", "label": "g je 1.000 kcal – Verhältnis 1,25 : 1, aber viel zu wenig von beidem", "tone": "hot"},
+      {"value": "3,0 : 2,4", "label": "g je 1.000 kcal – gleiches Verhältnis, deutlich zu viel für den Erwachsenen", "tone": "hot"},
+      {"value": "1,25 : 1,0", "label": "g je 1.000 kcal – gleiches Verhältnis, passende Menge", "tone": "good"}]},
+     "vo": "Ein Verhältnis sagt nur, wie sich zwei Zahlen zueinander verhalten – nicht, ob die Zahlen stimmen. Drei Rationen mit exakt demselben Verhältnis von 1,25 zu 1: In der ersten fehlt beides, in der zweiten ist viel zu viel drin, nur die dritte passt. Deshalb geben die Leitlinien Calcium und Phosphor in Gramm je tausend Kilokalorien an. Die Menge kommt zuerst. Das Verhältnis ist die Kontrolle.",
+     "captions": ["Ein Verhältnis sagt nur, wie sich zwei Zahlen zueinander verhalten –", "nicht, ob die Zahlen stimmen.", "Drei Rationen mit exakt demselben Verhältnis von 1,25 zu 1:", "In der ersten fehlt beides, in der zweiten ist viel zu viel drin, nur die dritte passt.", "Deshalb geben die Leitlinien Calcium und Phosphor in Gramm je tausend Kilokalorien an.", "Die Menge kommt zuerst. Das Verhältnis ist die Kontrolle."]},
+    {"dur": 24, "kicker": "Der Rahmen", "title": "Was als *sicher* gilt", "visual": {"type": "table", "stagger": 0.8, "head": ["Tier", "Ca : P", "Hinweis"], "rows": [
+      ["Hund, erwachsen", "etwa 1 : 1 bis 2 : 1", "breiter Korridor"],
+      ["Hund im Wachstum", "enger, Obergrenze grob 1,6–1,8 : 1", "zu viel Calcium schadet großen Rassen genauso wie zu wenig"],
+      ["Katze", "mindestens 1 : 1", "im Wachstum ebenfalls enger"],
+      ["Rationsberechnung in der Praxis", "Ziel 1,2–1,5 : 1", "Arbeitsgewohnheit, keine Norm"]]},
+     "vo": "Der Rahmen: Beim erwachsenen Hund gilt ein Verhältnis von etwa eins zu eins bis zwei zu eins als sicher. Im Wachstum wird die Obergrenze enger – grob 1,6 bis 1,8 zu eins. Denn zu viel Calcium schadet Welpen großer Rassen genauso wie zu wenig. Bei der Katze mindestens eins zu eins. Wer Rationen rechnet, zielt meist auf 1,2 bis 1,5 zu eins. Das ist eine Arbeitsgewohnheit, keine Norm.",
+     "captions": ["Der Rahmen: Beim erwachsenen Hund gilt etwa eins zu eins bis zwei zu eins als sicher.", "Im Wachstum wird die Obergrenze enger – grob 1,6 bis 1,8 zu eins.", "Denn zu viel Calcium schadet Welpen großer Rassen genauso wie zu wenig.", "Bei der Katze mindestens eins zu eins.", "Wer Rationen rechnet, zielt meist auf 1,2 bis 1,5 zu eins.", "Das ist eine Arbeitsgewohnheit, keine Norm."]},
+    {"dur": 26, "kicker": "Die Zutaten", "title": "Wer liefert was in den Napf", "visual": {"type": "table", "stagger": 0.8, "head": ["Zutat", "Liefert", "Folge"], "rows": [
+      ["Muskelfleisch, Innereien", "Team Phosphor – 15- bis 20-mal mehr P als Ca", "Fleisch pur kippt die Ration"],
+      ["Rohe fleischige Knochen", "beides, Calciumüberhang etwa 2 : 1", "Menge entscheidet"],
+      ["Eierschale, Calciumcarbonat, Algenkalk", "praktisch nur Calcium", "wird ständig überdosiert"],
+      ["Knochenmehl, Dicalciumphosphat", "beides", "nur mit Rechnung"]]},
+     "vo": "Wer liefert was? Muskelfleisch und Innereien sind Team Phosphor – fünfzehn- bis zwanzigmal mehr Phosphor als Calcium. Fleisch pur kippt jede Ration. Rohe fleischige Knochen liefern beides mit Calciumüberhang. Eierschale, Calciumcarbonat und Algenkalk liefern praktisch nur Calcium – und werden ständig überdosiert, weil ein Teelöffel so harmlos aussieht.",
+     "captions": ["Wer liefert was? Muskelfleisch und Innereien sind Team Phosphor –", "fünfzehn- bis zwanzigmal mehr Phosphor als Calcium. Fleisch pur kippt jede Ration.", "Rohe fleischige Knochen liefern beides mit Calciumüberhang.", "Eierschale, Calciumcarbonat und Algenkalk liefern praktisch nur Calcium –", "und werden ständig überdosiert, weil ein Teelöffel so harmlos aussieht."]},
+    {"dur": 22, "kicker": "Der Blutwert", "title": "Warum ein *normales* Blut-Calcium nichts beweist", "visual": {"type": "flow", "stagger": 1, "items": [
+      {"t": "Ration liefert zu wenig Calcium", "p": "oder viel zu viel Phosphor"},
+      {"t": "Parathormon springt an", "p": "holt Calcium aus dem Knochen, um den Blutwert zu halten"},
+      {"t": "Blutwert bleibt normal", "p": "monatelang – während der Knochen entkalkt"}]},
+     "vo": "Und der Blutwert? Der bleibt bei einer schlecht versorgten Ration lange normal. Denn das Parathormon holt Calcium aus dem Knochen, um den Blutspiegel zu halten. Monatelang sieht im Labor alles gut aus – während der Knochen entkalkt. Ein normaler Blutwert sagt also wenig darüber, ob die Ration stimmt. Dafür muss man rechnen.",
+     "captions": ["Und der Blutwert? Der bleibt bei einer schlecht versorgten Ration lange normal.", "Denn das Parathormon holt Calcium aus dem Knochen, um den Blutspiegel zu halten.", "Monatelang sieht im Labor alles gut aus – während der Knochen entkalkt.", "Ein normaler Blutwert sagt also wenig darüber, ob die Ration stimmt. Dafür muss man rechnen."]},
+    {"dur": 22, "kicker": "Aus der Beratung", "title": "Hund: meist *zu viel.* Katze: meist *zu wenig.*", "visual": {"type": "versus",
+      "left": {"h": "Hund", "items": ["Knochen „zum Beschäftigen“ obendrauf", "Eierschale nach Gefühl", "Ergebnis: Calciumüberschuss, Verstopfung, Knochenkot"]},
+      "right": {"h": "Katze", "items": ["der knochenlose Napf aus reinem Fleisch", "„natürlich“ – aber eine unvollständige Maus", "Ergebnis: Calciummangel, weiche Knochen"]}},
+     "vo": "In der Beratung sieht das so aus: Beim Hund ist das Problem meist zu viel – Knochen zum Beschäftigen obendrauf, Eierschale nach Gefühl. Bei der Katze meist zu wenig – der knochenlose Napf aus reinem Fleisch. Reines Fleisch ist keine natürliche Ernährung. Es ist eine unvollständige Maus.",
+     "captions": ["In der Beratung sieht das so aus:", "Beim Hund ist das Problem meist zu viel – Knochen obendrauf, Eierschale nach Gefühl.", "Bei der Katze meist zu wenig – der knochenlose Napf aus reinem Fleisch.", "Reines Fleisch ist keine natürliche Ernährung. Es ist eine unvollständige Maus."]},
+    {"dur": 16, "kicker": "Warnzeichen", "title": "Wann kein Experiment mehr", "visual": {"type": "check", "stagger": 0.5, "yes": [0,1,2,3], "items": [
+      "Junger Hund oder junge Katze lahmt", "Berührungsempfindlich am Rücken oder an den Gliedmaßen", "Bewegt sich ungern, springt nicht mehr", "Wachstum stockt oder Gelenke wirken verdickt"]},
+     "vo": "Warnzeichen: Lahmt ein junger Hund oder eine junge Katze, ist berührungsempfindlich oder bewegt sich ungern – dann kein Fütterungsexperiment mehr, sondern mit dem Futterplan in die Tierarztpraxis.",
+     "captions": ["Warnzeichen: Lahmt ein junger Hund oder eine junge Katze,", "ist berührungsempfindlich oder bewegt sich ungern –", "dann kein Fütterungsexperiment mehr, sondern mit dem Futterplan in die Tierarztpraxis."]},
+    {"dur": 12, "kicker": "Das Fazit", "title": "Erst die *Menge*, dann das Verhältnis", "sub": "Rechne nach – mit unserem Rationsrechner oder im Artikel: napfgespraeche.de/wissen", "visual": {"type": "title", "url": "napfgespraeche.de/wissen"},
+     "vo": "Erst die Menge, dann das Verhältnis. Rechne nach – mit unserem Rationsrechner oder mit uns gemeinsam. Den ganzen Artikel findest du auf napfgespraeche.de.",
+     "captions": ["Erst die Menge, dann das Verhältnis.", "Rechne nach – mit unserem Rationsrechner oder mit uns gemeinsam.", "Den ganzen Artikel findest du auf napfgespraeche.de."]}
+  ]
+}

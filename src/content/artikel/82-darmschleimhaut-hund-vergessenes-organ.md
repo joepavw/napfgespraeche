@@ -9,6 +9,8 @@ topics: ["Darm & Mikrobiom", "Leaky Gut", "Ballaststoffe", "Stress & Verhalten"]
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 8
+video:
+  duration: 182
 takeaways:
   - "Die Darmschleimhaut (Mucosa) ist das Fundament der Verdauung: Ohne stabile Schleimhaut arbeitet das Mikrobiom nicht, Nährstoffe kommen schlecht an, Stress schlägt sofort durch."
   - "Bild der Folge: Die Darmwand ist eine Schleusenwand aus einzelnen Segmenten (Enterozyten). Dazwischen sitzen Schleusentore (Tight Junctions), der Schleusenwärter heißt Zonulin."

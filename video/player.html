@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Napfgespräche Erklärvideo</title>
+<style>
+  :root{--bg:#0f151b;--surface:#171f27;--surface2:#222c36;--text:#fff;--muted:#b5b3b8;--accent:#f5357e;--accent2:#f8729f;--accent3:#fba3c1;--line:rgba(255,255,255,.16);--ok:#5ad38c;--warn:#f5b23a}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:var(--text);font-family:"Poppins",system-ui,sans-serif;font-size:32px;line-height:1.35}
+  body{position:relative}
+  .bgglow{position:absolute;inset:0;background:radial-gradient(900px 600px at 15% 10%,rgba(245,53,126,.14),transparent 60%),radial-gradient(800px 500px at 90% 90%,rgba(245,53,126,.08),transparent 60%)}
+  .brandbar{position:absolute;top:44px;left:80px;right:80px;display:flex;align-items:center;justify-content:space-between;font-size:24px;color:var(--muted)}
+  .brandbar .l{display:flex;align-items:center;gap:16px;font-weight:600;color:var(--text)}
+  .brandbar img{width:44px;height:44px;border-radius:10px}
+  .brandbar .ep{letter-spacing:.14em;text-transform:uppercase;font-size:20px;color:var(--accent2)}
+  .progress{position:absolute;left:0;right:0;bottom:0;height:8px;background:rgba(255,255,255,.08)}
+  .progress i{display:block;height:100%;background:var(--accent)}
+  .scene{position:absolute;inset:0;padding:150px 80px 170px;display:none}
+  .scene.on{display:block}
+  .kicker{font-size:22px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent2);margin-bottom:18px;font-weight:600}
+  h1{font-size:64px;line-height:1.1;font-weight:700;margin-bottom:28px;max-width:1500px}
+  h1 em,h2 em,.big em{font-style:normal;color:var(--accent)}
+  .sub{font-size:34px;color:var(--muted);max-width:1400px}
+  .caption{position:absolute;left:50%;bottom:52px;transform:translateX(-50%);max-width:1560px;background:rgba(15,21,27,.86);border:1px solid var(--line);border-radius:16px;padding:18px 34px;font-size:34px;line-height:1.35;text-align:center;backdrop-filter:blur(6px)}
+  .caption:empty{display:none}
+  .it{opacity:0;transform:translateY(22px)}
+  /* layouts */
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:34px 40px}
+  .card h3{font-size:30px;color:var(--accent2);margin-bottom:14px;letter-spacing:.06em;text-transform:uppercase}
+  ul.list{list-style:none;display:flex;flex-direction:column;gap:18px}
+  ul.list li{display:flex;gap:20px;align-items:flex-start;font-size:34px}
+  ul.list li b{color:var(--text)}
+  ul.list li .n{flex:0 0 52px;height:52px;border-radius:50%;background:var(--accent);color:var(--bg);display:grid;place-items:center;font-weight:700;font-size:26px}
+  ul.list li .x{flex:0 0 52px;height:52px;border-radius:50%;background:rgba(255,255,255,.08);display:grid;place-items:center;font-size:28px}
+  ul.list.ok li .x{background:rgba(90,211,140,.18);color:var(--ok)}
+  ul.list.no li .x{background:rgba(245,53,126,.18);color:var(--accent)}
+  .stats{display:flex;gap:40px;margin-top:10px}
+  .stat{flex:1;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:40px}
+  .stat .big{font-size:110px;font-weight:700;line-height:1;color:var(--text)}
+  .stat .big small{font-size:40px;color:var(--muted);font-weight:500}
+  .stat .lab{font-size:28px;color:var(--muted);margin-top:14px}
+  .stat.hot .big{color:var(--accent)}
+  .stat.good .big{color:var(--ok)}
+  .flow{display:flex;gap:26px;align-items:stretch;margin-top:10px}
+  .step{flex:1;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:30px 30px;position:relative}
+  .step .n{display:inline-grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--accent);color:var(--bg);font-weight:700;font-size:28px;margin-bottom:16px}
+  .step h4{font-size:32px;margin-bottom:10px}
+  .step p{font-size:26px;color:var(--muted);line-height:1.4}
+  .step:not(:last-child)::after{content:"›";position:absolute;right:-24px;top:50%;transform:translateY(-50%);font-size:60px;color:var(--accent2)}
+  .flow.v{flex-direction:column;gap:18px}
+  .flow.v .step{display:flex;gap:26px;align-items:center;padding:22px 30px}
+  .flow.v .step .n{margin:0;flex:0 0 56px}
+  .flow.v .step:not(:last-child)::after{content:"";}
+  table.t{width:100%;border-collapse:collapse;font-size:30px;margin-top:6px}
+  table.t th,table.t td{text-align:left;padding:18px 22px;border-bottom:1px solid var(--line);vertical-align:top}
+  table.t th{color:var(--accent2);font-size:24px;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+  table.t td:first-child{font-weight:600;white-space:nowrap}
+  table.t td{color:var(--muted)}
+  table.t td:first-child{color:var(--text)}
+  .quote{font-size:58px;font-weight:600;line-height:1.2;max-width:1500px;margin-top:40px}
+  .quote em{font-style:normal;color:var(--accent)}
+  .center{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;height:100%;padding-bottom:40px}
+  .center img.logo{width:160px;height:160px;border-radius:36px;margin-bottom:40px}
+  .center h1{max-width:1500px}
+  .center .host{display:flex;gap:28px;align-items:center;margin-top:30px}
+  .center .host img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid var(--accent)}
+  .center .host span{font-size:30px;color:var(--muted)}
+  .url{display:inline-block;border:2px solid var(--accent);color:var(--accent);border-radius:12px;padding:14px 30px;font-size:34px;font-weight:600;margin-top:36px}
+  /* wall visual */
+  .wall{display:flex;gap:0;align-items:flex-end;justify-content:center;margin:30px 0 10px;height:300px}
+  .cell{width:150px;height:240px;background:linear-gradient(180deg,#2a3744,#1b2531);border:2px solid var(--line);border-radius:16px 16px 6px 6px;position:relative}
+  .cell::before{content:"";position:absolute;top:18px;left:18px;right:18px;height:38px;border-radius:999px;background:rgba(245,53,126,.35)}
+  .gate{width:34px;height:240px;position:relative}
+  .gate i{position:absolute;left:50%;top:40px;bottom:0;width:10px;margin-left:-5px;background:var(--ok);border-radius:6px;transform-origin:top center;transition:none}
+  .gate.open i{background:var(--accent);transform:rotate(55deg)}
+  .particle{position:absolute;width:22px;height:22px;border-radius:50%;background:var(--warn)}
+  .legend{display:flex;gap:40px;justify-content:center;font-size:28px;color:var(--muted);margin-top:14px}
+  .legend b{color:var(--text)}
+  .legend i{display:inline-block;width:18px;height:18px;border-radius:50%;margin-right:10px;vertical-align:-2px}
+  .check{display:grid;grid-template-columns:1fr 1fr;gap:16px 40px;margin-top:10px}
+  .check div{display:flex;gap:18px;align-items:center;font-size:30px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 24px}
+  .check div i{flex:0 0 40px;height:40px;border:2px solid var(--line);border-radius:10px;display:grid;place-items:center;color:var(--ok);font-style:normal;font-weight:700;font-size:26px}
+  .check div.yes i{border-color:var(--ok);background:rgba(90,211,140,.15)}
+  .versus{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:10px}
+  .versus .card.bad{border-color:rgba(245,53,126,.5)}
+  .versus .card.good{border-color:rgba(90,211,140,.5)}
+  .versus .card.good h3{color:var(--ok)}
+  .versus .card.bad h3{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="bgglow"></div>
+<div class="brandbar"><div class="l"><img src="../public/images/logo.png" alt="">Napfgespräche</div><div class="ep" id="epl"></div></div>
+<div id="stage"></div>
+<div class="caption" id="cap"></div>
+<div class="progress"><i id="prog"></i></div>
+<script>
+// ---------- rendering of scenes from spec ----------
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<em>$1</em>').replace(/&lt;(\/?small)&gt;/g,'<$1>');
+let SPEC = null, scenes = [], total = 0;
+
+function build(spec){
+  SPEC = spec; const stage = document.getElementById('stage'); stage.innerHTML = '';
+  document.getElementById('epl').textContent = spec.episodeLabel || '';
+  let t0 = 0; scenes = [];
+  spec.scenes.forEach((s, idx) => {
+    const el = document.createElement('section'); el.className = 'scene'; el.dataset.i = idx;
+    let html = '';
+    const head = (s.kicker ? `<div class="kicker it" data-d="0">${md(s.kicker)}</div>` : '') + (s.title ? `<h1 class="it" data-d="0.25">${md(s.title)}</h1>` : '');
+    const v = s.visual || {type:'none'};
+    switch (v.type) {
+      case 'title':
+        html = `<div class="center">${v.logo!==false?'<img class="logo it" data-d="0" src="../public/images/logo.png" alt="">':''}${s.kicker?`<div class="kicker it" data-d="0.2">${md(s.kicker)}</div>`:''}<h1 class="it" data-d="0.45">${md(s.title)}</h1>${s.sub?`<p class="sub it" data-d="0.9">${md(s.sub)}</p>`:''}${v.hosts?`<div class="host it" data-d="1.2"><img src="../public/images/joe-rahn.jpg" alt=""><img src="../public/images/sabine.jpg" alt=""><span>mit Joe Rahn &amp; Sabine Thöne-Groß</span></div>`:''}${v.url?`<div class="url it" data-d="1.4">${esc(v.url)}</div>`:''}</div>`;
+        break;
+      case 'list':
+        html = head + `<ul class="list ${v.mode||''}">` + v.items.map((it,i)=>`<li class="it" data-d="${0.6+i*v.stagger}"><span class="${v.mode?'x':'n'}">${v.mode==='ok'?'✓':v.mode==='no'?'✕':i+1}</span><span>${md(it)}</span></li>`).join('') + '</ul>' + (s.sub?`<p class="sub it" data-d="${0.8+v.items.length*v.stagger}" style="margin-top:34px">${md(s.sub)}</p>`:'');
+        break;
+      case 'stats':
+        html = head + '<div class="stats">' + v.items.map((it,i)=>`<div class="stat ${it.tone||''} it" data-d="${0.6+i*0.9}"><div class="big">${md(it.value)}${it.unit?`<small> ${esc(it.unit)}</small>`:''}</div><div class="lab">${md(it.label)}</div></div>`).join('') + '</div>' + (s.sub?`<p class="sub it" data-d="${1+v.items.length*0.9}" style="margin-top:36px">${md(s.sub)}</p>`:'');
+        break;
+      case 'flow':
+        html = head + `<div class="flow ${v.vertical?'v':''}">` + v.items.map((it,i)=>`<div class="step it" data-d="${0.6+i*v.stagger}"><span class="n">${i+1}</span><div><h4>${md(it.t)}</h4><p>${md(it.p)}</p></div></div>`).join('') + '</div>';
+        break;
+      case 'table':
+        html = head + `<table class="t"><thead><tr>${v.head.map(h=>`<th>${md(h)}</th>`).join('')}</tr></thead><tbody>` + v.rows.map((r,i)=>`<tr class="it" data-d="${0.6+i*v.stagger}">${r.map(c=>`<td>${md(c)}</td>`).join('')}</tr>`).join('') + '</tbody></table>';
+        break;
+      case 'versus':
+        html = head + `<div class="versus"><div class="card bad it" data-d="0.6"><h3>${md(v.left.h)}</h3><ul class="list no">${v.left.items.map((it,i)=>`<li class="it" data-d="${1+i*0.5}"><span class="x">✕</span><span>${md(it)}</span></li>`).join('')}</ul></div><div class="card good it" data-d="${1.2+v.left.items.length*0.5}"><h3>${md(v.right.h)}</h3><ul class="list ok">${v.right.items.map((it,i)=>`<li class="it" data-d="${1.6+v.left.items.length*0.5+i*0.5}"><span class="x">✓</span><span>${md(it)}</span></li>`).join('')}</ul></div></div>`;
+        break;
+      case 'check':
+        html = head + '<div class="check">' + v.items.map((it,i)=>`<div class="it ${v.yes&&v.yes.includes(i)?'yes':''}" data-d="${0.5+i*v.stagger}"><i>${v.yes&&v.yes.includes(i)?'✓':''}</i><span>${md(it)}</span></div>`).join('') + '</div>' + (s.sub?`<p class="sub it" data-d="${0.9+v.items.length*v.stagger}" style="margin-top:30px">${md(s.sub)}</p>`:'');
+        break;
+      case 'quote':
+        html = head + `<p class="quote it" data-d="0.5">${md(v.text)}</p>` + (s.sub?`<p class="sub it" data-d="1.6" style="margin-top:40px">${md(s.sub)}</p>`:'');
+        break;
+      case 'wall': {
+        const n = v.cells || 7; let w = '<div class="wall it" data-d="0.5">';
+        for (let i=0;i<n;i++){ w += `<div class="cell"></div>`; if (i<n-1) w += `<div class="gate" data-g="${i}"><i></i></div>`; }
+        w += '</div>';
+        html = head + w + `<div class="legend it" data-d="1"><span><i style="background:#2a3744;border:1px solid var(--line)"></i><b>Enterozyten</b> – die Segmente</span><span><i style="background:var(--ok)"></i><b>Tight Junctions</b> – die Schleusentore</span><span><i style="background:var(--warn)"></i>was nicht hinein soll</span></div>` + (s.sub?`<p class="sub it" data-d="1.4" style="margin-top:30px;text-align:center;max-width:none">${md(s.sub)}</p>`:'');
+        break; }
+      default:
+        html = head + (s.sub?`<p class="sub it" data-d="0.7">${md(s.sub)}</p>`:'');
+    }
+    el.innerHTML = html; stage.appendChild(el);
+    // captions: proportional to characters
+    const chunks = s.captions || [];
+    const totalChars = chunks.reduce((a,c)=>a+c.length,0) || 1;
+    let ct = 0.15; const caps = chunks.map(c => { const d = (s.dur-0.4) * c.length/totalChars; const o = {text:c, start:ct, end:ct+d}; ct += d; return o; });
+    scenes.push({el, start:t0, dur:s.dur, caps, spec:s});
+    t0 += s.dur;
+  });
+  total = t0;
+  return total;
+}
+
+function ease(x){ return 1 - Math.pow(1-x, 3); }
+
+window.__seek = function(t){
+  const sc = scenes.find(s => t >= s.start && t < s.start + s.dur) || scenes[scenes.length-1];
+  scenes.forEach(s => s.el.classList.toggle('on', s===sc));
+  const lt = t - sc.start;
+  // fade in/out of whole scene
+  const fin = Math.min(1, lt/0.4), fout = Math.min(1, (sc.dur - lt)/0.4);
+  sc.el.style.opacity = Math.max(0, Math.min(fin, fout));
+  sc.el.querySelectorAll('.it').forEach(e => {
+    const d = parseFloat(e.dataset.d||0); const p = Math.max(0, Math.min(1, (lt-d)/0.6)); const q = ease(p);
+    e.style.opacity = q; e.style.transform = `translateY(${(1-q)*22}px)`;
+  });
+  // wall animation: gates open progressively after `openAt`, particles fall through
+  const wall = sc.el.querySelector('.wall');
+  if (wall) {
+    const v = sc.spec.visual; const openAt = v.openAt ?? 6, closeAt = v.closeAt;
+    wall.querySelectorAll('.gate').forEach((g,i) => {
+      const o = lt > openAt + i*0.35 && !(closeAt && lt > closeAt + i*0.3);
+      g.classList.toggle('open', o);
+      let ps = g.querySelectorAll('.particle');
+      if (o) { if (!ps.length) { for (let k=0;k<2;k++){ const p=document.createElement('span'); p.className='particle'; g.appendChild(p);} ps = g.querySelectorAll('.particle'); }
+        ps.forEach((p,k)=>{ const tt = (lt - (openAt + i*0.35) + k*0.7) % 1.6; p.style.left = '6px'; p.style.top = (-40 + tt*200) + 'px'; p.style.opacity = tt < 1.4 ? 1 : 0; });
+      } else ps.forEach(p=>p.remove());
+    });
+  }
+  const cap = sc.caps.find(c => lt >= c.start && lt < c.end);
+  document.getElementById('cap').textContent = cap ? cap.text : '';
+  document.getElementById('prog').style.width = (100*t/total) + '%';
+};
+window.__load = function(spec){ return build(spec); };
+window.__total = () => total;
+window.__sceneBounds = () => scenes.map(s => [s.start, s.dur]);
+window.__captions = () => scenes.flatMap(s => s.caps.map(c => ({start: s.start + c.start, end: s.start + c.end, text: c.text})));
+</script>
+</body>
+</html>

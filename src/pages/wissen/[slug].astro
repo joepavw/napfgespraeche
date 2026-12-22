@@ -23,6 +23,10 @@ const schema = [
   { '@type': 'PodcastEpisode', name: d.episodeTitle, url: d.episodeUrl, episodeNumber: d.episode, partOfSeries: { '@id': 'https://napfgespraeche.de/#podcast' } },
   podcastSeries, faqSchema(d.faq), ...authorIds,
 ];
+const video = d.video ? { src: `/videos/${post.id}.mp4`, poster: `/videos/${post.id}.jpg`, vtt: `/videos/${post.id}.vtt`, iso: `PT${Math.floor(d.video.duration / 60)}M${Math.round(d.video.duration % 60)}S`, min: `${Math.floor(d.video.duration / 60)}:${String(Math.round(d.video.duration % 60)).padStart(2, '0')}` } : null;
+if (video) schema.push({ '@type': 'VideoObject', '@id': url + '#video', name: `Erklärvideo: ${d.title}`, description: d.description, thumbnailUrl: 'https://napfgespraeche.de' + video.poster,
+  uploadDate: (d.updated ?? d.pubDate).toISOString().slice(0, 10), duration: video.iso, contentUrl: 'https://napfgespraeche.de' + video.src, inLanguage: 'de',
+  publisher: { '@id': 'https://napfgespraeche.de/#organization' }, isPartOf: { '@id': url + '#article' } });
 const toc = headings.filter((h) => h.depth === 2);
 const related = (await getCollection('artikel', ({ data, id }) => !data.draft && id !== post.id && data.topics.some((t) => d.topics.includes(t)))).slice(0, 3);
 ---
@@ -46,6 +50,16 @@ const related = (await getCollection('artikel', ({ data, id }) => !data.draft &&
         <a class="btn" href="#wissenschat" data-chat-prefill={`Zu Folge #${d.episode} „${d.episodeTitle}“: `}>Frage zur Folge stellen</a>
       </div>
     </header>
+
+    {video && (
+      <figure class="art__video">
+        <video controls preload="metadata" playsinline poster={video.poster} crossorigin="anonymous">
+          <source src={video.src} type="video/mp4" />
+          <track kind="subtitles" src={video.vtt} srclang="de" label="Deutsch" default={!d.video.hasAudio} />
+        </video>
+        <figcaption>Erklärvideo in {video.min} Minuten – die Kernaussagen der Folge{!d.video.hasAudio && ' (mit Untertiteln, Vertonung folgt)'}.</figcaption>
+      </figure>
+    )}
 
     <CommunityInvite variant="short" topic={d.topics[0]} />
 
@@ -121,6 +135,9 @@ const related = (await getCollection('artikel', ({ data, id }) => !data.draft &&
   .art__topics a { padding: 1px 10px; border: 1px solid var(--color-divider); border-radius: 999px; color: var(--color-text); text-decoration: none; }
   .art__topics a:hover { border-color: var(--color-accent); }
   .art__actions { margin-top: var(--space-5); display: flex; gap: 12px; flex-wrap: wrap; }
+  .art__video { margin: var(--space-6) 0 0; }
+  .art__video video { width: 100%; aspect-ratio: 16 / 9; border-radius: var(--radius-lg); background: #0f151b; border: 1px solid var(--color-divider); display: block; }
+  .art__video figcaption { font-size: 14px; color: var(--color-neutral-700); margin-top: 8px; }
   .art__takeaways { margin: var(--space-6) 0; padding: 22px 26px; border-radius: var(--radius-lg); background: var(--color-surface); border: 1px solid var(--color-divider); }
   .art__takeaways h2 { font-size: 18px; margin-bottom: 10px; color: var(--color-accent); }
   .art__takeaways ul { padding-left: 20px; display: flex; flex-direction: column; gap: 8px; line-height: 1.55; }

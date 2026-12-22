@@ -1,0 +1,44 @@
+{
+  "episodeLabel": "Wissen aus Folge #70",
+  "posterAt": 3,
+  "scenes": [
+    {"dur": 14, "kicker": "Napfgespräche · Erklärvideo", "title": "Wenn der Bauch den Kopf steuert: Darm, Entzündung und *Verhalten*", "sub": "„Der war früher nie so“", "visual": {"type": "title", "hosts": true},
+     "vo": "Am Anfang war er so lieb. Nach Wochen oder Monaten: Unsicherheit, Reizbarkeit, plötzliche Aggression. Der war früher nie so. Drei Minuten darüber, warum die Ursache oft im Bauch liegt – und Erziehung dann keine Chance hat.",
+     "captions": ["Am Anfang war er so lieb.", "Nach Wochen oder Monaten: Unsicherheit, Reizbarkeit, plötzliche Aggression.", "Der war früher nie so.", "Drei Minuten darüber, warum die Ursache oft im Bauch liegt – und Erziehung dann keine Chance hat."]},
+    {"dur": 14, "kicker": "Der Satz der Folge", "visual": {"type": "quote", "text": "Verhalten ist keine Frage des *Gehorsams*, sondern der *Versorgung*. Wer das Futter versteht, versteht den Hund."}, "sub": "– Joe Rahn, Tierpsychologe",
+     "vo": "Joe hat diesen Fall in der Tierpsychologie so oft gesehen, dass er nicht mehr an Korrektur glaubt, wenn die Biochemie dagegen arbeitet. Verhalten ist keine Frage des Gehorsams, sondern der Versorgung.",
+     "captions": ["Joe hat diesen Fall so oft gesehen, dass er nicht mehr an Korrektur glaubt,", "wenn die Biochemie dagegen arbeitet.", "Verhalten ist keine Frage des Gehorsams, sondern der Versorgung."]},
+    {"dur": 34, "kicker": "Die stille Kaskade", "title": "Vom Blähbauch zum Angsthund – in fünf Schritten", "visual": {"type": "flow", "stagger": 0.9, "items": [
+      {"t": "Dysbiose", "p": "SIBO oder BAM: falsche Bakterien bilden Lipopolysaccharide (LPS)"},
+      {"t": "Leaky Gut", "p": "Durch die undichte Darmwand gelangen sie ins Blut"},
+      {"t": "Zytokine", "p": "Immun-Botenstoffe feuern wie Brandherde ins Nervensystem"},
+      {"t": "Neuroinflammation", "p": "Die Mikroglia – Putzzellen des Gehirns – reagieren über"},
+      {"t": "Verschobene Balance", "p": "Amygdala unter Dauerstrom, präfrontaler Cortex gehemmt"}]},
+     "vo": "Die Kaskade beginnt mit einer Fehlbesiedlung – SIBO oder BAM. Die falschen Bakterien bilden Lipopolysaccharide. Durch die undicht gewordene Darmwand gelangen sie ins Blut. Das Immunsystem antwortet mit Zytokinen – Botenstoffen, die dauerhaft erhöht wie Brandherde ins Nervensystem feuern. Die Mikroglia, die Putzzellen des Gehirns, reagieren über: eine stille Entzündung im Kopf. Und die verschiebt die Balance: Das Angstzentrum, die Amygdala, steht unter Dauerstrom. Der präfrontale Cortex, zuständig für Impulskontrolle, wird gehemmt. Ängstlich, schreckhaft, reizbar – oder lethargisch und apathisch.",
+     "captions": ["Die Kaskade beginnt mit einer Fehlbesiedlung – SIBO oder BAM.", "Die falschen Bakterien bilden Lipopolysaccharide.", "Durch die undicht gewordene Darmwand gelangen sie ins Blut.", "Das Immunsystem antwortet mit Zytokinen – Botenstoffen, die wie Brandherde ins Nervensystem feuern.", "Die Mikroglia, die Putzzellen des Gehirns, reagieren über: eine stille Entzündung im Kopf.", "Das Angstzentrum, die Amygdala, steht unter Dauerstrom.", "Der präfrontale Cortex, zuständig für Impulskontrolle, wird gehemmt.", "Ängstlich, schreckhaft, reizbar – oder lethargisch und apathisch."]},
+    {"dur": 30, "kicker": "Epigenetik", "title": "Der *Aktenschrank*: Gene sind da – aber welche Schublade ist offen?", "visual": {"type": "versus",
+      "left": {"h": "Die DNA", "items": ["der Apothekerschrank – jede Schublade ein Gen", "Inhalt bleibt ein Leben lang gleich", "allein sagt sie wenig über Verhalten"]},
+      "right": {"h": "Die Epigenetik", "items": ["entscheidet, welche Schubladen offen oder zu sind", "hört auf Ernährung, Stress, Entzündung, Mikrobiom, Bindung", "verändert sich im Leben – und kann vererbt werden"]}},
+     "vo": "Hier kommt ein Begriff ins Spiel, den viele Halter nicht auf dem Schirm haben: Epigenetik. Stell dir das Erbgut wie einen Apothekerschrank vor – jede Schublade ein Gen. Der Inhalt bleibt gleich. Die Epigenetik entscheidet, welche Schubladen offen sind und welche verschlossen bleiben. Und diese Schlösser hören auf die Umwelt: Ernährung, Stress, Entzündung, das Mikrobiom, Bindung, frühe Prägung. Dauerhafte Darmprobleme können solche Schalter umlegen – die Stressachse wird anders justiert. Deshalb braucht der Hund zuerst biologische Hilfe, nicht mehr Erziehung.",
+     "captions": ["Hier kommt ein Begriff ins Spiel, den viele Halter nicht auf dem Schirm haben: Epigenetik.", "Stell dir das Erbgut wie einen Apothekerschrank vor – jede Schublade ein Gen.", "Der Inhalt bleibt gleich. Die Epigenetik entscheidet, welche Schubladen offen sind.", "Und diese Schlösser hören auf die Umwelt:", "Ernährung, Stress, Entzündung, das Mikrobiom, Bindung, frühe Prägung.", "Dauerhafte Darmprobleme können solche Schalter umlegen.", "Deshalb braucht der Hund zuerst biologische Hilfe, nicht mehr Erziehung."]},
+    {"dur": 26, "kicker": "Über Generationen", "title": "Warum manche *Zuchtlinien* auffallen, obwohl genetisch alles stimmt", "visual": {"type": "list", "stagger": 0.9, "items": [
+      "**Transgenerationale Epigenetik**: Die gestresste Hündin gibt ihre Prägung weiter",
+      "Fehlt der Mutter **sekretorisches IgA**, bekommt der Welpe über die Biestmilch keinen Schleimhautschutz",
+      "Vieles, was als **Rassedisposition** gilt, ist Genexpression – geformt durch Epigenetik",
+      "Die **ersten Lebenswochen** sind das Fenster für Resilienz, Sozialkompetenz, Stressverarbeitung"]},
+     "vo": "Und das geht über Generationen. Eine gestresste Hündin gibt ihre Prägung an die Welpen weiter. Fehlt ihr sekretorisches IgA, der Schleimhautschutz, kommt es auch über die Biestmilch nicht beim Welpen an – er startet mit einer schwächeren Darmbarriere. Das erklärt, warum manche Zuchtlinien mit Verhaltensproblemen auffallen, obwohl genetisch alles in Ordnung scheint. Die ersten Lebenswochen sind das Fenster: gute Ernährung, stabile Bindung, Ruhe, gesunde Muttertiere.",
+     "captions": ["Und das geht über Generationen. Eine gestresste Hündin gibt ihre Prägung an die Welpen weiter.", "Fehlt ihr sekretorisches IgA, kommt der Schleimhautschutz auch über die Biestmilch nicht an –", "der Welpe startet mit einer schwächeren Darmbarriere.", "Das erklärt, warum manche Zuchtlinien mit Verhaltensproblemen auffallen,", "obwohl genetisch alles in Ordnung scheint.", "Die ersten Lebenswochen sind das Fenster: Ernährung, Bindung, Ruhe, gesunde Muttertiere."]},
+    {"dur": 30, "kicker": "Die Kaskade ist kein Schicksal", "title": "Sechs Hebel – je früher, desto besser", "visual": {"type": "table", "stagger": 0.7, "head": ["Hebel", "Wirkung"], "rows": [
+      ["Hochverdauliche Ernährung", "weniger Futter für Fehlkeime im Dünndarm"],
+      ["Resistente Stärke", "wird erst im Dickdarm fermentiert – dort, wo die richtigen Bakterien sitzen"],
+      ["Präbiotische Fasern", "fördern Butyrat, den Treibstoff der Darmzellen"],
+      ["Omega-3", "entzündungshemmend und -modulierend"],
+      ["B12, Zink, Cholin", "Bausteine für Nerven und Schleimhaut"],
+      ["Weniger Alltagsstress", "damit Adrenalin, Serotonin und Dopamin wieder reguliert werden können"]]},
+     "vo": "Die gute Nachricht: Die Kaskade ist kein Schicksal. Sechs Hebel: hochverdauliche Ernährung, damit Fehlkeime weniger Futter finden. Resistente Stärke, die erst im Dickdarm fermentiert wird. Präbiotische Fasern für Butyrat. Omega-3 gegen die Entzündung. B12, Zink und Cholin für Nerven und Schleimhaut. Und weniger Stress im Alltag – damit das Gehirn Adrenalin, Serotonin und Dopamin wieder regulieren kann. Je früher, desto besser: Je länger die Kaskade läuft, desto fester brennen sich die Muster ein.",
+     "captions": ["Die gute Nachricht: Die Kaskade ist kein Schicksal. Sechs Hebel:", "Hochverdauliche Ernährung, damit Fehlkeime weniger Futter finden.", "Resistente Stärke, die erst im Dickdarm fermentiert wird. Präbiotische Fasern für Butyrat.", "Omega-3 gegen die Entzündung. B12, Zink und Cholin für Nerven und Schleimhaut.", "Und weniger Stress im Alltag – damit das Gehirn die Botenstoffe wieder regulieren kann.", "Je länger die Kaskade läuft, desto fester brennen sich die Muster ein."]},
+    {"dur": 14, "kicker": "Das Fazit", "title": "Gene sind ein Angebot. Die *Umwelt* entscheidet, was daraus wird.", "sub": "Der ganze Artikel mit Studien: napfgespraeche.de/wissen", "visual": {"type": "title", "url": "napfgespraeche.de/wissen"},
+     "vo": "Die Forschung steht hier am Anfang – aber sie zeigt schon: Verhalten ist viel weniger genetisch fixiert als gedacht. Gene sind ein Angebot. Die Umwelt entscheidet, was daraus wird. Und die Umwelt beginnt im Napf.",
+     "captions": ["Die Forschung steht am Anfang – aber sie zeigt schon:", "Verhalten ist viel weniger genetisch fixiert als gedacht.", "Gene sind ein Angebot. Die Umwelt entscheidet, was daraus wird. Und die Umwelt beginnt im Napf."]}
+  ]
+}

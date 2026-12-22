@@ -1,0 +1,51 @@
+{
+  "episodeLabel": "Wissen aus Folge #98",
+  "posterAt": 3,
+  "scenes": [
+    {"dur": 14, "kicker": "Napfgespräche · Erklärvideo", "title": "Die Ausschlussdiät-Falle: Warum *„hypoallergenes“* Futter so oft versagt", "sub": "Acht Wochen Disziplin – und der Hund kratzt sich weiter", "visual": {"type": "title", "hosts": true},
+     "vo": "Acht Wochen Disziplin, der Hund kratzt sich immer noch, und am Ende heißt es: War wohl doch keine Futterallergie. Dabei lag oft nur das falsche Futter im Napf. Drei Minuten über die Ausschlussdiät-Falle.",
+     "captions": ["Acht Wochen Disziplin, der Hund kratzt sich immer noch,", "und am Ende heißt es: War wohl doch keine Futterallergie.", "Dabei lag oft nur das falsche Futter im Napf. Drei Minuten über die Ausschlussdiät-Falle."]},
+    {"dur": 22, "kicker": "Das Etikett", "title": "„Hypoallergen“ darf *jeder* draufschreiben", "visual": {"type": "versus",
+      "left": {"h": "Reine Werbeaussage", "items": ["„hypoallergen“ – kein geschützter Begriff", "„sensitiv“, „getreidefrei“, „Monoprotein“", "kein Siegel, keine Prüfung"]},
+      "right": {"h": "Reguliertes Produkt", "items": ["„Diätfuttermittel“ steht auf der Packung", "ein Fütterungszeitraum ist angegeben (meist 3–8 Wochen)", "Zweck ist rechtlich festgelegt"]}},
+     "vo": "Hypoallergen ist kein geschützter Begriff. Jeder Hersteller darf ihn auf die Tüte drucken – genauso wie sensitiv oder Monoprotein. Ein reguliertes Produkt erkennst du an zwei Worten und einer Zahl: Diätfuttermittel auf der Packung und eine angegebene Fütterungsdauer, meist drei bis acht Wochen. Fehlt beides, hältst du Marketing in der Hand.",
+     "captions": ["Hypoallergen ist kein geschützter Begriff.", "Jeder Hersteller darf ihn auf die Tüte drucken – genauso wie sensitiv oder Monoprotein.", "Ein reguliertes Produkt erkennst du an zwei Worten und einer Zahl:", "Diätfuttermittel auf der Packung und eine Fütterungsdauer, meist drei bis acht Wochen.", "Fehlt beides, hältst du Marketing in der Hand."]},
+    {"dur": 26, "kicker": "Die Biologie", "title": "Nur zwei Wege machen Futter wirklich *allergiearm*", "visual": {"type": "flow", "stagger": 1.2, "items": [
+      {"t": "Hydrolyse", "p": "Das Eiweiß wird so klein zerlegt, dass das Immunsystem es nicht mehr als Feind erkennt."},
+      {"t": "Novel Protein", "p": "Eine Tierart, die dieser Hund noch nie gefressen hat – Pferd, Känguru, Insekt. „Neu“ ist individuell."}]},
+     "sub": "Lamm und Reis waren vor 20 Jahren neu. Heute stehen sie in jedem zweiten Futter.",
+     "vo": "Eine Allergie richtet sich gegen Eiweißstrukturen, die das Immunsystem kennt. Also gibt es nur zwei Wege: Entweder man zerlegt das Eiweiß per Hydrolyse so klein, dass es nicht mehr erkannt wird. Oder man füttert ein Protein, das dieser Hund noch nie gefressen hat – ein echtes Novel Protein. Und neu ist individuell: Lamm und Reis waren vor zwanzig Jahren neu. Heute stehen sie in jedem zweiten Futter.",
+     "captions": ["Eine Allergie richtet sich gegen Eiweißstrukturen, die das Immunsystem kennt.", "Also gibt es nur zwei Wege:", "Entweder man zerlegt das Eiweiß per Hydrolyse so klein, dass es nicht mehr erkannt wird.", "Oder man füttert ein Protein, das dieser Hund noch nie gefressen hat – ein Novel Protein.", "Und neu ist individuell: Lamm und Reis waren vor zwanzig Jahren neu.", "Heute stehen sie in jedem zweiten Futter."]},
+    {"dur": 24, "kicker": "Die Monoprotein-Falle", "title": "„100 % Ente“ – und trotzdem *fünf* Eiweißquellen", "visual": {"type": "list", "stagger": 0.7, "items": [
+      "**„100 % Ente“** heißt: die tierische Quelle ist Ente – mehr nicht",
+      "**Erbsenprotein, Kartoffelprotein, Sojaprotein** dürfen trotzdem drin sein",
+      "Pflanzliche Proteine sind **selbst Allergene**",
+      "Lies die Zutatenliste, nicht die Vorderseite",
+      "Ein Krümel Ente in der „Lachs“-Dose reicht für den Rückfall"]},
+     "vo": "Dann die Monoprotein-Falle. 100 Prozent Ente sagt nur, dass die tierische Quelle Ente ist. Erbsenprotein, Kartoffelprotein oder Soja dürfen trotzdem enthalten sein – und genau die sind selbst potenzielle Allergene. Lies deshalb die Zutatenliste, nie die Vorderseite. Und schon ein Krümel der falschen Tierart reicht für den Rückfall.",
+     "captions": ["Dann die Monoprotein-Falle.", "100 Prozent Ente sagt nur, dass die tierische Quelle Ente ist.", "Erbsen-, Kartoffel- oder Sojaprotein dürfen trotzdem enthalten sein –", "und genau die sind selbst potenzielle Allergene.", "Lies deshalb die Zutatenliste, nie die Vorderseite.", "Schon ein Krümel der falschen Tierart reicht für den Rückfall."]},
+    {"dur": 24, "kicker": "Was DNA-Tests gefunden haben", "title": "Drin ist nicht, was draufsteht", "visual": {"type": "stats", "items": [
+      {"value": "10 <small>von</small> 40", "label": "Spezialfutter enthielten genau die deklarierten Tierarten (Ricci 2018)", "tone": "hot"},
+      {"value": "23", "label": "Produkte mit Tierarten, die nicht auf der Packung standen", "tone": "hot"},
+      {"value": "33–83 %", "label": "Spannweite der Verunreinigung in den untersuchten Studien", "tone": ""}]},
+     "sub": "Frei verkäufliche Diäten waren stärker betroffen als tierärztliche.",
+     "vo": "Wie oft stimmt die Packung nicht? DNA-Tests an Spezialfuttern zeigen: In einer italienischen Studie enthielten nur zehn von vierzig Produkten genau das, was draufstand. 23 enthielten Tierarten, die nirgends deklariert waren. Über alle Studien liegt die Verunreinigung zwischen einem Drittel und über 80 Prozent. Frei verkäufliche Diäten waren stärker betroffen als tierärztliche. Deshalb scheitern so viele Ausschlussdiäten am Futter – nicht am Hund.",
+     "captions": ["Wie oft stimmt die Packung nicht? DNA-Tests an Spezialfuttern zeigen:", "In einer italienischen Studie enthielten nur zehn von vierzig Produkten genau das, was draufstand.", "23 enthielten Tierarten, die nirgends deklariert waren.", "Über alle Studien liegt die Verunreinigung zwischen einem Drittel und über 80 Prozent.", "Frei verkäufliche Diäten waren stärker betroffen als tierärztliche.", "Deshalb scheitern so viele Ausschlussdiäten am Futter – nicht am Hund."]},
+    {"dur": 18, "kicker": "Nebenwirkung Fell", "title": "Warum schwarze Hunde unter Hydrolysat *rötlich* werden", "visual": {"type": "list", "stagger": 0.8, "mode": "no", "items": [
+      "**Phenylalanin und Tyrosin** – Bausteine des dunklen Pigments – sind in Hydrolysaten oft knapp",
+      "**Kupfer und Zink** ebenfalls",
+      "Gemessen an schwarzen Labradoren: rötlich, stumpf, dünner"]},
+     "vo": "Eine Nebenwirkung, die kaum jemand kennt: Hydrolysiertes Futter kann dunkles Fell rötlich und stumpf machen. Phenylalanin und Tyrosin, die Bausteine des dunklen Pigments, sind darin oft knapp – ebenso Kupfer und Zink. Gemessen hat man das an schwarzen Labradoren.",
+     "captions": ["Eine Nebenwirkung, die kaum jemand kennt:", "Hydrolysiertes Futter kann dunkles Fell rötlich und stumpf machen.", "Phenylalanin und Tyrosin, die Bausteine des dunklen Pigments, sind oft knapp –", "ebenso Kupfer und Zink. Gemessen hat man das an schwarzen Labradoren."]},
+    {"dur": 26, "kicker": "So gelingt die Ausschlussdiät", "title": "Detektivarbeit in vier Schritten", "visual": {"type": "flow", "stagger": 0.8, "items": [
+      {"t": "Protokoll", "p": "Alles aufschreiben, was der Hund je gefressen hat – inklusive Kauartikel und Leckerli."},
+      {"t": "Eine Quelle", "p": "Ein echtes Novel Protein oder Hydrolysat. Nichts anderes. Kein Krümel vom Hochstuhl."},
+      {"t": "8 Wochen", "p": "Haut braucht Zeit. Besserung oft erst ab Woche 4–6."},
+      {"t": "Provokation", "p": "Altes Futter zurück. Reaktion = Beweis. Diesen Schritt überspringen die meisten."}]},
+     "vo": "So gelingt sie: Erstens, Protokoll – alles aufschreiben, was der Hund je gefressen hat, auch Kauartikel und Leckerli. Zweitens, eine einzige Eiweißquelle, ein echtes Novel Protein oder Hydrolysat, und sonst nichts – kein Krümel vom Hochstuhl. Drittens, acht Wochen durchhalten; Haut braucht Zeit. Viertens, die Provokation: altes Futter zurück. Reagiert der Hund, ist das der Beweis. Diesen Schritt überspringen die meisten.",
+     "captions": ["So gelingt sie: Erstens, Protokoll –", "alles aufschreiben, was der Hund je gefressen hat, auch Kauartikel und Leckerli.", "Zweitens, eine einzige Eiweißquelle – und sonst nichts. Kein Krümel vom Hochstuhl.", "Drittens, acht Wochen durchhalten; Haut braucht Zeit.", "Viertens, die Provokation: altes Futter zurück. Reagiert der Hund, ist das der Beweis.", "Diesen Schritt überspringen die meisten."]},
+    {"dur": 14, "kicker": "Das Fazit", "title": "Nicht der Hund hat versagt – *das Futter* hat gelogen", "sub": "Der ganze Artikel mit Studien und Checkliste: napfgespraeche.de/wissen", "visual": {"type": "title", "url": "napfgespraeche.de/wissen"},
+     "vo": "Wenn eine Ausschlussdiät scheitert, war es selten der Hund. Prüfe die Packung: Diätfuttermittel, Fütterungsdauer, Zutatenliste. Und wenn du unsicher bist – frag uns.",
+     "captions": ["Wenn eine Ausschlussdiät scheitert, war es selten der Hund.", "Prüfe die Packung: Diätfuttermittel, Fütterungsdauer, Zutatenliste.", "Und wenn du unsicher bist – frag uns."]}
+  ]
+}

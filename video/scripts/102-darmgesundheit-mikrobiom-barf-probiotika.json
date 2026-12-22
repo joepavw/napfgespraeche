@@ -1,0 +1,52 @@
+{
+  "episodeLabel": "Wissen aus Folge #102",
+  "posterAt": 3,
+  "scenes": [
+    {"dur": 14, "kicker": "Napfgespräche · Erklärvideo", "title": "Mikrobiom: Was BARF und Probiotika *wirklich* im Darm verändern", "sub": "Drei Sätze, die wir jede Woche hören – und was die Studien dazu sagen", "visual": {"type": "title", "hosts": true},
+     "vo": "Rohfütterung macht den Darm gesund. Probiotika reparieren die Verdauung. Trockenfutter zerstört die Darmflora. Drei Sätze, die wir jede Woche hören. Drei Minuten darüber, was die Studien der letzten Jahre tatsächlich zeigen.",
+     "captions": ["Rohfütterung macht den Darm gesund. Probiotika reparieren die Verdauung.", "Trockenfutter zerstört die Darmflora. Drei Sätze, die wir jede Woche hören.", "Drei Minuten darüber, was die Studien der letzten Jahre tatsächlich zeigen."]},
+    {"dur": 26, "kicker": "Mythos 1", "title": "Roh verändert das Mikrobiom – *messbar.* Aber zum Guten?", "visual": {"type": "versus",
+      "left": {"h": "Was Studien messen", "items": ["Wer im Darm sitzt – die Zusammensetzung", "Mehr Fusobakterien, Clostridien bei Rohfütterung", "Oft ein höherer Dysbiose-Index"]},
+      "right": {"h": "Was sie nicht messen", "items": ["Ob es dem Tier besser geht", "Ob die Veränderung Krankheit oder Anpassung ist", "Ob die Ration überhaupt vollständig war"]}},
+     "vo": "Mythos eins: Roh macht den Darm gesund. Richtig ist: Rohfütterung verändert das Mikrobiom messbar – mehr Fusobakterien, mehr Clostridien, oft ein höherer Dysbiose-Index. Aber gemessen wird, wer im Darm sitzt. Nicht, ob es dem Tier besser geht. Ein auffälliger Index bei einem gesunden, roh gefütterten Hund ist wahrscheinlich Anpassung, nicht Krankheit. Sag deinem Tierarzt vor der Kotuntersuchung, wie du fütterst.",
+     "captions": ["Mythos eins: Roh macht den Darm gesund.", "Richtig ist: Rohfütterung verändert das Mikrobiom messbar –", "mehr Fusobakterien, mehr Clostridien, oft ein höherer Dysbiose-Index.", "Aber gemessen wird, wer im Darm sitzt. Nicht, ob es dem Tier besser geht.", "Ein auffälliger Index beim gesunden Rohfutter-Hund ist wahrscheinlich Anpassung, nicht Krankheit.", "Sag deinem Tierarzt vor der Kotuntersuchung, wie du fütterst."]},
+    {"dur": 20, "kicker": "Der blinde Fleck", "title": "Die *Ration* entscheidet, nicht die Methode", "visual": {"type": "list", "stagger": 0.8, "items": [
+      "Zwei BARF-Hunde können völlig unterschiedlich ernährt sein",
+      "In der Statistik stehen beide unter „roh“",
+      "Fleisch pur ohne Knochen, Innereien, Faser ist keine Rohfütterung – es ist eine halbe Maus",
+      "Dasselbe gilt für „Trockenfutter“: 20 % oder 60 % Stärke ist nicht dieselbe Kategorie"]},
+     "vo": "Der blinde Fleck aller Studien: Zwei BARF-Hunde können völlig unterschiedlich ernährt sein – mit Knochen, Innereien, Faser oder nur mit Muskelfleisch. In der Statistik stehen beide unter roh. Und dasselbe gilt für Trockenfutter mit zwanzig oder sechzig Prozent Stärke. Nicht die Methode entscheidet, sondern die Ration.",
+     "captions": ["Der blinde Fleck aller Studien:", "Zwei BARF-Hunde können völlig unterschiedlich ernährt sein.", "In der Statistik stehen beide unter roh.", "Dasselbe gilt für Trockenfutter mit zwanzig oder sechzig Prozent Stärke.", "Nicht die Methode entscheidet, sondern die Ration."]},
+    {"dur": 28, "kicker": "Mythos 2", "title": "Was Probiotika *können* – und was nicht", "visual": {"type": "stats", "items": [
+      {"value": "32 <small>statt</small> 47", "label": "Stunden akuter Durchfall mit Probiotikum (Nixon 2019, 148 Hunde)", "tone": "good"},
+      {"value": "27 → 19 %", "label": "Durchfallhäufigkeit unter Stress im Tierheim (Rose 2017, 773 Hunde)", "tone": "good"},
+      {"value": "0", "label": "nachweisbarer Zusatznutzen bei chronischen Darmerkrankungen", "tone": "hot"}]},
+     "vo": "Mythos zwei: Probiotika reparieren die Verdauung. Was sie belegt können: Akuten Durchfall verkürzen – im Mittel von 47 auf 32 Stunden. Und Durchfall unter Stress seltener machen, im Tierheim von 27 auf 19 Prozent. Was sie nicht können: bei chronischen Darmerkrankungen einen Zusatznutzen zeigen. Da ist die Studienlage ernüchternd. Probiotika sind ein Werkzeug für akute Situationen – kein Reparaturset für den Darm.",
+     "captions": ["Mythos zwei: Probiotika reparieren die Verdauung.", "Was sie belegt können: Akuten Durchfall verkürzen – im Mittel von 47 auf 32 Stunden.", "Und Durchfall unter Stress seltener machen, im Tierheim von 27 auf 19 Prozent.", "Was sie nicht können: bei chronischen Darmerkrankungen einen Zusatznutzen zeigen.", "Da ist die Studienlage ernüchternd.", "Probiotika sind ein Werkzeug für akute Situationen – kein Reparaturset für den Darm."]},
+    {"dur": 22, "kicker": "Die Katze", "title": "Für die Katze gibt es fast *keine* Daten", "visual": {"type": "list", "stagger": 0.8, "mode": "no", "items": [
+      "Was auf Katzenfutter steht, stammt meist aus Hundestudien",
+      "Die Katze ist ein strikter Fleischfresser – anderes Mikrobiom, andere Fragen",
+      "Das echte Problem im Katzennapf: **Taurin, Arginin, Vitamin A, Arachidonsäure**",
+      "Nicht die Darmflora, sondern die Vollständigkeit der Ration"]},
+     "vo": "Und die Katze? Für sie gibt es fast keine Mikrobiomdaten. Was auf Katzenfutter steht, stammt meist aus Hundestudien. Dabei ist die Katze ein strikter Fleischfresser mit eigenen Fragen. Ihr echtes Problem ist selten die Darmflora, sondern die Vollständigkeit der Ration: Taurin, Arginin, Vitamin A, Arachidonsäure.",
+     "captions": ["Und die Katze? Für sie gibt es fast keine Mikrobiomdaten.", "Was auf Katzenfutter steht, stammt meist aus Hundestudien.", "Dabei ist die Katze ein strikter Fleischfresser mit eigenen Fragen.", "Ihr echtes Problem ist selten die Darmflora, sondern die Vollständigkeit der Ration:", "Taurin, Arginin, Vitamin A, Arachidonsäure."]},
+    {"dur": 22, "kicker": "Mythos 3 – und ein Hinweis", "title": "Rohfleisch kann *resistente Keime* tragen", "visual": {"type": "check", "stagger": 0.5, "yes": [0,1,2,3], "items": [
+      "Rohes Fleisch getrennt lagern und verarbeiten",
+      "Näpfe täglich heiß reinigen",
+      "Hände waschen – auch nach dem Streicheln nach der Mahlzeit",
+      "Bei immungeschwächten Menschen im Haushalt: gegart füttern",
+      "Kein Argument gegen BARF",
+      "Ein Argument für Küchenhygiene"]},
+     "vo": "Noch ein Punkt, den viele überhören: Rohes Fleisch kann resistente Keime tragen – nachgewiesen bei Hunden und auf Oberflächen im Haushalt. Das ist kein Argument gegen BARF. Es ist eines für Küchenhygiene: getrennt lagern, Näpfe heiß reinigen, Hände waschen. Und wo immungeschwächte Menschen im Haushalt leben, gegart füttern.",
+     "captions": ["Noch ein Punkt, den viele überhören:", "Rohes Fleisch kann resistente Keime tragen – nachgewiesen bei Hunden und im Haushalt.", "Das ist kein Argument gegen BARF. Es ist eines für Küchenhygiene:", "getrennt lagern, Näpfe heiß reinigen, Hände waschen.", "Und wo immungeschwächte Menschen im Haushalt leben, gegart füttern."]},
+    {"dur": 26, "kicker": "Was bleibt", "title": "Drei Fragen statt drei Mythen", "visual": {"type": "flow", "stagger": 1, "items": [
+      {"t": "Ist die Ration vollständig?", "p": "Calcium, Spurenelemente, Vitamine – egal ob roh, gekocht oder fertig."},
+      {"t": "Geht es dem Tier gut?", "p": "Kot, Fell, Gewicht, Energie zählen mehr als ein Index im Befund."},
+      {"t": "Gibt es ein konkretes Problem?", "p": "Dann gezielt: Probiotikum bei akutem Durchfall, Diagnostik bei chronischem."}]},
+     "vo": "Was bleibt? Drei Fragen statt drei Mythen. Erstens: Ist die Ration vollständig – egal ob roh, gekocht oder fertig? Zweitens: Geht es dem Tier gut? Kot, Fell, Gewicht und Energie sagen mehr als ein Index im Befund. Drittens: Gibt es ein konkretes Problem? Dann gezielt handeln – Probiotikum bei akutem Durchfall, Diagnostik bei chronischem.",
+     "captions": ["Was bleibt? Drei Fragen statt drei Mythen.", "Erstens: Ist die Ration vollständig – egal ob roh, gekocht oder fertig?", "Zweitens: Geht es dem Tier gut?", "Kot, Fell, Gewicht und Energie sagen mehr als ein Index im Befund.", "Drittens: Gibt es ein konkretes Problem? Dann gezielt handeln –", "Probiotikum bei akutem Durchfall, Diagnostik bei chronischem."]},
+    {"dur": 12, "kicker": "Das Fazit", "title": "Das Mikrobiom folgt der Ration – *nicht der Ideologie*", "sub": "Alle Studien verlinkt: napfgespraeche.de/wissen", "visual": {"type": "title", "url": "napfgespraeche.de/wissen"},
+     "vo": "Das Mikrobiom folgt der Ration – nicht der Ideologie. Alle Studien dazu findest du verlinkt im Artikel auf napfgespraeche.de.",
+     "captions": ["Das Mikrobiom folgt der Ration – nicht der Ideologie.", "Alle Studien dazu findest du verlinkt im Artikel auf napfgespraeche.de."]}
+  ]
+}

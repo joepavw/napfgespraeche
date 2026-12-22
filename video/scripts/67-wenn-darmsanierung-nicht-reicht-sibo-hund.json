@@ -1,0 +1,50 @@
+{
+  "episodeLabel": "Wissen aus Folge #67",
+  "posterAt": 3,
+  "scenes": [
+    {"dur": 14, "kicker": "Napfgespräche · Erklärvideo", "title": "Wenn Darmsanierung nicht reicht: *SIBO* beim Hund", "sub": "Fehlbesiedlung im Dünndarm erkennen und behandeln", "visual": {"type": "title", "hosts": true},
+     "vo": "Futter umgestellt, fünf Wochen Probiotika, Darmkur – und der Hund hat immer noch Blähungen, Durchfall oder Reflux? Dann sitzt das Problem vielleicht weiter oben. Drei Minuten über SIBO, die Fehlbesiedlung des Dünndarms.",
+     "captions": ["Futter umgestellt, fünf Wochen Probiotika, Darmkur –", "und der Hund hat immer noch Blähungen, Durchfall oder Reflux?", "Dann sitzt das Problem vielleicht weiter oben.", "Drei Minuten über SIBO, die Fehlbesiedlung des Dünndarms."]},
+    {"dur": 24, "kicker": "Was SIBO ist", "title": "Zu viele Bakterien am *falschen Ort*", "visual": {"type": "list", "stagger": 0.8, "items": [
+      "**Small Intestinal Bacterial Overgrowth** – Dünndarmfehlbesiedlung",
+      "Der Dünndarm ist für die **Aufnahme** da: Zotten und Mikrovilli, Oberfläche wie ein Tennisplatz",
+      "Fehlkeime **fermentieren Kohlenhydrate** – Gase, Toxine, Blockade der Zotten",
+      "Sie **klauen dem Hund das Futter** und schieben es unverwertet in den Dickdarm",
+      "Darmsanierung mit Probiotika greift hier nicht – sie zielt auf den Dickdarm"]},
+     "vo": "SIBO heißt Small Intestinal Bacterial Overgrowth – zu viele Bakterien am falschen Ort. Der Dünndarm ist zum Aufnehmen da: Seine Zotten bilden eine Oberfläche so groß wie ein Tennisplatz. Sitzen dort Fehlkeime, fermentieren sie Kohlenhydrate, bilden Gase und Toxine, blockieren die Zotten und klauen dem Hund das Futter. Eine klassische Darmsanierung zielt auf den Dickdarm – und greift hier nicht.",
+     "captions": ["SIBO heißt Small Intestinal Bacterial Overgrowth – zu viele Bakterien am falschen Ort.", "Der Dünndarm ist zum Aufnehmen da: Seine Zotten bilden eine Oberfläche so groß wie ein Tennisplatz.", "Sitzen dort Fehlkeime, fermentieren sie Kohlenhydrate, bilden Gase und Toxine,", "blockieren die Zotten und klauen dem Hund das Futter.", "Eine klassische Darmsanierung zielt auf den Dickdarm – und greift hier nicht."]},
+    {"dur": 32, "kicker": "Drei Schutzsysteme", "title": "Was den Dünndarm normalerweise *keimarm* hält", "visual": {"type": "flow", "stagger": 1.1, "items": [
+      {"t": "Der Darmbesen (MMC)", "p": "Alle 90–120 Minuten in Fastenphasen fegt eine Muskelwelle Reste und Bakterien Richtung Dickdarm. Jeder Snack schaltet ihn ab."},
+      {"t": "Gallensäuren", "p": "Emulgieren Fett – und wirken antimikrobiell. Fehlen sie, fällt der Schutz."},
+      {"t": "Magensäure", "p": "Tötet die meisten Keime aus dem Futter. Säureblocker wie Pantoprazol öffnen die Tür."}]},
+     "vo": "Drei Systeme halten den Dünndarm normalerweise keimarm. Erstens der Darmbesen, der Migrating Motor Complex: Alle 90 bis 120 Minuten fegt in Fastenphasen eine Muskelwelle Reste und Bakterien Richtung Dickdarm. Sobald Futter kommt, stoppt er – jeder Snack zwischendurch schaltet den Besen ab. Zweitens die Gallensäuren: Sie emulgieren Fett und wirken antimikrobiell. Drittens die Magensäure, der Keimschutz von oben. Säureblocker wie Pantoprazol öffnen die Tür. Dazu Stress, Schlafmangel, Schilddrüsenunterfunktion, Opiate.",
+     "captions": ["Drei Systeme halten den Dünndarm normalerweise keimarm.", "Erstens der Darmbesen, der Migrating Motor Complex:", "Alle 90 bis 120 Minuten fegt in Fastenphasen eine Muskelwelle Reste und Bakterien Richtung Dickdarm.", "Sobald Futter kommt, stoppt er – jeder Snack zwischendurch schaltet den Besen ab.", "Zweitens die Gallensäuren: Sie emulgieren Fett und wirken antimikrobiell.", "Drittens die Magensäure. Säureblocker wie Pantoprazol öffnen die Tür.", "Dazu Stress, Schlafmangel, Schilddrüsenunterfunktion, Opiate."]},
+    {"dur": 22, "kicker": "Der Laborhinweis", "title": "B12 im Keller, Folsäure oben", "visual": {"type": "stats", "items": [
+      {"value": "B12 ↓", "label": "Cobalamin niedrig – die Bakterien verbrauchen es", "tone": "hot"},
+      {"value": "Folat ↑", "label": "Folsäure erhöht – die Bakterien produzieren sie", "tone": "hot"},
+      {"value": "CRP", "label": "dazu das C-reaktive Protein für Entzündung – und im Kot der Gallensäuremarker", "tone": ""}]},
+     "vo": "Der Laborhinweis, den viele vergessen: Vitamin B12 niedrig, Folsäure erhöht. Die Bakterien verbrauchen das Cobalamin und produzieren Folat. Dazu das CRP für Entzündung – und im Kotprofil der Gallensäuremarker. Kommen Blähungen nach kohlenhydratreichen Mahlzeiten, matschiger Kot und Reflux dazu, liegt der Verdacht auf der Hand.",
+     "captions": ["Der Laborhinweis, den viele vergessen: Vitamin B12 niedrig, Folsäure erhöht.", "Die Bakterien verbrauchen das Cobalamin und produzieren Folat.", "Dazu das CRP für Entzündung – und im Kotprofil der Gallensäuremarker.", "Kommen Blähungen nach Kohlenhydraten, matschiger Kot und Reflux dazu, liegt der Verdacht nahe."]},
+    {"dur": 22, "kicker": "Methan und Serotonin", "title": "Warum SIBO-Hunde oft *„durch den Wind“* wirken", "visual": {"type": "list", "stagger": 0.9, "items": [
+      "Methanbildende Archaeen **bremsen die Darmbewegung** – Trägheit, Verstopfung, noch mehr SIBO",
+      "**90 % des Serotonins** entstehen im Darm – Methan stört seine Wirkung",
+      "Folge: **Brain Fog**, Unkonzentriertheit, Reizbarkeit, viel Bellen, kein Platz finden"]},
+     "vo": "Und das Verhalten? Methanbildende Archaeen bremsen die Darmbewegung – der Darm wird träge, was die Überwucherung weiter füttert. Gleichzeitig entstehen 90 Prozent des Serotonins im Darm, und Methan stört seine Wirkung. Die Folge: Brain Fog. Hunde, die unkonzentriert wirken, schnell ausflippen, viel bellen, keinen Platz finden.",
+     "captions": ["Und das Verhalten? Methanbildende Archaeen bremsen die Darmbewegung –", "der Darm wird träge, was die Überwucherung weiter füttert.", "90 Prozent des Serotonins entstehen im Darm, und Methan stört seine Wirkung.", "Die Folge: Brain Fog. Hunde, die unkonzentriert wirken, schnell ausflippen, viel bellen."]},
+    {"dur": 32, "kicker": "Der Fall Leo", "title": "Was einem fünfjährigen Mischling geholfen hat", "visual": {"type": "table", "stagger": 0.8, "head": ["Schritt", "Umsetzung"], "rows": [
+      ["Keimkontrolle", "10 Tage Metronidazol als diagnostischer Hebel – nach 3 Tagen besser; dann pflanzlich weiter"],
+      ["Vitamin B12", "hochdosiert, möglichst subkutan"],
+      ["Kost", "fettarm, hochverdaulich: Huhn, Pute, Kaninchen, Pferd – gekocht, auch für BARFer"],
+      ["Kohlenhydrate", "Kartoffeln oder Reis gekocht und über Nacht abgekühlt: resistente Stärke passiert den Dünndarm"],
+      ["Probiotika", "erst nach der Keimkontrolle: Enterococcus faecium, später Bifidokulturen – kleine Dosen"],
+      ["Die Ursache", "Motilität, Magensäure, Pankreas, Zellleistung – sonst kommt SIBO zurück"]]},
+     "vo": "Der Fall Leo: fünf Jahre, Mischling, topfit – mit chronischem Dauerbrenner im Bauch. Was geholfen hat: zuerst die Keimkontrolle, zehn Tage Metronidazol als diagnostischer Hebel – nach drei Tagen war der Kot besser. Dann B12 hochdosiert. Fettarme, hochverdauliche Kost: Geflügel, Kaninchen oder Pferd, gekocht – auch für BARFer. Kartoffeln oder Reis gekocht und über Nacht abgekühlt, damit resistente Stärke den Dünndarm passiert. Probiotika erst nach der Keimkontrolle, in kleinen Dosen. Und die entscheidende Frage: Warum konnten die Keime überhaupt Überhand nehmen? Antibiotikum allein wäre Kosmetik gewesen.",
+     "captions": ["Der Fall Leo: fünf Jahre, Mischling, topfit – mit chronischem Dauerbrenner im Bauch.", "Zuerst die Keimkontrolle: zehn Tage Metronidazol – nach drei Tagen war der Kot besser.", "Dann B12 hochdosiert. Fettarme, hochverdauliche Kost: Geflügel, Kaninchen oder Pferd, gekocht.", "Kartoffeln oder Reis über Nacht abgekühlt, damit resistente Stärke den Dünndarm passiert.", "Probiotika erst nach der Keimkontrolle, in kleinen Dosen.", "Die entscheidende Frage: Warum konnten die Keime überhaupt Überhand nehmen?", "Antibiotikum allein wäre Kosmetik gewesen."]},
+    {"dur": 20, "kicker": "Merke", "visual": {"type": "quote", "text": "Wenn die Darmsanierung nicht greift: Denk an den *Dünndarm*. Denk an *SIBO*."}, "sub": "Und frag dich: Warum können dort überhaupt Keime sein – und wieso bekommen sie die Überhand?",
+     "vo": "Wenn dein Hund trotz Futterumstellung, Aufbaukur und Probiotika nicht auf die Pfoten kommt: Denk an den Dünndarm. Denk an SIBO. Und frag dich, warum dort überhaupt Keime sein können – und wieso sie die Überhand bekommen.",
+     "captions": ["Wenn dein Hund trotz Futterumstellung, Aufbaukur und Probiotika nicht auf die Pfoten kommt:", "Denk an den Dünndarm. Denk an SIBO.", "Und frag dich, warum dort überhaupt Keime sein können – und wieso sie die Überhand bekommen."]},
+    {"dur": 12, "kicker": "Das Fazit", "title": "Die Mitte deines Hundes ist der *Schlüssel* zum Ganzen", "sub": "Der ganze Artikel mit Fall Leo und Quellen: napfgespraeche.de/wissen", "visual": {"type": "title", "url": "napfgespraeche.de/wissen"},
+     "vo": "Die Mitte deines Hundes ist der Schlüssel zum Ganzen. Den ganzen Fall Leo, die Laborwerte und den Diätplan findest du im Artikel auf napfgespraeche.de.",
+     "captions": ["Die Mitte deines Hundes ist der Schlüssel zum Ganzen.", "Den ganzen Fall Leo, die Laborwerte und den Diätplan findest du auf napfgespraeche.de."]}
+  ]
+}
