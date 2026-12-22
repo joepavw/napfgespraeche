@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { services, steps, faqs } from '../content/leistungen';
+import { services, steps, faqs, bookingHref, bookingLabel } from '../content/leistungen';
 import { people, faqSchema } from '../content/people';
 const priceNum = (p: string) => { const m = p.match(/(\d+)/); return m ? Number(m[1]) : undefined; };
 const schema = [faqSchema(faqs), people.joe, people.sabine, {
@@ -31,7 +31,7 @@ const schema = [faqSchema(faqs), people.joe, people.sabine, {
         <p class="svc__for">{s.for}</p>
         <ul>{s.includes.map((i) => <li>{i}</li>)}</ul>
         <div class="svc__meta">⏱ {s.duration}</div>
-        <a href={s.cta.href} class="btn btn-primary">{s.cta.label}</a>
+        <a href={bookingHref(s)} class="btn btn-primary" rel={s.payUrl ? "noopener" : undefined}>{bookingLabel(s)}</a>
       </article>
     ))}
   </div>
@@ -81,7 +81,7 @@ const schema = [faqSchema(faqs), people.joe, people.sabine, {
     <h2>Unsicher, was passt?</h2>
     <p>Buche die Erstberatung – in 30 Minuten weißt du, ob ein Rationscheck reicht, ein Plan nötig ist oder zuerst der Tierarzt dran ist.</p>
     <div style="display:flex;gap:12px;flex-wrap:wrap">
-      <a href="/termin" class="btn">Erstberatung buchen</a>
+      <a href="/termin?l=erstgespraech" class="btn">Erstberatung buchen · 49 €</a>
       <a href="/kontakt" class="btn">Anfrage schreiben</a>
     </div>
   </div>

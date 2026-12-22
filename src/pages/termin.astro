@@ -1,19 +1,23 @@
 ---
 import Base from '../layouts/Base.astro';
 import { site } from '../content/site';
+import { services } from '../content/leistungen';
 
 const url = site.calendlyUrl;
+const base = url.replace(/\/[^/]*$/, ''); // https://calendly.com/joerahn
+const events = Object.fromEntries(services.filter((s) => s.calendlyEvent).map((s) => [s.id, { url: `${base}/${s.calendlyEvent}`, title: s.title, price: s.price, note: s.priceNote }]));
 ---
 <Base title="Termin buchen – Napfgespräche" description="Buche ein Beratungsgespräch mit Joe Rahn und Sabine Thöne-Groß: Termin direkt online auswählen.">
 <section class="section container booking">
   <div class="booking__intro">
     <div class="kicker">Individuelle Beratung</div>
     <h1 class="h-display">Termin buchen</h1>
+    <p id="booking-service" class="booking__service" hidden></p>
     <p>Wähle einen freien Termin für dein Beratungsgespräch. Du bekommst sofort eine Bestätigung per E-Mail – mit Kalendereintrag und allen Details.</p>
   </div>
 
   {url ? (
-    <div id="calendly-box" class="booking__box" data-url={url}>
+    <div id="calendly-box" class="booking__box" data-url={url} data-events={JSON.stringify(events)}>
       <div id="calendly-consent" class="booking__consent">
         <p><strong>Terminkalender von Calendly</strong></p>
         <p>Der Kalender wird von Calendly (USA) bereitgestellt. Erst wenn du ihn lädst, werden Daten an Calendly übertragen. Details stehen in unserer <a href="/datenschutz">Datenschutzerklärung</a>.</p>
@@ -38,9 +42,15 @@ const url = site.calendlyUrl;
   const widget = document.getElementById('calendly-widget');
   const consent = document.getElementById('calendly-consent');
 
+  // Leistung aus der URL (?l=erstgespraech) → passendes Calendly-Event + Hinweis
+  const events = JSON.parse(box?.dataset.events || '{}') as Record<string, { url: string; title: string; price: string; note?: string }>;
+  const chosen = events[new URLSearchParams(location.search).get('l') || ''];
+  const svc = document.getElementById('booking-service');
+  if (chosen && svc) { svc.textContent = `${chosen.title} · ${chosen.price}${chosen.note ? ' · ' + chosen.note : ''}`; svc.hidden = false; }
+
   function load() {
     if (!box || !widget || !consent) return;
-    const url = box.dataset.url || '';
+    const url = chosen?.url || box.dataset.url || '';
     // Hintergrund/Farben an die Seite anpassen (Calendly-Parameter)
     const params = new URLSearchParams({ background_color: '0b0a0c', text_color: 'ffffff', primary_color: 'ee4b97', hide_gdpr_banner: '1' });
     widget.dataset.url = url + (url.includes('?') ? '&' : '?') + params.toString();
@@ -62,6 +72,7 @@ const url = site.calendlyUrl;
   .booking__intro { max-width: 640px; }
   .booking__intro .kicker { margin-bottom: var(--space-2); }
   .booking__intro p { margin-top: var(--space-3); font-size: 17px; line-height: 1.6; }
+  .booking__service { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(238,75,151,.14); color: var(--color-accent); font-size: 14px; font-weight: 600; }
   .booking__box { border: 1px solid var(--color-divider); border-radius: var(--radius-lg); overflow: hidden; background: var(--color-surface); }
   .booking__consent { padding: clamp(24px, 5vw, 48px); display: flex; flex-direction: column; gap: var(--space-3); align-items: flex-start; max-width: 60ch; }
   .booking__consent p { line-height: 1.6; }

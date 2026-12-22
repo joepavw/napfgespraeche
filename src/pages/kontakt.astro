@@ -25,6 +25,7 @@ import Base from '../layouts/Base.astro';
           <option value="">– bitte wählen –</option>
           <option>Frage zu meinem Tier</option>
           <option>Individuelle Ernährungsberatung</option>
+          <option>Rationscheck (69 €)</option>
           <option>Themenvorschlag für eine Folge</option>
           <option>Feedback zur Sendung</option>
           <option>Kooperation / Presse</option>
@@ -67,6 +68,24 @@ import Base from '../layouts/Base.astro';
   const success = document.getElementById('c-success') as HTMLElement;
   const submit = document.getElementById('c-submit') as HTMLButtonElement;
   const started = Math.floor(Date.now() / 1000);
+
+  // Vorbelegung aus der Leistungsseite (?leistung=darm)
+  const leistungen: Record<string, { topic: string; text: string }> = {
+    darm: { topic: 'Individuelle Ernährungsberatung', text: 'Anfrage: Darm & Mikrobiom (Joe Rahn)\n\n' },
+    allergie: { topic: 'Individuelle Ernährungsberatung', text: 'Anfrage: Allergie & Ausschlussdiät (Joe Rahn)\n\n' },
+    verhalten: { topic: 'Individuelle Ernährungsberatung', text: 'Anfrage: Verhalten & Darm-Hirn-Achse (Joe Rahn)\n\n' },
+    barf: { topic: 'Individuelle Ernährungsberatung', text: 'Anfrage: BARF & selbst gekocht (Sabine Thöne-Groß)\n\n' },
+    lebensphase: { topic: 'Individuelle Ernährungsberatung', text: 'Anfrage: Futterplan nach Lebensphase\n\n' },
+    rationscheck: { topic: 'Rationscheck (69 €)', text: 'Anfrage: Rationscheck – bitte schick mir den Fragebogen.\n\n' },
+    fachhandel: { topic: 'Kooperation / Presse', text: 'Anfrage: Schulung / Beuteküche / Fachberatung\n\n' },
+  };
+  const pre = leistungen[new URLSearchParams(location.search).get('leistung') || ''];
+  if (pre) {
+    const topic = document.getElementById('c-topic') as HTMLSelectElement | null;
+    const msg = document.getElementById('c-message') as HTMLTextAreaElement | null;
+    if (topic) topic.value = pre.topic;
+    if (msg && !msg.value) msg.value = pre.text;
+  }
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
