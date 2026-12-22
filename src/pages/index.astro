@@ -156,6 +156,47 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
     </div>
   </section>
 
+  <!-- Community -->
+  <section class="section container community-invite" id="community">
+    <div class="ci__head">
+      <div class="kicker">Die Napfgespräche-Community</div>
+      <h2 class="h-display">Wenn eine Folge Fragen offenlässt, geht es hier weiter.</h2>
+      <p>Der Podcast gibt den Anstoß. In der Community vertiefen wir jedes Thema mit dem Wissen, das in 30 Minuten Sendung keinen Platz hat – und du kannst nachfragen, bis es für dein Tier passt.</p>
+    </div>
+    <div class="ci__grid">
+      <article class="ci__card">
+        <div class="ci__icon">📚</div>
+        <h3>Themen vertieft</h3>
+        <p>Zu jeder Folge die zweite Ebene: Studien, Rechenwege, Rationsbeispiele und die Fragen, die uns danach erreicht haben – verständlich aufbereitet, mit Quellen.</p>
+      </article>
+      <article class="ci__card">
+        <div class="ci__icon">🎙️</div>
+        <h3>Regelmäßige Webinare</h3>
+        <p>Live mit Joe und Sabine: ein Thema, eine Stunde, deine Fragen. Darm, Allergie, BARF, Katze, Senior – und die Aufzeichnungen bleiben für dich abrufbar.</p>
+      </article>
+      <article class="ci__card">
+        <div class="ci__icon">🎧</div>
+        <h3>Educasts</h3>
+        <p>Kurze Lern-Audios zum Mitnehmen: ein Mechanismus, ein Nährstoff, eine Erkrankung – in zehn Minuten erklärt, zum Hören beim Gassigehen.</p>
+      </article>
+      <article class="ci__card">
+        <div class="ci__icon">💬</div>
+        <h3>Austausch, der weiterhilft</h3>
+        <p>Moderierte Diskussionen statt Facebook-Gruppen-Chaos. Fragen stellen, Erfahrungen teilen, mit Menschen, die ihr Tier genauso ernst nehmen wie du.</p>
+      </article>
+    </div>
+    <div class="ci__cta">
+      <div>
+        <strong>Für wen ist das?</strong>
+        <p>Für Halter, die nicht nur wissen wollen, <em>was</em> sie füttern sollen, sondern <em>warum</em> – und für alle, die beruflich mit Hund und Katze zu tun haben: Zoofachhandel, Trainer, Tierheilpraktiker.</p>
+      </div>
+      <div class="ci__actions">
+        <a href={site.communityUrl} class="btn btn-primary">Zur Community</a>
+        <span class="ci__hint">Der Podcast bleibt frei – die Community ist das Mehr.</span>
+      </div>
+    </div>
+  </section>
+
   <!-- Bleib auf dem Laufenden -->
   <section class="section container updates">
     <div class="updates__card">
@@ -286,6 +327,20 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
   .faq details p { margin: 0 0 var(--space-4); line-height: 1.65; max-width: 64ch; }
 
   /* Contact */
+  .community-invite { display: flex; flex-direction: column; gap: var(--space-6); }
+  .ci__head { max-width: 720px; }
+  .ci__head .kicker { margin-bottom: var(--space-2); }
+  .ci__head p { margin-top: var(--space-3); font-size: 17px; line-height: 1.6; }
+  .ci__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: var(--space-4); }
+  .ci__card { padding: var(--space-5); border: 1px solid var(--color-divider); border-radius: var(--radius-lg); background: var(--color-surface); display: flex; flex-direction: column; gap: var(--space-2); }
+  .ci__icon { font-size: 26px; line-height: 1; }
+  .ci__card h3 { font-size: 19px; }
+  .ci__card p { line-height: 1.6; color: var(--color-neutral-700); }
+  .ci__cta { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: var(--space-5); align-items: center; padding: clamp(24px, 4vw, 40px); border: 1px solid var(--color-accent); border-radius: var(--radius-lg); background: rgba(245,53,126,.08); }
+  .ci__cta p { margin-top: 6px; line-height: 1.6; }
+  .ci__actions { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; justify-self: end; }
+  .ci__hint { font-size: 13px; color: var(--color-neutral-700); }
+  @media (max-width: 800px) { .ci__cta { grid-template-columns: 1fr; } .ci__actions { justify-self: start; } }
   .updates__card { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: var(--space-5); align-items: center; padding: clamp(28px, 5vw, 56px); border: 1px solid var(--color-divider); border-radius: var(--radius-lg); background: var(--color-surface); }
   .updates__text .kicker { margin-bottom: var(--space-2); }
   .updates__text p { margin-top: var(--space-3); font-size: 17px; line-height: 1.6; max-width: 56ch; }

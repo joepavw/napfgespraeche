@@ -5,6 +5,8 @@
 export const site = {
   /** Ziel des „Hier klicken“-Buttons im Kontakt-Abschnitt */
   contactUrl: '/kontakt',
+  /** Link zur Community-Plattform – bis zum Start zeigt er auf die Vorschauseite */
+  communityUrl: '/community',
   /** Calendly-Link (Event oder Profil), z. B. https://calendly.com/napfgespraeche/beratung – leer = Platzhalter auf /termin */
   calendlyUrl: 'https://calendly.com/joerahn/napfgespraeche-termin',
 
