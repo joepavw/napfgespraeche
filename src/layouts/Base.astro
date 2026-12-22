@@ -118,13 +118,15 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
           if (floating) return floating;
           return buttons.find((el) => launcherText.test((el.getAttribute('aria-label') || '') + ' ' + (el.textContent || ''))) || null;
         }
-        function chatOpen() {
-          return deepAll('textarea, input[type="text"]').some((el) => visible(el) && /nachricht|message/i.test(el.placeholder || ''));
+        // Eingabefeld des Elfsight-Chats: ein sichtbares Textfeld innerhalb eines Shadow-DOMs
+        function chatField() {
+          return deepAll('textarea, input[type="text"]').find((el) => visible(el) && el.getRootNode() !== document) || null;
         }
+        function chatOpen() { return !!chatField(); }
         // Nachricht in den geöffneten Chat eintragen und abschicken (z. B. „Bleib auf dem Laufenden“)
         async function sendIntoChat(text) {
           for (let i = 0; i < 50; i++) {
-            const field = deepAll('textarea, input[type="text"]').find((el) => visible(el) && /nachricht|message/i.test(el.placeholder || ''));
+            const field = chatField();
             if (field) {
               field.focus();
               const proto = field.tagName === 'TEXTAREA' ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
