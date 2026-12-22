@@ -191,7 +191,7 @@
 </script>
 
 <style is:global>.tour .screen{container-type:inline-size}
-.tour{display:flex;flex-direction:column;gap:10px;--bg:#0f151b;--surface:#171f27;--surface2:#222c36;--text:#fff;--muted:#b5b3b8;--accent:#ee4b97;--accent2:#f47bb5;--line:rgba(255,255,255,.16)}
+.tour{display:flex;flex-direction:column;gap:10px;--bg:#0f151b;--surface:#171f27;--surface2:#222c36;--text:#fff;--muted:#b5b3b8;--accent:#f5357e;--accent2:#f8729f;--line:rgba(255,255,255,.16)}
 .tour .tkicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2)}
 .tour h2{font-family:var(--font-heading)}
 .tour .stage{width:min(100%,960px);display:flex;flex-direction:column;gap:18px}
@@ -213,7 +213,7 @@
 .tour h2 em{font-style:normal;color:var(--accent)}
 .tour .p{color:var(--muted);font-size:clamp(12px,1.6cqw,16px);line-height:1.5;margin:0}
 .tour .tbtn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--accent);color:var(--accent);border-radius:6px;padding:8px 14px;font-size:clamp(11px,1.4cqw,14px);font-weight:600}
-.tour .pill{position:absolute;z-index:2;right:clamp(14px,3cqw,32px);bottom:clamp(14px,3cqw,32px);background:var(--accent);color:var(--bg);border-radius:999px;padding:10px 18px;font-weight:600;font-size:clamp(11px,1.5cqw,15px);display:flex;align-items:center;gap:8px;box-shadow:0 10px 30px rgba(238,75,151,.4)}
+.tour .pill{position:absolute;z-index:2;right:clamp(14px,3cqw,32px);bottom:clamp(14px,3cqw,32px);background:var(--accent);color:var(--bg);border-radius:999px;padding:10px 18px;font-weight:600;font-size:clamp(11px,1.5cqw,15px);display:flex;align-items:center;gap:8px;box-shadow:0 10px 30px rgba(245,53,126,.4)}
 .tour .pill .dot{width:8px;height:8px;border-radius:50%;background:var(--bg);animation:blink 1.2s infinite}
 @keyframes blink{50%{opacity:.2}}
 /* Steuerung */
@@ -275,7 +275,7 @@
 @keyframes wave{50%{height:100%}}
 .tour .s2 .txt{color:var(--muted);font-size:clamp(10px,1.4cqw,14px);line-height:1.55}
 .tour .s2 .txt b{color:var(--text)}
-.tour .s3 .cursor{position:absolute;z-index:3;width:22px;height:22px;border-radius:50%;border:2px solid #fff;background:rgba(238,75,151,.5);right:0;bottom:0;animation:move 2.6s ease forwards;animation-play-state:paused;opacity:0}
+.tour .s3 .cursor{position:absolute;z-index:3;width:22px;height:22px;border-radius:50%;border:2px solid #fff;background:rgba(245,53,126,.5);right:0;bottom:0;animation:move 2.6s ease forwards;animation-play-state:paused;opacity:0}
 .tour .scene.on .s3cursor{animation-play-state:running}
 @keyframes move{0%{opacity:0;transform:translate(-45cqw,-30cqw)}20%{opacity:1}70%{transform:translate(-9cqw,-4cqw)}80%{transform:translate(-9cqw,-4cqw) scale(.8)}100%{transform:translate(-9cqw,-4cqw) scale(1);opacity:0}}
 .tour .chat{align-self:end;width:100%;max-width:380px;justify-self:end;background:#141316;border:1px solid var(--line);border-radius:14px;overflow:hidden;opacity:0;transform:translateY(20px) scale(.96);transition:opacity .5s,transform .5s}
