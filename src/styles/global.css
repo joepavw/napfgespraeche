@@ -3,8 +3,8 @@
   --font-heading: "Poppins", system-ui, sans-serif;
   --font-body: "Poppins", system-ui, sans-serif;
 
-  --color-bg: #1f2933;
-  --color-surface: #2a3540;
+  --color-bg: #171f27;
+  --color-surface: #222c36;
   --color-text: #ffffff;
   --color-accent: #ee4b97;
   --color-accent-600: #d6337f;
@@ -79,9 +79,9 @@ img { display: block; max-width: 100%; }
 .btn-primary { color: var(--color-accent); border-color: var(--color-accent); }
 .btn-primary:hover { background: rgba(238, 75, 151, .12); color: var(--color-accent); }
 .btn-dark {
-  background: #1f2933; color: #fff; border-color: #1f2933; border-radius: 999px; padding: 0 28px;
+  background: #171f27; color: #fff; border-color: #171f27; border-radius: 999px; padding: 0 28px;
 }
-.btn-dark:hover { background: #3a4754; color: #fff; }
+.btn-dark:hover { background: #324050; color: #fff; }
 
 .input {
   width: 100%; min-height: 44px; padding: 6px 12px; font: inherit; font-size: 16px;
