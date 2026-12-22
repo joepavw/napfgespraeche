@@ -19,7 +19,7 @@ const playerSrc = episode.playerSrc;
 const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
   ...(live ? [{ '@type': 'PodcastEpisode', name: live.title, url: live.link, episodeNumber: live.number, datePublished: live.pubDate ? new Date(live.pubDate).toISOString().slice(0, 10) : undefined, description: live.teaser, partOfSeries: { '@id': 'https://napfgespraeche.de/#podcast' } }] : [])];
 ---
-<Base title="Napfgespräche – Die Folge ist vorbei. Deine Fragen nicht!" description="Der KI-Assistent zum Napfgespräche-Podcast: Frag alles zu den Sendungen rund um die Ernährung von Hund und Katze – fundiert nach NRC und Meyer/Zentek, ohne Anmeldung." schema={schema}>
+<Base title="Napfgespräche – Die Folge ist vorbei. Deine Fragen nicht!" description="Der Wissensassistent zum Napfgespräche-Podcast: Frag alles zu den Sendungen rund um die Ernährung von Hund und Katze – fundiert nach NRC und Meyer/Zentek, ohne Anmeldung." schema={schema}>
 
   <!-- Hero -->
   <section class="hero container">
@@ -27,7 +27,7 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
       <div class="kicker">Für die Hörer des Napfgespräche Podcast</div>
       <h1>Die Folge ist vorbei. <em>Deine Fragen</em> nicht!</h1>
       <p class="lead">Du kennst das mit Sicherheit auch: Du hast einen Podcast gehört, willst die Stelle oder den Inhalt noch mal wiederfinden und tiefer auf das Thema eingehen.</p>
-      <p class="lead">Frag unseren KI-Assistenten alles zu den Sendungen: Er findet die Stelle wieder, erklärt den Zusammenhang und zeigt dir, was das konkret für deinen Hund oder deine Katze bedeutet – vom Futter bis zum Verhalten.</p>
+      <p class="lead">Frag unseren Wissensassistenten alles zu den Sendungen: Er findet die Stelle wieder, erklärt den Zusammenhang und zeigt dir, was das konkret für deinen Hund oder deine Katze bedeutet – vom Futter bis zum Verhalten.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primary" href="#wissenschat">Fragen zu den Folgen</a><a class="btn btn-primary" href="/rechner">Futtermenge berechnen</a><a class="btn btn-primary" href="/blog">Folgenarchiv</a></div>
       <div class="tags">
         <span class="tag">✓ Wissen aus den Sendungen</span>
