@@ -125,18 +125,27 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
         function chatOpen() { return !!chatField(); }
         // Nachricht in den geöffneten Chat eintragen und abschicken (z. B. „Bleib auf dem Laufenden“)
         async function sendIntoChat(text) {
-          for (let i = 0; i < 50; i++) {
-            const field = chatField();
-            if (field) {
-              field.focus();
-              const proto = field.tagName === 'TEXTAREA' ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
-              Object.getOwnPropertyDescriptor(proto, 'value').set.call(field, text);
-              field.dispatchEvent(new Event('input', { bubbles: true }));
-              await new Promise((r) => setTimeout(r, 150));
-              field.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', code: 'Enter', keyCode: 13, bubbles: true }));
-              return true;
-            }
-            await new Promise((r) => setTimeout(r, 200));
+          const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+          // Auf das Eingabefeld warten – und ihm nach dem Öffnen kurz Zeit geben, weil Elfsight es neu rendert
+          let field = null;
+          for (let i = 0; i < 50 && !(field = chatField()); i++) await sleep(200);
+          if (!field) return false;
+          await sleep(700);
+          for (let attempt = 0; attempt < 3; attempt++) {
+            field = chatField();
+            if (!field) return false;
+            field.focus();
+            const proto = field.tagName === 'TEXTAREA' ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+            Object.getOwnPropertyDescriptor(proto, 'value').set.call(field, text);
+            field.dispatchEvent(new Event('input', { bubbles: true }));
+            await sleep(300);
+            field.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', code: 'Enter', keyCode: 13, which: 13, bubbles: true }));
+            await sleep(600);
+            if (!field.value) return true; // gesendet → Feld ist leer
+            // Fallback: Senden-Button neben dem Feld klicken
+            const sendBtn = deepAll('button').filter(visible).find((b) => /senden|send/i.test((b.getAttribute('aria-label') || '') + ' ' + (b.title || '')) || (b.closest('form') && b.type === 'submit'));
+            if (sendBtn) { sendBtn.click(); await sleep(600); if (!field.value) return true; }
+            await sleep(500);
           }
           return false;
         }
