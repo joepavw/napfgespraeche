@@ -22,22 +22,32 @@ faq:
   - q: "Mein roh gefütterter Hund hat einen erhöhten Dysbiose-Index. Ist er krank?"
     a: "Nicht zwingend. Der Dysbiose-Index ist ein Rechenwert aus mehreren Bakteriengruppen im Kot, entwickelt zur Abklärung chronischer Darmerkrankungen bei konventionell gefütterten Hunden. Bei proteinreicher, kohlenhydratarmer Rohfütterung verschiebt sich die Zusammensetzung plausibel in Richtung Proteinverwerter – auch bei gesunden Tieren. Die Autoren der Münchner Studie sehen das genauso. Wichtig: Fütterung vor der Untersuchung angeben, sonst wird der Wert falsch gelesen."
   - q: "Wann lohnt sich ein Probiotikum?"
-    a: "Bei akutem Durchfall (Verkürzung um rund 15 Stunden in einer Doppelblindstudie mit 119 Hunden) und vorbeugend in Stressphasen wie Umzug, Pension, Tierheim oder Futterwechsel. Immer zusammen mit einem Präbiotikum, das die Bakterien ernährt. Bei Durchfall, der seit Wochen oder Monaten besteht, gehört das Geld zuerst in die Diagnostik."
+    a: "Bei akutem Durchfall (Verkürzung um rund 15 Stunden in einer doppelblinden Multicenter-Studie mit 148 eingeschlossenen Hunden) und vorbeugend in Stressphasen wie Umzug, Pension, Tierheim oder Futterwechsel. Immer zusammen mit einem Präbiotikum, das die Bakterien ernährt. Bei Durchfall, der seit Wochen oder Monaten besteht, gehört das Geld zuerst in die Diagnostik."
   - q: "Mehr Bakterienvielfalt ist doch gesünder, oder?"
-    a: "Nicht automatisch. In manchen Untersuchungen ist die Artenvielfalt bei Rohfütterung höher – aber es kommt darauf an, wer diese Vielfalt ausmacht. Zehn zusätzliche Arten, die man im Darm nicht haben will, machen die Zahl nicht besser. Der Hundedarm kennt über 980 Bakterienstämme; 240 Kernarten decken mehr als 80 % des Mikrobioms ab."
+    a: "Nicht automatisch. In manchen Untersuchungen ist die Artenvielfalt bei Rohfütterung höher – aber es kommt darauf an, wer diese Vielfalt ausmacht. Zehn zusätzliche Arten, die man im Darm nicht haben will, machen die Zahl nicht besser. Der aktuelle Waltham-Katalog des Hundedarms (501 Kotproben von 107 Hunden) fand 982 bislang unbekannte hundespezifische Bakterienstämme und 89 neue Arten; 240 Kernarten decken rund 83 % des Mikrobioms ab."
   - q: "Gilt das alles auch für Katzen?"
     a: "Fast alle Daten stammen von Hunden. Die Katze ist obligater Karnivore, hat einen deutlich kürzeren Darm und weniger Dickdarm-Spielraum für Fermentation – „dasselbe in klein“ stimmt nicht. Was bei Katzen belegt ist: Mängel an Taurin, Arginin, Vitamin A und Arachidonsäure führen zu konkreten Problemen. Daran scheitern selbstgemachte Katzenrationen, nicht am Mikrobiom."
   - q: "Ist Rohfütterung wegen der Keime gefährlich?"
-    a: "Eine österreichische Untersuchung fand in tiefgekühltem Rohfutter antibiotikaresistente Enterokokken; rohes Fleisch gilt als Risikofaktor für resistente Keime bei Welpen. Das spricht für Hygiene: im Kühlschrank auftauen, eigenes Brett und Messer, Napf nach jeder Mahlzeit heiß spülen, Hände waschen, Kot zügig entfernen. Bei Menschen mit geschwächter Immunabwehr im Haushalt (Chemotherapie, Transplantation) raten Joe und Sabine zu gegarten Varianten wie Sous-vide oder Brühbarf."
+    a: "Forscher der Universität Porto fanden in tiefgekühltem Rohfutter europäischer Marken multiresistente Enterokokken, teils gegen Reserveantibiotika; eine britische Studie zeigte, dass roh gefütterte Hunde häufiger resistente E. coli ausscheiden. Das spricht für Hygiene: im Kühlschrank auftauen, eigenes Brett und Messer, Napf nach jeder Mahlzeit heiß spülen, Hände waschen, Kot zügig entfernen. Bei Menschen mit geschwächter Immunabwehr im Haushalt (Chemotherapie, Transplantation) raten Joe und Sabine zu gegarten Varianten wie Sous-vide oder Brühbarf."
 sources:
-  - title: "Hundedarm-Mikrobiom-Katalog: über 980 Bakterienstämme aus 501 Kotproben von 107 Hunden, 240 Kernarten"
-    note: "In der Folge zitierte Katalogstudie; Validierung an weiteren 74 Hunden."
-  - title: "Münchner Vergleichsstudie: 46 Hunde (27 roh, 19 Fertigfutter), Dysbiose-Index bei gesunden Rohfütterungs-Hunden erhöht"
-    note: "Autoren bewerten die Verschiebung selbst als Anpassung an die Ration."
-  - title: "Berliner Studie: 104 Hunde (51 roh, 53 Fertigfutter), jeweils mindestens ein Jahr gefüttert – keine bedeutsamen Unterschiede bei Gesamtzahl, Blautia, Fusobakterien, Clostridium hiranonis"
-  - title: "Doppelblinde Placebo-Studie Probiotikum bei akutem Durchfall: 119 Hunde, Dauer 32 statt 47 Stunden"
-  - title: "Tierheim-Studie Synbiotikum: Durchfallhäufigkeit von rund 27 % auf knapp 19 %"
-  - title: "Österreichische Untersuchung zu resistenten Enterokokken in tiefgekühltem Rohfutter"
+  - title: "Waltham Petcare Science Institute (2026): Taxonomischer und funktioneller Katalog des Hundedarm-Mikrobioms, Microbiome – 501 Kotproben von 107 Hunden, 982 neue Stämme, 240 Kernarten (~83 %)"
+    url: "https://www.vettimes.com/news/vet-nursing/small-animal/study-offers-dramatic-increase-in-knowledge-of-canine-microbiome"
+  - title: "Schmidt M, Unterer S, Suchodolski JS et al. (2018): The fecal microbiome and metabolome differs between dogs fed BARF diets and dogs fed commercial diets. PLoS ONE 13(8): e0201279"
+    url: "https://doi.org/10.1371/journal.pone.0201279"
+    note: "LMU München mit Texas A&M; 27 BARF- vs. 19 konventionell gefütterte Hunde; mehr E. coli und C. perfringens, erhöhter Dysbiose-Index, keine Unterschiede in der Alpha-Diversität."
+  - title: "Berliner Vergleichsstudie: 104 Hunde (51 roh, 53 Fertigfutter), jeweils mindestens ein Jahr gefüttert – keine bedeutsamen Unterschiede"
+    note: "In der Folge zitiert; Originalpublikation von uns noch nicht verifiziert – wir reichen den Link nach."
+  - title: "Nixon SL, Rose L, Muller AT (2019): Efficacy of an orally administered anti-diarrheal probiotic paste in dogs with acute diarrhea. J Vet Intern Med 33(3): 1286–1294"
+    url: "https://doi.org/10.1111/jvim.15481"
+    note: "148 Hunde, 14 Praxen in UK/Irland, doppelblind: Median 32 vs. 47 Stunden."
+  - title: "Rose L, Rose J, Gosling S, Holmes M (2017): Efficacy of a probiotic-prebiotic supplement on incidence of diarrhea in a dog shelter. J Vet Intern Med 31(2): 377–382"
+    url: "https://doi.org/10.1111/jvim.14666"
+    note: "773 Hunde; Durchfall in den ersten 14 Tagen 18,8 % vs. 27,2 %."
+  - title: "Freitas AR et al. (2021): Linezolid- and multidrug-resistant enterococci in raw commercial dog food, Europe, 2019–2020. Emerging Infectious Diseases 27(8)"
+    url: "https://doi.org/10.3201/eid2708.204933"
+  - title: "Dillitzer N, Becker N, Kienzle E (2011): Intake of minerals, trace elements and vitamins in bone and raw food rations in adult dogs. British Journal of Nutrition 106(S1): S53–S56"
+    url: "https://doi.org/10.1017/S0007114511002765"
+    note: "95 BARF-Rationen, 60 % mit mindestens einer deutlichen Nährstoffabweichung."
   - title: "FEDIAF Nutritional Guidelines"
     url: "https://europeanpetfood.org/self-regulation/nutritional-guidelines/"
     note: "Nährstoffrahmen, an dem sich Rationen – auch rohe – messen lassen."
@@ -61,7 +71,7 @@ Bevor man über Studien spricht, muss man wissen, was dort überhaupt gemessen w
 
 Wir können ziemlich gut messen, wer im Darm sitzt. Wir können schlecht sagen, was das für das Tier bedeutet. Das ist der Satz, der sich durch die ganze Folge zieht: **Die meisten Studien zählen Bakterien. Sie messen nicht, ob es dem Hund dadurch besser geht.**
 
-Und die Dimension ist größer, als die zehn Namen auf den Pulverdosen vermuten lassen. Ein Katalog aus 501 Kotproben von 107 Hunden kam auf über 980 Bakterienstämme; 240 Kernarten decken in der Validierungsgruppe mehr als 80 % des Mikrobioms ab. Wenn also jemand sagt, *dieser* Stamm stärke das Mikrobiom, ist die Frage berechtigt: einer von 980?
+Und die Dimension ist größer, als die zehn Namen auf den Pulverdosen vermuten lassen. Der aktuelle Katalog des Waltham Petcare Science Institute (501 Kotproben von 107 gesunden Hunden aus UK, USA und Frankreich) fand 982 bislang unbekannte hundespezifische Bakterienstämme, 89 neue Arten und 10 neue Gattungen; 240 Kernarten decken rund 83 % des Mikrobioms ab – vorher ließen sich nur etwa 25 % zuordnen. Wenn also jemand sagt, *dieser* Stamm stärke das Mikrobiom, ist die Frage berechtigt: einer von wie vielen?
 
 ## Was Rohfütterung messbar verändert
 
@@ -98,7 +108,7 @@ Was in den Studien oft fehlt, ist die **Bewertung** der einzelnen Gruppen:
 
 ### Vielfalt ist kein Qualitätssiegel
 
-Bei Rohfütterung ist die Artenvielfalt in manchen Untersuchungen deutlich höher – und dann heißt es, mehr Vielfalt sei gesünder. Da macht Joe nicht mit. Es kommt darauf an, wer diese Vielfalt ausmacht. Wenn zehn Arten dazukommen, die man im Darm gar nicht haben will, bringt die Zahl nichts. Mehr ist nicht automatisch besser.
+Bei Rohfütterung ist die Artenvielfalt in manchen Untersuchungen höher (in der Münchner Studie übrigens nicht – dort gab es keinen Unterschied in der Alpha-Diversität) – und dann heißt es, mehr Vielfalt sei gesünder. Da macht Joe nicht mit. Es kommt darauf an, wer diese Vielfalt ausmacht. Wenn zehn Arten dazukommen, die man im Darm gar nicht haben will, bringt die Zahl nichts. Mehr ist nicht automatisch besser.
 
 ### Die Berliner Studie: 104 Hunde – und kein Unterschied
 
@@ -114,7 +124,7 @@ Deshalb sind Sätze wie „BARF verändert das Mikrobiom“ zu grob. **Es ist di
 
 ### Der unbequemere Befund: Jod
 
-Es gibt einen zweiten Befund aus denselben Untersuchungen, der weniger diskutiert wird: Jod war in den Rohrationen oft zu knapp – mit Auswirkungen auf Schilddrüsenwerte. Von 100 eingereichten BARF-Rationen hatten 60 zu wenig Nährstoffe. Jod ist einer der Nährstoffe, bei denen selbstgemachte Rationen am häufigsten kippen: Es kommt fast nur über Seealgen hinein, und deren Gehalt schwankt stark. Wer mit einem Durchschnittswert aus dem Netz rechnet, rät. Und bei Jod ist die Spanne schmal – zu wenig ist schlecht, zu viel auch.
+Es gibt einen zweiten Befund aus denselben Untersuchungen, der weniger diskutiert wird: Jod war in den Rohrationen oft zu knapp – mit Auswirkungen auf Schilddrüsenwerte. In der Münchner Auswertung von 95 BARF-Rationen (Dillitzer, Becker, Kienzle 2011) wiesen 60 % mindestens eine deutliche Nährstoffabweichung auf. Jod ist einer der Nährstoffe, bei denen selbstgemachte Rationen am häufigsten kippen: Es kommt fast nur über Seealgen hinein, und deren Gehalt schwankt stark. Wer mit einem Durchschnittswert aus dem Netz rechnet, rät. Und bei Jod ist die Spanne schmal – zu wenig ist schlecht, zu viel auch.
 
 **Für alle, die selbst zusammenstellen:**
 
@@ -140,8 +150,8 @@ Hier gibt es ausnahmsweise saubere Daten: doppelblind, mit Placebo.
 
 | Situation | Datenlage | Einordnung |
 |---|---|---|
-| **Akuter Durchfall** | 119 Hunde, doppelblind: Durchfall im Schnitt 32 statt 47 Stunden | Kleiner, aber echter Effekt. Für die Statistik wenig, für Hund und Teppich viel. Eine Verkürzung, keine Reparatur. |
-| **Vorbeugung bei Stress** | Tierheim, Synbiotikum (Pro- plus Präbiotikum): Durchfallhäufigkeit von rund 27 % auf knapp 19 % | Sinnvoll bei Umzug, Pension, neuer Familie, langer Fahrt – zeitlich begrenzt. |
+| **Akuter Durchfall** | 148 Hunde in 14 Praxen, doppelblind, Placebo-kontrolliert (*Enterococcus faecium* 4b1707 plus Präbiotikum und Tonmineralien): Durchfall im Median 32 statt 47 Stunden, Auflösung 1,6-mal schneller | Kleiner, aber echter Effekt. Für die Statistik wenig, für Hund und Teppich viel. Eine Verkürzung, keine Reparatur. |
+| **Vorbeugung bei Stress** | Britisches Tierheim, 773 Hunde, doppelblind: Synbiotikum (*E. faecium* plus Präbiotikum) senkte Durchfall in den ersten 14 Tagen von 27,2 % auf 18,8 % | Sinnvoll bei Umzug, Pension, neuer Familie, langer Fahrt – zeitlich begrenzt. |
 | **Chronisch entzündliche Darmerkrankung (IBD)** | Probiotikum zusätzlich zur Therapie: kein nachweisbarer Zusatznutzen | Genau hier wird am lautesten geworben. Das Geld gehört zuerst in die Diagnostik. |
 | **Kotqualität allgemein** | In einzelnen Versuchen verbessert | Eine Möglichkeit, ersetzt aber keine passende Fütterung. |
 
@@ -151,7 +161,7 @@ Und wenn ein Hund seit Monaten Durchfall hat, fehlt ihm nicht eine Dose Pulver. 
 
 ## Hygiene: Der Teil, bei dem die Hörer schreiben
 
-Eine österreichische Untersuchung von tiefgekühltem Rohfutter fand antibiotikaresistente Enterokokken; rohes Fleisch wird als Risikofaktor für resistente Keime bei Welpen beschrieben. Das ist kein Argument gegen Rohfütterung – aber eines fürs Saubermachen. Das Gegenargument „rohes Hähnchen aus dem Supermarkt ist auch nicht keimfrei“ stimmt, nur leckt niemand danach den Napf aus und legt sich aufs Sofa.
+Forscher der Universität Porto fanden in tiefgekühltem Rohfutter europäischer Marken multiresistente Enterokokken – darunter solche mit Resistenz gegen Linezolid, ein Reserveantibiotikum –, genetisch identisch mit Keimen aus Klinikpatienten. Und eine britische Studie mit rund 200 Welpen und 600 erwachsenen Hunden fand: Rohfleisch-Fütterung erhöht die Wahrscheinlichkeit, resistente *E. coli* auszuscheiden. Das ist kein Argument gegen Rohfütterung – aber eines fürs Saubermachen. Das Gegenargument „rohes Hähnchen aus dem Supermarkt ist auch nicht keimfrei“ stimmt, nur leckt niemand danach den Napf aus und legt sich aufs Sofa.
 
 **Praktisch:**
 
