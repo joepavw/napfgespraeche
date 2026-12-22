@@ -58,6 +58,7 @@ Lesedurchgang nur dafür machen. Konkrete Regeln:
 - **Keine KI-Muster:** keine Dreier-Aufzählungen aus Reflex, keine Doppelpunkt-Pointen am Satzende („Das Ergebnis: …“), keine Gedankenstrich-
   Kaskaden, kein „Es ist nicht X, sondern Y“ als Dauerfigur, kein „Lass uns…“, kein „Fazit“-Absatz, der alles wiederholt. Keine Floskeln wie
   „in der heutigen Zeit“, „ganzheitlich betrachtet“, „spannend“, „essenziell“, „nachhaltig“ (außer wörtlich gemeint), „tauchen wir ein“.
+- **Keine Meta-Kommentare zum eigenen Text** (Joe: „So würde ich nie reden“): nicht ankündigen, dass ein Satz wichtig ist, ein Bild „trägt“ oder sich etwas „durch die Folge zieht“. Verboten sind Formeln wie „der Satz, der alles trägt“, „eine Zahl, an der sich alles festmacht“, „hier liegt der Denkfehler“, „das ist der Teil, bei dem…“, „kurz gesagt“, „so weit, so gesund“, „deutlicher kann man es nicht sagen“, „und genau das ist die Falle“, „Joes Bild dafür“, „ehrlich gesagt“ als Füllsel. Einfach das Ding sagen. Das Bild bringen, ohne es anzukündigen.
 - **Konkret statt abstrakt:** Hund mit Namen, Situation, Uhrzeit, Geruch, Teppich. Zahlen aus der Folge, nicht „viele Studien zeigen“.
 - **Formatierung sparsam:** Fett nur für den einen Begriff, der zählt, nicht für jeden zweiten. Tabellen nur, wo sie wirklich Vergleich
   oder Fahrplan sind – höchstens zwei pro Artikel. Listen nicht als Ersatz für Absätze. Mehr Fließtext als Struktur.

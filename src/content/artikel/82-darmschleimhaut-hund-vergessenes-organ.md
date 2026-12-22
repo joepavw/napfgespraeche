@@ -47,19 +47,19 @@ sources:
 
 Sie geht fast immer gleich. Wir haben das Futter umgestellt, dann noch mal, dann noch mal. Wir haben Probiotika gegeben, sechs Wochen lang. Wir haben Heilerde probiert, Flohsamen, eine Darmkur aus dem Internet. Und der Darm grummelt immer noch, es quietscht nachts, wir sind völlig am Ende.
 
-Joe hat darauf einen Satz, den er in der Folge gleich zu Anfang sagt und der eigentlich alles trägt: Viele Hunde haben kein Futterproblem. Sie haben ein Schleimhautproblem.
+Joe sagt dazu gleich zu Anfang der Folge: Viele Hunde haben kein Futterproblem. Sie haben ein Schleimhautproblem.
 
 Die Schleimhaut, die Mucosa, ist das Fundament, auf dem die ganze Verdauung steht. Ist sie nicht in Ordnung, arbeitet das Mikrobiom nicht richtig, Nährstoffe kommen schlecht an, und jeder Stress schlägt sofort durch. Und Stress haben Hunde reichlich. Ein Futterwechsel ist Stress. Ein Umzug. Der Wechsel vom Büro nach Hause. Für einen zurückhaltenden, ängstlichen Hund ist schon der Spaziergang Stress. Dazu kommt unserer, der sich auf den Hund überträgt, und im Dezember ist davon besonders viel unterwegs.
 
 ## Die Darmwand ist keine Tapete
 
-Joe erklärt den Darm nicht mit dem Anatomiebuch, sondern mit einem Bild, das er und Sabine vom Segeln kennen. In Erklärvideos sieht die Darmwand immer aus wie eine glatte rosa Tapete. Ist sie nicht. Sie ist eine Schleusenwand, gebaut aus vielen einzelnen Segmenten, die dicht an dicht stehen.
+Joe und Sabine segeln beide, und deshalb erklärt Joe den Darm mit einer Schleuse. In Erklärvideos sieht die Darmwand immer aus wie eine glatte rosa Tapete. Ist sie nicht. Sie ist eine Schleusenwand, gebaut aus vielen einzelnen Segmenten, die dicht an dicht stehen.
 
 Diese Segmente sind die Enterozyten, die Darmzellen. Sie erneuern sich ständig und treffen ständig Entscheidungen. Sie sind die Arbeitsbienen des Dünndarms und sorgen ganz vorne an der Front dafür, dass Nährstoffe überhaupt in den Körper kommen. Ohne sie kein Stoffwechsel, keine stabile Schleimhaut, kein funktionierendes Mikrobiom. Und wie jede Schleuse muss diese Wand Druck aushalten.
 
 Zwischen den Segmenten sitzen winzige Tore. Das sind die Tight Junctions, und den Begriff kennt man, wenn man schon mal über „Leaky Gut“ gestolpert ist. Diese Tore sind hochpräzise. Sie entscheiden, ob etwas hineindarf, draußen bleibt oder nur kurz passieren darf.
 
-Und dann gibt es noch den Schleusenwärter, der die Tore bedient. Der heißt Zonulin. Ein körpereigenes Regulationsprotein, das vor allem im Dünndarm gebildet wird, und zwar von den Enterozyten selbst. Zonulin öffnet die Tight Junctions kurz und kontrolliert, wenn größere Moleküle durchmüssen, bei der Verdauung, bei der Immunüberwachung, auf Signale des Mikrobioms. So weit, so gesund.
+Und dann gibt es noch den Schleusenwärter, der die Tore bedient. Der heißt Zonulin. Ein körpereigenes Regulationsprotein, das vor allem im Dünndarm gebildet wird, und zwar von den Enterozyten selbst. Zonulin öffnet die Tight Junctions kurz und kontrolliert, wenn größere Moleküle durchmüssen, bei der Verdauung, bei der Immunüberwachung, auf Signale des Mikrobioms. Das ist der Normalfall, und der ist in Ordnung.
 
 Viele kennen das Wort vom Kotbefund. Da steht irgendwo unten „Zonulin“, und Joe sieht da regelmäßig Werte um 600, 800, 900, manchmal 1.200. Das heißt dann schlicht: Die Tore stehen sperrangelweit offen, und alles kommt rein, was nicht reinsoll.
 
@@ -71,11 +71,11 @@ Wenn alles stabil ist, arbeitet diese Wand wie ein perfekt eingestellter Damm. G
 
 Stress zuerst. Cortisol reduziert die Schleimstoffe, und die Tore werden undicht. Dann der abrupte Futterwechsel, und das ist der Punkt, an dem Sabine immer kurz innehält: Es liegt dabei nicht daran, dass das neue Futter schlecht wäre. Eine angeschlagene Schleusenwand braucht einfach Zeit, sich anzupassen, und die bekommt sie beim Wechsel von heute auf morgen nicht. Antibiotika, je nach Wirkstoff, verlangsamen die Regeneration und richten manchmal mehr Schaden an, als sie nützen. Überschüssige Magensäure und Reflux, weil der obere Dünndarm darauf extrem empfindlich reagiert. Und Mikroentzündungen, die gar keine Allergie sind, sondern Überreaktionen einer Schleimhaut, die ohnehin schon gereizt ist.
 
-Dann drückt durch, was draußen bleiben sollte: Bakterienbestandteile, unverdaute Futterpartikel, Entzündungsstoffe. Das haben mehr Hunde, als wir denken. Und ehrlich gesagt auch mehr Menschen.
+Dann drückt durch, was draußen bleiben sollte: Bakterienbestandteile, unverdaute Futterpartikel, Entzündungsstoffe. Das haben mehr Hunde, als wir denken. Und mehr Menschen auch.
 
 ## Warum Flohsamen es schlimmer machen können
 
-Hier sitzt der häufigste Denkfehler, und er ist verständlich, weil er so logisch klingt. Der Darm ist krank, also gebe ich gute Bakterien. Nur: Wenn die Schleimhaut kaputt ist, kannst du so viele Bakterien zusetzen, wie du willst. Sie finden keinen Halt. Zuerst müssen die Tore repariert und der Schutzfilm wieder aufgebaut werden. Alles andere kommt danach.
+Der Darm ist krank, also gebe ich gute Bakterien. Klingt logisch, und fast jeder macht es so. Nur: Wenn die Schleimhaut kaputt ist, kannst du so viele Bakterien zusetzen, wie du willst. Sie finden keinen Halt. Zuerst müssen die Tore repariert und der Schutzfilm wieder aufgebaut werden. Alles andere kommt danach.
 
 Mit Ballaststoffen ist es genauso. „Ich gebe doch schon Flohsamenschalen“, hört Sabine ständig. Ballaststoffe sind wertvoll, aber nur, wenn die Schleimhaut vorher stabil ist. Auf eine gereizte Schleimhaut wirkt zu viel Faser wie Luft in einen Ballon, der schon ein Loch hat. Es blubbert, der Hund bekommt Bauchschmerzen, man hört es quetschen, er muss aufstoßen oder pupst in einer Tour. Das verstärkt den Schmerz, kann Krämpfe auslösen und sorgt für die Nächte, die Halter so gut kennen: alle zwei, drei Stunden raus.
 
@@ -95,7 +95,7 @@ Leinsamen übrigens fein gemahlen, weil die aufgerissene Zellwand leichter zu ve
 
 ## Joes Fahrplan
 
-Sabine nennt Joe den Meister der Fahrpläne, und der hier hat vier Phasen.
+Sabine nennt Joe den Meister der Fahrpläne. Dieser hier hat vier Phasen.
 
 In den ersten drei bis fünf Tagen geht es nur um Entlastung. Brühe mit Leinsamengel oder fein gemahlenem Leinsamenmehl, dazu Apfelpektin. Kleine Portionen, öfter am Tag, wenig Fett. Mehr nicht.
 

@@ -46,17 +46,17 @@ sources:
 
 So kündigt Joe die Folge an, und er meint das nicht als Witz. Fett hat bei vielen Hundehaltern einen schlechten Ruf, irgendwo zwischen „macht dick“ und „schadet der Bauchspeicheldrüse“. Dabei ist Fett beim Hund der wichtigste Energielieferant überhaupt. Beim BARFen, wo kaum Kohlenhydrate im Napf liegen, ist es praktisch der einzige. Es bringt die essenziellen Fettsäuren mit, die der Hund nicht selbst bauen kann. Es transportiert die fettlöslichen Vitamine A, D, E und K (Sabines Eselsbrücke: EDEKA ohne das zweite E). Und ohne Fett gibt es weder Zellaufbau noch Hormone.
 
-Eine Zahl, an der sich alles festmacht: Ein Gramm Fett liefert neun Kilokalorien, ein Gramm Kohlenhydrate vier. Wer Energie braucht, braucht Fett. Für einen Diabetikerhund ist das sogar die elegantere Lösung, weil Fett Energie liefert, ohne am Blutzucker zu drehen.
+Ein Gramm Fett liefert neun Kilokalorien, ein Gramm Kohlenhydrate vier. Wer Energie braucht, braucht Fett. Für einen Diabetikerhund ist das sogar die elegantere Lösung, weil Fett Energie liefert, ohne am Blutzucker zu drehen.
 
 Und der Hund kann damit umgehen, besser als man denkt. Gänseschmalz verwertet er zu etwa 98 Prozent, Kokosfett zu 97, frische Pflanzenöle zu über 96. Bei gesunden Hunden gibt es laut den Studien, die Joe in der Folge zitiert, bis zu zehn Gramm Fett je Kilo Körpergewicht am Tag keinen Hinweis darauf, dass Verdauung oder Bauchspeicheldrüse Schaden nehmen. Zum Problem wird Fett erst bei massivem Übergewicht oder wenn andere Erkrankungen dazukommen. Eine Randnotiz, die Joe wichtig ist: Futter mit viel Calcium, etwa aus Tiermehl oder Fischmehl, kann die Fettaufnahme stören, weil sich im Darm Seifen bilden. Rindertalg ist wegen seines hohen Stearinsäureanteils der Kandidat, bei dem das am ehesten passiert.
 
 ## Fett ist Nervenfutter
 
-Das ist der Teil, bei dem Joe als Tierpsychologe hellwach wird. Fett wirkt auf das Verhalten, und zwar nicht ein bisschen.
+Fett wirkt auf das Verhalten. Als Tierpsychologe sieht Joe das in der Praxis ständig, und zwar nicht nur ein bisschen.
 
 Es fängt im Gehirn an, das selbst zu großen Teilen aus Fett besteht. Die Omega-3-Fettsäure DHA ist Baumaterial für Nervenzellen und Synapsen und steckt in der Bildung von Serotonin und Dopamin, also in Stimmung, Impulskontrolle und Motivation. Fehlt Omega-3, kann sich das in Reizbarkeit zeigen, in Ängstlichkeit, in Lernproblemen, manchmal in Aggression. Gleichzeitig dämpfen bestimmte Fettsäuren die stillen Entzündungen, die die Hirnleistung ausbremsen.
 
-Joe denkt dabei an den Hundeplatz, wo Hunde teilnahmslos herumsitzen. An den hochnervösen Auslandshund. An den Therapiehund, der nicht mehr runterkommt. An Silvester. Bevor da Beruhigungsmittel ins Spiel kommen, lohnt ehrlich gesagt der Blick auf ein gutes Lachsöl, ein bisschen anständiges Fett und ein Probiotikum. Denn das Mikrobiom mischt mit: Manche Fettsäuren fördern die Bakterien, die Butyrat bilden, und die wirken über die Darm-Hirn-Achse beruhigend aufs Nervensystem. Dazu kommt der Effekt auf die Energie. Ein nervöser oder hyperaktiver Hund, der fettreicher und kohlenhydratärmer gefüttert wird, hat keine Blutzuckerschwankungen mehr, und oft wird es dann spürbar ruhiger.
+Joe denkt dabei an den Hundeplatz, wo Hunde teilnahmslos herumsitzen. An den hochnervösen Auslandshund. An den Therapiehund, der nicht mehr runterkommt. An Silvester. Bevor da Beruhigungsmittel ins Spiel kommen, lohnt der Blick auf ein gutes Lachsöl, ein bisschen anständiges Fett und ein Probiotikum. Denn das Mikrobiom mischt mit: Manche Fettsäuren fördern die Bakterien, die Butyrat bilden, und die wirken über die Darm-Hirn-Achse beruhigend aufs Nervensystem. Dazu kommt der Effekt auf die Energie. Ein nervöser oder hyperaktiver Hund, der fettreicher und kohlenhydratärmer gefüttert wird, hat keine Blutzuckerschwankungen mehr, und oft wird es dann spürbar ruhiger.
 
 Aber die Erwartung muss stimmen. Das ist keine Tablette, die in zwanzig Minuten wirkt. Erste Veränderungen zeigen sich manchmal nach drei, vier Wochen. Richtig spürbar wird es oft erst nach sechs bis acht, und auch nur, wenn die Menge konstant und hoch genug ist und die Verdauung das Fett überhaupt ins Blut bringt.
 
@@ -76,7 +76,7 @@ Feste Fette wie Rindertalg, Gänseschmalz oder Kokosfett haben viele gesättigte
 
 Flüssige Öle wie Lein- oder Lachsöl haben viele ungesättigte Fettsäuren. Die sind essenziell, aber empfindlich. Sie oxidieren leicht. Deshalb gehören sie in braunes Glas, fest verschlossen, kühl gelagert, und nur mit Vitamin E oder einem anderen Antioxidans geschützt in den Napf. Steht das nicht auf dem Etikett, ist das ein Grund, das Öl stehen zu lassen. Oxidiertes Fett, Lipidperoxidation heißt das, schädigt Zellen und befeuert Entzündungen. In der Folge fällt dazu das Wort Bauchspeicheldrüsenentzündung, und zwar nicht als Ausnahme.
 
-Kurz gesagt: Fette für die Power, Öle für die Balance.
+Fette für die Power, Öle für die Balance.
 
 Und bei der Balance geht es um das Verhältnis von Omega-3 zu Omega-6. Omega-3 hemmt Entzündung, Omega-6 fördert sie, beide braucht der Körper. Das Problem ist das Fleisch. Hund und Katze fressen überwiegend Fleisch, und Fleisch aus Kraftfuttermast hat ein völlig verschobenes Verhältnis: etwa 1 zu 13 beim Rind. Ziel in der Ration sind 1 zu 2 bis 1 zu 4. Deshalb gezielt Lachs-, Lein- oder Algenöl dazugeben. Und bitte kein Sonnenblumen-, Soja- oder Maiskeimöl, das sind Omega-6-Bomben und obendrein hoch verarbeitet.
 
@@ -100,7 +100,7 @@ Bei chronischer Nierenerkrankung ist Fett der Weg, Energie und Geschmack in den 
 
 Sind die Blutfette zehn bis zwölf Stunden nach der Mahlzeit noch erhöht, spricht man von Hyperlipidämie. Die kann genetisch sein oder Folge von Cushing, Schilddrüsenunterfunktion, Diabetes oder Übergewicht. Dann wird Fett gezielt eingesetzt, nicht nach Gefühl.
 
-Und zum Schluss ein Blick auf den Anfang: Hundemilch enthält elf bis vierzehn Prozent Fett und deckt damit über sechzig Prozent des Energiebedarfs eines Welpen. Deutlicher kann die Natur eigentlich nicht sagen, wie wichtig Fett für die Entwicklung ist.
+Und zum Schluss ein Blick auf den Anfang: Hundemilch enthält elf bis vierzehn Prozent Fett und deckt damit über sechzig Prozent des Energiebedarfs eines Welpen. Die Natur setzt beim Welpen also voll auf Fett.
 
 ## Fett ist kein Feind
 

@@ -53,8 +53,8 @@
       "visual": {"type": "versus",
         "left": {"h": "Bei gereizter Schleimhaut", "items": ["Probiotika finden keinen Halt", "Ballaststoffe erhöhen den Gasdruck", "Blubbern, Krämpfe, nachts alle zwei Stunden raus"]},
         "right": {"h": "Die richtige Reihenfolge", "items": ["Erst die Tore dichten", "Dann Bakterien ansiedeln", "Dann Fasern zuführen"]}},
-      "vo": "Hier liegt der häufigste Denkfehler. Ist die Schleimhaut geschädigt, kannst du so viele Bakterien zusetzen, wie du willst – sie finden keinen Halt. Und Ballaststoffe wie Flohsamenschalen erhöhen bei gereizter Schleimhaut den Gasdruck: Es blubbert, der Hund hat Krämpfe, muss nachts alle zwei Stunden raus. Die Reihenfolge ist entscheidend: erst die Tore dichten, dann Bakterien ansiedeln, dann Fasern.",
-      "captions": ["Hier liegt der häufigste Denkfehler.", "Ist die Schleimhaut geschädigt, finden zugesetzte Bakterien keinen Halt.", "Und Ballaststoffe wie Flohsamenschalen erhöhen den Gasdruck:", "Es blubbert, der Hund hat Krämpfe, muss nachts alle zwei Stunden raus.", "Die Reihenfolge ist entscheidend:", "Erst die Tore dichten, dann Bakterien ansiedeln, dann Fasern."]
+      "vo": "Ist die Schleimhaut geschädigt, kannst du so viele Bakterien zusetzen, wie du willst – sie finden keinen Halt. Und Ballaststoffe wie Flohsamenschalen erhöhen bei gereizter Schleimhaut den Gasdruck: Es blubbert, der Hund hat Krämpfe, muss nachts alle zwei Stunden raus. Die Reihenfolge ist entscheidend: erst die Tore dichten, dann Bakterien ansiedeln, dann Fasern.",
+      "captions": ["Ist die Schleimhaut geschädigt, finden zugesetzte Bakterien keinen Halt.", "Und Ballaststoffe wie Flohsamenschalen erhöhen den Gasdruck:", "Es blubbert, der Hund hat Krämpfe, muss nachts alle zwei Stunden raus.", "Die Reihenfolge ist entscheidend:", "Erst die Tore dichten, dann Bakterien ansiedeln, dann Fasern."]
     },
     {
       "dur": 22,

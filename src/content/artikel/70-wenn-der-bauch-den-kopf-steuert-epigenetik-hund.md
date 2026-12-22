@@ -50,7 +50,7 @@ sources:
 
 Du holst einen Hund. Vom Züchter, aus dem Auslandstierschutz, aus dem Tierheim, aus schlechter Haltung. Er ist endlich in Sicherheit, und die ersten Wochen sind wunderbar. Und dann, nach Wochen oder Monaten, merkst du etwas. Unsicherheit. Ängste. Er wird reizbar, schnappt plötzlich. Und du fragst dich: Am Anfang war er doch so lieb, was ist passiert?
 
-Joe hat diesen Fall in der Tierpsychologie so oft auf dem Tisch gehabt, dass er irgendwann aufgehört hat, an Korrektur zu glauben, solange die Biochemie dagegenarbeitet. Sein Satz dazu, und der zieht sich durch die ganze Folge: Verhalten ist keine Frage des Gehorsams, sondern der Versorgung. Wer das Futter versteht, versteht den Hund.
+Joe hat diesen Fall in der Tierpsychologie so oft auf dem Tisch gehabt, dass er irgendwann aufgehört hat, an Korrektur zu glauben, solange die Biochemie dagegenarbeitet. Verhalten ist keine Frage des Gehorsams, sondern der Versorgung, sagt er. Wer das Futter versteht, versteht den Hund.
 
 Sabine kennt dieselbe Geschichte aus der Ernährungsberatung, nur von der anderen Seite. SIBO und BAM klingen nach komplizierter Diagnostik, zeigen sich aber ganz banal. Blähbauch, Durchfall, Reizbarkeit, nervöse und vor allem unsichere Hunde. Und das bleibt nicht im Bauch. Es formt das Verhalten.
 
@@ -68,7 +68,7 @@ Dann kommt der Satz, den beide ständig hören. Der war früher nie so, was stim
 
 ## Der Apothekerschrank
 
-Jetzt kommt ein Begriff ins Spiel, den viele Halter noch gar nicht auf dem Schirm haben: Epigenetik. Joe erklärt sie mit einem Bild.
+Dazu muss man über Epigenetik reden, und das Wort haben viele Halter noch nie gehört.
 
 Stell dir das Erbgut wie einen großen Apothekerschrank vor. Unzählige Schubladen, jede steht für ein Gen. Die Schubladen und ihr Inhalt bleiben ein Leben lang gleich. Die Epigenetik entscheidet, welche Schubladen offen sind und welche verschlossen bleiben. Offen heißt, das Gen wird abgelesen und umgesetzt. Verschlossen heißt, es bleibt stumm.
 
@@ -78,7 +78,7 @@ Für Hunde heißt das etwas Unbequemes: Dauerhafte Darmprobleme wie bei SIBO und
 
 ## Warum manche Zuchtlinien auffallen
 
-Noch heftiger wird es, wenn man über Generationen schaut. Epigenetische Veränderungen können vererbt werden, man spricht von transgenerationaler Epigenetik.
+Über Generationen betrachtet wird die Sache größer. Epigenetische Veränderungen können vererbt werden, man spricht von transgenerationaler Epigenetik.
 
 Eine gestresste Hündin gibt ihre Erfahrung über die Steuerung der Genaktivität an die Welpen weiter. Dazu kommt ein ganz handfester Mechanismus aus Folge 68: Hat die Hündin selbst zu wenig sekretorisches IgA, den Schutzstoff der Schleimhaut, dann kommt er über die Biestmilch auch nicht beim Welpen an. Der baut seinen Schleimhautschutz von vornherein schwächer auf. Der Schleimhaut fehlt etwas, bevor das Leben richtig angefangen hat.
 
@@ -88,11 +88,11 @@ Die ersten Lebenswochen nennt er deshalb das epigenetische Fenster. Hier werden 
 
 ## Die Kaskade ist kein Schicksal
 
-Hier schließt sich der Kreis zu SIBO und BAM, und hier wird es praktisch.
+Was man tun kann, führt zurück zu SIBO und BAM.
 
 Hochverdauliche Ernährung, damit die Fehlkeime im Dünndarm weniger zu fressen finden. Resistente Stärke, also zum Beispiel Kartoffeln oder Reis, die gekocht und über Nacht abgekühlt wurden, weil die erst im Dickdarm fermentiert wird, dort, wo die richtigen Bakterien sitzen. Präbiotische Ballaststoffe, die Butyrat fördern, den Treibstoff der Darmzellen. Omega-3-Fettsäuren gegen die Entzündung, wobei das ganze Fettsäuremuster zählt, nicht nur ein Löffel Lachsöl. Mikronährstoffe wie B12, Zink und Cholin als Bausteine für Nerven und Schleimhaut.
 
-Und weniger Stress im Alltag. Das klingt nach Floskel, ist aber Biochemie: Ein Hund, der das Gefühl hat, dass ihm alles zu viel wird, kann seine Erregung nicht mehr herunterregeln, weil sein Gehirn gerade nicht mitspielt. Adrenalin, Noradrenalin, Serotonin, Dopamin müssen erst wieder in ein Gleichgewicht kommen. Da hilft kein Kommando. Da hilft Entlastung.
+Und weniger Stress im Alltag. Ein Hund, der das Gefühl hat, dass ihm alles zu viel wird, kann seine Erregung nicht mehr herunterregeln, weil sein Gehirn gerade nicht mitspielt. Adrenalin, Noradrenalin, Serotonin, Dopamin müssen erst wieder in ein Gleichgewicht kommen. Da hilft kein Kommando. Da hilft Entlastung.
 
 Und bitte nicht zu spät damit anfangen. Je länger die Kaskade läuft, desto fester brennen sich die Muster ein.
 

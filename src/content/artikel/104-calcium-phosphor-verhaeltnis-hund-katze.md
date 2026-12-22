@@ -48,7 +48,7 @@ sources:
 
 ## Eine Affäre mit Folgen
 
-Joe hat die Folge im „tierischen Rotlichtviertel“ angesiedelt, und das Bild trägt erstaunlich weit: Calcium und Phosphor sind zwei, die seit Ewigkeiten nicht voneinander lassen können. Knochen, Zähne, Stoffwechsel – gemeinsam kriegen sie eine Menge hin. Aber wehe, das Verhältnis ist zerrüttet. Dann wird aus der Affäre schnell eine toxische Beziehung. Und die Leidtragenden sind die, die von alldem nichts wissen: Hund und Katze.
+Joe hat die Folge im „tierischen Rotlichtviertel“ angesiedelt. Calcium und Phosphor sind zwei, die seit Ewigkeiten nicht voneinander lassen können. Knochen, Zähne, Stoffwechsel – gemeinsam kriegen sie eine Menge hin. Aber wehe, das Verhältnis ist zerrüttet. Dann wird aus der Affäre schnell eine toxische Beziehung. Und die Leidtragenden sind die, die von alldem nichts wissen: Hund und Katze.
 
 Die Katze sitzt in diesem Viertel in der ersten Reihe. Beim Hund geht es in der Beratung meist um zu viel Calcium, bei der Katze um zu wenig. Dasselbe Paar, zwei verschiedene Dramen. Deshalb nehmen wir jede Frage einmal für den Hund und einmal für die Katze.
 

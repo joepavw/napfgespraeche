@@ -60,7 +60,7 @@ Genau in diesem Moment geht die Sache oft schon schief. Sabine erlebt diese Szen
 
 ## Was „hypoallergen“ wirklich heißt
 
-Wörtlich: *wenig Allergie auslösend.* Ein Futter, das das Immunsystem möglichst in Ruhe lässt. Klingt beruhigend – und genau das ist die Falle.
+Wörtlich: *wenig Allergie auslösend.* Ein Futter, das das Immunsystem möglichst in Ruhe lässt. Klingt beruhigend. Ist es nicht.
 
 Denn das Wort ist rechtlich nicht geschützt. Es gibt kein Gesetz, das sagt, wann ein Futter so heißen darf. Was gilt, ist nur das allgemeine Irreführungsverbot der EU-Futtermittelverordnung 767/2009: Aussagen über Eigenschaften müssen sachlich haltbar sein. Eine Definition fehlt. Jeder Hersteller darf „hypoallergen“ auf jede Tüte drucken. Es ist eine Werbeaussage, kein Qualitätssiegel.
 
@@ -101,7 +101,7 @@ Wenn das Wort nichts wert ist – was macht ein Futter dann tatsächlich allergi
 
 Das Immunsystem deines Hundes reagiert nicht auf das Wort „Huhn“, sondern auf bestimmte Eiweiße im Hühnerfleisch. Diese Eiweiße sind wie Klemmbausteine mit einer bestimmten Form. Das Immunsystem erkennt die Form und schlägt Alarm.
 
-Bei der Hydrolyse zerlegt man diese Bausteine so klein, dass die Form nicht mehr erkennbar ist. Joes Bild: Das Immunsystem ist ein Türsteher mit einem Fahndungsfoto im Kopf. Schneidest du das Eiweiß klein genug, passt kein Bruchstück mehr auf das Foto – und der Türsteher lässt es durch. Es gibt einen fachlichen Richtwert für die Größe, unter dem nicht mehr erkannt wird. Je kleiner zerlegt, desto sicherer.
+Bei der Hydrolyse zerlegt man diese Bausteine so klein, dass die Form nicht mehr erkennbar ist. Das Immunsystem ist ein Türsteher mit einem Fahndungsfoto im Kopf. Schneidest du das Eiweiß klein genug, passt kein Bruchstück mehr auf das Foto – und der Türsteher lässt es durch. Es gibt einen fachlichen Richtwert für die Größe, unter dem nicht mehr erkannt wird. Je kleiner zerlegt, desto sicherer.
 
 Hydrolyse ist ein industrieller Prozess; das kannst du zu Hause nicht nachbauen.
 

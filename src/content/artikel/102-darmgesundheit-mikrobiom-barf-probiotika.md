@@ -71,7 +71,7 @@ Bevor man über Studien spricht, muss man wissen, was dort überhaupt gemessen w
 | Mikrobiom | Alle Mikroorganismen samt Erbgut; das wird im Labor sequenziert | Wer da ist – genau |
 | Metabolom | Die Stoffwechselprodukte der Bakterien: kurzkettige Fettsäuren, umgebaute Gallensäuren, Vitamine | Was sie tun |
 
-Wir können ziemlich gut messen, wer im Darm sitzt. Wir können schlecht sagen, was das für das Tier bedeutet. Das ist der Satz, der sich durch die ganze Folge zieht: Die meisten Studien zählen Bakterien. Sie messen nicht, ob es dem Hund dadurch besser geht.
+Wir können ziemlich gut messen, wer im Darm sitzt. Wir können schlecht sagen, was das für das Tier bedeutet. Die meisten Studien zählen Bakterien. Sie messen nicht, ob es dem Hund dadurch besser geht.
 
 Und die Dimension ist größer, als die zehn Namen auf den Pulverdosen vermuten lassen. Der aktuelle Katalog des Waltham Petcare Science Institute (501 Kotproben von 107 gesunden Hunden aus UK, USA und Frankreich) fand 982 bislang unbekannte hundespezifische Bakterienstämme, 89 neue Arten und 10 neue Gattungen; 240 Kernarten decken rund 83 % des Mikrobioms ab – vorher ließen sich nur etwa 25 % zuordnen. Wenn also jemand sagt, *dieser* Stamm stärke das Mikrobiom, ist die Frage berechtigt: einer von wie vielen?
 
@@ -81,7 +81,7 @@ Und die Dimension ist größer, als die zehn Namen auf den Pulverdosen vermuten 
 
 27 Hunde roh gefüttert, 19 mit Fertigfutter. Bei den roh gefütterten waren bestimmte Gruppen deutlich häufiger: Proteobakterien (eine Sammelgruppe, die auch unerwünschte Keime enthält), Fusobakterien, mehr *E. coli*, mehr Streptokokken, mehr *Clostridium perfringens*. Weniger dagegen: *Faecalibacterium* – ein Butyratbildner, also Futter für die Darmschleimhaut, und genau deshalb der Name, der auf jedem Produkt mit „Darmgesundheit“ steht.
 
-Und dann der Befund, der alles ins Rollen bringt: Der Dysbiose-Index war bei den roh gefütterten Hunden erhöht. Bei gesunden Hunden.
+Und dann: Der Dysbiose-Index war bei den roh gefütterten Hunden erhöht. Bei gesunden Hunden.
 
 ### Was der Dysbiose-Index ist – und was nicht
 
