@@ -62,30 +62,30 @@ Genau in diesem Moment geht die Sache oft schon schief. Sabine erlebt diese Szen
 
 Wörtlich: *wenig Allergie auslösend.* Ein Futter, das das Immunsystem möglichst in Ruhe lässt. Klingt beruhigend – und genau das ist die Falle.
 
-Denn das Wort ist rechtlich nicht geschützt. Es gibt kein Gesetz, das sagt, wann ein Futter so heißen darf. Was gilt, ist nur das allgemeine Irreführungsverbot der EU-Futtermittelverordnung 767/2009: Aussagen über Eigenschaften müssen sachlich haltbar sein. Eine Definition fehlt. Jeder Hersteller darf „hypoallergen“ auf jede Tüte drucken. **Es ist eine Werbeaussage, kein Qualitätssiegel.**
+Denn das Wort ist rechtlich nicht geschützt. Es gibt kein Gesetz, das sagt, wann ein Futter so heißen darf. Was gilt, ist nur das allgemeine Irreführungsverbot der EU-Futtermittelverordnung 767/2009: Aussagen über Eigenschaften müssen sachlich haltbar sein. Eine Definition fehlt. Jeder Hersteller darf „hypoallergen“ auf jede Tüte drucken. Es ist eine Werbeaussage, kein Qualitätssiegel.
 
 Zum Vergleich: Stell dir vor, „fettarm“ wäre nicht definiert. Dann könnte es auf der Sahne stehen.
 
 ### Die eine Ausnahme: Diätfuttermittel
 
-Es gibt eine Kategorie mit regulatorischem Rückgrat: das **Diätfuttermittel**. Hier darf ein Hersteller schreiben, dass das Futter zur Minderung von Unverträglichkeiten dient – aber nur, wenn es bestimmte Vorgaben erfüllt.
+Es gibt eine Kategorie mit regulatorischem Rückgrat: das Diätfuttermittel. Hier darf ein Hersteller schreiben, dass das Futter zur Minderung von Unverträglichkeiten dient – aber nur, wenn es bestimmte Vorgaben erfüllt.
 
 Was Sabine in der Beratung dazusagt: Auch ein Diätfuttermittel ist im Kern nichts Geheimnisvolles. Es sind die gleichen Rohstoffe wie in jeder anderen Dose, nur anders ausgewählt und zusammengesetzt. Das Besondere ist nicht der Inhalt, sondern die Erlaubnis, den Zweck auf die Packung zu schreiben.
 
-**So erkennst du es – zwei Worte und eine Zahl:**
+So erkennst du es – zwei Worte und eine Zahl:
 
-1. Auf der Packung steht **„Diätfuttermittel“** – nicht „sensitiv“.
-2. Es ist eine **Fütterungsdauer** angegeben, meist drei bis acht Wochen. Das ist der Beipackzettel-Charakter.
+1. Auf der Packung steht „Diätfuttermittel“ – nicht „sensitiv“.
+2. Es ist eine Fütterungsdauer angegeben, meist drei bis acht Wochen. Das ist der Beipackzettel-Charakter.
 
 Steht nur „Sensitiv Ente“ mit einem süßen Hund drauf und sonst nichts, ist „hypoallergen“ reine Marketingsprache. Und selbst wenn „Diätfuttermittel“ draufsteht, ist noch nicht alles gut – dazu gleich.
 
 ## Wozu die Ausschlussdiät überhaupt da ist
 
-Viele gehen mit dem Zettel raus und kennen den Sinn dahinter nicht – und die Fachberater auf der Fläche oft auch nicht. Der Kern: **Eine Futtermittelallergie lässt sich nicht sicher per Bluttest nachweisen.** Diese Tests sind unzuverlässig und nur zeitlich begrenzt aussagekräftig. Die Halter kommen dann mit einer Liste, nach der der Hund angeblich gar nichts mehr darf.
+Viele gehen mit dem Zettel raus und kennen den Sinn dahinter nicht – und die Fachberater auf der Fläche oft auch nicht. Der Kern: Eine Futtermittelallergie lässt sich nicht sicher per Bluttest nachweisen. Diese Tests sind unzuverlässig und nur zeitlich begrenzt aussagekräftig. Die Halter kommen dann mit einer Liste, nach der der Hund angeblich gar nichts mehr darf.
 
 Der einzige belastbare Weg: Man nimmt alles weg, worauf der Hund reagieren könnte, und füttert über Wochen nur eine einzige Proteinquelle, die er noch nie hatte. Gehen Juckreiz und Entzündung zurück, ist man auf der richtigen Spur.
 
-Dann kommt der Teil, den viele überspringen: die **Provokation**. Man füttert das alte Futter noch einmal. Kommen die Symptome zurück, hat man den Beweis. Das trauen sich viele nicht – verständlich, denn es juckt wieder. Aber wer langfristig wissen will, was los ist, braucht diesen Schritt.
+Dann kommt der Teil, den viele überspringen: die Provokation. Man füttert das alte Futter noch einmal. Kommen die Symptome zurück, hat man den Beweis. Das trauen sich viele nicht – verständlich, denn es juckt wieder. Aber wer langfristig wissen will, was los ist, braucht diesen Schritt.
 
 Und noch etwas, das Sabine immer dazusagt: Oft hängt es nicht nur am Protein. Eine verschobene Darmflora – eine Dysbiose – kann der Boden sein, auf dem Allergien entstehen. Wenn ein Hund nach sechs bis acht Wochen plötzlich auch auf das neue Protein reagiert, sieht man: Da stimmt etwas im Darm. Dann reicht der Futterwechsel allein nicht.
 
@@ -109,15 +109,15 @@ Hydrolyse ist ein industrieller Prozess; das kannst du zu Hause nicht nachbauen.
 
 Sabine hat es wiederholt beobachtet: Hunde unter hydrolysiertem Futter, deren Fellfarbe sich verändert und deren Fell stumpf wird. Die Erklärung dauerte eine Weile – und sie ist diätetisch schlüssig.
 
-Hydrolysiertes Eiweiß kommt vorverdaut im Napf an, als kleine Peptide und freie Aminosäuren. Das ist gewollt. Aber es trifft genau die Aminosäuren, die der Hund fürs Fell braucht. Den dunklen Farbstoff **Eumelanin** baut der Körper aus **Phenylalanin und Tyrosin**. Sind die knapp, kippt die Produktion zum rötlich-gelben **Phäomelanin** – schwarzes oder dunkelbraunes Fell bekommt einen Rotstich und wirkt matt.
+Hydrolysiertes Eiweiß kommt vorverdaut im Napf an, als kleine Peptide und freie Aminosäuren. Das ist gewollt. Aber es trifft genau die Aminosäuren, die der Hund fürs Fell braucht. Den dunklen Farbstoff Eumelanin baut der Körper aus Phenylalanin und Tyrosin. Sind die knapp, kippt die Produktion zum rötlich-gelben Phäomelanin – schwarzes oder dunkelbraunes Fell bekommt einen Rotstich und wirkt matt.
 
 Das ist keine Theorie, sondern gemessen: In einer Fütterungsstudie mit zwei Gruppen à zwölf erwachsenen schwarzen Labradoren (5,6 gegenüber 3,5 g Phenylalanin plus Tyrosin je Mcal, 24 Wochen) zeigte die höher versorgte Gruppe ab Woche 16 weniger Gelb- und nach 24 Wochen weniger Rotanteil im Fell. Der dafür nötige Bedarf lag über dem, was als Ernährungsminimum empfohlen wird – ein Befund, der aus Studien an Katzen und Welpen schon bekannt war.
 
 Drei Dinge kommen beim Hydrolysat zusammen:
 
-1. **Ausgangsmaterial:** oft Feder-, Soja- oder Hühnerprotein – von Natur aus arm an Tyrosin und Phenylalanin.
-2. **Verarbeitung:** Hitze plus Maillard-Reaktion senken die Verfügbarkeit von Aminosäuren.
-3. **Enzym:** Der Umbau von Tyrosin zu Pigment braucht Tyrosinase – und die ist kupferabhängig. Fehlen Kupfer und Zink, fehlt Baustoff und das Enzym lahmt.
+1. Ausgangsmaterial: oft Feder-, Soja- oder Hühnerprotein – von Natur aus arm an Tyrosin und Phenylalanin.
+2. Verarbeitung: Hitze plus Maillard-Reaktion senken die Verfügbarkeit von Aminosäuren.
+3. Enzym: Der Umbau von Tyrosin zu Pigment braucht Tyrosinase – und die ist kupferabhängig. Fehlen Kupfer und Zink, fehlt Baustoff und das Enzym lahmt.
 
 Die Stumpfheit hat dieselbe Wurzel: Glanz hängt an Fettsäuren (vor allem Linolsäure), Zink und den schwefelhaltigen Aminosäuren Methionin und Cystin fürs Keratin. Sind die im stark verarbeiteten Hydrolysat nicht sauber ergänzt, treten Aufhellung und Stumpfheit gemeinsam auf.
 
@@ -125,13 +125,13 @@ Die Stumpfheit hat dieselbe Wurzel: Glanz hängt an Fettsäuren (vor allem Linol
 
 Der zweite Weg ist intuitiv: Wenn das Immunsystem nur auf Dinge reagiert, die es kennt, füttere ich etwas, das der Hund noch nie gefressen hat. Pferd (deshalb von Tierärzten so oft empfohlen – es gab es früher kaum im Futter), Kaninchen, Insekten, Känguru, Strauß, Krokodil. Der Türsteher hat für dieses Gesicht kein Foto und lässt es durch.
 
-Das funktioniert aber nur unter einer Bedingung: **Es darf wirklich nur diese eine neue Proteinsorte drin sein.** Nichts anderes, was der Hund schon kennt. Und genau da liegt die größte Falle im Regal.
+Das funktioniert aber nur unter einer Bedingung: Es darf wirklich nur diese eine neue Proteinsorte drin sein. Nichts anderes, was der Hund schon kennt. Und genau da liegt die größte Falle im Regal.
 
 ## Die Monoprotein-Falle
 
 „Monoprotein“ beruhigt alle – auch die, die auf der Fläche beraten. Es klingt nach einer einzigen, sauberen Eiweißquelle. Im Handel heißt es aber fast immer nur: *eine tierische Quelle.* „100 % Pferd“, „100 % Kaninchen“, „100 % Strauß“ – und dann schaut niemand, was sonst noch drin ist.
 
-Fleisch ist nicht das einzige Eiweiß im Futter. Es gibt pflanzliches: **Erbsenprotein, Kartoffelprotein, Sojaprotein.** Die stecken in vielen Sensitivfuttern, weil sie billig sind und die Textur verbessern – und sie rutschen unter dem Radar durch. Aus diätetischer Sicht sind sie selbst potenzielle Allergene. Erbsenprotein steht in der Kaskade zwar weit unten, aber: Du kannst ein Futter haben, auf dem „Monoprotein Ente“ steht, und der Hund reagiert gar nicht auf die Ente, sondern auf das Gemüse.
+Fleisch ist nicht das einzige Eiweiß im Futter. Es gibt pflanzliches: Erbsenprotein, Kartoffelprotein, Sojaprotein. Die stecken in vielen Sensitivfuttern, weil sie billig sind und die Textur verbessern – und sie rutschen unter dem Radar durch. Aus diätetischer Sicht sind sie selbst potenzielle Allergene. Erbsenprotein steht in der Kaskade zwar weit unten, aber: Du kannst ein Futter haben, auf dem „Monoprotein Ente“ steht, und der Hund reagiert gar nicht auf die Ente, sondern auf das Gemüse.
 
 Dann füttert der Halter acht Wochen brav, der Hund kratzt sich weiter, alle sind ratlos – und die Ente war nie das Problem.
 
@@ -141,33 +141,33 @@ Juristisch ist das nicht einmal gelogen – es ist ja wirklich nur eine tierisch
 
 ## Was DNA-Tests in Spezialfutter gefunden haben
 
-Hier hört die Meinung auf, und die Datenlage fängt an. Forscher haben solche Futter nicht gelesen, sondern nachgemessen – per DNA-Analyse. Eine Übersichtsarbeit, die viele Studien zusammenfasst, kommt auf eine Zahl, die hängen bleibt: **Je nach Studie waren zwischen 33 und 83 % der Futter mit „neuen“ oder „limitierten“ Zutaten verunreinigt** – sie enthielten Zutaten, die nicht auf der Verpackung standen (über alle getesteten Futter: 0–83 %, Median 45 %). Bemerkenswert: Bei hydrolysierten Futtern fand sich in sechs Studien nur ein einziger Verdachtsfall.
+Bis hierhin könnte man das für Meinung halten. Ab hier sind es Messungen. Forscher haben solche Futter nicht gelesen, sondern nachgemessen – per DNA-Analyse. Eine Übersichtsarbeit, die viele Studien zusammenfasst, kommt auf eine Zahl, die hängen bleibt: Je nach Studie waren zwischen 33 und 83 % der Futter mit „neuen“ oder „limitierten“ Zutaten verunreinigt – sie enthielten Zutaten, die nicht auf der Verpackung standen (über alle getesteten Futter: 0–83 %, Median 45 %). Bemerkenswert: Bei hydrolysierten Futtern fand sich in sechs Studien nur ein einziger Verdachtsfall.
 
 In einer italienischen Untersuchung von 40 Novel-Protein- und Hydrolysat-Futtern stimmten nur zehn mit dem Etikett überein; 23 enthielten nicht deklarierte Tierarten, fünf enthielten die deklarierte Art gar nicht. In einem Futter, das eine exotische Sorte verspricht, steckt dann heimlich Rind oder Huhn. Oft ist es die halboffene Deklaration: „70 % Fleisch“ – Muskelfleisch vom Novel Protein plus tierische Nebenprodukte, zusammengefasst, nicht nachvollziehbar.
 
 Für einen Hund, der genau auf Rind oder Huhn reagiert, ist das der Super-GAU. Die Diät ist verdorben, ohne dass die Halter etwas falsch gemacht haben. Zeit in den Sand gesetzt.
 
-Ein Unterschied, den du kennen solltest: **Frei verkäufliche Diäten aus dem Regal waren in den Studien tendenziell stärker verunreinigt als die, die man über den Tierarzt bekommt.**
+Ein Unterschied, den du kennen solltest: Frei verkäufliche Diäten aus dem Regal waren in den Studien tendenziell stärker verunreinigt als die, die man über den Tierarzt bekommt.
 
 ## Was soll ich denn jetzt füttern?
 
 Die Frage kommt zwangsläufig. Sabines Antwort aus der Beratung in drei Schritten:
 
-**1. Entweder hydrolysiert oder ein echtes Diätfuttermittel mit offener Deklaration.** Offen heißt: Du siehst jede Zutat und kannst prüfen, dass keine pflanzlichen Proteine und keine Sammelbegriffe drin sind.
+1. Entweder hydrolysiert oder ein echtes Diätfuttermittel mit offener Deklaration. Offen heißt: Du siehst jede Zutat und kannst prüfen, dass keine pflanzlichen Proteine und keine Sammelbegriffe drin sind.
 
-**2. Wenn der Test „alle Fleischsorten“ sagt: weg vom Fleisch.** Milcheiweiß (Quark), Ei, Fisch – das sind Proteinquellen, die sich in der Ausschlussdiät gut einsetzen lassen, wenn die Fleischproteine verbraucht sind.
+2. Wenn der Test „alle Fleischsorten“ sagt: weg vom Fleisch. Milcheiweiß (Quark), Ei, Fisch – das sind Proteinquellen, die sich in der Ausschlussdiät gut einsetzen lassen, wenn die Fleischproteine verbraucht sind.
 
-**3. Gleichzeitig den Darm anschauen.** Kotanalyse machen lassen. Wenn dort etwas nicht in Ordnung ist, wird die Ausschlussdiät mit einer Darmsanierung kombiniert – mit einem Ernährungsberater, von Grund auf. Erst das zusammen ergibt Sinn.
+3. Gleichzeitig den Darm anschauen. Kotanalyse machen lassen. Wenn dort etwas nicht in Ordnung ist, wird die Ausschlussdiät mit einer Darmsanierung kombiniert – mit einem Ernährungsberater, von Grund auf. Erst das zusammen ergibt Sinn.
 
 Und BARF? Ja, da hast du am Küchentisch in der Hand, was in den Napf kommt – vorausgesetzt, es ist wirklich eine einzige Proteinquelle und kein Fertigmenü mit Zusätzen. Aber Joe sagt es in jeder zweiten Folge: In der Münchner Auswertung von 95 BARF-Rationen wiesen 60 % mindestens eine deutliche Nährstoffabweichung auf. „Küchenarbeit mit Sachverstand“ – das Sortenreine geht zu Hause, aber nur mit Fachwissen oder Beratung. Wie der Baukasten dafür aussieht, erklären die beiden in Folge 99.
 
 ## Die Checkliste fürs Regal
 
-- Steht **„Diätfuttermittel“** drauf – oder nur „sensitiv“?
-- Ist eine **Fütterungsdauer** angegeben?
-- Ist die Deklaration **offen** – jede Zutat einzeln, keine Sammelbegriffe wie „Fleisch und tierische Nebenerzeugnisse“?
-- Steckt **pflanzliches Protein** drin (Erbse, Kartoffel, Soja)?
+- Steht „Diätfuttermittel“ drauf – oder nur „sensitiv“?
+- Ist eine Fütterungsdauer angegeben?
+- Ist die Deklaration offen – jede Zutat einzeln, keine Sammelbegriffe wie „Fleisch und tierische Nebenerzeugnisse“?
+- Steckt pflanzliches Protein drin (Erbse, Kartoffel, Soja)?
 - Ist das Novel Protein wirklich neu *für deinen Hund* – oder hatte er es als Leckerli schon?
-- Hast du die **acht Wochen sauber** geplant: keine Snacks, keine Kauartikel, Hochstuhl im Blick?
-- Ist die **Provokation** danach eingeplant?
-- Wurde der **Darm** mit angeschaut?
+- Hast du die acht Wochen sauber geplant: keine Snacks, keine Kauartikel, Hochstuhl im Blick?
+- Ist die Provokation danach eingeplant?
+- Wurde der Darm mit angeschaut?

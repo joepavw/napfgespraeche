@@ -67,11 +67,11 @@ Bevor man über Studien spricht, muss man wissen, was dort überhaupt gemessen w
 
 | Begriff | Was gemeint ist | Was es sagt |
 |---|---|---|
-| **Darmflora** | Der alte Begriff: die Bakterien im Darm | Wer da ist – grob |
-| **Mikrobiom** | Alle Mikroorganismen samt Erbgut; das wird im Labor sequenziert | Wer da ist – genau |
-| **Metabolom** | Die Stoffwechselprodukte der Bakterien: kurzkettige Fettsäuren, umgebaute Gallensäuren, Vitamine | Was sie tun |
+| Darmflora | Der alte Begriff: die Bakterien im Darm | Wer da ist – grob |
+| Mikrobiom | Alle Mikroorganismen samt Erbgut; das wird im Labor sequenziert | Wer da ist – genau |
+| Metabolom | Die Stoffwechselprodukte der Bakterien: kurzkettige Fettsäuren, umgebaute Gallensäuren, Vitamine | Was sie tun |
 
-Wir können ziemlich gut messen, wer im Darm sitzt. Wir können schlecht sagen, was das für das Tier bedeutet. Das ist der Satz, der sich durch die ganze Folge zieht: **Die meisten Studien zählen Bakterien. Sie messen nicht, ob es dem Hund dadurch besser geht.**
+Wir können ziemlich gut messen, wer im Darm sitzt. Wir können schlecht sagen, was das für das Tier bedeutet. Das ist der Satz, der sich durch die ganze Folge zieht: Die meisten Studien zählen Bakterien. Sie messen nicht, ob es dem Hund dadurch besser geht.
 
 Und die Dimension ist größer, als die zehn Namen auf den Pulverdosen vermuten lassen. Der aktuelle Katalog des Waltham Petcare Science Institute (501 Kotproben von 107 gesunden Hunden aus UK, USA und Frankreich) fand 982 bislang unbekannte hundespezifische Bakterienstämme, 89 neue Arten und 10 neue Gattungen; 240 Kernarten decken rund 83 % des Mikrobioms ab – vorher ließen sich nur etwa 25 % zuordnen. Wenn also jemand sagt, *dieser* Stamm stärke das Mikrobiom, ist die Frage berechtigt: einer von wie vielen?
 
@@ -81,7 +81,7 @@ Und die Dimension ist größer, als die zehn Namen auf den Pulverdosen vermuten 
 
 27 Hunde roh gefüttert, 19 mit Fertigfutter. Bei den roh gefütterten waren bestimmte Gruppen deutlich häufiger: Proteobakterien (eine Sammelgruppe, die auch unerwünschte Keime enthält), Fusobakterien, mehr *E. coli*, mehr Streptokokken, mehr *Clostridium perfringens*. Weniger dagegen: *Faecalibacterium* – ein Butyratbildner, also Futter für die Darmschleimhaut, und genau deshalb der Name, der auf jedem Produkt mit „Darmgesundheit“ steht.
 
-Und dann der Satz, an dem sich alles aufhängt: Der **Dysbiose-Index war bei den roh gefütterten Hunden erhöht.** Bei gesunden Hunden.
+Und dann der Befund, der alles ins Rollen bringt: Der Dysbiose-Index war bei den roh gefütterten Hunden erhöht. Bei gesunden Hunden.
 
 ### Was der Dysbiose-Index ist – und was nicht
 
@@ -91,13 +91,13 @@ Legt man dieses Werkzeug an gesunde Hunde an, die ganz anders gefüttert werden 
 
 Das Problem ist die Praxis: Du gehst zum Tierarzt, der Wert wird bestimmt, auf dem Befund steht „erhöht“ – und niemand hat die Fütterung mitgedacht.
 
-> **Praxisregel:** Sag deinem Tierarzt *vor* der Kotuntersuchung, wie du fütterst und seit wann. Nicht hinterher. „Wir barfen“ – aber erst seit vorgestern – ist eine andere Information als drei Jahre Rohfütterung.
+Eine Regel aus der Praxis: Sag deinem Tierarzt *vor* der Kotuntersuchung, wie du fütterst und seit wann. Nicht hinterher. „Wir barfen“ – aber erst seit vorgestern – ist eine andere Information als drei Jahre Rohfütterung.
 
 ### Die Richtung stimmt – über Gruppen und Länder hinweg
 
 Ein Fütterungsversuch mit Boxern, bei dem jeder Hund seine eigene Kontrolle war, zeigte das gleiche Bild: Fusobakterien und Clostridien hoch, *Prevotella* runter. Ein größerer Versuch mit 64 Hunden – viel Protein gegen viel Kohlenhydrat – ebenfalls große Effekte. Verschiedene Länder sind dabei wichtig, weil auch die Bakterienstämme, mit denen Hunde zu tun haben, regional unterschiedlich sind.
 
-Was in den Studien oft fehlt, ist die **Bewertung** der einzelnen Gruppen:
+Was in den Studien oft fehlt, ist die Bewertung der einzelnen Gruppen:
 
 | Gruppe | Was sie im Darm macht | Bei Rohfütterung |
 |---|---|---|
@@ -114,7 +114,7 @@ Bei Rohfütterung ist die Artenvielfalt in manchen Untersuchungen höher (in der
 
 ### Die Berliner Studie: 104 Hunde – und kein Unterschied
 
-Das hat Joe am meisten überrascht. 104 Hunde, 51 roh, 53 mit Fertigfutter, jeweils mindestens ein Jahr lang gefüttert – also keine Momentaufnahme. Ergebnis: **keine bedeutsamen Unterschiede.** Nicht bei der Gesamtzahl, nicht bei *Blautia*, nicht bei den Fusobakterien, nicht bei *Clostridium hiranonis*.
+Das hat Joe am meisten überrascht. 104 Hunde, 51 roh, 53 mit Fertigfutter, jeweils mindestens ein Jahr lang gefüttert – also keine Momentaufnahme. Ergebnis: keine bedeutsamen Unterschiede. Nicht bei der Gesamtzahl, nicht bei *Blautia*, nicht bei den Fusobakterien, nicht bei *Clostridium hiranonis*.
 
 Wie passen zwei so unterschiedliche Ergebnisse zusammen?
 
@@ -122,13 +122,13 @@ Wie passen zwei so unterschiedliche Ergebnisse zusammen?
 
 Weil BARF keine Kategorie ist. Zwei Hunde können beide roh gefüttert werden und trotzdem völlig anders ernährt sein. Der eine bekommt eine durchgerechnete Ration mit Ölen und Mineralstoffen, der andere Fleisch mit Knochen und sonst nichts. In der Studie steht bei beiden dasselbe: „roh“.
 
-Deshalb sind Sätze wie „BARF verändert das Mikrobiom“ zu grob. **Es ist die Ration, nicht die Methode.** Roh allein ist kein Qualitätsmerkmal.
+Deshalb sind Sätze wie „BARF verändert das Mikrobiom“ zu grob. Es ist die Ration, nicht die Methode. Roh allein ist kein Qualitätsmerkmal.
 
 ### Der unbequemere Befund: Jod
 
 Es gibt einen zweiten Befund aus denselben Untersuchungen, der weniger diskutiert wird: Jod war in den Rohrationen oft zu knapp – mit Auswirkungen auf Schilddrüsenwerte. In der Münchner Auswertung von 95 BARF-Rationen (Dillitzer, Becker, Kienzle 2011) wiesen 60 % mindestens eine deutliche Nährstoffabweichung auf. Jod ist einer der Nährstoffe, bei denen selbstgemachte Rationen am häufigsten kippen: Es kommt fast nur über Seealgen hinein, und deren Gehalt schwankt stark. Wer mit einem Durchschnittswert aus dem Netz rechnet, rät. Und bei Jod ist die Spanne schmal – zu wenig ist schlecht, zu viel auch.
 
-**Für alle, die selbst zusammenstellen:**
+Für alle, die selbst zusammenstellen:
 
 1. Lass die Ration einmal fachlich durchrechnen – nicht von einer KI.
 2. Nimm eine Jodquelle, bei der der Gehalt draufsteht (*Ascophyllum nodosum* mit Analyse; die meisten Hersteller hinterlegen sie online).
@@ -140,9 +140,9 @@ Fast alles oben ist an Hunden untersucht. Bei der Katze wird es meist gar nicht 
 
 Der Hund ist ein Allesfresser mit Fleischneigung; er kann Stärke verwerten, mal besser, mal schlechter. Die Katze ist obligater Karnivore, läuft auf Protein, ihr Darm ist deutlich kürzer, das Futter schneller durch, der Dickdarm hat weniger Spielraum, aus Fasern noch etwas zu machen. „Bei der Katze läuft das Gleiche nur in klein“ – stimmt nicht, wird aber ständig behauptet. Du liest etwas über den Katzendarm auf einer Packung, und dahinter steckt eine Hundestudie.
 
-> **Praxisregel:** Frag nach, an welcher Tierart die Untersuchung gemacht wurde – auch beim Aushang im Wartezimmer.
+Eine Regel aus der Praxis: Frag nach, an welcher Tierart die Untersuchung gemacht wurde – auch beim Aushang im Wartezimmer.
 
-Was bei Katzen tatsächlich belegt ist, hat mit dem Mikrobiom nichts zu tun: **Taurin, Arginin, Vitamin A, Arachidonsäure.** Daran scheitern selbstgemachte Katzenrationen. Wenn Taurin fehlt, hast du ein konkretes Problem; was ein leicht verschobenes Bakterienmuster bedeutet, weiß bis heute niemand. Deshalb schauen Joe und Sabine bei der Katze zuerst auf die Nährstoffdeckung, dann auf die Darmflora.
+Was bei Katzen tatsächlich belegt ist, hat mit dem Mikrobiom nichts zu tun: Taurin, Arginin, Vitamin A, Arachidonsäure. Daran scheitern selbstgemachte Katzenrationen. Wenn Taurin fehlt, hast du ein konkretes Problem; was ein leicht verschobenes Bakterienmuster bedeutet, weiß bis heute niemand. Deshalb schauen Joe und Sabine bei der Katze zuerst auf die Nährstoffdeckung, dann auf die Darmflora.
 
 Zur Hörerfrage nach TK-Mäusen: Als Snack ja – aber auch dort ist unklar, wie die Mäuse gefüttert wurden und ob es Speisemäuse oder Futtertiere für Schlangen sind. Nicht als alleinige Grundlage.
 
@@ -152,12 +152,12 @@ Hier gibt es ausnahmsweise saubere Daten: doppelblind, mit Placebo.
 
 | Situation | Datenlage | Einordnung |
 |---|---|---|
-| **Akuter Durchfall** | 148 Hunde in 14 Praxen, doppelblind, Placebo-kontrolliert (*Enterococcus faecium* 4b1707 plus Präbiotikum und Tonmineralien): Durchfall im Median 32 statt 47 Stunden, Auflösung 1,6-mal schneller | Kleiner, aber echter Effekt. Für die Statistik wenig, für Hund und Teppich viel. Eine Verkürzung, keine Reparatur. |
-| **Vorbeugung bei Stress** | Britisches Tierheim, 773 Hunde, doppelblind: Synbiotikum (*E. faecium* plus Präbiotikum) senkte Durchfall in den ersten 14 Tagen von 27,2 % auf 18,8 % | Sinnvoll bei Umzug, Pension, neuer Familie, langer Fahrt – zeitlich begrenzt. |
-| **Chronisch entzündliche Darmerkrankung (IBD)** | Probiotikum zusätzlich zur Therapie: kein nachweisbarer Zusatznutzen | Genau hier wird am lautesten geworben. Das Geld gehört zuerst in die Diagnostik. |
-| **Kotqualität allgemein** | In einzelnen Versuchen verbessert | Eine Möglichkeit, ersetzt aber keine passende Fütterung. |
+| Akuter Durchfall | 148 Hunde in 14 Praxen, doppelblind, Placebo-kontrolliert (*Enterococcus faecium* 4b1707 plus Präbiotikum und Tonmineralien): Durchfall im Median 32 statt 47 Stunden, Auflösung 1,6-mal schneller | Kleiner, aber echter Effekt. Für die Statistik wenig, für Hund und Teppich viel. Eine Verkürzung, keine Reparatur. |
+| Vorbeugung bei Stress | Britisches Tierheim, 773 Hunde, doppelblind: Synbiotikum (*E. faecium* plus Präbiotikum) senkte Durchfall in den ersten 14 Tagen von 27,2 % auf 18,8 % | Sinnvoll bei Umzug, Pension, neuer Familie, langer Fahrt – zeitlich begrenzt. |
+| Chronisch entzündliche Darmerkrankung (IBD) | Probiotikum zusätzlich zur Therapie: kein nachweisbarer Zusatznutzen | Genau hier wird am lautesten geworben. Das Geld gehört zuerst in die Diagnostik. |
+| Kotqualität allgemein | In einzelnen Versuchen verbessert | Eine Möglichkeit, ersetzt aber keine passende Fütterung. |
 
-Zwei Dinge dazu. Erstens: **Probiotikum nie ohne Präbiotikum** – das ist das Futter für die Bakterien. Zweitens: Der Stamm zählt. Steht *Enterococcus faecium* mit einer Nummer dahinter auf der Dose, ist die Nummer wichtig. Ein Studienergebnis gilt für den untersuchten Stamm, nicht für die Gattung und schon gar nicht für die Produktgruppe. Frag im Laden: Welcher Stamm ist das, und gibt es Daten dazu?
+Zwei Dinge dazu. Erstens: Probiotikum nie ohne Präbiotikum – das ist das Futter für die Bakterien. Zweitens: Der Stamm zählt. Steht *Enterococcus faecium* mit einer Nummer dahinter auf der Dose, ist die Nummer wichtig. Ein Studienergebnis gilt für den untersuchten Stamm, nicht für die Gattung und schon gar nicht für die Produktgruppe. Frag im Laden: Welcher Stamm ist das, und gibt es Daten dazu?
 
 Und wenn ein Hund seit Monaten Durchfall hat, fehlt ihm nicht eine Dose Pulver. Dann muss nach der Ursache gesucht werden – Unverträglichkeit, Parasiten, Bauchspeicheldrüse, Grunderkrankung.
 
@@ -165,7 +165,7 @@ Und wenn ein Hund seit Monaten Durchfall hat, fehlt ihm nicht eine Dose Pulver. 
 
 Forscher der Universität Porto fanden in tiefgekühltem Rohfutter europäischer Marken multiresistente Enterokokken – darunter solche mit Resistenz gegen Linezolid, ein Reserveantibiotikum –, genetisch identisch mit Keimen aus Klinikpatienten. Und eine britische Studie mit rund 200 Welpen und 600 erwachsenen Hunden fand: Rohfleisch-Fütterung erhöht die Wahrscheinlichkeit, resistente *E. coli* auszuscheiden. Das ist kein Argument gegen Rohfütterung – aber eines fürs Saubermachen. Das Gegenargument „rohes Hähnchen aus dem Supermarkt ist auch nicht keimfrei“ stimmt, nur leckt niemand danach den Napf aus und legt sich aufs Sofa.
 
-**Praktisch:**
+Praktisch:
 
 - Im Kühlschrank auftauen, nicht auf der Arbeitsplatte
 - Eigenes Brett, eigenes Messer
@@ -175,12 +175,12 @@ Forscher der Universität Porto fanden in tiefgekühltem Rohfutter europäischer
 
 Gibt es Haushalte, in denen Sabine vom Barfen abrät? Selten, aber ja: wenn jemand im Haushalt eine geschwächte Immunabwehr hat – nach Transplantation, unter Chemotherapie, bei bestimmten chronischen Erkrankungen. Das Tier hat den Nutzen, der Mensch trägt das Risiko. Die Lösung ist dann nicht „Hund weg“, sondern gegart füttern: Sous-vide, Brühbarf, Trockenbarf. Bei Säuglingen im Haus geht Rohfütterung – aber sauber getrennt, nicht nebenbei.
 
-## Fünf Antworten in einem Satz
+## Was bleibt, in fünf Sätzen
 
-1. **Verändert Rohfütterung den Darm?** Ja, messbar. Ob zum Guten, weiß niemand.
-2. **Erhöhter Dysbiose-Index beim gesunden Hund?** Wahrscheinlich Anpassung – sag dem Tierarzt vorher, wie du fütterst.
-3. **Methode oder Ration?** Die Ration. Immer die Ration.
-4. **Wann Probiotika?** Bei akutem Durchfall und Stress. Bei chronischem erst zum Tierarzt.
-5. **Hygiene?** Ernst nehmen – du arbeitest in deiner Küche mit rohem Fleisch.
+1. Verändert Rohfütterung den Darm? Ja, messbar. Ob zum Guten, weiß niemand.
+2. Erhöhter Dysbiose-Index beim gesunden Hund? Wahrscheinlich Anpassung – sag dem Tierarzt vorher, wie du fütterst.
+3. Methode oder Ration? Die Ration. Immer die Ration.
+4. Wann Probiotika? Bei akutem Durchfall und Stress. Bei chronischem erst zum Tierarzt.
+5. Hygiene? Ernst nehmen – du arbeitest in deiner Küche mit rohem Fleisch.
 
 Und Joes Punkt zum Schluss: Fast alles davon ist an Hunden untersucht. Wenn dir jemand etwas über den Katzendarm erzählt, frag zuerst nach der Tierart.
