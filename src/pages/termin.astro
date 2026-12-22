@@ -16,6 +16,12 @@ const events = Object.fromEntries(services.filter((s) => s.calendlyEvent).map((s
     <p>Wähle einen freien Termin für dein Beratungsgespräch. Du bekommst sofort eine Bestätigung per E-Mail – mit Kalendereintrag und allen Details.</p>
   </div>
 
+  <nav class="booking__pick" aria-label="Leistung wählen">
+    {services.filter((s) => s.calendlyEvent).map((s) => (
+      <a href={`/termin?l=${s.id}`} data-pick={s.id} class="booking__chip"><strong>{s.title}</strong><span>{s.price}</span></a>
+    ))}
+  </nav>
+
   {url ? (
     <div id="calendly-box" class="booking__box" data-url={url} data-events={JSON.stringify(events)}>
       <div id="calendly-consent" class="booking__consent">
@@ -46,7 +52,9 @@ const events = Object.fromEntries(services.filter((s) => s.calendlyEvent).map((s
   const events = JSON.parse(box?.dataset.events || '{}') as Record<string, { url: string; title: string; price: string; note?: string }>;
   const chosen = events[new URLSearchParams(location.search).get('l') || ''];
   const svc = document.getElementById('booking-service');
+  const picked = new URLSearchParams(location.search).get('l') || '';
   if (chosen && svc) { svc.textContent = `${chosen.title} · ${chosen.price}${chosen.note ? ' · ' + chosen.note : ''}`; svc.hidden = false; }
+  document.querySelectorAll<HTMLElement>('[data-pick]').forEach((el) => { if (el.dataset.pick === picked) el.setAttribute('aria-current', 'true'); });
 
   function load() {
     if (!box || !widget || !consent) return;
@@ -73,6 +81,10 @@ const events = Object.fromEntries(services.filter((s) => s.calendlyEvent).map((s
   .booking__intro .kicker { margin-bottom: var(--space-2); }
   .booking__intro p { margin-top: var(--space-3); font-size: 17px; line-height: 1.6; }
   .booking__service { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(238,75,151,.14); color: var(--color-accent); font-size: 14px; font-weight: 600; }
+  .booking__pick { display: flex; flex-wrap: wrap; gap: 10px; }
+  .booking__chip { display: inline-flex; flex-direction: column; gap: 2px; padding: 10px 16px; border: 1px solid var(--color-divider); border-radius: 14px; color: var(--color-text); text-decoration: none; font-size: 14px; }
+  .booking__chip span { color: var(--color-accent); font-weight: 600; }
+  .booking__chip:hover, .booking__chip[aria-current="true"] { border-color: var(--color-accent); background: rgba(238,75,151,.10); }
   .booking__box { border: 1px solid var(--color-divider); border-radius: var(--radius-lg); overflow: hidden; background: var(--color-surface); }
   .booking__consent { padding: clamp(24px, 5vw, 48px); display: flex; flex-direction: column; gap: var(--space-3); align-items: flex-start; max-width: 60ch; }
   .booking__consent p { line-height: 1.6; }
