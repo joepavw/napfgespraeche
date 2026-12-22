@@ -16,7 +16,7 @@ const schema = [podcastSeries, { '@type': 'ItemList', name: 'Napfgespräche – 
   <div style="display:grid;gap:18px">
   {episodes.map(e => <article class="card" data-episode data-search={[`#${e.number ?? ''}`,e.title,e.teaser,...e.topics].join(' ').toLocaleLowerCase('de')}>
     <p class="kicker">{e.number ? `Folge #${e.number}` : 'Napfgespräche'}</p><h2>{e.title}</h2><p>{e.teaser}</p>
-    <div style="display:flex;gap:14px;flex-wrap:wrap"><a class="btn btn-primary" href={e.link}>Folge hören</a><a class="btn btn-primary" href="#wissenschat">Frage stellen</a></div>
+    <div style="display:flex;gap:14px;flex-wrap:wrap"><a class="btn btn-primary" href={e.link}>Folge hören</a><a class="btn btn-primary" href="#wissenschat" data-chat-prefill={`Zu Folge${e.number ? ` #${e.number}` : ''} „${e.title}“: `}>Frage stellen</a></div>
   </article>)}
   </div>
 </section>

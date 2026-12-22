@@ -124,7 +124,7 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
         }
         function chatOpen() { return !!chatField(); }
         // Nachricht in den geöffneten Chat eintragen und abschicken (z. B. „Bleib auf dem Laufenden“)
-        async function sendIntoChat(text) {
+        async function sendIntoChat(text, { send = true } = {}) {
           const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
           // Auf das Eingabefeld warten – und ihm nach dem Öffnen kurz Zeit geben, weil Elfsight es neu rendert
           let field = null;
@@ -139,6 +139,7 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
             Object.getOwnPropertyDescriptor(proto, 'value').set.call(field, text);
             field.dispatchEvent(new Event('input', { bubbles: true }));
             await sleep(300);
+            if (!send) { field.focus(); try { field.setSelectionRange(text.length, text.length); } catch {} return true; }
             field.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', code: 'Enter', keyCode: 13, which: 13, bubbles: true }));
             await sleep(600);
             if (!field.value) return true; // gesendet → Feld ist leer
@@ -158,7 +159,8 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
           const trigger = event.target instanceof Element && event.target.closest('a[href="#wissenschat"]');
           if (!trigger) return;
           event.preventDefault();
-          const message = trigger.getAttribute('data-chat-message');
+          const message = trigger.getAttribute('data-chat-message') || trigger.getAttribute('data-chat-prefill');
+          const sendOpts = { send: !!trigger.getAttribute('data-chat-message') };
           if (pending) return;
           pending = true;
           const previous = document.getElementById('napfchat-status');
@@ -173,16 +175,19 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
           try {
             // Bis zu 20 s warten – das Widget lädt asynchron nach platform.js
             for (let attempt = 0; attempt < 100; attempt++) {
-              if (chatOpen()) {
+              const launcher = chatOpen() ? null : findLauncher();
+              if (chatOpen() || launcher) {
+                if (launcher) launcher.click();
                 status.remove();
-                if (message) await sendIntoChat(message);
-                return;
-              }
-              const launcher = findLauncher();
-              if (launcher) {
-                launcher.click();
-                status.remove();
-                if (message) await sendIntoChat(message);
+                if (message) {
+                  const ok = await sendIntoChat(message, sendOpts);
+                  if (ok && !sendOpts.send) {
+                    // Hinweis neben dem Button: Der Chat ist offen, Frage jetzt eintippen
+                    status.textContent = 'Der Wissenschat ist offen – stell jetzt deine Frage zu dieser Folge.';
+                    trigger.insertAdjacentElement('afterend', status);
+                    setTimeout(() => status.remove(), 8000);
+                  }
+                }
                 return;
               }
               await new Promise(resolve => setTimeout(resolve, 200));

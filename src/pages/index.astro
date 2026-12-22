@@ -52,7 +52,7 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
         {episode.number && <div class="episode__number">#{episode.number}</div>}
         <h3>{episode.link ? <a href={episode.link} class="episode__link">{episode.title}</a> : episode.title}</h3>
         <p class="episode__teaser">{episode.teaser}</p>
-        <a class="btn btn-primary" href="#wissenschat">Frage zu dieser Folge stellen</a>
+        <a class="btn btn-primary" href="#wissenschat" data-chat-prefill={`Zu Folge${episode.number ? ` #${episode.number}` : ''} „${episode.title}“: `}>Frage zu dieser Folge stellen</a>
         <a href="/blog">Weitere Folgen und Wissen →</a>
         <div class="player">
           {playerSrc ? (
