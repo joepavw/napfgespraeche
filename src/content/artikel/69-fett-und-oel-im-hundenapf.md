@@ -8,6 +8,8 @@ pubDate: 2026-12-22
 topics: ["Fette & Öle", "Stress & Verhalten", "Senior & Krankheit", "BARF"]
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
+video:
+  duration: 168
 readingTime: 9
 takeaways:
   - "1 g Fett liefert 9 kcal, 1 g Kohlenhydrate 4 kcal. Wer Energie braucht – Sport-, Jagd-, Diensthund –, braucht Fett. Bei BARF ist es praktisch der einzige Energieträger."

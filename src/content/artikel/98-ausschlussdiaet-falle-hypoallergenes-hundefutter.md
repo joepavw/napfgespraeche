@@ -8,6 +8,8 @@ pubDate: 2026-12-22
 topics: ["Allergie & Ausschlussdiät", "Futterdeklaration", "Haut & Fell"]
 species: ["Hund", "Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
+video:
+  duration: 168
 readingTime: 10
 takeaways:
   - "„Hypoallergen“ ist kein geschützter Begriff. Jeder Hersteller darf es auf die Tüte drucken; es ist eine Werbeaussage, kein Qualitätssiegel."

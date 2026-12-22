@@ -8,6 +8,8 @@ pubDate: 2026-12-22
 topics: ["Stress & Verhalten", "Darm & Mikrobiom", "Leaky Gut", "Welpen & Zucht"]
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
+video:
+  duration: 162
 readingTime: 8
 takeaways:
   - "Verhalten ist keine Frage des Gehorsams, sondern der Versorgung: Solange im Bauch Entzündungsprozesse laufen, hat Erziehung oft keine Chance."

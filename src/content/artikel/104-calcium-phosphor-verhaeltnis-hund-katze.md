@@ -8,6 +8,8 @@ pubDate: 2026-12-22
 topics: ["Calcium & Mineralstoffe", "BARF", "Welpen & Wachstum", "Katze"]
 species: ["Hund", "Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
+video:
+  duration: 160
 readingTime: 9
 takeaways:
   - "Das Verhältnis sagt nur, wie sich zwei Zahlen zueinander verhalten – nicht, ob die Zahlen stimmen. Leitlinien geben Calcium und Phosphor deshalb in Gramm je 1.000 kcal an. Die Menge kommt zuerst, das Verhältnis ist die Kontrolle."

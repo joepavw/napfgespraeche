@@ -37,8 +37,8 @@
   ul.list.no li .x{background:rgba(245,53,126,.18);color:var(--accent)}
   .stats{display:flex;gap:40px;margin-top:10px}
   .stat{flex:1;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:40px}
-  .stat .big{font-size:110px;font-weight:700;line-height:1;color:var(--text)}
-  .stat .big small{font-size:40px;color:var(--muted);font-weight:500}
+  .stat .big{font-size:88px;white-space:nowrap;font-weight:700;line-height:1;color:var(--text)}
+  .stat .big small{font-size:34px;color:var(--muted);font-weight:500}
   .stat .lab{font-size:28px;color:var(--muted);margin-top:14px}
   .stat.hot .big{color:var(--accent)}
   .stat.good .big{color:var(--ok)}
@@ -98,7 +98,7 @@
 <script>
 // ---------- rendering of scenes from spec ----------
 const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
-const md = s => esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<em>$1</em>').replace(/&lt;(\/?small)&gt;/g,'<$1>');
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<em>$1</em>').replace(/&lt;(\/?small)>/g,'<$1>');
 let SPEC = null, scenes = [], total = 0;
 
 function build(spec){

@@ -8,6 +8,8 @@ pubDate: 2026-12-22
 topics: ["Darm & Mikrobiom", "SIBO & BAM", "Diagnostik", "Fette & Öle"]
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
+video:
+  duration: 180
 readingTime: 10
 takeaways:
   - "BAM (Bile Acid Malabsorption, Gallensäureverlust-Syndrom): Gallensäuren werden im letzten Dünndarmabschnitt (Ileum) nicht mehr zu 95 % rückresorbiert, rutschen in den Dickdarm und wirken dort wie Seife im Aquarium – sie reizen die Schleimhaut, lösen wässrige Durchfälle aus und zerstören das Mikrobiom."

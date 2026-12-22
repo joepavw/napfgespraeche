@@ -8,6 +8,8 @@ pubDate: 2026-12-22
 topics: ["Darm & Mikrobiom", "SIBO & BAM", "Diagnostik", "Fütterungspraxis"]
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
+video:
+  duration: 178
 readingTime: 9
 takeaways:
   - "SIBO (Small Intestinal Bacterial Overgrowth) heißt: zu viele Bakterien am falschen Ort – im Dünndarm, wo Nährstoffe aufgenommen werden sollen. Die Bakterien fermentieren Kohlenhydrate, bilden Gase und Toxine und „klauen“ dem Hund das Futter."

@@ -8,6 +8,8 @@ pubDate: 2026-12-22
 topics: ["Darm & Mikrobiom", "BARF", "Probiotika", "Katze"]
 species: ["Hund", "Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
+video:
+  duration: 170
 readingTime: 9
 takeaways:
   - "Rohfütterung verändert das Mikrobiom messbar – ob zum Guten, sagt keine Studie. Gemessen wird, wer im Darm sitzt, nicht, ob es dem Tier besser geht."

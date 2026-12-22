@@ -25,7 +25,7 @@
      "vo": "Dann die Monoprotein-Falle. 100 Prozent Ente sagt nur, dass die tierische Quelle Ente ist. Erbsenprotein, Kartoffelprotein oder Soja dürfen trotzdem enthalten sein – und genau die sind selbst potenzielle Allergene. Lies deshalb die Zutatenliste, nie die Vorderseite. Und schon ein Krümel der falschen Tierart reicht für den Rückfall.",
      "captions": ["Dann die Monoprotein-Falle.", "100 Prozent Ente sagt nur, dass die tierische Quelle Ente ist.", "Erbsen-, Kartoffel- oder Sojaprotein dürfen trotzdem enthalten sein –", "und genau die sind selbst potenzielle Allergene.", "Lies deshalb die Zutatenliste, nie die Vorderseite.", "Schon ein Krümel der falschen Tierart reicht für den Rückfall."]},
     {"dur": 24, "kicker": "Was DNA-Tests gefunden haben", "title": "Drin ist nicht, was draufsteht", "visual": {"type": "stats", "items": [
-      {"value": "10 <small>von</small> 40", "label": "Spezialfutter enthielten genau die deklarierten Tierarten (Ricci 2018)", "tone": "hot"},
+      {"value": "10 von 40", "label": "Spezialfutter enthielten genau die deklarierten Tierarten (Ricci 2018)", "tone": "hot"},
       {"value": "23", "label": "Produkte mit Tierarten, die nicht auf der Packung standen", "tone": "hot"},
       {"value": "33–83 %", "label": "Spannweite der Verunreinigung in den untersuchten Studien", "tone": ""}]},
      "sub": "Frei verkäufliche Diäten waren stärker betroffen als tierärztliche.",
