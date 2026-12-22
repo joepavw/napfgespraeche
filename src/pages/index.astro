@@ -112,14 +112,51 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
       </div>
       <div class="science__sources">
         {sources.map((s) => (
-          <div>
+          <button type="button" class="src" data-src-title={s.title} data-src-url={s.url} data-src-org={s.org} data-src-note={s.note}>
             <h3>{s.title}</h3>
             <p>{s.text}</p>
-          </div>
+            <span class="src__more">Quelle ansehen →</span>
+          </button>
         ))}
       </div>
     </div>
+
+    <dialog id="src-dialog" class="srcd" aria-labelledby="srcd-title">
+      <div class="srcd__head">
+        <div>
+          <div class="kicker">Fachquelle zur Einordnung</div>
+          <h3 id="srcd-title"></h3>
+          <p id="srcd-org" class="srcd__org"></p>
+        </div>
+        <div class="srcd__actions">
+          <a id="srcd-open" class="btn" href="#" target="_blank" rel="noopener">In neuem Tab öffnen</a>
+          <button type="button" class="btn srcd__close" id="srcd-close" aria-label="Schließen">✕</button>
+        </div>
+      </div>
+      <p id="srcd-note" class="srcd__note"></p>
+      <div class="srcd__frame">
+        <iframe id="srcd-iframe" title="Fachquelle" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-popups"></iframe>
+        <p class="srcd__fallback">Zeigt die Seite hier nichts an, verbietet der Anbieter das Einbetten – dann bitte „In neuem Tab öffnen“.</p>
+      </div>
+    </dialog>
   </section>
+
+  <script>
+    const dlg = document.getElementById('src-dialog') as HTMLDialogElement | null;
+    const frame = document.getElementById('srcd-iframe') as HTMLIFrameElement | null;
+    document.querySelectorAll<HTMLButtonElement>('.src').forEach((b) => b.addEventListener('click', () => {
+      if (!dlg || !frame) return;
+      (document.getElementById('srcd-title')!).textContent = b.dataset.srcTitle || '';
+      (document.getElementById('srcd-org')!).textContent = b.dataset.srcOrg || '';
+      (document.getElementById('srcd-note')!).textContent = b.dataset.srcNote || '';
+      (document.getElementById('srcd-open') as HTMLAnchorElement).href = b.dataset.srcUrl || '#';
+      frame.src = b.dataset.srcUrl || 'about:blank';
+      dlg.showModal();
+    }));
+    document.getElementById('srcd-close')?.addEventListener('click', () => dlg?.close());
+    dlg?.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+    dlg?.addEventListener('close', () => { if (frame) frame.src = 'about:blank'; });
+  </script>
 
   <!-- Hosts -->
   <section class="section section--line">
@@ -297,7 +334,21 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
   .formula__label { font-style: italic; color: var(--color-neutral-700); }
   .formula__src { color: var(--color-accent-700); }
   .science__sources { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); align-content: start; }
-  .science__sources > div { border-top: 1px solid var(--color-divider); padding: var(--space-6) var(--space-4) var(--space-6) 0; }
+  .science__sources > .src { border: 0; border-top: 1px solid var(--color-divider); background: none; color: inherit; text-align: left; cursor: pointer; font: inherit; padding: var(--space-6) var(--space-4) var(--space-6) 0; display: flex; flex-direction: column; gap: 6px; }
+  .science__sources > .src:hover h3 { color: var(--color-accent); }
+  .src__more { font-size: 13px; color: var(--color-accent); margin-top: 6px; }
+  .srcd { width: min(1100px, 94vw); max-height: 92vh; border: 1px solid var(--color-divider); border-radius: var(--radius-lg); background: var(--color-surface); color: var(--color-text); padding: 0; }
+  .srcd::backdrop { background: rgba(0,0,0,.7); }
+  .srcd__head { display: flex; justify-content: space-between; gap: var(--space-4); align-items: flex-start; padding: 22px 24px 0; }
+  .srcd__head h3 { font-size: 24px; margin-top: 4px; }
+  .srcd__org { font-size: 14px; color: var(--color-neutral-700); margin-top: 4px; }
+  .srcd__actions { display: flex; gap: 8px; flex-shrink: 0; }
+  .srcd__close { padding: 0 14px; }
+  .srcd__note { padding: 14px 24px 0; font-size: 15px; line-height: 1.6; max-width: 80ch; }
+  .srcd__frame { margin: 18px 24px 24px; border: 1px solid var(--color-divider); border-radius: 12px; overflow: hidden; background: #fff; position: relative; }
+  .srcd__frame iframe { width: 100%; height: min(60vh, 640px); border: 0; display: block; background: #fff; }
+  .srcd__fallback { font-size: 12px; color: #444; background: #f2f2f2; padding: 6px 12px; margin: 0; }
+  @media (max-width: 640px) { .srcd__head { flex-direction: column; } .srcd__frame iframe { height: 50vh; } }
   .science__sources h3 { font-weight: 600; font-size: 26px; margin-bottom: var(--space-2); }
   .science__sources p { font-size: 15px; line-height: 1.55; }
 

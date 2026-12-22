@@ -32,10 +32,22 @@ export const site = {
   ],
 
   sources: [
-    { title: 'NRC 2006', text: 'Internationale Referenz für den Nährstoffbedarf von Hund und Katze.' },
-    { title: 'Meyer/Zentek', text: 'Das Standardwerk der Tierernährung im deutschsprachigen Raum.' },
-    { title: 'FEDIAF', text: 'Europäische Empfehlungen, Grundlage für Alleinfuttermittel.' },
-    { title: 'Die Napfgespräche', text: 'Inhalte und Einordnungen aus den Sendungen – mit Folgenbezug.' },
+    { title: 'NRC 2006', text: 'Internationale Referenz für den Nährstoffbedarf von Hund und Katze.',
+      url: 'https://nap.nationalacademies.org/catalog/10668/nutrient-requirements-of-dogs-and-cats',
+      org: 'National Research Council (USA)',
+      note: 'Das NRC-Gutachten fasst die Forschung bis 2006 zu Energie-, Protein-, Fett-, Mineral- und Vitaminbedarf zusammen. Unsere Rechner nutzen daraus die Energieformeln (KM^0,75 bzw. KM^0,67) und die Nährstoffwerte je 1.000 kcal. Einordnung: Die Werte sind Mindest- und Empfehlungswerte für gesunde Tiere, keine Diätvorgaben.' },
+    { title: 'Meyer/Zentek', text: 'Das Standardwerk der Tierernährung im deutschsprachigen Raum.',
+      url: 'https://shop.thieme.de/Ernaehrung-des-Hundes/9783132461093',
+      org: 'Zentek, J.: Ernährung des Hundes – Grundlagen, Fütterung, Diätetik. Thieme/Enke, 10. Aufl.',
+      note: 'Begründet von Helmut Meyer, heute von Jürgen Zentek (FU Berlin) weitergeführt. Hier stammen die praxisnahen Faustzahlen her, mit denen wir im Podcast rechnen – Futtermengen, Rationsaufbau, Diätetik bei Erkrankungen. Einordnung: Lehrbuch für Tierärzte und Berater, nicht frei online, aber in jeder Fachbibliothek.' },
+    { title: 'FEDIAF', text: 'Europäische Empfehlungen, Grundlage für Alleinfuttermittel.',
+      url: 'https://europeanpetfood.org/self-regulation/nutritional-guidelines/',
+      org: 'FEDIAF – European Pet Food Industry',
+      note: 'Die FEDIAF Nutritional Guidelines übersetzen das NRC für die europäische Futtermittelpraxis und werden jährlich aktualisiert. Jedes „Alleinfuttermittel“ in der EU muss sich daran messen lassen. Einordnung: Industrieverband – fachlich solide, aber die Interessen der Hersteller sitzen mit am Tisch. Deshalb lesen wir die Werte immer zusammen mit NRC.' },
+    { title: 'Die Napfgespräche', text: 'Inhalte und Einordnungen aus den Sendungen – mit Folgenbezug.',
+      url: 'https://napfgespraeche.podigee.io/',
+      org: 'Podcast mit Joe Rahn und Sabine Thöne-Groß',
+      note: 'Über 110 Folgen, in denen wir die Quellen oben auf den Alltag am Napf herunterbrechen. Der Wissenschat antwortet aus diesen Folgen und nennt die Nummer – so kannst du jede Aussage nachhören.' },
   ],
 
   faqs: [
