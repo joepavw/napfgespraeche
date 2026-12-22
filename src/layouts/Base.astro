@@ -31,6 +31,7 @@ const nav = [
   { href: '/ueber-uns', label: 'Über uns' },
   { href: '/leistungen', label: 'Leistungen' },
   { href: '/wissen', label: 'Wissen' },
+  { href: '/blog', label: 'Folgen' },
   { href: '/rechner', label: 'Rechner' },
   { href: '/darm-kompass', label: 'Darm-Kompass' },
   { href: '/termin', label: 'Termin' },
@@ -251,7 +252,7 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
   .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
   .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-10px) rotate(-45deg); }
 
-  @media (max-width: 900px) {
+  @media (max-width: 1040px) {
     .brand .brand__name { font-size: 20px; }
     .nav-toggle { display: flex; }
     nav { position: absolute; left: 0; right: 0; top: 100%; background: var(--color-bg); border-bottom: 1px solid var(--color-divider); flex-direction: column; gap: 0; padding: var(--space-2) var(--gutter) var(--space-4); display: none; }
