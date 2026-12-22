@@ -29,17 +29,23 @@ faq:
   - q: "Mein Hund reagiert laut Test auf fast alle Fleischsorten. Was jetzt?"
     a: "Sabines Weg in der Beratung: weg vom Fleischprotein, hin zu einer Nicht-Fleisch-Quelle – Quark, Ei oder Fisch – und gleichzeitig den Magen-Darm-Trakt anschauen (Kotanalyse). Allergien entstehen oft auf dem Boden einer Dysbiose. Wenn der Hund nach der Diät auch auf das neue Protein reagiert, stimmt etwas im Darm, und ein Futterwechsel allein reicht nicht."
   - q: "Ist BARF die Lösung für die Ausschlussdiät?"
-    a: "Es kann ein Weg sein, weil du am Küchentisch in der Hand hast, was in den Napf kommt – vorausgesetzt, es ist wirklich nur eine Proteinquelle und kein Fertigmenü mit Zusätzen. Aber: Von 100 eingereichten selbstgemachten Rationen hatten 60 Nährstoffmängel. Ohne Fachwissen oder Beratung ist das keine sichere Lösung. Folge 99 erklärt den Baukasten dafür."
+    a: "Es kann ein Weg sein, weil du am Küchentisch in der Hand hast, was in den Napf kommt – vorausgesetzt, es ist wirklich nur eine Proteinquelle und kein Fertigmenü mit Zusätzen. Aber: In der Münchner Auswertung von 95 BARF-Rationen (Dillitzer et al. 2011) wiesen 60 % mindestens eine deutliche Nährstoffabweichung auf. Ohne Fachwissen oder Beratung ist das keine sichere Lösung. Folge 99 erklärt den Baukasten dafür."
 sources:
   - title: "Verordnung (EG) Nr. 767/2009 über das Inverkehrbringen und die Verwendung von Futtermitteln"
     url: "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32009R0767"
     note: "Irreführungsverbot für Kennzeichnung und Werbung; Diätfuttermittel mit besonderem Ernährungszweck."
-  - title: "Stiftung Warentest, Herbst 2025: 24 Trockenfutter, darunter 5 Sensitiv-Produkte – alle fünf bei Deklaration und Werbeaussagen nur „ausreichend“"
+  - title: "Stiftung Warentest, test 8/2025: 24 Trockenfutter, darunter 5 Sensitiv-Produkte – alle fünf bei Deklaration und Werbeaussagen nur „ausreichend“"
+    url: "https://www.test.de/news/Hundetrockenfutter-Test-Stiftung-Warentest-Teure-Sensitiv-Produkte-oft-nur-ein-Marketing-Trick-6238922-0/"
     note: "In einem als Monoprotein beworbenen Futter steckten neben Huhn auch Kartoffel- und Erbsenprotein. Überschrift: „Teure Sensitivprodukte oft nur ein Marketing-Trick“."
-  - title: "Übersichtsarbeit zu DNA-Analysen von Eliminationsdiäten: je nach Studie ein Drittel bis über 80 % enthielten nicht deklarierte Tierarten"
-    note: "Frei verkäufliche Produkte tendenziell stärker verunreinigt als tierärztlich vertriebene."
-  - title: "Untersuchung an Nassfuttern mit Novel Protein: in mehr als der Hälfte nicht deklariertes tierisches Eiweiß (u. a. Rind, Huhn)"
-  - title: "Fütterungsstudie an erwachsenen schwarzen Labradoren: Phenylalanin- und Tyrosin-Zufuhr und Fellfarbe über 24 Wochen"
+  - title: "Olivry T, Mueller RS (2018): Critically appraised topic on adverse food reactions (5): discrepancies between ingredients and labeling in commercial pet foods. BMC Veterinary Research 14: 24"
+    url: "https://doi.org/10.1186/s12917-018-1346-y"
+    note: "17 Studien ausgewertet; nicht deklarierte Zutaten in 0–83 % (Median 45 %), bei Novel-/Limited-Ingredient-Futtern 33–83 %; Hydrolysate nur ein Verdachtsfall."
+  - title: "Ricci R et al. (2018): Undeclared animal species in dry and wet novel and hydrolyzed protein diets for dogs and cats detected by microarray analysis. BMC Veterinary Research 14: 209"
+    url: "https://doi.org/10.1186/s12917-018-1528-7"
+    note: "40 Produkte: nur 10 stimmten mit dem Etikett überein, 23 enthielten nicht deklarierte Tierarten, 5 enthielten die deklarierte Art nicht."
+  - title: "Watson A, Wayman J, Kelley R, Feugier A, Biourge V (2018): Increased dietary intake of tyrosine upregulates melanin deposition in the hair of adult black-coated dogs. Animal Nutrition 4(4): 422–428"
+    url: "https://doi.org/10.1016/j.aninu.2018.10.001"
+    note: "2 × 12 schwarze Labradore, 5,6 vs. 3,5 g Phe+Tyr/Mcal, 24 Wochen; weniger Gelb- (ab Woche 16) und Rotanteil (Woche 24) bei höherer Zufuhr."
 ---
 
 ## Die Szene vor dem Regal
@@ -103,7 +109,7 @@ Sabine hat es wiederholt beobachtet: Hunde unter hydrolysiertem Futter, deren Fe
 
 Hydrolysiertes Eiweiß kommt vorverdaut im Napf an, als kleine Peptide und freie Aminosäuren. Das ist gewollt. Aber es trifft genau die Aminosäuren, die der Hund fürs Fell braucht. Den dunklen Farbstoff **Eumelanin** baut der Körper aus **Phenylalanin und Tyrosin**. Sind die knapp, kippt die Produktion zum rötlich-gelben **Phäomelanin** – schwarzes oder dunkelbraunes Fell bekommt einen Rotstich und wirkt matt.
 
-Das ist keine Theorie, sondern gemessen: In einer Fütterungsstudie an erwachsenen schwarzen Labradoren führte eine höhere Phenylalanin-plus-Tyrosin-Zufuhr über 24 Wochen zu deutlich dunklerem Fell mit weniger Rot- und Gelbanteil. Der nötige Bedarf lag über dem Ernährungsminimum.
+Das ist keine Theorie, sondern gemessen: In einer Fütterungsstudie mit zwei Gruppen à zwölf erwachsenen schwarzen Labradoren (5,6 gegenüber 3,5 g Phenylalanin plus Tyrosin je Mcal, 24 Wochen) zeigte die höher versorgte Gruppe ab Woche 16 weniger Gelb- und nach 24 Wochen weniger Rotanteil im Fell. Der dafür nötige Bedarf lag über dem, was als Ernährungsminimum empfohlen wird – ein Befund, der aus Studien an Katzen und Welpen schon bekannt war.
 
 Drei Dinge kommen beim Hydrolysat zusammen:
 
@@ -127,15 +133,15 @@ Fleisch ist nicht das einzige Eiweiß im Futter. Es gibt pflanzliches: **Erbsenp
 
 Dann füttert der Halter acht Wochen brav, der Hund kratzt sich weiter, alle sind ratlos – und die Ente war nie das Problem.
 
-Dass das kein Einzelfall ist, hat Stiftung Warentest im Herbst 2025 gezeigt: 24 Trockenfutter geprüft, darunter fünf als „sensitiv“ vermarktete. Alle fünf bekamen bei Deklaration und Werbeaussagen nur „ausreichend“. In einem als Monoprotein beworbenen Futter steckten neben Huhn auch Kartoffel- und Erbsenprotein. Die Überschrift der Redaktion: *Teure Sensitivprodukte oft nur ein Marketing-Trick.*
+Dass das kein Einzelfall ist, hat Stiftung Warentest in Heft 8/2025 gezeigt: 24 Trockenfutter geprüft, darunter fünf als „sensitiv“ vermarktete. Alle fünf bekamen bei Deklaration und Werbeaussagen nur „ausreichend“. In einem als Monoprotein beworbenen Futter steckten neben Huhn auch Kartoffel- und Erbsenprotein. Die Überschrift der Redaktion: *Teure Sensitivprodukte oft nur ein Marketing-Trick.*
 
 Juristisch ist das nicht einmal gelogen – es ist ja wirklich nur eine tierische Quelle drin. Eine legale Grauzone, ausgetragen auf dem Rücken der Tiere.
 
 ## Was DNA-Tests in Spezialfutter gefunden haben
 
-Hier hört die Meinung auf, und die Datenlage fängt an. Forscher haben solche Futter nicht gelesen, sondern nachgemessen – per DNA-Analyse. Eine Übersichtsarbeit, die viele Studien zusammenfasst, kommt auf eine Zahl, die hängen bleibt: **Je nach Studie waren zwischen einem Drittel und über 80 % der Eliminationsdiäten verunreinigt** – sie enthielten Tierarten, die nicht auf der Verpackung standen.
+Hier hört die Meinung auf, und die Datenlage fängt an. Forscher haben solche Futter nicht gelesen, sondern nachgemessen – per DNA-Analyse. Eine Übersichtsarbeit, die viele Studien zusammenfasst, kommt auf eine Zahl, die hängen bleibt: **Je nach Studie waren zwischen 33 und 83 % der Futter mit „neuen“ oder „limitierten“ Zutaten verunreinigt** – sie enthielten Zutaten, die nicht auf der Verpackung standen (über alle getesteten Futter: 0–83 %, Median 45 %). Bemerkenswert: Bei hydrolysierten Futtern fand sich in sechs Studien nur ein einziger Verdachtsfall.
 
-In einer Untersuchung an Nassfuttern mit Novel Protein fand sich in mehr als der Hälfte nicht deklariertes tierisches Eiweiß. In einem Futter, das eine exotische Sorte verspricht, steckt dann heimlich Rind oder Huhn. Oft ist es die halboffene Deklaration: „70 % Fleisch“ – Muskelfleisch vom Novel Protein plus tierische Nebenprodukte, zusammengefasst, nicht nachvollziehbar.
+In einer italienischen Untersuchung von 40 Novel-Protein- und Hydrolysat-Futtern stimmten nur zehn mit dem Etikett überein; 23 enthielten nicht deklarierte Tierarten, fünf enthielten die deklarierte Art gar nicht. In einem Futter, das eine exotische Sorte verspricht, steckt dann heimlich Rind oder Huhn. Oft ist es die halboffene Deklaration: „70 % Fleisch“ – Muskelfleisch vom Novel Protein plus tierische Nebenprodukte, zusammengefasst, nicht nachvollziehbar.
 
 Für einen Hund, der genau auf Rind oder Huhn reagiert, ist das der Super-GAU. Die Diät ist verdorben, ohne dass die Halter etwas falsch gemacht haben. Zeit in den Sand gesetzt.
 
@@ -151,7 +157,7 @@ Die Frage kommt zwangsläufig. Sabines Antwort aus der Beratung in drei Schritte
 
 **3. Gleichzeitig den Darm anschauen.** Kotanalyse machen lassen. Wenn dort etwas nicht in Ordnung ist, wird die Ausschlussdiät mit einer Darmsanierung kombiniert – mit einem Ernährungsberater, von Grund auf. Erst das zusammen ergibt Sinn.
 
-Und BARF? Ja, da hast du am Küchentisch in der Hand, was in den Napf kommt – vorausgesetzt, es ist wirklich eine einzige Proteinquelle und kein Fertigmenü mit Zusätzen. Aber Joe sagt es in jeder zweiten Folge: Von 100 eingereichten selbstgemachten Rationen hatten 60 Nährstoffmängel. „Küchenarbeit mit Sachverstand“ – das Sortenreine geht zu Hause, aber nur mit Fachwissen oder Beratung. Wie der Baukasten dafür aussieht, erklären die beiden in Folge 99.
+Und BARF? Ja, da hast du am Küchentisch in der Hand, was in den Napf kommt – vorausgesetzt, es ist wirklich eine einzige Proteinquelle und kein Fertigmenü mit Zusätzen. Aber Joe sagt es in jeder zweiten Folge: In der Münchner Auswertung von 95 BARF-Rationen wiesen 60 % mindestens eine deutliche Nährstoffabweichung auf. „Küchenarbeit mit Sachverstand“ – das Sortenreine geht zu Hause, aber nur mit Fachwissen oder Beratung. Wie der Baukasten dafür aussieht, erklären die beiden in Folge 99.
 
 ## Die Checkliste fürs Regal
 

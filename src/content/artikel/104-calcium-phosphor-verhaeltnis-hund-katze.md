@@ -36,6 +36,9 @@ sources:
   - title: "NRC 2006 – Nutrient Requirements of Dogs and Cats"
     url: "https://nap.nationalacademies.org/catalog/10668/nutrient-requirements-of-dogs-and-cats"
     note: "Empfohlene Zufuhr für Welpen nach dem Absetzen: rund 3 g Ca und 2,5 g P je 1.000 kcal."
+  - title: "Dillitzer N, Becker N, Kienzle E (2011): Intake of minerals, trace elements and vitamins in bone and raw food rations in adult dogs. British Journal of Nutrition 106(S1): S53–S56"
+    url: "https://doi.org/10.1017/S0007114511002765"
+    note: "95 BARF-Rationen, 60 % mit mindestens einer deutlichen Nährstoffabweichung."
   - title: "Napfgespräche Folge 103 – Calcium beim BARFen: Wenn gute Absicht schief geht"
     url: "https://napfgespraeche.podigee.io/103-103-calcium-beim-barfen-wenn-gute-absicht-schief-geht"
     note: "Teil 1: Welpen, Kitten, Trächtigkeit – warum „vorsichtshalber mehr Calcium“ keine sichere Seite ist."
@@ -107,7 +110,7 @@ Zwei typische Fehler:
 - **Fleischmenge erhöhen, weil der Hund mehr Energie braucht** – ohne die Calciumseite mitzuziehen. Die Wippe kippt Richtung Phosphor.
 - **Knochen durch Eierschale ersetzen** – damit nimmst du Phosphor von der Wippe, den du vorher über die Knochen mitgefüttert hast. Und Eierschale wird ohnehin ständig überdosiert, seit viele eigene Hühner haben und die Schalen selbst mahlen. Fünfzehn rote Ausrufezeichen, sagt Joe.
 
-Und noch einmal die Zahl, die man nicht oft genug sagen kann: Von 100 eingereichten selbst erstellten Rationen haben 60 eine falsche Nährstoffzusammensetzung.
+Und noch einmal die Zahl, die man nicht oft genug sagen kann: In der Münchner Auswertung von 95 BARF-Rationen (Dillitzer, Becker, Kienzle 2011) wiesen 60 % mindestens eine deutliche Nährstoffabweichung auf – Calcium und Phosphor gehörten zu den häufigsten.
 
 ### Die Katze: eine unvollständige Maus
 
