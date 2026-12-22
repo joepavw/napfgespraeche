@@ -53,7 +53,7 @@ export const services: Service[] = [
     price: '149 €', priceNote: '45 Minuten Gespräch · Fertigfutter, BARF oder Kombination',
     for: 'Welpen und Kitten im Wachstum (besonders große Rassen), Senioren mit sinkender Muskelmasse, trächtige und säugende Tiere – die Phasen, in denen Fehler am teuersten sind.',
     includes: ['Energiebedarf nach FEDIAF mit Wachstumskurve statt Packungsangabe', 'Calcium-Phosphor-Verhältnis exakt bilanziert – kein „etwas Calcium dazu“', 'Anpassung an Kastration, Aktivität, Rassetyp', 'Umsetzung mit dem Futter, das du hast – oder Empfehlung, falls es nicht passt', 'Eine Anpassung im Wachstum inklusive'],
-    duration: 'Plan in 7 Werktagen', cta: { label: 'Lebensphasen-Plan buchen · 149 €', href: '/termin?l=lebensphase' }, calendlyEvent: 'futterplan-lebensphase',
+    duration: 'Plan in 7 Werktagen', cta: { label: 'Lebensphasen-Plan buchen · 149 €', href: '/termin?l=lebensphase' }, calendlyEvent: '30-minuten-napfgesprache-erstberatung-rationsche-klon',
   },
   {
     id: 'rationscheck', kicker: 'Schnell & schriftlich', title: 'Rationscheck', who: 'Joe oder Sabine',
