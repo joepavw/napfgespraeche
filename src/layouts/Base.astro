@@ -121,6 +121,23 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
         function chatOpen() {
           return deepAll('textarea, input[type="text"]').some((el) => visible(el) && /nachricht|message/i.test(el.placeholder || ''));
         }
+        // Nachricht in den geöffneten Chat eintragen und abschicken (z. B. „Bleib auf dem Laufenden“)
+        async function sendIntoChat(text) {
+          for (let i = 0; i < 50; i++) {
+            const field = deepAll('textarea, input[type="text"]').find((el) => visible(el) && /nachricht|message/i.test(el.placeholder || ''));
+            if (field) {
+              field.focus();
+              const proto = field.tagName === 'TEXTAREA' ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+              Object.getOwnPropertyDescriptor(proto, 'value').set.call(field, text);
+              field.dispatchEvent(new Event('input', { bubbles: true }));
+              await new Promise((r) => setTimeout(r, 150));
+              field.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', code: 'Enter', keyCode: 13, bubbles: true }));
+              return true;
+            }
+            await new Promise((r) => setTimeout(r, 200));
+          }
+          return false;
+        }
         function ensurePlatform() {
           if (window.eapps || document.querySelector('script[src*="elfsightcdn.com/platform.js"]')) return;
           const s = document.createElement('script'); s.src = 'https://elfsightcdn.com/platform.js'; s.async = true;
@@ -130,6 +147,7 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
           const trigger = event.target instanceof Element && event.target.closest('a[href="#wissenschat"]');
           if (!trigger) return;
           event.preventDefault();
+          const message = trigger.getAttribute('data-chat-message');
           if (pending) return;
           pending = true;
           const previous = document.getElementById('napfchat-status');
@@ -146,12 +164,14 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
             for (let attempt = 0; attempt < 100; attempt++) {
               if (chatOpen()) {
                 status.remove();
+                if (message) await sendIntoChat(message);
                 return;
               }
               const launcher = findLauncher();
               if (launcher) {
                 launcher.click();
                 status.remove();
+                if (message) await sendIntoChat(message);
                 return;
               }
               await new Promise(resolve => setTimeout(resolve, 200));

@@ -60,7 +60,7 @@ const events = Object.fromEntries(services.filter((s) => s.calendlyEvent).map((s
     if (!box || !widget || !consent) return;
     const url = chosen?.url || box.dataset.url || '';
     // Hintergrund/Farben an die Seite anpassen (Calendly-Parameter)
-    const params = new URLSearchParams({ background_color: '1f2933', text_color: 'ffffff', primary_color: 'ee4b97', hide_gdpr_banner: '1' });
+    const params = new URLSearchParams({ background_color: '2b2d31', text_color: 'ffffff', primary_color: 'ee4b97', hide_gdpr_banner: '1' });
     widget.dataset.url = url + (url.includes('?') ? '&' : '?') + params.toString();
     consent.hidden = true;
     widget.hidden = false;

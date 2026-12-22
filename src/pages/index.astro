@@ -156,6 +156,21 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
     </div>
   </section>
 
+  <!-- Bleib auf dem Laufenden -->
+  <section class="section container updates">
+    <div class="updates__card">
+      <div class="updates__text">
+        <div class="kicker">Bleib auf dem Laufenden</div>
+        <h2 class="h-display">Neue Folge, neues Wissen – direkt zu dir.</h2>
+        <p>Trag dich im Wissenschat ein: Du bekommst Bescheid, wenn eine neue Folge erscheint, dazu die Kernaussagen in drei Sätzen und was sie für deinen Napf bedeuten. Kein Spam, jederzeit abbestellbar.</p>
+      </div>
+      <div class="updates__action">
+        <a href="#wissenschat" class="btn btn-primary" data-chat-message="Ich möchte auf dem Laufenden bleiben – bitte informiert mich über neue Folgen.">Jetzt eintragen</a>
+        <span class="updates__hint">Öffnet den Wissenschat – er fragt dich nach Name und E-Mail.</span>
+      </div>
+    </div>
+  </section>
+
   <!-- Kontakt -->
   <section class="section contact">
     <div class="contact__inner">
@@ -272,7 +287,13 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
   .faq details p { margin: 0 0 var(--space-4); line-height: 1.65; max-width: 64ch; }
 
   /* Contact */
-  .contact { background: var(--color-accent); color: #1f2933; }
+  .updates__card { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: var(--space-5); align-items: center; padding: clamp(28px, 5vw, 56px); border: 1px solid var(--color-divider); border-radius: var(--radius-lg); background: var(--color-surface); }
+  .updates__text .kicker { margin-bottom: var(--space-2); }
+  .updates__text p { margin-top: var(--space-3); font-size: 17px; line-height: 1.6; max-width: 56ch; }
+  .updates__action { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; justify-self: end; }
+  .updates__hint { font-size: 13px; color: var(--color-neutral-700); }
+  @media (max-width: 800px) { .updates__card { grid-template-columns: 1fr; } .updates__action { justify-self: start; } }
+  .contact { background: var(--color-accent); color: #2b2d31; }
   .contact__inner { max-width: 720px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; gap: var(--space-4); }
   .contact p { font-size: 17px; line-height: 1.6; }
 </style>
