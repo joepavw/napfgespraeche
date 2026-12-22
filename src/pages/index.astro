@@ -78,8 +78,8 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
   </section>
 
   <!-- Schritte -->
-  <section class="section steps">
-    <div class="container steps__inner">
+  <section class="section container steps">
+    <div class="steps__inner">
       <div class="steps__intro">
         <h2 class="h-display">Von der Folge bis in den Napf</h2>
         <p>In fünf Schritten von der Sendung zur konkreten Antwort für dein Tier.</p>
@@ -226,8 +226,7 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
   .episode__topics li { margin-bottom: var(--space-1); }
 
   /* Steps */
-  .steps { background: var(--color-surface); }
-  .steps__inner { display: flex; flex-direction: column; gap: var(--space-8); }
+  .steps__inner { display: flex; flex-direction: column; gap: var(--space-6); padding: clamp(28px, 5vw, 56px); border: 1px solid var(--color-divider); border-radius: var(--radius-lg); background: var(--color-surface); }
   .steps__intro { max-width: 640px; }
   .steps__intro h2 { margin-bottom: var(--space-2); }
   .steps__intro p { font-size: 17px; }
