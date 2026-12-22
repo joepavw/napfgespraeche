@@ -1,7 +1,7 @@
 # Runbook: Wissen-Artikel + Erklärvideo je Podcastfolge
 
 Ziel: Zu jeder Napfgespräche-Folge ein faktengeprüfter Fachartikel (`/wissen/<slug>/`) mit eingebettetem
-3-Minuten-Erklärvideo im Napfgespräche-CI. Tagesziel: **10 Folgen pro Lauf**, bis alle Folgen durch sind.
+3-Minuten-Erklärvideo im Napfgespräche-CI. Vorgabe: **10 Folgen pro Tag** – zwei Läufe täglich (2:41 und 11:41 Uhr) mit je 5 Folgen, bis alle durch sind. Jede begonnene Folge wird komplett fertig (Artikel + Faktencheck + Video + Push).
 
 ## 0. Setup (frische Umgebung)
 
@@ -11,14 +11,14 @@ npm ci
 pip install -q --break-system-packages playwright faster-whisper numpy pillow && python3 -m playwright install chromium
 which ffmpeg || (apt-get install -y ffmpeg)
 python3 tools/episode.py list        # Status aller Folgen: A=Artikel V=Video T=Transkript
-python3 tools/episode.py next 10     # die nächsten 10 offenen Folgen (neueste zuerst)
+python3 tools/episode.py next 5      # die nächsten 5 offenen Folgen (neueste zuerst)
 ```
 
 Wenn `next` keine offenen Folgen mehr meldet: nichts tun, Joe kurz melden, fertig.
 
 ## 1. Pro Folge – Reihenfolge einhalten
 
-**Artikel zuerst für alle 10 Folgen schreiben, prüfen und pushen. Danach die Videos einzeln rendern und
+**Artikel zuerst für alle 5 Folgen schreiben, prüfen und pushen. Danach die Videos einzeln rendern und
 nach jedem Video pushen.** So bleibt bei Abbruch der Fortschritt erhalten.
 
 ### 1.1 Transkript
