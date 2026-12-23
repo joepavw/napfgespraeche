@@ -1,0 +1,274 @@
+{
+  "episodeLabel": "Wissen aus Folge #103",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Calcium beim BARFen: Warum „lieber ein bisschen *zu viel*“ schiefgeht",
+      "sub": "Welpen, Kitten, trächtige und säugende Tiere",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Ich gebe lieber ein bisschen zu viel Calcium als zu wenig, schaden kann es ja nicht. Das hat eine Züchterin zu Sabine gesagt. Doch, kann es. Bei Welpen, Kitten und Müttern wird aus dem großen Puffer ein schmaler Grat.",
+      "captions": [
+        "Ich gebe lieber ein bisschen zu viel Calcium als zu wenig, schaden kann es ja nicht.",
+        "Das hat eine Züchterin zu Sabine gesagt. Doch, kann es.",
+        "Bei Welpen, Kitten und Müttern wird aus dem großen Puffer ein schmaler Grat."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Die falsche Frage",
+      "title": "Nicht „ist Calcium drin?“, sondern: *wie viel* am Tag?",
+      "visual": {
+        "type": "list",
+        "mode": "no",
+        "stagger": 0.7,
+        "items": [
+          "„Ich füttere Knochen, also ist Calcium abgedeckt.“",
+          "„Mein Welpe wächst, also braucht er zusätzlich Calcium.“",
+          "„Meine Hündin ist trächtig, ich gebe vorsichtshalber was dazu.“"
+        ],
+        "sub": "Die Frage, die zählt: Wie viel Calcium und Phosphor nimmt das Tier über die gesamte Tagesration auf?"
+      },
+      "vo": "Drei Sätze hört Joe ständig. Ich füttere Knochen, also ist Calcium abgedeckt. Mein Welpe wächst, also braucht er mehr. Meine Hündin ist trächtig, ich gebe vorsichtshalber was dazu. Alle drei fragen, ob Calcium drin ist. Die Frage, die zählt: Wie viel Calcium und Phosphor nimmt das Tier über die ganze Tagesration auf? Beim Barfen macht diese Rechnung keiner, außer du.",
+      "captions": [
+        "Drei Sätze hört Joe ständig. Ich füttere Knochen, also ist Calcium abgedeckt.",
+        "Mein Welpe wächst, also braucht er mehr. Meine Hündin ist trächtig, ich gebe was dazu.",
+        "Alle drei fragen, ob Calcium drin ist.",
+        "Die Frage, die zählt: Wie viel Calcium und Phosphor nimmt das Tier am Tag insgesamt auf?",
+        "Beim Barfen macht diese Rechnung keiner, außer du."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Warum im Wachstum",
+      "title": "Der junge Körper kann sich noch nicht *wehren*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "60 %",
+            "label": "von 95 untersuchten BARF-Rationen hatten mindestens eine deutliche Nährstoffabweichung (Dillitzer 2011)",
+            "tone": "hot"
+          },
+          {
+            "value": "~10 Mon.",
+            "label": "In dieser Zeit entsteht das Skelett – was schiefgeht, ist später schwer zu korrigieren",
+            "tone": ""
+          },
+          {
+            "value": "XL",
+            "label": "Große Rassen reagieren am empfindlichsten auf dauerhaft zu viel Calcium",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Erwachsene Tiere regeln die Calciumaufnahme im Darm herunter, wenn viel ankommt. Im Wachstum ist das noch nicht ausgereift. Gleichzeitig entsteht das Skelett in rund zehn Monaten, und was da schiefgeht, lässt sich später schlecht korrigieren. Große Rassen sind besonders empfindlich. Deshalb Joes Satz: Ein Welpe braucht nicht mehr Calcium. Er braucht kontrolliertes Calcium.",
+      "captions": [
+        "Erwachsene Tiere regeln die Calciumaufnahme im Darm herunter, wenn viel ankommt.",
+        "Im Wachstum ist das noch nicht ausgereift.",
+        "Gleichzeitig entsteht das Skelett in rund zehn Monaten,",
+        "und was da schiefgeht, lässt sich später schlecht korrigieren.",
+        "Große Rassen sind besonders empfindlich.",
+        "Deshalb Joes Satz: Ein Welpe braucht nicht mehr Calcium. Er braucht kontrolliertes Calcium."
+      ]
+    },
+    {
+      "dur": 16,
+      "kicker": "Und die Katze?",
+      "title": "Bei der Katze liegt das Risiko *andersherum*",
+      "visual": {
+        "type": "table",
+        "stagger": 0.8,
+        "head": [
+          "",
+          "Hund",
+          "Katze"
+        ],
+        "rows": [
+          [
+            "Typisches Problem",
+            "**zu viel** Calcium",
+            "**zu wenig** Calcium"
+          ],
+          [
+            "Woher",
+            "Knochen „zum Beschäftigen“ obendrauf, mehrere Quellen ohne Bilanz",
+            "die reine Muskelfleisch-Ration, knochenlos"
+          ],
+          [
+            "Was zählt",
+            "rechnen statt schätzen",
+            "Präparat passend zur Ration – die Waage ist alles"
+          ]
+        ]
+      },
+      "vo": "Bei der Katze ist der Klassiker nicht zu viel, sondern zu wenig. Die reine Muskelfleisch-Ration: phosphorreich, calciumarm. Viele Katzen fressen keine Knochen, dann ist das Präparat die einzige Calciumquelle. Und dann ist die Waage kein Detail. Sie ist das ganze Ernährungssystem.",
+      "captions": [
+        "Bei der Katze ist der Klassiker nicht zu viel, sondern zu wenig.",
+        "Die reine Muskelfleisch-Ration: phosphorreich, calciumarm.",
+        "Viele Katzen fressen keine Knochen, dann ist das Präparat die einzige Calciumquelle.",
+        "Und dann ist die Waage kein Detail. Sie ist das ganze Ernährungssystem."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Aus der Beratung",
+      "title": "Sechs Fallen beim Calcium",
+      "visual": {
+        "type": "list",
+        "stagger": 0.6,
+        "items": [
+          "**Knochen nach Prozent** statt nach Mineralstoffgehalt – Hühnerhals ist nicht Rinderrippe",
+          "**Erwachsenenration kleiner gerechnet** – Wachstum ist ein anderes Profil, nicht dasselbe in klein",
+          "**Eierschale mit dem Löffel** dosiert – bei Zehntelgramm ist das Schätzung, nicht Dosierung",
+          "**Mehrere Calciumquellen** ohne Bilanz – Knochen, Eierschale, Algenkalk, Präparat addieren sich",
+          "**Ration im Wachstum nicht angepasst** – mit 6 Monaten ein anderes Tier als mit 8 Wochen",
+          "**Zu viel Energie** – schnelles Wachstum ist Skelettstress"
+        ]
+      },
+      "vo": "Sechs Fallen. Knochen nach Prozent gefüttert, ohne den Mineralstoffgehalt zu rechnen, ein Hühnerhals ist keine Rinderrippe. Die Erwachsenenration einfach kleiner gerechnet. Eierschale mit dem Löffel dosiert, das ist Schätzung, keine Dosierung. Mehrere Calciumquellen ohne Bilanz. Die Ration im Wachstum nie angepasst. Und die Falle, die fast niemand kennt: zu viel Energie. Schnelles Wachstum ist für das Skelett Stress.",
+      "captions": [
+        "Sechs Fallen. Knochen nach Prozent gefüttert, ohne den Mineralstoffgehalt zu rechnen,",
+        "ein Hühnerhals ist keine Rinderrippe. Die Erwachsenenration einfach kleiner gerechnet.",
+        "Eierschale mit dem Löffel dosiert, das ist Schätzung, keine Dosierung.",
+        "Mehrere Calciumquellen ohne Bilanz. Die Ration im Wachstum nie angepasst.",
+        "Und die Falle, die fast niemand kennt: zu viel Energie.",
+        "Schnelles Wachstum ist für das Skelett Stress."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Welche Quelle was liefert",
+      "title": "Eierschale ist *kein* Knochenersatz",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Quelle",
+          "Liefert",
+          "Beachten"
+        ],
+        "rows": [
+          [
+            "Rohe fleischige Knochen",
+            "Calcium **und** Phosphor",
+            "Gehalt schwankt stark"
+          ],
+          [
+            "Knochenmehl",
+            "Calcium **und** Phosphor",
+            "Analysewerte einbeziehen"
+          ],
+          [
+            "Eierschale, Calciumcarbonat",
+            "praktisch nur Calcium",
+            "wiegen, nicht löffeln"
+          ],
+          [
+            "Algenkalk",
+            "vor allem Calcium",
+            "produktabhängig"
+          ],
+          [
+            "BARF-Mineralpräparat",
+            "je nach Produkt",
+            "muss zur Lebensphase passen"
+          ]
+        ]
+      },
+      "vo": "Der Unterschied ist nicht Natur gegen Chemie. Sondern: Liefert die Quelle Calcium und Phosphor, oder nur Calcium? Rohe fleischige Knochen und Knochenmehl liefern beides. Eierschale, Calciumcarbonat und Algenkalk praktisch nur Calcium. Wer Knochen durch Eierschale tauscht, verschiebt die Phosphorseite. Da kippen Rationen, ohne dass es jemand merkt. Knochen bleiben sinnvoll. Sie nehmen dir nur keine Rechenarbeit ab, sie geben dir welche.",
+      "captions": [
+        "Der Unterschied ist nicht Natur gegen Chemie.",
+        "Sondern: Liefert die Quelle Calcium und Phosphor, oder nur Calcium?",
+        "Rohe fleischige Knochen und Knochenmehl liefern beides.",
+        "Eierschale, Calciumcarbonat und Algenkalk praktisch nur Calcium.",
+        "Wer Knochen durch Eierschale tauscht, verschiebt die Phosphorseite.",
+        "Da kippen Rationen, ohne dass es jemand merkt.",
+        "Knochen bleiben sinnvoll. Sie nehmen dir nur keine Rechenarbeit ab, sie geben dir welche."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Trächtigkeit und Säugezeit",
+      "title": "Eine Mutter, die zu wenig frisst, hat kein *Calciumproblem*",
+      "sub": "Sie hat ein Energieproblem, aus dem ein Calciumproblem wird.",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Frühe Trächtigkeit",
+            "p": "Energiebedarf steigt weniger, als die meisten denken."
+          },
+          {
+            "t": "Späte Trächtigkeit",
+            "p": "Energiedichte, Verdaulichkeit, Protein, Vitamin D, Jod, Zink – und Platz im Bauch."
+          },
+          {
+            "t": "Laktation",
+            "p": "Calcium geht in die Milch, Bedarf steigt erheblich. Lösung: energiereiche, vollständige Ration."
+          }
+        ]
+      },
+      "vo": "Braucht die trächtige Hündin vorsichtshalber Calcium? Nicht automatisch. Sie braucht eine an die Phase angepasste Gesamtration. Spät zählen Energiedichte, Protein, Vitamin D, Jod, Zink, und ob sie die Menge noch frisst. In der Säugezeit geht Calcium in die Milch. Die Lösung ist trotzdem selten mehr Calcium, sondern eine energiereiche, vollständige Ration. Eine Mutter, die zu wenig frisst, hat ein Energieproblem, aus dem ein Calciumproblem wird.",
+      "captions": [
+        "Braucht die trächtige Hündin vorsichtshalber Calcium? Nicht automatisch.",
+        "Sie braucht eine an die Phase angepasste Gesamtration.",
+        "Spät zählen Energiedichte, Protein, Vitamin D, Jod, Zink, und ob sie die Menge noch frisst.",
+        "In der Säugezeit geht Calcium in die Milch.",
+        "Die Lösung ist trotzdem selten mehr Calcium, sondern eine energiereiche, vollständige Ration.",
+        "Eine Mutter, die zu wenig frisst, hat ein Energieproblem, aus dem ein Calciumproblem wird."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Sofort heißt sofort",
+      "title": "Wann die säugende Hündin oder Kätzin in die *Praxis* gehört",
+      "visual": {
+        "type": "check",
+        "stagger": 0.45,
+        "yes": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          "Muskelzittern, auffällige Unruhe",
+          "steifer Gang, Koordinationsprobleme",
+          "Schwäche, Krämpfe, Kollaps",
+          "Futterverweigerung, schneller Gewichtsverlust",
+          "Welpen oder Kitten, die nicht zunehmen"
+        ]
+      },
+      "vo": "Muskelzittern, Unruhe, steifer Gang, Krämpfe, Kollaps bei einer säugenden Hündin oder Kätzin: sofort in die Tierarztpraxis. Sabine hatte eine Katze, die nur noch rückwärts lief. Es war Calciummangel. Und nicht selbst an der Dosierung drehen. Wer da schraubt, verliert Zeit.",
+      "captions": [
+        "Muskelzittern, Unruhe, steifer Gang, Krämpfe, Kollaps bei einer säugenden Hündin oder Kätzin:",
+        "sofort in die Tierarztpraxis.",
+        "Sabine hatte eine Katze, die nur noch rückwärts lief. Es war Calciummangel.",
+        "Und nicht selbst an der Dosierung drehen. Wer da schraubt, verliert Zeit."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Das Fazit",
+      "title": "Erst die Ration bewerten. *Dann* gezielt ergänzen.",
+      "sub": "Den ganzen Artikel mit Tabelle und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Erst die Ration bewerten, dann gezielt ergänzen. Nicht andersherum. Und bei Welpen, Kitten, großen Rassen und Müttern: einmal fachlich durchrechnen lassen. Das ist die Phase, in der es sich am meisten lohnt.",
+      "captions": [
+        "Erst die Ration bewerten, dann gezielt ergänzen. Nicht andersherum.",
+        "Bei Welpen, Kitten, großen Rassen und Müttern: einmal fachlich durchrechnen lassen.",
+        "Das ist die Phase, in der es sich am meisten lohnt."
+      ]
+    }
+  ]
+}

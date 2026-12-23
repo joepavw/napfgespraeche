@@ -9,6 +9,8 @@ topics: ["Calcium & Mineralstoffe", "BARF", "Welpen & Wachstum", "Katze"]
 species: ["Hund", "Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 8
+video:
+  duration: 174
 takeaways:
   - "Bei erwachsenen Tieren ist der Puffer groß. Im Wachstum ist die Regulation der Calciumaufnahme im Darm noch nicht ausgereift, und das Skelett entsteht in einem engen Zeitfenster. Ein Welpe braucht nicht mehr Calcium, er braucht kontrolliertes Calcium."
   - "Große und sehr große Rassen gelten als besonders empfindlich gegenüber dauerhaft zu hoher Calciumaufnahme: Sie bauen die meiste Skelettmasse über den längsten Zeitraum auf."
