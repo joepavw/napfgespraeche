@@ -35,7 +35,7 @@ const groups = [...new Set(INGREDIENTS.map((i) => i.group))];
       <div class="grid">
         <div class="field"><label for="sup">Quelle</label><select id="sup" class="input">{SUPPLEMENTS.map((s) => <option value={s.id}>{s.name} ({s.ca} mg Ca{s.p ? ` / ${s.p} mg P` : ''} je g)</option>)}</select></div>
         <div class="field"><label for="supg">Bereits in der Ration (g/Tag)</label><input id="supg" class="input" type="number" min="0" step="0.1" value="0" /></div>
-        <div class="field"><label for="target">Zielverhältnis Ca:P</label><input id="target" class="input" type="number" min="1" max="2" step="0.1" value="1.3" /><small>Praxisziel 1,2–1,5 : 1; FEDIAF erlaubt je nach Lebensphase 1 : 1 bis 2 : 1.</small></div>
+        <div class="field"><label for="target">Zielverhältnis Calcium : Phosphor</label><div class="ratio"><input id="target" class="input" type="number" min="1" max="2" step="0.1" value="1.3" /><span>: 1</span></div><small>Standard 1,3 : 1 – mit den Pfeilen höher oder tiefer stellen. Praxisziel 1,2–1,5 : 1; FEDIAF erlaubt je nach Lebensphase 1 : 1 bis 2 : 1. Die „1“ steht immer für Phosphor.</small></div>
       </div>
     </fieldset>
 
@@ -160,6 +160,9 @@ const groups = [...new Set(INGREDIENTS.map((i) => i.group))];
   .field { display: flex; flex-direction: column; gap: 6px; }
   .field label { font-size: 14px; color: var(--color-neutral-700); }
   .field small { font-size: 12px; color: var(--color-neutral-700); line-height: 1.45; }
+  .ratio { display: flex; align-items: center; gap: 10px; }
+  .ratio input { max-width: 140px; }
+  .ratio span { font-family: var(--font-heading); font-weight: 600; font-size: 20px; color: var(--color-accent-700); white-space: nowrap; }
   select.input { appearance: auto; background: var(--color-surface); color: var(--color-text); }
   select.input option, select.input optgroup { background: var(--color-surface); color: var(--color-text); }
   .rows { display: flex; flex-direction: column; gap: 8px; }
