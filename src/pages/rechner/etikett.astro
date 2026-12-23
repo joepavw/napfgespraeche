@@ -8,7 +8,7 @@ const schema = [{ '@type': 'WebApplication', name: 'Etiketten-Check für Hunde- 
     <div class="kicker">Rationsrechner · Baustein 3</div>
     <h1 class="h-display">Etiketten-Check</h1>
     <p>Auf der Packung stehen Prozente. Dein Tier frisst Kalorien. Der Etiketten-Check rechnet die Deklaration um – in Energie, in den Kohlenhydratanteil, den kein Hersteller hinschreibt, in Trockenmasse-Gehalte und in Nährstoffe je 1.000 kcal, verglichen mit FEDIAF 2021 und NRC 2006.</p>
-    <nav class="calc__tabs" aria-label="Rechner"><a href="/rechner">Energiebedarf</a><a href="/rechner/calcium">Calcium &amp; Phosphor</a><a href="/rechner/etikett" aria-current="page">Etiketten-Check</a><a href="/rechner/omega">Omega-3</a></nav>
+    <nav class="calc__tabs" aria-label="Rechner"><a href="/rechner">Energiebedarf</a><a href="/rechner/calcium">Calcium &amp; Phosphor</a><a href="/rechner/etikett" aria-current="page">Etiketten-Check</a><a href="/rechner/omega">Omega-3</a><a href="/rechner/ration">BARF &amp; Kochen</a></nav>
   </div>
 
   <form id="f" class="card calc__form" novalidate>
@@ -104,7 +104,7 @@ const schema = [{ '@type': 'WebApplication', name: 'Etiketten-Check für Hunde- 
 <style is:global>
 .calc { max-width: 960px; display: flex; flex-direction: column; gap: var(--space-8); }
 .calc__intro { max-width: 680px; } .calc__intro .kicker { margin-bottom: var(--space-2); } .calc__intro p { margin-top: var(--space-3); font-size: 17px; line-height: 1.6; }
-.calc__tabs { display: flex; gap: 6px; margin-top: var(--space-5); border-bottom: 1px solid var(--color-divider); flex-wrap: wrap; }
+.calc__tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--space-5); border-bottom: 1px solid var(--color-divider); flex-wrap: wrap; }
 .calc__tabs a { padding: 10px 14px; text-decoration: none; color: var(--color-neutral-700); border-bottom: 2px solid transparent; margin-bottom: -1px; font-weight: 600; }
 .calc__tabs a[aria-current] { color: var(--color-text); border-color: var(--color-accent); }
 .calc__form { gap: var(--space-6); }

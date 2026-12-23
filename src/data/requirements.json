@@ -1,0 +1,59 @@
+{
+  "note": "Bedarfswerte je 1.000 kcal ME. FEDIAF: Nutritional Guidelines Oktober 2021, Tabellen III-3b (Hund) und III-4b (Katze), aus dem Original-PDF übernommen. max_legal = EU-Höchstgehalt (L), max_nutr = ernährungsphysiologisches Maximum (N). NRC: NRC 2006 Recommended Allowance, aus den Tabellen übertragen. Einheiten wie in 'units'.",
+  "units": { "protein": "g", "arg": "g", "his": "g", "ile": "g", "leu": "g", "lys": "g", "met": "g", "metcys": "g", "phe": "g", "phetyr": "g", "thr": "g", "trp": "g", "val": "g", "taurine": "g", "fat": "g", "la": "g", "aa": "mg", "ala": "g", "epadha": "g", "ca": "g", "p": "g", "capRatioMin": "", "capRatioMax": "", "k": "g", "na": "g", "cl": "g", "mg": "g", "cu": "mg", "iod": "mg", "fe": "mg", "mn": "mg", "se": "µg", "zn": "mg", "vitA": "IU", "vitD": "IU", "vitE": "IU", "b1": "mg", "b2": "mg", "b5": "mg", "b6": "mg", "b12": "µg", "niacin": "mg", "folate": "µg", "biotin": "µg", "choline": "mg" },
+  "dog": {
+    "adult": { "label": "Hund, erwachsen (MER 110 kcal/kg^0,75)", "fediaf": {
+      "protein": 45, "arg": 1.3, "his": 0.58, "ile": 1.15, "leu": 2.05, "lys": 1.05, "met": 1.0, "metcys": 1.91, "phe": 1.35, "phetyr": 2.23, "thr": 1.3, "trp": 0.43, "val": 1.48,
+      "fat": 13.75, "la": 3.27, "ca": 1.25, "p": 1.0, "capRatioMin": 1, "capRatioMax": 2, "k": 1.25, "na": 0.25, "cl": 0.38, "mg": 0.18,
+      "cu": 1.8, "iod": 0.26, "fe": 9.0, "mn": 1.44, "se": 57.5, "zn": 18.0,
+      "vitA": 1515, "vitD": 138, "vitE": 9.0, "b1": 0.54, "b2": 1.5, "b5": 3.55, "b6": 0.36, "b12": 8.36, "niacin": 4.09, "folate": 64.5, "choline": 409 },
+      "max_nutr": { "ca": 6.25, "p": 4.0, "vitA": 100000, "vitD": 800 },
+      "nrc": { "protein": 25, "arg": 0.88, "his": 0.48, "ile": 0.95, "leu": 1.7, "lys": 0.88, "met": 0.83, "metcys": 1.63, "phe": 1.13, "phetyr": 1.85, "thr": 1.08, "trp": 0.35, "val": 1.23, "fat": 13.8, "la": 2.8, "epadha": 0.11, "ca": 1.0, "p": 0.75, "k": 1.0, "na": 0.2, "cl": 0.3, "mg": 0.15, "cu": 1.5, "iod": 0.22, "fe": 7.5, "mn": 1.2, "se": 87.5, "zn": 15, "vitA": 1263, "vitD": 136, "vitE": 7.5, "b1": 0.56, "b2": 1.3, "b5": 3.75, "b6": 0.375, "b12": 8.75, "niacin": 4.25, "folate": 67.5, "choline": 425 } },
+    "adult_low": { "label": "Hund, erwachsen, wenig aktiv (MER 95 kcal/kg^0,75)", "fediaf": {
+      "protein": 52.1, "arg": 1.51, "his": 0.67, "ile": 1.33, "leu": 2.37, "lys": 1.22, "met": 1.16, "metcys": 2.21, "phe": 1.56, "phetyr": 2.58, "thr": 1.51, "trp": 0.49, "val": 1.71,
+      "fat": 13.75, "la": 3.82, "ca": 1.45, "p": 1.16, "capRatioMin": 1, "capRatioMax": 2, "k": 1.45, "na": 0.29, "cl": 0.43, "mg": 0.2,
+      "cu": 2.08, "iod": 0.3, "fe": 10.4, "mn": 1.67, "se": 67.5, "zn": 20.8,
+      "vitA": 1754, "vitD": 159, "vitE": 10.4, "b1": 0.62, "b2": 1.74, "b5": 4.11, "b6": 0.42, "b12": 9.68, "niacin": 4.74, "folate": 74.7, "choline": 474 },
+      "max_nutr": { "ca": 6.25, "p": 4.0, "vitA": 100000, "vitD": 800 } },
+    "growth_early": { "label": "Hund, Wachstum bis 14 Wochen / Trächtigkeit & Laktation", "fediaf": {
+      "protein": 62.5, "arg": 2.04, "his": 0.98, "ile": 1.63, "leu": 3.23, "lys": 2.2, "met": 0.88, "metcys": 1.75, "phe": 1.63, "phetyr": 3.25, "thr": 2.03, "trp": 0.58, "val": 1.7,
+      "fat": 21.25, "la": 3.25, "aa": 75, "ala": 0.2, "epadha": 0.13, "ca": 2.5, "p": 2.25, "capRatioMin": 1, "capRatioMax": 1.6, "k": 1.1, "na": 0.55, "cl": 0.83, "mg": 0.1,
+      "cu": 2.75, "iod": 0.38, "fe": 22, "mn": 1.4, "se": 100, "zn": 25,
+      "vitA": 1250, "vitD": 138, "vitE": 12.5, "b1": 0.45, "b2": 1.05, "b5": 3.0, "b6": 0.3, "b12": 7.0, "niacin": 3.4, "folate": 54, "choline": 425 },
+      "max_nutr": { "ca": 4.0, "lys": 7.0, "la": 16.25, "vitA": 100000, "vitD": 800 },
+      "nrc": { "protein": 56.3, "fat": 21.3, "ca": 3.0, "p": 2.5, "epadha": 0.13 } },
+    "growth_late": { "label": "Hund, Wachstum ab 14 Wochen", "fediaf": {
+      "protein": 50, "arg": 1.84, "his": 0.63, "ile": 1.25, "leu": 2.0, "lys": 1.75, "met": 0.65, "metcys": 1.33, "phe": 1.25, "phetyr": 2.5, "thr": 1.6, "trp": 0.53, "val": 1.4,
+      "fat": 21.25, "la": 3.25, "aa": 75, "ala": 0.2, "epadha": 0.13, "ca": 2.0, "p": 1.75, "capRatioMin": 1, "capRatioMax": 1.8, "k": 1.1, "na": 0.55, "cl": 0.83, "mg": 0.1,
+      "cu": 2.75, "iod": 0.38, "fe": 22, "mn": 1.4, "se": 100, "zn": 25,
+      "vitA": 1250, "vitD": 125, "vitE": 12.5, "b1": 0.45, "b2": 1.05, "b5": 3.0, "b6": 0.3, "b12": 7.0, "niacin": 3.4, "folate": 54, "choline": 425 },
+      "max_nutr": { "ca": 4.5, "lys": 7.0, "vitA": 100000, "vitD": 800 },
+      "nrc": { "protein": 43.8, "fat": 21.3, "ca": 3.0, "p": 2.5, "epadha": 0.13 } },
+    "legal_per_kg_dm": { "note": "EU-Höchstgehalte je kg Trockenmasse (FEDIAF Tabelle III-3a, Spalte L), umgerechnet aus 100 g TS", "cu": 28, "iod": 11, "fe": 681.8, "mn": 170, "se": 0.568, "zn": 227, "vitD_IU": 2000 }
+  },
+  "cat": {
+    "adult": { "label": "Katze, erwachsen (MER 100 kcal/kg^0,67)", "fediaf": {
+      "protein": 62.5, "arg": 2.5, "his": 0.65, "ile": 1.08, "leu": 2.55, "lys": 0.85, "met": 0.43, "metcys": 0.85, "phe": 1.0, "phetyr": 3.83, "thr": 1.3, "trp": 0.33, "val": 1.28, "taurine": 0.25, "taurine_wet": 0.5,
+      "fat": 22.5, "la": 1.25, "aa": 15, "ca": 1.0, "p": 0.64, "capRatioMin": 1, "capRatioMax": 2, "k": 1.5, "na": 0.19, "cl": 0.29, "mg": 0.1,
+      "cu": 1.25, "iod": 0.33, "fe": 20, "mn": 1.25, "se": 65, "zn": 18.8,
+      "vitA": 833, "vitD": 62.5, "vitE": 9.5, "b1": 1.1, "b2": 0.8, "b5": 1.44, "b6": 0.63, "b12": 4.4, "niacin": 8.0, "folate": 188, "biotin": 15, "choline": 600 },
+      "max_nutr": { "vitA": 100000, "vitD": 7500 },
+      "nrc": { "protein": 50, "arg": 1.93, "his": 0.65, "ile": 1.08, "leu": 2.55, "lys": 0.85, "met": 0.43, "metcys": 0.85, "phe": 1.0, "phetyr": 3.83, "thr": 1.3, "trp": 0.33, "val": 1.28, "taurine": 0.1, "fat": 22.5, "la": 1.4, "aa": 15, "epadha": 0.025, "ca": 0.72, "p": 0.64, "k": 1.3, "na": 0.17, "cl": 0.24, "mg": 0.1, "cu": 1.2, "iod": 0.35, "fe": 20, "mn": 1.2, "se": 75, "zn": 18.5, "vitA": 833, "vitD": 28, "vitE": 9.5, "b1": 1.4, "b2": 1.0, "b5": 1.44, "b6": 0.625, "b12": 5.6, "niacin": 10, "folate": 188, "biotin": 18.75, "choline": 637 } },
+    "adult_low": { "label": "Katze, erwachsen, wenig aktiv (MER 75 kcal/kg^0,67)", "fediaf": {
+      "protein": 83.3, "arg": 3.3, "his": 0.87, "ile": 1.44, "leu": 3.4, "lys": 1.13, "met": 0.57, "metcys": 1.13, "phe": 1.33, "phetyr": 5.11, "thr": 1.73, "trp": 0.44, "val": 1.7, "taurine": 0.33, "taurine_wet": 0.67,
+      "fat": 22.5, "la": 1.67, "aa": 20, "ca": 1.33, "p": 0.85, "capRatioMin": 1, "capRatioMax": 2, "k": 2.0, "na": 0.25, "cl": 0.39, "mg": 0.13,
+      "cu": 1.67, "iod": 0.43, "fe": 26.7, "mn": 1.67, "se": 87.5, "zn": 25,
+      "vitA": 1110, "vitD": 83.3, "vitE": 12.7, "b1": 1.47, "b2": 1.05, "b5": 1.92, "b6": 0.83, "b12": 5.87, "niacin": 10.5, "folate": 253, "biotin": 20, "choline": 800 },
+      "max_nutr": { "vitA": 100000, "vitD": 7500 } },
+    "growth_early": { "label": "Katze, Wachstum / Trächtigkeit & Laktation", "fediaf": {
+      "protein": 70, "arg": 2.68, "his": 0.83, "ile": 1.35, "leu": 3.2, "lys": 2.13, "met": 1.1, "metcys": 2.2, "phe": 1.25, "phetyr": 4.78, "thr": 1.63, "trp": 0.4, "val": 1.6, "taurine": 0.25, "taurine_wet": 0.63,
+      "fat": 22.5, "la": 1.38, "aa": 50, "ala": 0.05, "epadha": 0.03, "ca": 2.5, "p": 2.1, "capRatioMin": 1, "capRatioMax": 1.5, "k": 1.5, "na": 0.4, "cl": 0.6, "mg": 0.13,
+      "cu": 2.5, "iod": 0.45, "fe": 20, "mn": 2.5, "se": 75, "zn": 18.8,
+      "vitA": 2250, "vitD": 70, "vitE": 9.5, "b1": 1.4, "b2": 0.8, "b5": 1.43, "b6": 0.63, "b12": 4.5, "niacin": 8.0, "folate": 188, "biotin": 17.5, "choline": 600 },
+      "max_nutr": { "arg": 8.75, "met": 3.25, "trp": 4.25, "vitA": 100000, "vitD": 7500 },
+      "nrc": { "protein": 56.3, "fat": 22.5, "ca": 2.0, "p": 1.8, "taurine": 0.1 } },
+    "growth_late": { "alias": "growth_early" },
+    "legal_per_kg_dm": { "cu": 28, "iod": 11, "fe": 681.8, "mn": 170, "se": 0.568, "zn": 227, "vitD_IU": 2000 }
+  },
+  "conversions": { "vitA_IU_per_µg_retinol": 3.33, "vitD_IU_per_µg": 40, "vitE_IU_per_mg_alpha_tocopherol": 1.49 }
+}

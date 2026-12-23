@@ -1,0 +1,242 @@
+---
+import Base from '../../layouts/Base.astro';
+import FOODS from '../../data/foods-curated.json';
+const schema = [{ '@type': 'WebApplication', name: 'BARF- und Kochrechner für Hund und Katze', description: 'Bilanziert eine selbst zusammengestellte Ration (BARF oder gekocht) mit über 40 Nährstoffen aus dem Bundeslebensmittelschlüssel 4.0 gegen FEDIAF 2021 und NRC 2006 und zeigt, was fehlt.', applicationCategory: 'HealthApplication', operatingSystem: 'Web', isAccessibleForFree: true, inLanguage: 'de', offers: { '@type': 'Offer', price: 0, priceCurrency: 'EUR' }, provider: { '@id': 'https://napfgespraeche.de/#organization' } }];
+const groups = [...new Set(FOODS.foods.map((f) => f.group))];
+---
+<Base title="BARF- und Kochrechner für Hund und Katze – Napfgespräche" description="Stimmt deine selbst gemachte Ration? Der Rechner bilanziert BARF- und Kochrationen mit über 40 Nährstoffen aus dem Bundeslebensmittelschlüssel 4.0 gegen FEDIAF 2021 und NRC 2006 – mit Ampel, Ca:P-Verhältnis und konkreten Ergänzungsvorschlägen." schema={schema}>
+<section class="section container calc">
+  <div class="calc__intro">
+    <div class="kicker">Rationsrechner · Baustein 5</div>
+    <h1 class="h-display">BARF- &amp; Kochrechner</h1>
+    <p>Trag ein, was am Tag in den Napf kommt. Der Rechner summiert über 40 Nährstoffe aus dem Bundeslebensmittelschlüssel 4.0 (Max Rubner-Institut, 2025), rechnet sie je 1.000 kcal um und hält sie gegen die FEDIAF-Leitlinie 2021. Du siehst sofort, was passt, was knapp ist und womit du die Lücke schließt.</p>
+    <nav class="calc__tabs" aria-label="Rechner"><a href="/rechner">Energiebedarf</a><a href="/rechner/calcium">Calcium &amp; Phosphor</a><a href="/rechner/etikett">Etiketten-Check</a><a href="/rechner/omega">Omega-3</a><a href="/rechner/ration" aria-current="page">BARF &amp; Kochen</a></nav>
+  </div>
+
+  <form id="ra-form" class="card calc__form" novalidate>
+    <fieldset>
+      <legend>Tier</legend>
+      <div class="grid">
+        <div class="field"><label for="species">Tierart</label><select id="species" class="input"><option value="dog">Hund</option><option value="cat">Katze</option></select></div>
+        <div class="field"><label for="stage">Lebensphase</label><select id="stage" class="input"><option value="adult">Erwachsen, normal aktiv</option><option value="adult_low">Erwachsen, wenig aktiv / Senior</option><option value="growth_late">Wachstum ab 14 Wochen</option><option value="growth_early">Wachstum bis 14 Wochen / trächtig / säugend</option></select></div>
+        <div class="field"><label for="kcal">Energiebedarf (kcal/Tag)</label><input id="kcal" class="input" type="number" min="50" max="8000" step="1" placeholder="z. B. 1070" /><small>Aus dem <a href="/rechner">Energierechner</a> – wird übernommen, wenn du ihn gerade benutzt hast. Ohne Angabe prüft der Rechner nur die Zusammensetzung.</small></div>
+        <div class="field"><label for="prep">Zubereitung</label><select id="prep" class="input"><option value="raw">Roh (BARF)</option><option value="cooked">Gekocht</option></select><small>Gekocht: Taurin und B-Vitamine gehen zum Teil verloren – der Rechner legt dann die strengeren Werte an.</small></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Tagesration</legend>
+      <div class="calc__actions presets"><span class="muted">Vorlage:</span><button type="button" class="btn btn-sm" data-preset="dog">Hund, BARF-Grundration</button><button type="button" class="btn btn-sm" data-preset="dogcook">Hund, Kochration</button><button type="button" class="btn btn-sm" data-preset="cat">Katze, Rohration</button><button type="button" class="btn btn-sm" data-preset="empty">Leer</button></div>
+      <div id="rows" class="rows"></div>
+      <div class="calc__actions"><button type="button" id="add" class="btn">+ Zutat</button><small class="muted">Nährstoffgehalte: BLS 4.0 je 100 g Frischmasse; Pansen, fleischige Knochen und Ergänzungen sind Richtwerte (Meyer/Zentek, USDA). Taurin nach Spitze et al. 2003.</small></div>
+    </fieldset>
+
+    <div class="calc__actions"><button class="btn btn-primary" type="submit">Ration bilanzieren</button><button class="btn" type="reset" id="reset">Zurücksetzen</button></div>
+    <p id="ra-error" class="calc__error" role="alert" hidden></p>
+  </form>
+
+  <section id="ra-result" class="result" aria-live="polite" hidden>
+    <div class="result__head"><div class="kicker">Ergebnis</div><h2 id="r-verdict">–</h2></div>
+    <div class="result__tiles">
+      <div class="tile" id="t-kcal"><div class="tile__label">Energie</div><div class="tile__value"><span id="r-kcal">–</span> <small>kcal / Tag</small></div><div class="tile__sub" id="r-kcal-sub"></div></div>
+      <div class="tile" id="t-cover"><div class="tile__label">Kernnährstoffe</div><div class="tile__value"><span id="r-cover">–</span></div><div class="tile__sub" id="r-cover-sub">erfüllt nach FEDIAF 2021</div></div>
+      <div class="tile" id="t-ratio"><div class="tile__label">Verhältnis Ca : P</div><div class="tile__value"><span id="r-ratio">–</span></div><div class="tile__sub" id="r-ratio-sub"></div></div>
+      <div class="tile" id="t-share"><div class="tile__label">Energie aus</div><div class="tile__value tile__value--sm"><span id="r-share">–</span></div><div class="tile__sub">Protein · Fett · Kohlenhydrate</div></div>
+    </div>
+
+    <div class="block"><h3>Kernnährstoffe</h3><div id="core" class="bars"></div></div>
+    <div id="r-flags" class="result__notes"></div>
+    <div class="card fix" id="fix"></div>
+
+    <details class="result__path"><summary>Alle Nährstoffe je 1.000 kcal (FEDIAF 2021)</summary><div class="tablewrap"><table id="full"><thead><tr><th>Nährstoff</th><th>Ration</th><th>Minimum</th><th>Maximum</th><th>Deckung</th></tr></thead><tbody></tbody></table></div><p class="muted small">Selen und Cholin sind im BLS nicht erfasst und werden nicht bewertet. Vitamin A: Hund = Retinoläquivalent, Katze = nur Retinol (Katzen verwerten β-Carotin nicht). Energie nach modifizierten Atwater-Faktoren (3,5 / 8,5 / 3,5 kcal je g Protein / Fett / NfE).</p></details>
+    <details class="result__path"><summary>Rechenweg</summary><ol id="r-steps"></ol></details>
+  </section>
+
+  <div class="calc__disclaimer">
+    <p>Bedarfswerte: FEDIAF Nutritional Guidelines 2021 (Minimum, ernährungsphysiologisches Maximum, EU-Höchstgehalte je kg Trockenmasse) und NRC 2006. Lebensmitteldaten: Bundeslebensmittelschlüssel 4.0, Max Rubner-Institut 2025 (CC BY 4.0). Durchschnittswerte schwanken je nach Teilstück, Herkunft und Zubereitung um ±30 %. Der Rechner ersetzt keine individuelle Rationsberechnung – bei Welpen großer Rassen, kranken Tieren und Dauerrationen lass drüberschauen.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap"><a href="/termin?l=rationscheck" class="btn btn-primary">Rationscheck buchen (69 €)</a><a href="/rechner" class="btn">Zurück zum Energierechner</a></div>
+  </div>
+</section>
+</Base>
+
+<script>
+  import FOODSJSON from '../../data/foods-curated.json';
+  import PRODUCTS from '../../data/canina-products.json';
+  import { evaluateRation, requirements, gramsToClose, fmt, STAGE_LABEL, type Food, type Species, type Stage, type Eval } from '../../lib/ration';
+  const FOODS = FOODSJSON.foods as Food[];
+  const $ = (id: string) => document.getElementById(id) as any;
+  const rows = $('rows');
+  const groups = [...new Set(FOODS.map((f) => f.group))];
+  const options = groups.map((g) => `<optgroup label="${g}">${FOODS.filter((f) => f.group === g).map((f) => `<option value="${f.id}">${f.name}</option>`).join('')}</optgroup>`).join('');
+  const byName = (n: string) => FOODS.find((f) => f.name === n)!;
+
+  function addRow(id = FOODS[0].id, grams = '') {
+    const el = document.createElement('div'); el.className = 'row';
+    el.innerHTML = `<select class="input ing">${options}</select><input class="input g" type="number" min="0" step="1" placeholder="g/Tag" value="${grams}" /><button type="button" class="btn del" aria-label="Zeile entfernen">✕</button>`;
+    (el.querySelector('.ing') as HTMLSelectElement).value = id;
+    el.querySelector('.del')!.addEventListener('click', () => { el.remove(); if (!rows.querySelectorAll('.row:not(.row--head)').length) addRow(); });
+    rows.appendChild(el);
+  }
+  function header() { const h = document.createElement('div'); h.className = 'row row--head'; h.innerHTML = '<span>Zutat</span><span>g/Tag</span><span></span>'; rows.appendChild(h); }
+  const PRESETS: Record<string, [string, number][]> = {
+    dog: [['Rind, Muskelfleisch', 450], ['Rind Pansen, grün, roh', 150], ['Rind, Leber', 40], ['Hühnerhälse, roh, mit Fleisch (RFK)', 120], ['Möhre, gedünstet', 100], ['Zucchini', 60], ['Apfel', 30], ['Leinöl', 8], ['Lachsöl (Nahrungsergänzung)', 4]],
+    dogcook: [['Huhn, Fleisch ohne Haut', 250], ['Rind, Leber', 25], ['Reis, gekocht', 150], ['Möhre, gedünstet', 80], ['Hühnerei, ganz', 30], ['Rapsöl', 8], ['Eierschalenpulver', 3], ['Seealgenmehl (Ascophyllum, Jodquelle)', 0.3]],
+    cat: [['Huhn, Fleisch ohne Haut', 100], ['Huhn, Herz', 30], ['Huhn, Leber', 8], ['Hühnerhälse, roh, mit Fleisch (RFK)', 20], ['Lachs', 15], ['Eigelb', 5], ['Taurin (Reinsubstanz)', 0.1]],
+    empty: [],
+  };
+  function loadPreset(p: string) {
+    rows.innerHTML = ''; header();
+    const list = PRESETS[p] ?? []; if (!list.length) { addRow(); return; }
+    for (const [n, g] of list) addRow(byName(n).id, String(g));
+    if (p === 'cat') { $('species').value = 'cat'; } else { $('species').value = 'dog'; }
+    if (p === 'dogcook') $('prep').value = 'cooked'; else $('prep').value = 'raw';
+  }
+  loadPreset('dog');
+  document.querySelectorAll('[data-preset]').forEach((b) => b.addEventListener('click', () => loadPreset((b as HTMLElement).dataset.preset!)));
+  $('add').addEventListener('click', () => addRow());
+  try { const k = sessionStorage.getItem('napf-kcal'); if (k) $('kcal').value = k; } catch {}
+
+  const cls = (s: string) => s === 'ok' ? 'ok' : s === 'nodata' ? 'na' : s === 'low' ? 'low' : 'bad';
+  const unitVal = (e: Eval, v: number | null) => v == null ? '–' : `${fmt(v, v < 1 ? 2 : v < 10 ? 1 : 0)} ${e.unit}`;
+
+  $('ra-form').addEventListener('submit', (ev: Event) => {
+    ev.preventDefault();
+    const err = $('ra-error'); err.hidden = true;
+    const species = $('species').value as Species, stage = $('stage').value as Stage, cooked = $('prep').value === 'cooked';
+    const kcalNeed = Number($('kcal').value) || 0;
+    const rs = [...rows.querySelectorAll('.row:not(.row--head)')].map((r: any) => ({ food: FOODS.find((f) => f.id === r.querySelector('.ing').value)!, grams: Number(r.querySelector('.g').value) || 0 })).filter((r) => r.grams > 0);
+    if (!rs.length) { err.textContent = 'Bitte mindestens eine Zutat mit Menge eingeben.'; err.hidden = false; return; }
+    // Kochverluste: Taurin −40 %, B1 −30 %, Folsäure −30 % (grobe Literaturwerte)
+    const rowsEval = cooked ? rs.map((r) => ({ grams: r.grams, food: { ...r.food, tau: r.food.tau != null ? r.food.tau * 0.6 : undefined, v: { ...r.food.v, b1: (r.food.v.b1 ?? 0) * 0.7, folate: (r.food.v.folate ?? 0) * 0.7 } } })) : rs;
+    const res = evaluateRation(rowsEval, species, stage, { wet: cooked });
+    const req = requirements(species, stage);
+
+    // Kopf
+    const deficits = res.evals.filter((e) => e.core && (e.status === 'deficit' || e.status === 'low') && !(e.key === 'taurine' && species === 'dog'));
+    const highs = res.evals.filter((e) => e.status === 'high');
+    $('r-verdict').textContent = deficits.length === 0 && highs.length === 0 ? 'Die Ration deckt die Kernnährstoffe.' : deficits.length <= 2 && !highs.length ? `Fast rund – ${deficits.length === 1 ? 'ein Nährstoff fehlt' : 'zwei Nährstoffe fehlen'}.` : `${deficits.length} Kernnährstoffe liegen unter dem Bedarf${highs.length ? `, ${highs.length} über dem Maximum` : ''}.`;
+    $('r-kcal').textContent = fmt(res.kcal, 0);
+    const kcalPct = kcalNeed > 0 ? (res.kcal / kcalNeed) * 100 : null;
+    $('t-kcal').className = 'tile ' + (kcalPct == null ? '' : kcalPct >= 90 && kcalPct <= 110 ? 'tile--ok' : 'tile--bad');
+    $('r-kcal-sub').textContent = kcalPct == null ? `${fmt(res.grams, 0)} g Futter · ${fmt(res.dmGrams, 0)} g Trockenmasse` : `${fmt(kcalPct, 0)} % des Bedarfs von ${fmt(kcalNeed, 0)} kcal · ${fmt(res.grams, 0)} g Futter`;
+    $('r-cover').textContent = `${res.coverage.ok} von ${res.coverage.total}`; $('t-cover').className = 'tile ' + (res.coverage.ok === res.coverage.total ? 'tile--ok' : 'tile--bad');
+    $('r-ratio').textContent = res.caP == null ? '–' : `${fmt(res.caP, 2)} : 1`; $('t-ratio').className = 'tile ' + (res.caP != null && res.caP >= (req.fediaf.capRatioMin ?? 1) && res.caP <= (req.fediaf.capRatioMax ?? 2) ? 'tile--ok' : 'tile--bad'); $('r-ratio-sub').textContent = `FEDIAF ${req.fediaf.capRatioMin ?? 1} : 1 bis ${fmt(req.fediaf.capRatioMax ?? 2, 1)} : 1`;
+    $('r-share').textContent = `${fmt(res.energyShare.protein, 0)} · ${fmt(res.energyShare.fat, 0)} · ${fmt(res.energyShare.nfe, 0)} %`;
+
+    // Kern-Ampel
+    const core = res.evals.filter((e) => e.core && !(e.key === 'taurine' && species === 'dog'));
+    $('core').innerHTML = core.map((e) => {
+      const pct = e.pct == null ? 0 : Math.min(e.pct, 200);
+      return `<div class="bar bar--${cls(e.status)}"><div class="bar__label"><span>${e.label}</span><span class="bar__val">${e.per1000 == null ? '–' : unitVal(e, e.per1000)}${e.min != null ? ` <small>/ ${unitVal(e, e.min)}</small>` : ''}</span></div><div class="bar__track"><div class="bar__fill" style="width:${pct / 2}%"></div><div class="bar__mark"></div></div><div class="bar__sub">${e.status === 'nodata' ? (e.note ?? 'keine Daten') : e.status === 'high' ? (e.note ?? `über dem Maximum von ${unitVal(e, e.max)}`) : e.pct == null ? '' : `${fmt(e.pct, 0)} % des Minimums`}</div></div>`;
+    }).join('');
+
+    // Hinweise
+    const flags = [...res.flags];
+    if (species === 'cat' && res.evals.find((e) => e.key === 'taurine')?.status !== 'ok') flags.push('Taurin ist für Katzen lebenswichtig – Herz, Muskelfleisch und Fisch liefern es, Kochen zerstört einen Teil. Im Zweifel ergänzen.');
+    if (highs.some((h) => h.key === 'vitA')) flags.push('Vitamin A liegt über dem ernährungsphysiologischen Maximum – meist zu viel Leber. Leber auf 3–5 % der Fleischmenge begrenzen.');
+    if (highs.some((h) => h.maxKind === 'L')) flags.push('Mindestens ein Spurenelement überschreitet den EU-Höchstgehalt je kg Trockenmasse – Ergänzungsmittel reduzieren, nicht kombinieren.');
+    $('r-flags').innerHTML = flags.map((f) => `<p>${f}</p>`).join('');
+
+    // Ergänzungsvorschläge (Canina)
+    const fix = $('fix');
+    if (!deficits.length) fix.innerHTML = `<strong>Nichts zu ergänzen.</strong> Die Kernnährstoffe liegen im FEDIAF-Rahmen${highs.length ? ', aber sieh dir die Hinweise zu den Überschreitungen an' : ''}.`;
+    else {
+      const keys = new Set(deficits.map((d) => d.key));
+      const prods = (PRODUCTS.products as any[]).filter((p) => p.species.includes(species) && (!p.stages || p.stages.includes(stage)))
+        .map((p) => ({ p, hits: p.covers.filter((c: string) => keys.has(c)) })).filter((x) => x.hits.length).sort((a, b) => b.hits.length - a.hits.length).slice(0, 3);
+      const label = (k: string) => core.find((e) => e.key === k)?.label ?? k;
+      const kcalForDose = kcalNeed > 0 ? kcalNeed : res.kcal;
+      fix.innerHTML = `<strong>Es fehlt: ${deficits.map((d) => `${d.label} (${fmt(d.pct ?? 0, 0)} %)`).join(', ')}.</strong><p class="muted">So schließt du die Lücke – Produkte unseres Partners Canina pharma, Dosierung immer nach Etikett:</p><ul class="prods">${prods.map(({ p, hits }) => {
+        let dose = p.dose;
+        const ca = deficits.find((d) => d.key === 'ca');
+        if (ca && p.caPerG && hits.includes('ca')) { const g = gramsToClose(ca, kcalForDose, p.caPerG / 1000); if (g > 0) dose = `rechnerisch ${fmt(g, 1)} g/Tag für das Calciumdefizit – ${p.dose}`; }
+        const tau = deficits.find((d) => d.key === 'taurine');
+        if (tau && p.taurinePerG && hits.includes('taurine')) { const g = gramsToClose(tau, kcalForDose, p.taurinePerG / 1000); if (g > 0) dose = `rechnerisch ${fmt(g, 1)} g/Tag für das Taurindefizit – ${p.dose}`; }
+        return `<li><a href="${p.url}" target="_blank" rel="noopener sponsored">${p.name}</a> <span class="muted">deckt ${hits.map(label).join(', ')}</span><br><small>${p.why} <em>${dose}</em></small></li>`;
+      }).join('')}</ul>${prods.length ? '' : '<p>Für diese Lücke haben wir kein passendes Produkt hinterlegt – sprich uns an.</p>'}`;
+    }
+
+    // Volltabelle
+    const tb = $('full').querySelector('tbody'); let lastGroup = '';
+    const gl: Record<string, string> = { makro: 'Makronährstoffe', mineral: 'Mengenelemente', spuren: 'Spurenelemente', vitamin: 'Vitamine', fett: 'Fettsäuren', amino: 'Aminosäuren' };
+    tb.innerHTML = res.evals.map((e) => { const gh = e.group !== lastGroup ? `<tr class="grp"><td colspan="5">${gl[e.group]}</td></tr>` : ''; lastGroup = e.group; return gh + `<tr class="st-${cls(e.status)}"><td>${e.label}</td><td>${e.per1000 == null ? '–' : unitVal(e, e.per1000)}</td><td>${e.min == null ? '–' : unitVal(e, e.min)}</td><td>${e.max == null ? '–' : `${unitVal(e, e.max)}${e.maxKind === 'L' ? ' /kg TS (EU)' : ''}`}</td><td>${e.pct == null ? (e.note ? `<small>${e.note}</small>` : '–') : `${fmt(e.pct, 0)} %`}</td></tr>`; }).join('');
+
+    // Rechenweg
+    $('r-steps').innerHTML = rs.map((r) => `<li>${r.food.name}: ${fmt(r.grams, r.grams < 1 ? 2 : 0)} g → ${fmt((r.food.v.protein ?? 0) * r.grams / 100, 1)} g Protein, ${fmt((r.food.v.fat ?? 0) * r.grams / 100, 1)} g Fett, ${fmt((r.food.v.ca ?? 0) * r.grams / 100, 0)} mg Ca, ${fmt((r.food.v.p ?? 0) * r.grams / 100, 0)} mg P</li>`).join('')
+      + `<li><strong>Summe:</strong> ${fmt(res.grams, 0)} g Futter, ${fmt(res.protein, 0)} g Protein, ${fmt(res.fat, 0)} g Fett, ${fmt(res.nfe, 0)} g NfE, ${fmt(res.fiber, 1)} g Rohfaser, ${fmt(res.dmGrams, 0)} g Trockenmasse</li><li>Energie (modifizierte Atwater-Faktoren): 3,5 × ${fmt(res.protein, 0)} + 8,5 × ${fmt(res.fat, 0)} + 3,5 × ${fmt(res.nfe, 0)} = <strong>${fmt(res.kcal, 0)} kcal ME</strong> (BLS-Lebensmittelwert zum Vergleich: ${fmt(res.kcalBls, 0)} kcal)</li><li>Jeder Nährstoff ÷ ${fmt(res.kcal, 0)} kcal × 1.000 = Gehalt je 1.000 kcal, verglichen mit FEDIAF 2021 für ${species === 'dog' ? 'Hund' : 'Katze'}, ${STAGE_LABEL[stage]}${cooked ? ' (gekocht: Taurin −40 %, B1 und Folsäure −30 % angesetzt)' : ''}</li>`;
+    const out = $('ra-result'); out.hidden = false; out.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  $('reset').addEventListener('click', () => { setTimeout(() => { loadPreset('empty'); $('ra-result').hidden = true; }, 0); });
+</script>
+
+<style>
+  .calc { max-width: 960px; display: flex; flex-direction: column; gap: var(--space-8); }
+  .calc__intro { max-width: 720px; }
+  .calc__intro .kicker { margin-bottom: var(--space-2); }
+  .calc__intro p { margin-top: var(--space-3); font-size: 17px; line-height: 1.6; }
+  .calc__tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--space-5); border-bottom: 1px solid var(--color-divider); }
+  .calc__tabs a { padding: 10px 14px; text-decoration: none; color: var(--color-neutral-700); border-bottom: 2px solid transparent; margin-bottom: -1px; font-weight: 600; }
+  .calc__tabs a[aria-current] { color: var(--color-text); border-color: var(--color-accent); }
+  .calc__form { gap: var(--space-6); }
+  fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: var(--space-3); }
+  legend { font-family: var(--font-heading); font-weight: 600; font-size: 20px; color: var(--color-accent-700); padding: 0; margin-bottom: var(--space-2); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: var(--space-4); }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field label { font-size: 14px; color: var(--color-neutral-700); }
+  .field small { font-size: 12px; color: var(--color-neutral-700); line-height: 1.45; }
+  select.input { appearance: auto; background: var(--color-surface); color: var(--color-text); }
+  select.input option, select.input optgroup { background: var(--color-surface); color: var(--color-text); }
+  .rows { display: flex; flex-direction: column; gap: 8px; }
+  .calc__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; }
+  .calc__actions small { font-size: 12px; color: var(--color-neutral-700); max-width: 60ch; line-height: 1.45; }
+  .presets .btn-sm { padding: 6px 12px; font-size: 13px; }
+  .muted { color: var(--color-neutral-700); } .small { font-size: 13px; line-height: 1.5; }
+  .calc__error { color: var(--color-accent-700); font-weight: 600; }
+  .result { border-top: 1px solid var(--color-accent); padding-top: var(--space-6); display: flex; flex-direction: column; gap: var(--space-6); scroll-margin-top: 90px; }
+  .result__head h2 { font-weight: 700; font-size: clamp(22px, 3vw, 32px); }
+  .result__tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: var(--space-4); }
+  .tile { border: 1px solid var(--color-divider); border-radius: var(--radius-md); padding: var(--space-4); display: flex; flex-direction: column; gap: 4px; }
+  .tile--ok { border-color: #5ad38c; } .tile--bad { border-color: var(--color-accent); }
+  .tile__label { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--color-accent-700); }
+  .tile__value { font-family: var(--font-heading); font-size: 36px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .tile__value--sm { font-size: 24px; }
+  .tile__value small { font-size: 14px; font-weight: 400; color: var(--color-neutral-700); }
+  .tile__sub { font-size: 13px; color: var(--color-neutral-700); }
+  .block h3 { font-family: var(--font-heading); font-weight: 600; font-size: 20px; margin-bottom: var(--space-3); }
+  .fix { font-size: 17px; line-height: 1.5; display: flex; flex-direction: column; gap: var(--space-3); }
+  .fix .muted { font-size: 14px; }
+  .result__path summary { cursor: pointer; font-family: var(--font-heading); font-weight: 600; font-size: 18px; padding: var(--space-2) 0; }
+  .result__path ol { margin: var(--space-2) 0 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: var(--space-2); line-height: 1.55; font-variant-numeric: tabular-nums; }
+  .result__path strong { color: var(--color-accent-700); }
+  .result__notes { display: flex; flex-direction: column; gap: var(--space-3); border-left: 2px solid var(--color-accent); padding-left: var(--space-4); line-height: 1.6; }
+  .result__notes:empty { display: none; }
+  .tablewrap { overflow-x: auto; margin-top: var(--space-3); }
+  .calc__disclaimer { display: flex; flex-direction: column; gap: var(--space-4); align-items: flex-start; border-top: 1px solid var(--color-divider); padding-top: var(--space-6); }
+  .calc__disclaimer p { font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); max-width: 70ch; }
+</style>
+<style is:global>
+  .calc .rows .row { display: grid; grid-template-columns: 1fr 120px 44px; gap: 8px; align-items: center; }
+  .calc .rows .row--head { font-size: 12px; color: var(--color-neutral-700); letter-spacing: .06em; text-transform: uppercase; }
+  .calc .rows .row--head span { padding-left: 4px; }
+  .calc .rows .row .btn.del { padding: 8px 0; justify-content: center; }
+  .calc .rows select.input { appearance: auto; background: var(--color-surface); color: var(--color-text); }
+  .calc .rows select.input option, .calc .rows select.input optgroup { background: var(--color-surface); color: var(--color-text); }
+  .calc .bars { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: var(--space-3) var(--space-5); }
+  .calc .bar { display: flex; flex-direction: column; gap: 4px; }
+  .calc .bar__label { display: flex; justify-content: space-between; gap: 8px; font-size: 14px; }
+  .calc .bar__val { font-variant-numeric: tabular-nums; color: var(--color-text); }
+  .calc .bar__val small { color: var(--color-neutral-700); }
+  .calc .bar__track { position: relative; height: 8px; background: var(--color-divider); border-radius: 4px; overflow: hidden; }
+  .calc .bar__fill { height: 100%; background: #5ad38c; border-radius: 4px; }
+  .calc .bar--low .bar__fill { background: #f3c44c; } .calc .bar--bad .bar__fill { background: var(--color-accent); } .calc .bar--na .bar__fill { background: var(--color-neutral-700); width: 0 !important; }
+  .calc .bar__mark { position: absolute; left: 50%; top: 0; width: 2px; height: 100%; background: var(--color-text); opacity: .7; }
+  .calc .bar__sub { font-size: 12px; color: var(--color-neutral-700); }
+  .calc .prods { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: var(--space-3); }
+  .calc .prods li { line-height: 1.5; } .calc .prods a { font-weight: 600; } .calc .prods small { color: var(--color-neutral-700); font-size: 13px; } .calc .prods em { font-style: normal; color: var(--color-text); }
+  .calc table#full { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+  .calc table#full th, .calc table#full td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--color-divider); white-space: nowrap; }
+  .calc table#full th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--color-neutral-700); }
+  .calc table#full tr.grp td { padding-top: 14px; font-family: var(--font-heading); font-weight: 600; color: var(--color-accent-700); border-bottom: 0; }
+  .calc table#full tr.st-bad td:last-child { color: var(--color-accent-700); font-weight: 600; } .calc table#full tr.st-low td:last-child { color: #f3c44c; font-weight: 600; } .calc table#full tr.st-ok td:last-child { color: #5ad38c; }
+  @media (max-width: 720px) { .calc .rows .row { grid-template-columns: 1fr 90px 44px; } .calc .rows .row--head { display: none; } }
+</style>
