@@ -50,6 +50,7 @@ const groups = [...new Set(INGREDIENTS.map((i) => i.group))];
       <div class="tile" id="t-ratio"><div class="tile__label">Verhältnis Ca : P</div><div class="tile__value"><span id="r-ratio">–</span></div><div class="tile__sub" id="r-ratio-sub"></div></div>
     </div>
     <div class="card fix" id="fix"></div>
+    <div class="card canina" id="canina" hidden><div class="kicker">Passende Produkte</div><h3>So deckst du die Lücke mit Canina</h3><p class="muted">Mengen sind auf deine Ration gerechnet; die Herstellerempfehlung ist die Obergrenze. Immer nur eine Calciumquelle ergänzen.</p><ul class="prods" id="canina-list"></ul></div>
     <div id="r-notes" class="result__notes"></div>
     <details class="result__path"><summary>Rechenweg und Bedarfswerte</summary><ol id="r-steps"></ol></details>
   </section>
@@ -63,6 +64,7 @@ const groups = [...new Set(INGREDIENTS.map((i) => i.group))];
 
 <script>
   import { INGREDIENTS, SUPPLEMENTS, REQ, evaluate, supplementNeeded, fmt, type Species, type Stage } from '../../lib/calcium';
+  import PRODUCTS from '../../data/canina-products.json';
   const $ = (id: string) => document.getElementById(id) as any;
   const rows = $('rows');
   const groups = [...new Set(INGREDIENTS.map((i) => i.group))];
@@ -108,6 +110,22 @@ const groups = [...new Set(INGREDIENTS.map((i) => i.group))];
     else if (supg > 0 && need.grams < supg - 0.05) fix.innerHTML = `<strong>Weniger reicht:</strong> ${fmt(need.grams, 1)} g ${sup.name} pro Tag statt ${fmt(supg, 1)} g.`;
     else fix.innerHTML = `<strong>Passt.</strong> ${need.reason}`;
 
+    // Canina-Produkte zur Lücke
+    const canina = $('canina'), list = $('canina-list');
+    const base = evaluate({ species, stage, kcalPerDay: kcal, rows: rs });
+    if (base.caStatus === 'low' || base.ratioStatus === 'low') {
+      const pLow = base.pStatus === 'low';
+      
+      const prods = (PRODUCTS.products as any[]).filter((pr) => pr.calcium && pr.species.includes(species) && (!pr.stages || pr.stages.includes(stage)) && (pr.calciumWhen !== 'pLow' || pLow)).sort((a, b) => (b.stages ? 1 : 0) - (a.stages ? 1 : 0)).slice(0, 5);
+      list.innerHTML = prods.map((pr) => {
+        const need = supplementNeeded({ species, stage, kcalPerDay: kcal, rows: rs }, { id: pr.id, name: pr.name, ca: pr.caPerG, p: pr.pPerG ?? 0 }, target);
+        const max = pr.maxG?.[species]; const over = max && need.grams > max;
+        const tl = need.grams / (pr.id === 'fleischknochenmehl' ? 7 : 5);
+        return `<li><a href="${pr.url}" target="_blank" rel="noopener sponsored">${pr.name}</a> <span class="muted">${pr.price ?? ''}</span><br><strong>${fmt(need.grams, 1)} g pro Tag</strong> <span class="muted">(≈ ${fmt(tl, 1)} TL · ${pr.composition})</span>${over ? `<br><span class="warn">Das liegt über der Herstellerempfehlung von max. ${max} g – dann lieber einen Teil über Knochen oder eine zweite Quelle decken oder die Ration prüfen lassen.</span>` : ''}<br><small>${pr.why} <em>Etikett: ${pr.dose}</em></small></li>`;
+      }).join('');
+      canina.hidden = !prods.length;
+    } else { canina.hidden = true; list.innerHTML = ''; }
+    void 0;
     $('r-notes').innerHTML = res.hints.map((h) => `<p>${h}</p>`).join('') + (species === 'cat' ? '<p>Katzen: Reines Fleisch ohne Knochen oder Calciumquelle ist eine unvollständige Maus – der häufigste Fehler im Katzennapf.</p>' : stage !== 'adult' ? '<p>Wachstum: Beim Welpen schadet zu viel Calcium genauso wie zu wenig; der FEDIAF-Rahmen ist hier bewusst eng. Große Rassen am unteren Rand füttern.</p>' : '');
     $('r-steps').innerHTML = rs.map((r) => `<li>${r.name}: ${fmt(r.grams, 0)} g → ${fmt(r.ca * r.grams / 100, 0)} mg Ca, ${fmt(r.p * r.grams / 100, 0)} mg P</li>`).join('')
       + (supg ? `<li>${sup.name}: ${fmt(supg, 1)} g → ${fmt(sup.ca * supg, 0)} mg Ca, ${fmt(sup.p * supg, 0)} mg P</li>` : '')
@@ -149,6 +167,9 @@ const groups = [...new Set(INGREDIENTS.map((i) => i.group))];
   .tile__sub { font-size: 13px; color: var(--color-neutral-700); }
   .fix { font-size: 17px; line-height: 1.5; }
   .fix .muted { color: var(--color-neutral-700); font-size: 14px; }
+  .canina { gap: var(--space-3); }
+  .canina h3 { font-family: var(--font-heading); font-weight: 600; font-size: 20px; }
+  .canina .muted { color: var(--color-neutral-700); font-size: 14px; }
   .result__path summary { cursor: pointer; font-family: var(--font-heading); font-weight: 600; font-size: 18px; padding: var(--space-2) 0; }
   .result__path ol { margin: var(--space-2) 0 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: var(--space-2); line-height: 1.55; font-variant-numeric: tabular-nums; }
   .result__path strong { color: var(--color-accent-700); }
@@ -164,5 +185,8 @@ const groups = [...new Set(INGREDIENTS.map((i) => i.group))];
   .calc .rows .row .btn.del { padding: 8px 0; justify-content: center; }
   .calc .rows select.input { appearance: auto; background: var(--color-surface); color: var(--color-text); }
   .calc .rows select.input option, .calc .rows select.input optgroup { background: var(--color-surface); color: var(--color-text); }
+  .calc .prods { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: var(--space-3); }
+  .calc .prods li { line-height: 1.55; border-top: 1px solid var(--color-divider); padding-top: var(--space-3); } .calc .prods li:first-child { border-top: 0; padding-top: 0; }
+  .calc .prods a { font-weight: 600; } .calc .prods small { color: var(--color-neutral-700); font-size: 13px; } .calc .prods em { font-style: normal; color: var(--color-text); } .calc .prods .warn { color: var(--color-accent-700); font-size: 14px; }
   @media (max-width: 720px) { .calc .rows .row { grid-template-columns: 1fr 1fr; } .calc .rows .row--head { display: none; } .calc .rows .row .ing { grid-column: 1 / -1; } }
 </style>
