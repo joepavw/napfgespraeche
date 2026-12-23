@@ -9,6 +9,8 @@ topics: ["Haut & Fell", "Hanf", "Fette & Öle", "Nahrungsergänzung"]
 species: ["Hund", "Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 9
+video:
+  duration: 178
 takeaways:
   - "Hanfsamen, Hanfsamenöl und Hanfprotein sind normale Futtermittel und praktisch frei von Cannabinoiden (EFSA: höchstens 12 mg THC je Kilo Samen). CBD-Extrakte aus Blüte und Blatt sind eine andere Welt – als Futtermittelzusatzstoff in der EU nicht zugelassen. Wer auf dem Etikett „Hanf“ neben „Beruhigung“ oder „Gelenke“ liest, sollte stutzig werden."
   - "Ein Haar ist eine Baustelle: Keratin sind die Steine, Schwefelbrücken aus Cystein der Mörtel, Zink der Polier, Tyrosin der Maler, Linolsäure die Imprägnierung. Fehlt insgesamt Protein, wird zuerst am Fell gespart – stumpfes Fell ist oft das erste sichtbare Zeichen, dass die Ration nicht stimmt."

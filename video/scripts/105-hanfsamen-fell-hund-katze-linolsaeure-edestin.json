@@ -1,0 +1,260 @@
+{
+  "episodeLabel": "Wissen aus Folge #105",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Hanfsamen fürs Fell: Was baut da wirklich *mit*?",
+      "sub": "Edestin, Linolsäure, Zink – und sieben Studien, in denen niemand das Fell gemessen hat",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Hanföl mit goldenem Hund auf dem Etikett. Hanfsamen, reich an Edestin. Brauchst du das fürs Fell deines Hundes? Oder bezahlst du für eine schöne Geschichte? Drei Minuten Bewerbungsgespräch mit dem Hanfsamen.",
+      "captions": [
+        "Hanföl mit goldenem Hund auf dem Etikett. Hanfsamen, reich an Edestin.",
+        "Brauchst du das fürs Fell deines Hundes? Oder bezahlst du für eine schöne Geschichte?",
+        "Drei Minuten Bewerbungsgespräch mit dem Hanfsamen."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Erst mal trennen",
+      "title": "Samen ist nicht *Blüte*",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Blüte und Blatt: CBD-Extrakt",
+          "items": [
+            "pharmakologisch wirksam",
+            "als Futterzusatzstoff in der EU nicht zugelassen",
+            "wirbt mit „Beruhigung“, „Gelenke“"
+          ]
+        },
+        "right": {
+          "h": "Samen, Samenöl, Hanfprotein",
+          "items": [
+            "normale Futtermittel",
+            "EFSA: höchstens 12 mg THC je Kilo",
+            "liefern Nährstoffe, sonst nichts"
+          ]
+        }
+      },
+      "vo": "Vorher eine Trennung. CBD kommt aus Blüte und Blatt und ist als Futterzusatzstoff in der EU nicht zugelassen. Hier geht es nur um den Samen, ein normales Futtermittel. Aber Vorsicht: Das bayerische Landesamt fand in drei von vier Hanfölen für Tiere Extrakt mit über zwanzigtausend Milligramm CBD je Kilo. Kauf nur, was klar als Samen oder Samenöl deklariert ist.",
+      "captions": [
+        "Vorher eine Trennung. CBD kommt aus Blüte und Blatt",
+        "und ist als Futterzusatzstoff in der EU nicht zugelassen.",
+        "Hier geht es nur um den Samen, ein normales Futtermittel.",
+        "Aber Vorsicht: Das bayerische Landesamt fand in drei von vier Hanfölen für Tiere",
+        "Extrakt mit über zwanzigtausend Milligramm CBD je Kilo.",
+        "Kauf nur, was klar als Samen oder Samenöl deklariert ist."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Die Baustelle Fell",
+      "title": "Woraus ein Haar gebaut ist",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Steine: Keratin",
+            "p": "Faserprotein. Kleine Langhaarrassen brauchen bis zu 30 % ihres Futterproteins fürs Fell."
+          },
+          {
+            "t": "Mörtel: Schwefelbrücken",
+            "p": "aus Cystein, das der Körper aus Methionin baut."
+          },
+          {
+            "t": "Polier: Zink",
+            "p": "für Zellteilung und Keratinbildung. Ohne Zink nützt das beste Protein nichts."
+          },
+          {
+            "t": "Maler: Tyrosin",
+            "p": "wird zu Melanin. Fehlt es, wird schwarzes Fell rotbraun."
+          }
+        ]
+      },
+      "vo": "Ein Fell ist eine Baustelle. Die Steine sind Keratin. Kleine Langhaarrassen brauchen bis zu dreißig Prozent ihres Futterproteins allein fürs Fell. Der Mörtel sind Schwefelbrücken aus Cystein. Der Polier heißt Zink. Der Maler heißt Tyrosin: Fehlt es, wird schwarzes Fell rotbraun. Wird Protein knapp, spart der Körper zuerst am Fell. Stumpfes Fell ist oft das erste Zeichen, dass die Ration nicht stimmt.",
+      "captions": [
+        "Ein Fell ist eine Baustelle. Die Steine sind Keratin.",
+        "Kleine Langhaarrassen brauchen bis zu dreißig Prozent ihres Futterproteins allein fürs Fell.",
+        "Der Mörtel sind Schwefelbrücken aus Cystein. Der Polier heißt Zink.",
+        "Der Maler heißt Tyrosin: Fehlt es, wird schwarzes Fell rotbraun.",
+        "Wird Protein knapp, spart der Körper zuerst am Fell.",
+        "Stumpfes Fell ist oft das erste Zeichen, dass die Ration nicht stimmt."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Der Lebenslauf von Herrn Edestin",
+      "title": "Alle Aminosäuren drin – aber nicht alle *genug*",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "items": [
+          "**Viel Arginin** – fällt in allen Analysen auf",
+          "**Methionin ordentlich**, Cystein je nach Analyse knapp – Studienlage widersprüchlich",
+          "**Tryptophan ist die Engstelle** bei Hund und Katze (Finet 2023)",
+          "Als alleinige Proteinquelle ungeeignet, als **Ergänzung** zu Fleisch in Ordnung"
+        ]
+      },
+      "vo": "Edestin ist das Speicherprotein im Hanfsamen. Viel Arginin. Methionin ordentlich. Cystein, der Mörtel, in mehreren Analysen knapp. Alle essenziellen Aminosäuren sind drin, aber nicht alle in der nötigen Menge. Für Hund und Katze ist Tryptophan die erste Engstelle. Als alleinige Proteinquelle ungeeignet. Als Ergänzung zu tierischem Protein völlig in Ordnung.",
+      "captions": [
+        "Edestin ist das Speicherprotein im Hanfsamen. Viel Arginin. Methionin ordentlich.",
+        "Cystein, der Mörtel, in mehreren Analysen knapp.",
+        "Alle essenziellen Aminosäuren sind drin, aber nicht alle in der nötigen Menge.",
+        "Für Hund und Katze ist Tryptophan die erste Engstelle.",
+        "Als alleinige Proteinquelle ungeeignet. Als Ergänzung zu tierischem Protein in Ordnung."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Die Datenlage",
+      "title": "Sieben Hundestudien – und *keine* hat das Fell gemessen",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "7",
+            "label": "Fütterungsstudien mit Hanf beim Hund, 8 bis 30 Tiere, 4 bis 13 Wochen",
+            "tone": ""
+          },
+          {
+            "value": "0",
+            "label": "davon haben das Fell gemessen",
+            "tone": "hot"
+          },
+          {
+            "value": "0",
+            "label": "Fütterungsstudien mit Hanf bei der Katze",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Achtundachtzig bis einundneunzig Prozent verdaulich, steht auf der Packung. Gemessen im Reagenzglas, am Isolat. Beim Hund gibt es sieben kleine Fütterungsstudien mit Hanf: gut verträglich. Das Fell hat keine einzige gemessen. Bei der Katze gibt es gar keine Studie. Was auf dem Etikett steht, ist eine Ableitung aus den Inhaltsstoffen, keine nachgewiesene Wirkung.",
+      "captions": [
+        "Achtundachtzig bis einundneunzig Prozent verdaulich, steht auf der Packung.",
+        "Gemessen im Reagenzglas, am Isolat.",
+        "Beim Hund gibt es sieben kleine Fütterungsstudien mit Hanf: gut verträglich.",
+        "Das Fell hat keine einzige gemessen. Bei der Katze gibt es gar keine Studie.",
+        "Was auf dem Etikett steht, ist eine Ableitung aus den Inhaltsstoffen, keine Wirkung."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Worauf die Werbung nicht schaut",
+      "title": "Der eigentliche Fellbeitrag ist das *Fett*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "30–47 %",
+            "label": "Fett im Hanfsamen (ganz bzw. geschält), über die Hälfte davon Linolsäure",
+            "tone": "good"
+          },
+          {
+            "value": "1 Studie",
+            "label": "belegt, dass Zink plus Linolsäure beim Hund Glanz und Schuppen verbessert (Marsh 2000)",
+            "tone": "good"
+          },
+          {
+            "value": "ALA ≠ EPA",
+            "label": "Hanf-Omega-3 wandelt der Hund kaum um, die Katze fast gar nicht",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Der interessante Teil am Hanfsamen ist das Fett: ein Drittel des Samens, geschält fast die Hälfte, davon über die Hälfte Linolsäure. Baumaterial für die Hautbarriere. Linolsäure plus Zink verbessert beim Hund Glanz und Schuppen, belegt durch genau eine Studie. Aber das Omega-drei im Hanf ist Alpha-Linolensäure. Die wandelt der Hund kaum um, die Katze fast gar nicht. Bei entzündeter Haut ersetzt Hanf kein Fisch- oder Algenöl.",
+      "captions": [
+        "Der interessante Teil am Hanfsamen ist das Fett: ein Drittel des Samens,",
+        "geschält fast die Hälfte, davon über die Hälfte Linolsäure. Baumaterial für die Hautbarriere.",
+        "Linolsäure plus Zink verbessert beim Hund Glanz und Schuppen, belegt durch genau eine Studie.",
+        "Aber das Omega-3 im Hanf ist Alpha-Linolensäure.",
+        "Die wandelt der Hund kaum um, die Katze fast gar nicht.",
+        "Bei entzündeter Haut ersetzt Hanf kein Fisch- oder Algenöl."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Ganz praktisch",
+      "title": "Was ein Löffel Hanfsamen im 20-Kilo-Hund ankommt",
+      "visual": {
+        "type": "table",
+        "stagger": 0.8,
+        "head": [
+          "10 g geschälte Hanfsamen",
+          "Tagesbedarf 20-Kilo-Hund",
+          "Anteil"
+        ],
+        "rows": [
+          [
+            "ca. 55 kcal",
+            "1.000–1.300 kcal",
+            "ca. 5 %"
+          ],
+          [
+            "3,5 g Protein",
+            "54–63 g",
+            "ca. 6 %"
+          ],
+          [
+            "2,5 g Linolsäure",
+            "4–4,5 g",
+            "gut die Hälfte"
+          ]
+        ]
+      },
+      "vo": "Ein gehäufter Esslöffel geschälte Hanfsamen, zehn Gramm. Für einen Zwanzig-Kilo-Hund sind das rund fünfundfünfzig Kilokalorien, fünf Prozent seines Tagesbedarfs. Beim Protein nur sechs Prozent. Bei der Linolsäure aber gut die Hälfte des Mindestbedarfs. Das spürt man, wenn die Ration bisher wenig davon hatte. Sonst bringt der Löffel vor allem Kalorien.",
+      "captions": [
+        "Ein gehäufter Esslöffel geschälte Hanfsamen, zehn Gramm.",
+        "Für einen 20-Kilo-Hund sind das rund 55 Kilokalorien, fünf Prozent seines Tagesbedarfs.",
+        "Beim Protein nur sechs Prozent. Bei der Linolsäure aber gut die Hälfte des Mindestbedarfs.",
+        "Das spürt man, wenn die Ration bisher wenig davon hatte.",
+        "Sonst bringt der Löffel vor allem Kalorien."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Und die Katze?",
+      "title": "Drei Dinge, die Hanf der Katze *nicht* liefert",
+      "visual": {
+        "type": "list",
+        "mode": "no",
+        "stagger": 0.7,
+        "items": [
+          "**Taurin** – kommt nur aus tierischen Quellen",
+          "**Arachidonsäure** – aus tierischem Fett, die Katze bildet sie kaum selbst",
+          "**Methionin** – in Katzenrationen die erste Engstelle, Hanf nur mittelmäßig"
+        ]
+      },
+      "vo": "Bei der Katze liefert Hanf nichts von dem, was sie wirklich braucht. Kein Taurin. Keine Arachidonsäure. Und beim Methionin, ihrer ersten Engstelle, schneidet Hanf nur mittelmäßig ab. Eine kleine Menge Öl schadet nicht. Als Fellmittel aber nein. Bei der Katze kommt das Fell über tierisches Protein und tierisches Fett.",
+      "captions": [
+        "Bei der Katze liefert Hanf nichts von dem, was sie wirklich braucht.",
+        "Kein Taurin. Keine Arachidonsäure.",
+        "Und beim Methionin, ihrer ersten Engstelle, schneidet Hanf nur mittelmäßig ab.",
+        "Eine kleine Menge Öl schadet nicht. Als Fellmittel aber nein.",
+        "Bei der Katze kommt das Fell über tierisches Protein und tierisches Fett."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Das Fazit",
+      "title": "Das Fell ist ein *Spiegel*, kein Grund für ein Fellprodukt",
+      "sub": "Den ganzen Artikel mit Rechenbeispiel und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Stumpfes Fell ist ein Spiegel. Erst die Ration prüfen, dann tierärztlich abklären, dann erst ergänzen. Hanfsamen sind eine gute Linolsäurequelle. Kein Fellwunder.",
+      "captions": [
+        "Stumpfes Fell ist ein Spiegel.",
+        "Erst die Ration prüfen, dann tierärztlich abklären, dann erst ergänzen.",
+        "Hanfsamen sind eine gute Linolsäurequelle. Kein Fellwunder."
+      ]
+    }
+  ]
+}
