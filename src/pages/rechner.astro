@@ -9,6 +9,7 @@ import { dogGroups, catGroups } from '../content/breeds';
     <div class="kicker">Rationsrechner · Baustein 1</div>
     <h1 class="h-display">Energiebedarf &amp; Futtermenge</h1>
     <p>Wie viele Kalorien braucht dein Tier am Tag – und wie viel Gramm Futter sind das? Gerechnet nach <strong>NRC 2006</strong> und <strong>FEDIAF</strong>, mit sichtbarem Rechenweg.</p>
+    <nav class="calc__tabs" aria-label="Rechner"><a href="/rechner" aria-current="page">Energiebedarf</a><a href="/rechner/calcium">Calcium &amp; Phosphor</a></nav>
   </div>
 
   <form id="calc-form" class="card calc__form" novalidate>
@@ -435,6 +436,7 @@ import { dogGroups, catGroups } from '../content/breeds';
     $('r-weightnote').textContent = weightNote;
     $('r-steps').innerHTML = steps.map((s) => `<li>${s}</li>`).join('');
     $('r-notes').innerHTML = notes.map((n) => `<p>${n}</p>`).join('');
+    try { sessionStorage.setItem('napf-kcal', String(Math.round(kcal))); } catch {}
     const res = $('calc-result'); res.hidden = false; res.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 </script>
@@ -445,6 +447,9 @@ import { dogGroups, catGroups } from '../content/breeds';
   .calc__intro .kicker { margin-bottom: var(--space-2); }
   .calc__intro p { margin-top: var(--space-3); font-size: 17px; line-height: 1.6; }
 
+  .calc__tabs { display: flex; gap: 6px; margin-top: var(--space-5); border-bottom: 1px solid var(--color-divider); }
+  .calc__tabs a { padding: 10px 14px; text-decoration: none; color: var(--color-neutral-700); border-bottom: 2px solid transparent; margin-bottom: -1px; font-weight: 600; }
+  .calc__tabs a[aria-current] { color: var(--color-text); border-color: var(--color-accent); }
   .calc__form { gap: var(--space-6); }
   fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: var(--space-3); }
   legend { font-family: var(--font-heading); font-weight: 600; font-size: 20px; color: var(--color-accent-700); padding: 0; margin-bottom: var(--space-2); }

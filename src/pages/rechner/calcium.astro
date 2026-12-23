@@ -1,0 +1,168 @@
+---
+import Base from '../../layouts/Base.astro';
+import { INGREDIENTS, SUPPLEMENTS, REQ } from '../../lib/calcium';
+const schema = [{ '@type': 'WebApplication', name: 'Calcium-Phosphor-Rechner für Hund und Katze', description: 'Prüft Calcium, Phosphor und das Ca:P-Verhältnis einer Ration gegen FEDIAF 2021 und NRC 2006 und berechnet die nötige Calciumergänzung.', applicationCategory: 'HealthApplication', operatingSystem: 'Web', isAccessibleForFree: true, inLanguage: 'de', offers: { '@type': 'Offer', price: 0, priceCurrency: 'EUR' }, provider: { '@id': 'https://napfgespraeche.de/#organization' } }];
+const groups = [...new Set(INGREDIENTS.map((i) => i.group))];
+---
+<Base title="Calcium-Phosphor-Rechner für Hund und Katze – Napfgespräche" description="Stimmt die Calciumversorgung deiner Ration? Der Rechner bilanziert Calcium, Phosphor und das Ca:P-Verhältnis nach FEDIAF 2021 und NRC 2006 – für BARF, Kochration und Fertigfutter – und sagt dir, wie viel Eierschale oder Calciumcarbonat fehlt." schema={schema}>
+<section class="section container calc">
+  <div class="calc__intro">
+    <div class="kicker">Rationsrechner · Baustein 2</div>
+    <h1 class="h-display">Calcium &amp; Phosphor</h1>
+    <p>Erst die Menge, dann das Verhältnis. Trag ein, was am Tag in den Napf kommt – der Rechner bilanziert Calcium und Phosphor je 1.000 kcal gegen die FEDIAF-Leitlinie 2021 und die NRC-Empfehlung 2006 und berechnet, wie viel Calciumquelle fehlt oder zu viel ist.</p>
+    <nav class="calc__tabs" aria-label="Rechner"><a href="/rechner">Energiebedarf</a><a href="/rechner/calcium" aria-current="page">Calcium &amp; Phosphor</a></nav>
+  </div>
+
+  <form id="ca-form" class="card calc__form" novalidate>
+    <fieldset>
+      <legend>Tier</legend>
+      <div class="grid">
+        <div class="field"><label for="species">Tierart</label><select id="species" class="input"><option value="dog">Hund</option><option value="cat">Katze</option></select></div>
+        <div class="field"><label for="stage">Lebensphase</label><select id="stage" class="input"><option value="adult">Erwachsen</option><option value="growth_early">Wachstum bis 14 Wochen</option><option value="growth_late">Wachstum ab 14 Wochen</option><option value="repro">Trächtig / säugend</option></select></div>
+        <div class="field"><label for="kcal">Energiebedarf (kcal/Tag)</label><input id="kcal" class="input" type="number" min="50" max="8000" step="1" placeholder="z. B. 1070" /><small>Aus dem <a href="/rechner">Energierechner</a> – wird übernommen, wenn du ihn gerade benutzt hast.</small></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Tagesration</legend>
+      <div id="rows" class="rows"></div>
+      <div class="calc__actions"><button type="button" id="add" class="btn">+ Zutat</button><small class="muted">Ca- und P-Gehalte sind Richtwerte (mg je 100 g Frischmasse, Souci/Fachmann/Kraut, USDA) und lassen sich überschreiben – bei Fertigfutter die Werte vom Etikett eintragen (Rohasche-Analyse: Calcium % × 1.000 = mg/100 g).</small></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Calciumergänzung</legend>
+      <div class="grid">
+        <div class="field"><label for="sup">Quelle</label><select id="sup" class="input">{SUPPLEMENTS.map((s) => <option value={s.id}>{s.name} ({s.ca} mg Ca{s.p ? ` / ${s.p} mg P` : ''} je g)</option>)}</select></div>
+        <div class="field"><label for="supg">Bereits in der Ration (g/Tag)</label><input id="supg" class="input" type="number" min="0" step="0.1" value="0" /></div>
+        <div class="field"><label for="target">Zielverhältnis Ca:P</label><input id="target" class="input" type="number" min="1" max="2" step="0.1" value="1.3" /><small>Praxisziel 1,2–1,5 : 1; FEDIAF erlaubt je nach Lebensphase 1 : 1 bis 2 : 1.</small></div>
+      </div>
+    </fieldset>
+
+    <div class="calc__actions"><button class="btn btn-primary" type="submit">Ration bilanzieren</button><button class="btn" type="reset" id="reset">Zurücksetzen</button></div>
+    <p id="ca-error" class="calc__error" role="alert" hidden></p>
+  </form>
+
+  <section id="ca-result" class="result" aria-live="polite" hidden>
+    <div class="result__head"><div class="kicker">Ergebnis</div><h2 id="r-verdict">–</h2></div>
+    <div class="result__tiles">
+      <div class="tile" id="t-ca"><div class="tile__label">Calcium</div><div class="tile__value"><span id="r-ca">–</span> <small>g / 1.000 kcal</small></div><div class="tile__sub" id="r-ca-sub"></div></div>
+      <div class="tile" id="t-p"><div class="tile__label">Phosphor</div><div class="tile__value"><span id="r-p">–</span> <small>g / 1.000 kcal</small></div><div class="tile__sub" id="r-p-sub"></div></div>
+      <div class="tile" id="t-ratio"><div class="tile__label">Verhältnis Ca : P</div><div class="tile__value"><span id="r-ratio">–</span></div><div class="tile__sub" id="r-ratio-sub"></div></div>
+    </div>
+    <div class="card fix" id="fix"></div>
+    <div id="r-notes" class="result__notes"></div>
+    <details class="result__path"><summary>Rechenweg und Bedarfswerte</summary><ol id="r-steps"></ol></details>
+  </section>
+
+  <div class="calc__disclaimer">
+    <p>Bedarfswerte: FEDIAF Nutritional Guidelines 2021 (Minimum/Maximum je 1.000 kcal ME) und NRC 2006 (Recommended Allowance). Nährstoffgehalte der Zutaten sind Durchschnittswerte und schwanken je nach Teilstück, Tier und Knochenanteil um ±30 %. Der Rechner prüft nur Calcium und Phosphor – keine Spurenelemente, Vitamine oder Jod. Im Wachstum großer Rassen, bei Nieren- und Harnsteinpatienten und für die vollständige Rationsberechnung empfehlen wir die Beratung. Hintergrund: <a href="/wissen/104-calcium-phosphor-verhaeltnis-hund-katze/">Folge #104 – Calcium und Phosphor</a>.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap"><a href="/termin?l=rationscheck" class="btn btn-primary">Rationscheck buchen (69 €)</a><a href="/rechner" class="btn">Zurück zum Energierechner</a></div>
+  </div>
+</section>
+</Base>
+
+<script>
+  import { INGREDIENTS, SUPPLEMENTS, REQ, evaluate, supplementNeeded, fmt, type Species, type Stage } from '../../lib/calcium';
+  const $ = (id: string) => document.getElementById(id) as any;
+  const rows = $('rows');
+  const groups = [...new Set(INGREDIENTS.map((i) => i.group))];
+  const options = groups.map((g) => `<optgroup label="${g}">${INGREDIENTS.filter((i) => i.group === g).map((i) => `<option value="${i.id}">${i.name}</option>`).join('')}</optgroup>`).join('');
+
+  function addRow(id = 'rind', grams = '') {
+    const ing = INGREDIENTS.find((i) => i.id === id)!;
+    const el = document.createElement('div'); el.className = 'row';
+    el.innerHTML = `<select class="input ing">${options}</select><input class="input g" type="number" min="0" step="1" placeholder="g/Tag" value="${grams}" /><input class="input ca" type="number" min="0" step="1" title="mg Calcium je 100 g" value="${ing.ca}" /><input class="input p" type="number" min="0" step="1" title="mg Phosphor je 100 g" value="${ing.p}" /><button type="button" class="btn del" aria-label="Zeile entfernen">✕</button>`;
+    (el.querySelector('.ing') as HTMLSelectElement).value = id;
+    el.querySelector('.ing')!.addEventListener('change', (e) => { const i = INGREDIENTS.find((x) => x.id === (e.target as HTMLSelectElement).value)!; (el.querySelector('.ca') as HTMLInputElement).value = String(i.ca); (el.querySelector('.p') as HTMLInputElement).value = String(i.p); });
+    el.querySelector('.del')!.addEventListener('click', () => { el.remove(); if (!rows.children.length) addRow(); });
+    rows.appendChild(el);
+  }
+  function header() { const h = document.createElement('div'); h.className = 'row row--head'; h.innerHTML = '<span>Zutat</span><span>g/Tag</span><span>mg Ca/100 g</span><span>mg P/100 g</span><span></span>'; rows.appendChild(h); }
+  header(); addRow('rind', '300'); addRow('pansen', '100'); addRow('leber', '30'); addRow('gemuese', '100');
+  $('add').addEventListener('click', () => addRow());
+
+  // Energie aus dem Energierechner übernehmen
+  try { const k = sessionStorage.getItem('napf-kcal'); if (k) $('kcal').value = k; } catch {}
+
+  $('ca-form').addEventListener('submit', (e: Event) => {
+    e.preventDefault();
+    const err = $('ca-error'); err.hidden = true;
+    const kcal = Number($('kcal').value); if (!(kcal > 0)) { err.textContent = 'Bitte den Energiebedarf in kcal/Tag eingeben – ohne ihn lässt sich der Bedarf je 1.000 kcal nicht prüfen.'; err.hidden = false; return; }
+    const species = $('species').value as Species, stage = $('stage').value as Stage;
+    const rs = [...rows.querySelectorAll('.row:not(.row--head)')].map((r: any) => ({ ca: Number(r.querySelector('.ca').value) || 0, p: Number(r.querySelector('.p').value) || 0, grams: Number(r.querySelector('.g').value) || 0, name: r.querySelector('.ing').selectedOptions[0].textContent })).filter((r) => r.grams > 0);
+    if (!rs.length) { err.textContent = 'Bitte mindestens eine Zutat mit Menge eingeben.'; err.hidden = false; return; }
+    const sup = SUPPLEMENTS.find((s) => s.id === $('sup').value)!; const supg = Number($('supg').value) || 0; const target = Number($('target').value) || 1.3;
+    const res = evaluate({ species, stage, kcalPerDay: kcal, rows: rs, supplement: { ca: sup.ca, p: sup.p, grams: supg } });
+    const need = supplementNeeded({ species, stage, kcalPerDay: kcal, rows: rs }, sup, target);
+
+    $('r-verdict').textContent = res.verdict;
+    const cls = (s: string) => s === 'ok' ? 'tile--ok' : s === 'na' ? '' : 'tile--bad';
+    $('r-ca').textContent = fmt(res.caPer1000); $('t-ca').className = 'tile ' + cls(res.caStatus); $('r-ca-sub').textContent = `${fmt(res.caMg / 1000, 2)} g/Tag · FEDIAF min ${fmt(res.req.caMin)}${res.req.caMax ? ` · max ${fmt(res.req.caMax)}` : ''} · NRC ${fmt(res.req.nrcCa)}`;
+    $('r-p').textContent = fmt(res.pPer1000); $('t-p').className = 'tile ' + cls(res.pStatus); $('r-p-sub').textContent = `${fmt(res.pMg / 1000, 2)} g/Tag · FEDIAF min ${fmt(res.req.pMin)}${res.req.pMax ? ` · max ${fmt(res.req.pMax)}` : ''} · NRC ${fmt(res.req.nrcP)}`;
+    $('r-ratio').textContent = res.ratio == null ? '–' : `${fmt(res.ratio)} : 1`; $('t-ratio').className = 'tile ' + cls(res.ratioStatus); $('r-ratio-sub').textContent = `FEDIAF ${res.req.ratioMin} : 1 bis ${fmt(res.req.ratioMax)} : 1 (${res.req.label})`;
+
+    const fix = $('fix');
+    const delta = need.grams - supg;
+    if (need.grams === 0 && res.caStatus === 'high') fix.innerHTML = `<strong>Zu viel Calcium.</strong> Ergänzung auf 0 setzen und den Knochen- bzw. Calciumanteil der Ration senken, bis Calcium unter ${fmt(res.req.caMax!)} g je 1.000 kcal liegt.`;
+    else if (delta > 0.05) fix.innerHTML = `<strong>${fmt(need.grams, 1)} g ${sup.name}</strong> pro Tag insgesamt${supg ? ` (also ${fmt(delta, 1)} g mehr als bisher)` : ''} – ${need.reason} <span class="muted">Das entspricht etwa ${fmt(need.grams * sup.ca / 1000, 2)} g Calcium.</span>`;
+    else if (supg > 0 && need.grams < supg - 0.05) fix.innerHTML = `<strong>Weniger reicht:</strong> ${fmt(need.grams, 1)} g ${sup.name} pro Tag statt ${fmt(supg, 1)} g.`;
+    else fix.innerHTML = `<strong>Passt.</strong> ${need.reason}`;
+
+    $('r-notes').innerHTML = res.hints.map((h) => `<p>${h}</p>`).join('') + (species === 'cat' ? '<p>Katzen: Reines Fleisch ohne Knochen oder Calciumquelle ist eine unvollständige Maus – der häufigste Fehler im Katzennapf.</p>' : stage !== 'adult' ? '<p>Wachstum: Beim Welpen schadet zu viel Calcium genauso wie zu wenig; der FEDIAF-Rahmen ist hier bewusst eng. Große Rassen am unteren Rand füttern.</p>' : '');
+    $('r-steps').innerHTML = rs.map((r) => `<li>${r.name}: ${fmt(r.grams, 0)} g → ${fmt(r.ca * r.grams / 100, 0)} mg Ca, ${fmt(r.p * r.grams / 100, 0)} mg P</li>`).join('')
+      + (supg ? `<li>${sup.name}: ${fmt(supg, 1)} g → ${fmt(sup.ca * supg, 0)} mg Ca, ${fmt(sup.p * supg, 0)} mg P</li>` : '')
+      + `<li><strong>Summe:</strong> ${fmt(res.caMg, 0)} mg Ca, ${fmt(res.pMg, 0)} mg P am Tag</li><li>Je 1.000 kcal (÷ ${fmt(kcal, 0)} kcal × 1.000): Ca ${fmt(res.caPer1000)} g, P ${fmt(res.pPer1000)} g</li><li>Verhältnis Ca : P = ${fmt(res.caMg, 0)} ÷ ${fmt(res.pMg, 0)} = ${res.ratio == null ? '–' : fmt(res.ratio)} : 1</li><li>Bedarf (${res.req.label}): FEDIAF 2021 Ca ${fmt(res.req.caMin)}${res.req.caMax ? `–${fmt(res.req.caMax)}` : '+'} g, P ${fmt(res.req.pMin)}${res.req.pMax ? `–${fmt(res.req.pMax)}` : '+'} g je 1.000 kcal, Ca:P ${res.req.ratioMin}–${fmt(res.req.ratioMax)} : 1; NRC 2006 RA Ca ${fmt(res.req.nrcCa)} g, P ${fmt(res.req.nrcP)} g je 1.000 kcal</li>`;
+    const out = $('ca-result'); out.hidden = false; out.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  $('reset').addEventListener('click', () => { setTimeout(() => { rows.innerHTML = ''; header(); addRow(); $('ca-result').hidden = true; }, 0); });
+</script>
+
+<style>
+  .calc { max-width: 900px; display: flex; flex-direction: column; gap: var(--space-8); }
+  .calc__intro { max-width: 680px; }
+  .calc__intro .kicker { margin-bottom: var(--space-2); }
+  .calc__intro p { margin-top: var(--space-3); font-size: 17px; line-height: 1.6; }
+  .calc__tabs { display: flex; gap: 6px; margin-top: var(--space-5); border-bottom: 1px solid var(--color-divider); }
+  .calc__tabs a { padding: 10px 14px; text-decoration: none; color: var(--color-neutral-700); border-bottom: 2px solid transparent; margin-bottom: -1px; font-weight: 600; }
+  .calc__tabs a[aria-current] { color: var(--color-text); border-color: var(--color-accent); }
+  .calc__form { gap: var(--space-6); }
+  fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: var(--space-3); }
+  legend { font-family: var(--font-heading); font-weight: 600; font-size: 20px; color: var(--color-accent-700); padding: 0; margin-bottom: var(--space-2); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: var(--space-4); }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field label { font-size: 14px; color: var(--color-neutral-700); }
+  .field small { font-size: 12px; color: var(--color-neutral-700); line-height: 1.45; }
+  select.input { appearance: auto; background: var(--color-surface); color: var(--color-text); }
+  select.input option, select.input optgroup { background: var(--color-surface); color: var(--color-text); }
+  .rows { display: flex; flex-direction: column; gap: 8px; }
+  .calc__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; }
+  .calc__actions small { font-size: 12px; color: var(--color-neutral-700); max-width: 60ch; line-height: 1.45; }
+  .calc__error { color: var(--color-accent-700); font-weight: 600; }
+  .result { border-top: 1px solid var(--color-accent); padding-top: var(--space-6); display: flex; flex-direction: column; gap: var(--space-6); scroll-margin-top: 90px; }
+  .result__head h2 { font-weight: 700; font-size: clamp(22px, 3vw, 32px); }
+  .result__tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: var(--space-4); }
+  .tile { border: 1px solid var(--color-divider); border-radius: var(--radius-md); padding: var(--space-4); display: flex; flex-direction: column; gap: 4px; }
+  .tile--ok { border-color: #5ad38c; } .tile--bad { border-color: var(--color-accent); }
+  .tile__label { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--color-accent-700); }
+  .tile__value { font-family: var(--font-heading); font-size: 36px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .tile__value small { font-size: 14px; font-weight: 400; color: var(--color-neutral-700); }
+  .tile__sub { font-size: 13px; color: var(--color-neutral-700); }
+  .fix { font-size: 17px; line-height: 1.5; }
+  .fix .muted { color: var(--color-neutral-700); font-size: 14px; }
+  .result__path summary { cursor: pointer; font-family: var(--font-heading); font-weight: 600; font-size: 18px; padding: var(--space-2) 0; }
+  .result__path ol { margin: var(--space-2) 0 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: var(--space-2); line-height: 1.55; font-variant-numeric: tabular-nums; }
+  .result__path strong { color: var(--color-accent-700); }
+  .result__notes { display: flex; flex-direction: column; gap: var(--space-3); border-left: 2px solid var(--color-accent); padding-left: var(--space-4); line-height: 1.6; }
+  .result__notes:empty { display: none; }
+  .calc__disclaimer { display: flex; flex-direction: column; gap: var(--space-4); align-items: flex-start; border-top: 1px solid var(--color-divider); padding-top: var(--space-6); }
+  .calc__disclaimer p { font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); max-width: 70ch; }
+</style>
+<style is:global>
+  .calc .rows .row { display: grid; grid-template-columns: 1fr 110px 120px 120px 44px; gap: 8px; align-items: center; }
+  .calc .rows .row--head { font-size: 12px; color: var(--color-neutral-700); letter-spacing: .06em; text-transform: uppercase; }
+  .calc .rows .row--head span { padding-left: 4px; }
+  .calc .rows .row .btn.del { padding: 8px 0; justify-content: center; }
+  .calc .rows select.input { appearance: auto; background: var(--color-surface); color: var(--color-text); }
+  .calc .rows select.input option, .calc .rows select.input optgroup { background: var(--color-surface); color: var(--color-text); }
+  @media (max-width: 720px) { .calc .rows .row { grid-template-columns: 1fr 1fr; } .calc .rows .row--head { display: none; } .calc .rows .row .ing { grid-column: 1 / -1; } }
+</style>
