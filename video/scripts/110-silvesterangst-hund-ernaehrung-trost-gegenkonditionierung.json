@@ -1,0 +1,260 @@
+{
+  "episodeLabel": "Wissen aus Folge #110",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Silvesterangst: Darf ich meinen Hund *trösten*?",
+      "sub": "… und was Ernährung, Leberwurst und Tierärztin damit zu tun haben",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Silvesterabend, siebzehn Uhr. Eine Hündin versteckt sich in der Dusche. Unten sitzen zwei Menschen und wissen nicht, ob sie hochgehen dürfen. Dürfen sie. Drei Minuten dazu, was an Silvester wirklich hilft.",
+      "captions": [
+        "Silvesterabend, siebzehn Uhr. Eine Hündin versteckt sich in der Dusche.",
+        "Unten sitzen zwei Menschen und wissen nicht, ob sie hochgehen dürfen. Dürfen sie.",
+        "Drei Minuten dazu, was an Silvester wirklich hilft."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Der alte Trainer-Satz",
+      "title": "Trost verstärkt *keine* Angst",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Früher hieß es",
+          "items": [
+            "Hingehen bestätigt die Angst",
+            "Auf dem Sofa sitzen bleiben",
+            "So tun, als würde man fernsehen"
+          ]
+        },
+        "right": {
+          "h": "Was Joe und Sabine tun",
+          "items": [
+            "Dazusetzen, Hand hinhalten",
+            "Kurz kraulen, dann kurz aufhören",
+            "Beobachten: rückt er nach oder weg?"
+          ]
+        }
+      },
+      "vo": "Früher hieß es: Wenn du hingehst, bestätigst du ihn in seiner Angst. Stimmt nicht. Geh hin, halt die Hand hin, kraul ihn kurz. Dann hör kurz auf. Jetzt erfährst du etwas: Rückt er näher, oder dreht er sich weg? Ein Hund, der dir sagen kann, dass er dich braucht, hat beim nächsten Knall nicht mehr Angst.",
+      "captions": [
+        "Früher hieß es: Wenn du hingehst, bestätigst du ihn in seiner Angst. Stimmt nicht.",
+        "Geh hin, halt die Hand hin, kraul ihn kurz. Dann hör kurz auf.",
+        "Jetzt erfährst du etwas: Rückt er näher, oder dreht er sich weg?",
+        "Ein Hund, der dir sagen kann, dass er dich braucht, hat beim nächsten Knall nicht mehr Angst."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Aus den Anamnesebögen",
+      "title": "Nicht erst um *Mitternacht* hinschauen",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "items": [
+          "**Zehn Tage vorher** knallt es schon – seitdem ist Gassi im Dunkeln schwierig",
+          "**Die Bushaltestelle**, neben der es geknallt hat, wird gemieden: klassische Konditionierung",
+          "**Der Rüde** zittert um Mitternacht eine halbe Stunde – wie schnell erholt er sich?",
+          "**25 Kilo in Panik** um die Beine: ausbruchsicheres Geschirr plus zweite Sicherung"
+        ]
+      },
+      "vo": "Was Halter uns schreiben: Zehn Tage vor Silvester die erste Böller-Situation, seitdem ist Gassi im Dunkeln schwierig. Die Bushaltestelle, neben der es geknallt hat, wird gemieden. Klassische Konditionierung. Eine 25-Kilo-Hündin läuft in Panik um die Beine. Deshalb vorher planen: ruhigster Weg, kurzer Löseweg, ausbruchsicheres Geschirr und zweite Sicherung.",
+      "captions": [
+        "Was Halter uns schreiben: Zehn Tage vor Silvester die erste Böller-Situation,",
+        "seitdem ist Gassi im Dunkeln schwierig.",
+        "Die Bushaltestelle, neben der es geknallt hat, wird gemieden. Klassische Konditionierung.",
+        "Eine 25-Kilo-Hündin läuft in Panik um die Beine. Deshalb vorher planen:",
+        "ruhigster Weg, kurzer Löseweg, ausbruchsicheres Geschirr und zweite Sicherung."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Neue Angst beim älteren Hund",
+      "title": "Erst *Schmerzen* abklären",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "20",
+            "label": "Fälle aus der Verhaltensklinik Lincoln, mit und ohne Schmerzen",
+            "tone": "neutral"
+          },
+          {
+            "value": "~4 Jahre",
+            "label": "später begann die Geräuschangst bei Hunden mit Schmerzen",
+            "tone": "hot"
+          },
+          {
+            "value": "Acht",
+            "label": "Jahre alt – und plötzlich zum ersten Mal Angst? Tierarzt.",
+            "tone": "good"
+          }
+        ]
+      },
+      "vo": "Der Hund ist acht und hatte nie Angst? Dann fragt Joe anders: Wie steht er nach dem Schlafen auf, zögert er vor dem Auto? In einer Auswertung von zwanzig Fällen begann die Geräuschangst bei Hunden mit Schmerzen im Schnitt knapp vier Jahre später. Neue Geräuschangst heißt: erst Schmerzen abklären.",
+      "captions": [
+        "Der Hund ist acht und hatte nie Angst? Dann fragt Joe anders:",
+        "Wie steht er nach dem Schlafen auf, zögert er vor dem Auto?",
+        "In einer Auswertung von zwanzig Fällen begann die Geräuschangst",
+        "bei Hunden mit Schmerzen im Schnitt knapp vier Jahre später.",
+        "Neue Geräuschangst heißt: erst Schmerzen abklären."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Gegenkonditionierung",
+      "title": "Die Leberwurst darf *sofort* kommen",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Es knallt",
+            "p": "In der Ferne. Der Hund hebt den Kopf."
+          },
+          {
+            "t": "Sofort anbieten",
+            "p": "Leberwurst oder Lieblingsspiel. Nicht warten, bis er dich anguckt."
+          },
+          {
+            "t": "Nach dem Schlucken",
+            "p": "Entspannt er? Oder sucht er die Fenster ab, Ohren auf halb acht?"
+          },
+          {
+            "t": "Wenn nicht",
+            "p": "Futter weg, mit ihm an einen ruhigeren Ort. Unter die Treppe, unters Sofa."
+          }
+        ]
+      },
+      "vo": "In der Ferne knallt es, der Hund hebt den Kopf. Jetzt sofort ein Stück Leberwurst, auch wenn er gerade gebellt hat. Das Geräusch soll etwas Schönes ankündigen. Das ist Gegenkonditionierung, keine Belohnung der Angst. In Stefanie Riemers Befragung fanden gut sieben von zehn Haltern das hilfreich. Aber ein Labrador frisst auch mit Angst. Schau, was nach dem Schlucken passiert. Bleibt er angespannt: Futter weg, ruhigeren Ort suchen.",
+      "captions": [
+        "In der Ferne knallt es, der Hund hebt den Kopf.",
+        "Jetzt sofort ein Stück Leberwurst, auch wenn er gerade gebellt hat.",
+        "Das Geräusch soll etwas Schönes ankündigen.",
+        "Das ist Gegenkonditionierung, keine Belohnung der Angst.",
+        "In Stefanie Riemers Befragung fanden gut sieben von zehn Haltern das hilfreich.",
+        "Aber ein Labrador frisst auch mit Angst. Schau, was nach dem Schlucken passiert.",
+        "Bleibt er angespannt: Futter weg, ruhigeren Ort suchen."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Vor dem Regal",
+      "title": "Was willst du abends *beobachten*?",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Baustein",
+          "Was die Daten sagen"
+        ],
+        "rows": [
+          [
+            "Magnesium, B-Vitamine",
+            "unterstützen das Nervensystem – mehr davon heißt nicht besser schlafen"
+          ],
+          [
+            "Tryptophan allein",
+            "höhere Blutwerte, kein klarer Vorteil im Verhalten"
+          ],
+          [
+            "Tryptophan + Baldrian + Passionsblume",
+            "Angstwert an Silvester −41 % vs. −27 % unter Placebo (44 Hunde)"
+          ],
+          [
+            "Dexmedetomidin-Gel, Imepitoin",
+            "weniger Angstzeichen in kontrollierten Studien – nur über die Praxis"
+          ]
+        ]
+      },
+      "vo": "Auf der Dose steht: Unterstützt die Nervenfunktion. Joes Frage: Was willst du abends beobachten können? Magnesium und B-Vitamine wirken aufs Nervensystem, aber ein gut versorgter Hund schläft mit einer Extraportion nicht automatisch besser. Tryptophan allein hob die Blutwerte, nicht das Verhalten. Mit Baldrian und Passionsblume sank der Angstwert stärker als unter Placebo. Ein Baustein, früh begonnen.",
+      "captions": [
+        "Auf der Dose steht: Unterstützt die Nervenfunktion.",
+        "Joes Frage: Was willst du abends beobachten können?",
+        "Magnesium und B-Vitamine wirken aufs Nervensystem,",
+        "aber ein gut versorgter Hund schläft mit einer Extraportion nicht automatisch besser.",
+        "Tryptophan allein hob die Blutwerte, nicht das Verhalten.",
+        "Mit Baldrian und Passionsblume sank der Angstwert stärker als unter Placebo.",
+        "Ein Baustein, früh begonnen."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Bei der Tierärztin",
+      "title": "Ruhig – oder nur *lahmgelegt*?",
+      "visual": {
+        "type": "list",
+        "mode": "no",
+        "stagger": 0.7,
+        "items": [
+          "Medikamente, die den Körper lahmlegen, während der Hund innerlich voll da ist",
+          "Menschliche Schlafmittel, Alkohol, Eierlikör",
+          "Erst am 30. Dezember in die Praxis",
+          "Bei Verletzung, Atemnot, Kollaps oder Vergiftungsverdacht abwarten statt den Notdienst zu rufen"
+        ]
+      },
+      "vo": "Für schwere Angst gibt es geprüfte Medikamente, nur über die Tierärztin. Frag genau, was sie machen. Manche legen den Hund körperlich lahm, während er innerlich volle Kanne da ist. Keine Experimente mit Schlafmitteln für Menschen oder Alkohol. Und nicht am dreißigsten Dezember hingehen, sondern jetzt.",
+      "captions": [
+        "Für schwere Angst gibt es geprüfte Medikamente, nur über die Tierärztin.",
+        "Frag genau, was sie machen.",
+        "Manche legen den Hund körperlich lahm, während er innerlich volle Kanne da ist.",
+        "Keine Experimente mit Schlafmitteln für Menschen oder Alkohol.",
+        "Und nicht am dreißigsten Dezember hingehen, sondern jetzt."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Der Silvestertag",
+      "title": "Sechs Dinge, die du *heute* noch tun kannst",
+      "visual": {
+        "type": "check",
+        "stagger": 0.5,
+        "yes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "items": [
+          "Große Runde morgens, solange es ruhig ist",
+          "Futter früher anbieten – oder nüchtern lassen, wenn er vor Angst erbricht",
+          "Fenster zu, Rollos runter, Musik etwas lauter",
+          "Lieblingsplatz freihalten",
+          "Um 23 Uhr nicht wecken – Matte oder Zeitung statt Gassi",
+          "Nie die Badtür zumachen und ihn allein lassen"
+        ]
+      },
+      "vo": "Am Silvestertag: große Runde, solange es ruhig ist. Futter früher anbieten, oder nüchtern lassen, wenn er vor Angst erbricht. Fenster zu, Rollos runter, Musik etwas lauter, Lieblingsplatz freihalten. Schläft er um elf endlich, weck ihn nicht. Dann liegt eben eine Matte in der Wohnung.",
+      "captions": [
+        "Am Silvestertag: große Runde, solange es ruhig ist.",
+        "Futter früher anbieten, oder nüchtern lassen, wenn er vor Angst erbricht.",
+        "Fenster zu, Rollos runter, Musik etwas lauter, Lieblingsplatz freihalten.",
+        "Schläft er um elf endlich, weck ihn nicht. Dann liegt eben eine Matte in der Wohnung."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Wie die Geschichte ausgeht",
+      "title": "Bleib bei ihm. Die Badtür bleibt *offen*.",
+      "sub": "Den ganzen Artikel mit Anamnesebögen, Studien und Silvester-Fahrplan: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Die Hündin aus der Dusche? Die Leute sind mit ihr ins Schlafzimmer, später wieder mit ins Bad. Anderthalb Stunden, dann war es erledigt. Nie die Tür zu und allein lassen. Und nehmt ein Kissen mit.",
+      "captions": [
+        "Die Hündin aus der Dusche? Die Leute sind mit ihr ins Schlafzimmer, später wieder mit ins Bad.",
+        "Anderthalb Stunden, dann war es erledigt. Nie die Tür zu und allein lassen.",
+        "Und nehmt ein Kissen mit."
+      ]
+    }
+  ]
+}

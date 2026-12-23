@@ -1,0 +1,280 @@
+{
+  "episodeLabel": "Wissen aus Folge #109",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Zahnstein und Mundgeruch: Der braune Rand ist nur die *Spitze*",
+      "sub": "… und was der Darm damit zu tun hat",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Er riecht aus dem Maul, was kann ich drüberstreuen? Den Satz hört Sabine jede Woche. Nur: Der braune Rand am Backenzahn ist die Spitze von etwas, das tiefer sitzt. Drei Minuten über Zahnstein, Zahnfleisch und warum Joe dabei nach dem Darm fragt.",
+      "captions": [
+        "Er riecht aus dem Maul, was kann ich drüberstreuen? Den Satz hört Sabine jede Woche.",
+        "Nur: Der braune Rand am Backenzahn ist die Spitze von etwas, das tiefer sitzt.",
+        "Drei Minuten über Zahnstein, Zahnfleisch und warum Joe dabei nach dem Darm fragt."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Wie Zahnstein entsteht",
+      "title": "Vom Speichelfilm zur *Kruste*",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Speichelfilm",
+            "p": "Legt sich kurz nach dem Putzen wieder auf den glatten Zahn"
+          },
+          {
+            "t": "Biofilm / Plaque",
+            "p": "Bakterien siedeln sich an und kleben zusammen – noch weich, noch wegzubürsten"
+          },
+          {
+            "t": "Mineralien",
+            "p": "Aus dem Speichel, lagern sich in der Plaque ab – der Belag wird hart"
+          },
+          {
+            "t": "Zahnstein",
+            "p": "Raue Oberfläche: die perfekte Landebahn für den nächsten Belag"
+          }
+        ]
+      },
+      "vo": "Ein frisch gereinigter Zahn ist glatt. Kurz danach liegt wieder ein Speichelfilm drauf. Bakterien siedeln sich an und bilden einen Biofilm: die Plaque, noch weich, noch wegzubürsten. Mineralien aus dem Speichel lagern sich ein, der Belag wird hart. Das ist der Zahnstein. Seine raue Oberfläche ist für den nächsten Belag die perfekte Stelle.",
+      "captions": [
+        "Ein frisch gereinigter Zahn ist glatt. Kurz danach liegt wieder ein Speichelfilm drauf.",
+        "Bakterien siedeln sich an und bilden einen Biofilm: die Plaque, noch weich, noch wegzubürsten.",
+        "Mineralien aus dem Speichel lagern sich ein, der Belag wird hart. Das ist der Zahnstein.",
+        "Seine raue Oberfläche ist für den nächsten Belag die perfekte Stelle."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Der Eisberg",
+      "title": "Was du siehst, ist ein *Ausschnitt*",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "",
+          "Zahnfleischentzündung",
+          "Parodontitis"
+        ],
+        "rows": [
+          [
+            "Betroffen",
+            "Das Zahnfleisch",
+            "Zahnhalteapparat und Knochen"
+          ],
+          [
+            "Zu sehen",
+            "Rötung, Schwellung am Zahnrand",
+            "Tasche wird tiefer – wenig Sauerstoff, Entzündung hält sich"
+          ],
+          [
+            "Beurteilen",
+            "Lefze anheben, hinschauen",
+            "Nur mit Sonde und Dentalröntgen in Narkose"
+          ]
+        ]
+      },
+      "vo": "Heb die Lefze an und schau auf den Rand, wo der Zahn aus dem Zahnfleisch kommt. Gerötet, geschwollen, empfindlich? Das ist die Zahnfleischentzündung. Bei der Parodontitis geht der Schaden tiefer, an Zahnhalteapparat und Knochen. Die Tasche wird tiefer, da kommt keine Bürste hin, kein Knochen, kein Trockenfutter. Wie weit das ist, zeigt nur das Dentalröntgen. Ein Eisberg.",
+      "captions": [
+        "Heb die Lefze an und schau auf den Rand, wo der Zahn aus dem Zahnfleisch kommt.",
+        "Gerötet, geschwollen, empfindlich? Das ist die Zahnfleischentzündung.",
+        "Bei der Parodontitis geht der Schaden tiefer, an Zahnhalteapparat und Knochen.",
+        "Die Tasche wird tiefer, da kommt keine Bürste hin, kein Knochen, kein Trockenfutter.",
+        "Wie weit das ist, zeigt nur das Dentalröntgen. Ein Eisberg."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Er frisst doch noch",
+      "title": "Leise Zeichen, bevor der Napf voll bleibt",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "items": [
+          "**Kaltes Futter** wird aufgenommen und wieder fallen gelassen",
+          "**Trockenfutter** wird mühsam",
+          "Er **kaut einseitig** – der Napf ist trotzdem leer",
+          "Er **zieht die Lefze weg**, sobald du eine Stelle berührst",
+          "Neuer, **fauliger Geruch**, mehr Speichel, Blut am Spielzeug"
+        ]
+      },
+      "vo": "Joe hat Gebisse gesehen, die richtig übel aussahen, und der Hund hat normal gefressen. Hunde tolerieren den Schmerz, bis es nicht mehr geht. Vorher gibt es leise Zeichen: Kaltes Futter wird fallen gelassen, Trockenfutter wird mühsam, er kaut auf einer Seite.",
+      "captions": [
+        "Joe hat Gebisse gesehen, die richtig übel aussahen, und der Hund hat normal gefressen.",
+        "Hunde tolerieren den Schmerz, bis es nicht mehr geht. Vorher gibt es leise Zeichen:",
+        "Kaltes Futter wird fallen gelassen, Trockenfutter wird mühsam, er kaut auf einer Seite."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Die Siedlung im Maul",
+      "title": "*714* Bakterienarten – und einer stinkt besonders",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "51",
+            "label": "Hunde in der Studie, vom gesunden Maul bis zur schweren Parodontitis",
+            "tone": "neutral"
+          },
+          {
+            "value": "714",
+            "label": "Bakterienarten über alle Proben – Bakterien gehören ins Maul, auch beim gesunden Hund",
+            "tone": "neutral"
+          },
+          {
+            "value": "P. gulae",
+            "label": "bei schwerer Parodontitis angereichert – bildet Schwefelverbindungen, die du riechst",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Alle Bakterien loswerden? Nein. Im Maul leben immer Bakterien, auch beim gesunden Hund. Eine Studie an 51 Hunden fand 714 Arten. Bei schwerer Parodontitis war eine besonders angereichert: Porphyromonas gulae. Solche Keime bilden Schwefelverbindungen, ein Teil dessen, was du riechst. Der Geruch verrät aber nicht, wer gerade am Werk ist.",
+      "captions": [
+        "Alle Bakterien loswerden? Nein. Im Maul leben immer Bakterien, auch beim gesunden Hund.",
+        "Eine Studie an 51 Hunden fand 714 Arten.",
+        "Bei schwerer Parodontitis war eine besonders angereichert: Porphyromonas gulae.",
+        "Solche Keime bilden Schwefelverbindungen, ein Teil dessen, was du riechst.",
+        "Der Geruch verrät aber nicht, wer gerade am Werk ist."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Oben und unten",
+      "title": "Warum Joe bei Zahnstein nach dem *Darm* fragt",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.9,
+        "items": [
+          {
+            "t": "Dysbiose",
+            "p": "Die Darmkeime haben sich verschoben – das kann Reflux begünstigen"
+          },
+          {
+            "t": "Reflux",
+            "p": "Magensäure steigt auf, trifft die hinteren Backenzähne, greift den Schmelz an"
+          },
+          {
+            "t": "Blutendes Zahnfleisch",
+            "p": "Gestörte Barriere: Bakterienbestandteile und Entzündungsstoffe gehen ins Blut"
+          },
+          {
+            "t": "Erfahrung, kein Beleg",
+            "p": "Nach Umstellung auf Nassfutter und beruhigtem Magen ging Zahnstein über Monate zurück"
+          }
+        ]
+      },
+      "vo": "Eine Dysbiose im Darm kann Reflux begünstigen. Magensäure trifft hinten die Backenzähne und greift den Schmelz an. Umgekehrt ist blutendes Zahnfleisch eine offene Tür für Bakterienbestandteile ins Blut. Joe hat Hunde gesehen, bei denen nach der Umstellung auf Nassfutter und beruhigtem Magen der Zahnstein über Monate zurückging. Erfahrung, kein Beleg. Und Maul-Darm-Achse ist ein Forschungsbegriff, kein Bestellknopf.",
+      "captions": [
+        "Eine Dysbiose im Darm kann Reflux begünstigen.",
+        "Magensäure trifft hinten die Backenzähne und greift den Schmelz an.",
+        "Umgekehrt ist blutendes Zahnfleisch eine offene Tür für Bakterienbestandteile ins Blut.",
+        "Joe hat Hunde gesehen, bei denen nach der Umstellung auf Nassfutter",
+        "und beruhigtem Magen der Zahnstein über Monate zurückging. Erfahrung, kein Beleg.",
+        "Und Maul-Darm-Achse ist ein Forschungsbegriff, kein Bestellknopf."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Sabines Zettel",
+      "title": "Fünf Sätze, die man ständig hört",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Der Satz",
+          "Was dran ist"
+        ],
+        "rows": [
+          [
+            "„Trockenfutter putzt die Zähne“",
+            "Kroketten werden im Wasser weich, Hunde schlingen – 1.350 Hunde: kaum Unterschied"
+          ],
+          [
+            "„Ein Knochen reicht“",
+            "Weniger sichtbarer Zahnstein bei 8 Beagles – Tasche unbeurteilt, Backenzahn kann splittern"
+          ],
+          [
+            "„Hunde riechen halt“",
+            "Neuer, fauliger Geruch gehört abgeklärt. Minzkeks: du riechst Minze"
+          ],
+          [
+            "„Kratze ich selbst ab“",
+            "Nein. Kopf dreht weg, Zahnfleisch verletzt, Tasche nicht gesehen"
+          ],
+          [
+            "„Das Spray löst Zahnstein“",
+            "Pflege ja, Sanierung nein"
+          ]
+        ]
+      },
+      "vo": "Trockenfutter putzt die Zähne? Kroketten werden im Wasserglas in Minuten weich, Hunde schlingen. Bei 1.350 Hunden machte reines Trockenfutter kaum einen Unterschied. Ein Knochen reicht? Acht Beagles hatten weniger sichtbaren Zahnstein, über die Tasche sagt das nichts, und ein Backenzahn kann splittern. Hunde riechen halt? Nach Pansen ja. Fauliger Geruch gehört abgeklärt. Kratzer zu Hause: nein. Ein Spray pflegt, es saniert nicht.",
+      "captions": [
+        "Trockenfutter putzt die Zähne? Kroketten werden im Wasserglas in Minuten weich,",
+        "Hunde schlingen. Bei 1.350 Hunden machte reines Trockenfutter kaum einen Unterschied.",
+        "Ein Knochen reicht? Acht Beagles hatten weniger sichtbaren Zahnstein,",
+        "über die Tasche sagt das nichts, und ein Backenzahn kann splittern.",
+        "Hunde riechen halt? Nach Pansen ja. Fauliger Geruch gehört abgeklärt.",
+        "Kratzer zu Hause: nein. Ein Spray pflegt, es saniert nicht."
+      ]
+    },
+    {
+      "dur": 16,
+      "kicker": "Was geprüft ist",
+      "title": "VOHC-Liste und *Braunalge*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "VOHC",
+            "label": "Liste geprüfter Produkte – steht dabei: für Plaque, für Zahnstein oder beides",
+            "tone": "good"
+          },
+          {
+            "value": "60 Hunde",
+            "label": "90 Tage Leckerlis mit Ascophyllum nodosum: weniger Plaque, Zahnstein, Schwefelverbindungen",
+            "tone": "good"
+          },
+          {
+            "value": "Jod!",
+            "label": "Seealgenmehl in die Ration einrechnen – bei Schilddrüsenerkrankung erst mit der Praxis sprechen",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Die VOHC-Liste zeigt, ob ein Produkt Daten für Plaque, für Zahnstein oder beides hat. Und die Braunalge Ascophyllum nodosum: 60 Hunde, 90 Tage Leckerlis mit der Alge, danach weniger Plaque, Zahnstein und Schwefelverbindungen. Seealgenmehl liefert Jod, das gehört in die Ration gerechnet.",
+      "captions": [
+        "Die VOHC-Liste zeigt, ob ein Produkt Daten für Plaque,",
+        "für Zahnstein oder beides hat.",
+        "Und die Braunalge Ascophyllum nodosum: 60 Hunde, 90 Tage Leckerlis mit der Alge,",
+        "danach weniger Plaque, Zahnstein und Schwefelverbindungen.",
+        "Seealgenmehl liefert Jod, das gehört in die Ration gerechnet."
+      ]
+    },
+    {
+      "dur": 10,
+      "kicker": "Das Fazit",
+      "title": "Drei Fragen: Darm? Zahnfleisch? Und was ist für dieses *Pulver* untersucht?",
+      "sub": "Den ganzen Artikel mit Studien und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Drei Fragen für deinen Hund: Wie geht es seinem Darm? Wie sieht das Zahnfleisch aus? Was ist für dieses Pulver untersucht worden? Bei hartem Zahnstein geht es in die Praxis.",
+      "captions": [
+        "Drei Fragen für deinen Hund: Wie geht es seinem Darm? Wie sieht das Zahnfleisch aus?",
+        "Was ist für dieses Pulver untersucht worden?",
+        "Bei hartem Zahnstein geht es in die Praxis."
+      ]
+    }
+  ]
+}

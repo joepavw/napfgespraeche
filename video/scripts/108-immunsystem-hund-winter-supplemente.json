@@ -1,0 +1,279 @@
+{
+  "episodeLabel": "Wissen aus Folge #108",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Immunsystem im Winter: Was *Pulver* können – und was nicht",
+      "sub": "Die kurze Antwort gleich vorweg",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Draußen nass, kalt, um fünf dunkel. Und im Regal stehen wieder die Pulver fürs Immunsystem. Die kurze Antwort vorweg: Einen gesunden Hund macht kein Pulver abwehrstärker. Schwächen kann man ein Immunsystem aber sehr wohl.",
+      "captions": [
+        "Draußen nass, kalt, um fünf dunkel.",
+        "Und im Regal stehen wieder die Pulver fürs Immunsystem.",
+        "Die kurze Antwort vorweg: Einen gesunden Hund macht kein Pulver abwehrstärker.",
+        "Schwächen kann man ein Immunsystem aber sehr wohl."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Erster Denkfehler",
+      "title": "Hunde *erkälten* sich nicht",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Was nicht krank macht",
+          "items": [
+            "Kalte Pfoten",
+            "Nässe, wenig Unterwolle",
+            "Lange in der Kälte stehen"
+          ]
+        },
+        "right": {
+          "h": "Wo Hunde sich anstecken",
+          "items": [
+            "Hundeschule, Hundewiese",
+            "Pension, Wartezimmer",
+            "Mehrhundehaltung"
+          ]
+        }
+      },
+      "vo": "Erster Denkfehler: Hunde erkälten sich nicht wie wir. Was im Winter kursiert, sind ansteckende Atemwegsinfekte, der Zwingerhusten-Komplex zum Beispiel. Und der kommt von anderen Hunden, nicht von kalten Pfoten. Kälte und Nässe stressen den Körper, aber sie sind kein Erreger. Ohne Kontakt zu einem infizierten Hund bricht so eine Infektion nicht aus.",
+      "captions": [
+        "Erster Denkfehler: Hunde erkälten sich nicht wie wir.",
+        "Was im Winter kursiert, sind ansteckende Atemwegsinfekte, der Zwingerhusten-Komplex etwa.",
+        "Und der kommt von anderen Hunden, nicht von kalten Pfoten.",
+        "Kälte und Nässe stressen den Körper, aber sie sind kein Erreger.",
+        "Ohne Kontakt zu einem infizierten Hund bricht so eine Infektion nicht aus."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Zweiter Denkfehler",
+      "title": "Vitamin D kommt beim Hund *nur aus dem Napf*",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "items": [
+          "Hunde und Katzen bilden über die Haut **kaum Vitamin D** – im Sommer nicht, im Winter nicht",
+          "Vollwertiges Alleinfutter deckt den Bedarf **ganzjährig**",
+          "Fleisch liefert kaum Vitamin D – wer barft, rechnet **das ganze Jahr**",
+          "Ein *Wintertief* gibt es nicht"
+        ]
+      },
+      "vo": "Zweiter Denkfehler: Vitamin D. Wir tanken im Winter zu wenig Sonne, also fehlt es dem Hund auch? Nein. Hunde und Katzen bilden über die Haut kaum Vitamin D, Sommer wie Winter. Es kommt nur über das Futter. Ein vollwertiges Alleinfutter deckt den Bedarf ganzjährig. Wer barft, muss das ganze Jahr rechnen, denn Fleisch liefert kaum Vitamin D.",
+      "captions": [
+        "Zweiter Denkfehler: Vitamin D.",
+        "Wir tanken im Winter zu wenig Sonne, also fehlt es dem Hund auch? Nein.",
+        "Hunde und Katzen bilden über die Haut kaum Vitamin D, Sommer wie Winter.",
+        "Es kommt nur über das Futter. Ein vollwertiges Alleinfutter deckt den Bedarf ganzjährig.",
+        "Wer barft, muss das ganze Jahr rechnen, denn Fleisch liefert kaum Vitamin D."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Das Bild der Folge",
+      "title": "Das Immunsystem ist ein *Sicherheitsdienst* mit drei Stufen",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Barrieren",
+            "p": "Haut und Schleimhäute – da soll gar nicht erst jemand rein."
+          },
+          {
+            "t": "Schnelle Kräfte",
+            "p": "Abwehrzellen, die sofort losrennen, wenn doch etwas durchkommt."
+          },
+          {
+            "t": "Spezialisten",
+            "p": "Antikörper mit Gedächtnis. Genau das nutzt eine Impfung."
+          }
+        ]
+      },
+      "vo": "Sabines Bild dafür: Das Immunsystem ist ein Sicherheitsdienst mit drei Stufen. Stufe eins, die Barrieren: Haut und Schleimhäute. Stufe zwei, die schnellen Kräfte: Abwehrzellen, die sofort losrennen. Stufe drei, die Spezialisten: Antikörper mit Gedächtnis. Genau das nutzt eine Impfung. Dieser Dienst braucht Material: Eiweiß, Zink, Selen, Vitamin A und E, Omega-3. Fehlt etwas, arbeitet er schlechter.",
+      "captions": [
+        "Das Immunsystem ist ein Sicherheitsdienst mit drei Stufen.",
+        "Stufe eins, die Barrieren: Haut und Schleimhäute.",
+        "Stufe zwei, die schnellen Kräfte: Abwehrzellen, die sofort losrennen.",
+        "Stufe drei, die Spezialisten: Antikörper mit Gedächtnis. Genau das nutzt eine Impfung.",
+        "Dieser Dienst braucht Material: Eiweiß, Zink, Selen, Vitamin A und E, Omega-3.",
+        "Fehlt etwas, arbeitet er schlechter."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Was „stärken“ heißt",
+      "title": "Lücken schließen – *nicht aufdrehen*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "Mangel",
+            "label": "schwächt die Abwehr – die Lücke gehört geschlossen",
+            "tone": "hot"
+          },
+          {
+            "value": "Mehr",
+            "label": "heißt nicht mehr Schutz – ein voller Tank fährt nicht schneller",
+            "tone": "good"
+          },
+          {
+            "value": "Zu viel",
+            "label": "fettlösliche Vitamine lagern sich ein und können schaden",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Aber mehr Material heißt nicht mehr Sicherheit. Ein voller Tank fährt nicht schneller als ein halbvoller. Und manchmal läuft er über: Fettlösliche Vitamine werden eingelagert, wer dauerhaft draufpackt, kann Schaden anrichten. Stärken heißt übersetzt Lücken schließen. Nicht aufdrehen.",
+      "captions": [
+        "Aber mehr Material heißt nicht mehr Sicherheit.",
+        "Ein voller Tank fährt nicht schneller als ein halbvoller.",
+        "Und manchmal läuft er über: Fettlösliche Vitamine werden eingelagert,",
+        "wer dauerhaft draufpackt, kann Schaden anrichten.",
+        "Stärken heißt übersetzt Lücken schließen. Nicht aufdrehen."
+      ]
+    },
+    {
+      "dur": 28,
+      "kicker": "Fünf beworbene Gruppen, eine Frage",
+      "title": "Wird der Hund damit *seltener krank*?",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Wirkstoff",
+          "Was gezeigt ist",
+          "Seltener krank?"
+        ],
+        "rows": [
+          [
+            "Beta-Glucane (Hefe)",
+            "Blutwerte ändern sich vorübergehend; Welpen: Impfschutz evtl. früher",
+            "nicht gezeigt"
+          ],
+          [
+            "Enterococcus faecium",
+            "Welpen: mehr Abwehrstoffe im Darm, stärkere Impfantwort",
+            "nicht gezeigt"
+          ],
+          [
+            "Kolostrum, Ei-Immunglobuline",
+            "Bessere Impfantwort, stabilere Darmflora",
+            "nicht gezeigt"
+          ],
+          [
+            "Vitamin E, Zink, Selen, Omega-3",
+            "Mangel schwächt – Lücke fast nur beim Selbstmischen",
+            "Lücke schließen"
+          ],
+          [
+            "Echinacea, Schwarzkümmel, Hagebutte",
+            "Erfahrungswerte, wenig Beleg",
+            "offen"
+          ]
+        ]
+      },
+      "vo": "Fünf Gruppen werden im Winter am lautesten beworben. Beta-Glucane aus Hefe verändern Blutwerte, aber nur vorübergehend. Enterococcus faecium sorgt bei Welpen für mehr Abwehrstoffe im Darm und eine stärkere Impfantwort. Kolostrum verbessert beim erwachsenen Hund die Impfantwort und stabilisiert die Darmflora. Alles messbar. Dass Hunde damit seltener krank werden, hat niemand gezeigt. Ein veränderter Blutwert ist kein Schutz.",
+      "captions": [
+        "Fünf Gruppen werden im Winter am lautesten beworben.",
+        "Beta-Glucane aus Hefe verändern Blutwerte, aber nur vorübergehend.",
+        "Enterococcus faecium sorgt bei Welpen für mehr Abwehrstoffe im Darm",
+        "und eine stärkere Impfantwort.",
+        "Kolostrum verbessert beim erwachsenen Hund die Impfantwort und stabilisiert die Darmflora.",
+        "Alles messbar. Dass Hunde damit seltener krank werden, hat niemand gezeigt.",
+        "Ein veränderter Blutwert ist kein Schutz."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Die Winterbotschaft für Barfer",
+      "title": "Erst die *Ration* rechnen, dann über Pulver reden",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "95",
+            "label": "BARF-Rationen aus Deutschland durchgerechnet",
+            "tone": "neutral"
+          },
+          {
+            "value": "60 %",
+            "label": "hatten mindestens einen Mangel",
+            "tone": "hot"
+          },
+          {
+            "value": "Ca, Jod",
+            "label": "Zink, Kupfer, Vitamin A – und mit Calcium fehlte meist auch Vitamin D",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "In einer Auswertung von 95 BARF-Rationen hatten 60 Prozent mindestens einen Mangel: Calcium, Jod, Zink, Kupfer, Vitamin A. Und wo Calcium fehlte, fehlte meist auch Vitamin D. Für Barfer ist das die eigentliche Winterbotschaft: kein Immunpulver obendrauf, sondern die Ration einmal sauber durchrechnen lassen.",
+      "captions": [
+        "In einer Auswertung von 95 BARF-Rationen hatten 60 Prozent mindestens einen Mangel:",
+        "Calcium, Jod, Zink, Kupfer, Vitamin A.",
+        "Und wo Calcium fehlte, fehlte meist auch Vitamin D.",
+        "Für Barfer ist das die eigentliche Winterbotschaft:",
+        "Kein Immunpulver obendrauf, sondern die Ration einmal sauber durchrechnen lassen."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Was wirklich schützt",
+      "title": "Die großen Hebel stehen in *keinem Regal*",
+      "visual": {
+        "type": "check",
+        "stagger": 0.5,
+        "yes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "items": [
+          "Impfstatus – bei viel Hundekontakt die Zwingerhusten-Impfung ansprechen",
+          "Normalgewicht – kürzere Runden plus Advents-Leckerlis gehen schnell auf die Waage",
+          "Parasiten – Kotprobe und Zeckenkontrolle, auch im Spätherbst",
+          "Zähne – blutendes Zahnfleisch ist ein Entzündungsherd rund um die Uhr",
+          "Wenig Stress – Besuch, Trubel, Silvester",
+          "Bewegung täglich statt Wochenend-Tour; Senioren: Blutbild im Winter"
+        ]
+      },
+      "vo": "Was wirklich schützt, steht in keinem Regal. Impfstatus prüfen, bei viel Hundekontakt die Zwingerhusten-Impfung ansprechen. Normalgewicht, denn kürzere Runden plus Advents-Leckerlis gehen schnell auf die Waage. Kotprobe und Zeckenkontrolle. Gesunde Zähne, denn blutendes Zahnfleisch ist ein Entzündungsherd. Wenig Stress. Und täglich raus statt alles am Wochenende nachzuholen.",
+      "captions": [
+        "Was wirklich schützt, steht in keinem Regal.",
+        "Impfstatus prüfen, bei viel Hundekontakt die Zwingerhusten-Impfung ansprechen.",
+        "Normalgewicht, denn kürzere Runden plus Advents-Leckerlis gehen schnell auf die Waage.",
+        "Kotprobe und Zeckenkontrolle.",
+        "Gesunde Zähne, denn blutendes Zahnfleisch ist ein Entzündungsherd.",
+        "Wenig Stress. Und täglich raus statt alles am Wochenende nachzuholen."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Wann kein Napf mehr hilft",
+      "title": "Husten über eine Woche, Atemnot, Fieber über 39,5 °C: *ab in die Praxis*",
+      "sub": "Der ganze Artikel mit Warnzeichen, Lebensphasen und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Und wann hilft kein Napf mehr? Husten über eine Woche, Atemnot, Fieber über 39,5 Grad, kein Appetit: ab in die Praxis. Ergänzungen haben ihren Platz in bestimmten Lebensphasen. Beim gesunden Hund bringen sie nichts obendrauf.",
+      "captions": [
+        "Und wann hilft kein Napf mehr?",
+        "Husten über eine Woche, Atemnot, Fieber über 39,5 Grad, kein Appetit: ab in die Praxis.",
+        "Ergänzungen haben ihren Platz in bestimmten Lebensphasen.",
+        "Beim gesunden Hund bringen sie nichts obendrauf."
+      ]
+    }
+  ]
+}

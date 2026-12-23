@@ -1,0 +1,275 @@
+{
+  "episodeLabel": "Wissen aus Folge #106",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Gelenke beim alten Hund: Was Fütterung bei *Arthrose* wirklich kann",
+      "sub": "… und was nur auf der Dose steht",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Dein Hund ist zwölf. Morgens kommt er nicht mehr richtig aus dem Körbchen, und im Regal stehen zwanzig Gelenkpulver. Was davon hilft wirklich? Drei Minuten, Stand von heute.",
+      "captions": [
+        "Dein Hund ist zwölf. Morgens kommt er nicht mehr richtig aus dem Körbchen,",
+        "und im Regal stehen zwanzig Gelenkpulver.",
+        "Was davon hilft wirklich? Drei Minuten, Stand von heute."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Was im Gelenk passiert",
+      "title": "Arthrose geht *nicht* weg – aber man kann sie bremsen",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Arthritis",
+            "p": "Das Gelenk entzündet sich – oft schon im mittleren Alter."
+          },
+          {
+            "t": "Arthrose",
+            "p": "Der Knorpel wird dünner und rauer, am Rand wächst Knochen nach."
+          },
+          {
+            "t": "Schmerz",
+            "p": "Steif nach dem Liegen, zögert an der Treppe, springt nicht mehr ins Auto."
+          },
+          {
+            "t": "Ziel",
+            "p": "Weniger Schmerz, gern laufen. Kein neues Gelenk."
+          }
+        ]
+      },
+      "vo": "Erst entzündet sich das Gelenk, dann wird der Knorpel dünner und rauer, und am Rand wächst Knochen nach. Das tut weh, auch wenn Hunde nicht jammern. Sie sind steif nach dem Liegen, zögern an der Treppe, werden grummelig bei Berührung. Alt allein tut nicht weh. Arthrose geht nicht weg, aber man kann sie bremsen und den Schmerz behandeln.",
+      "captions": [
+        "Erst entzündet sich das Gelenk, dann wird der Knorpel dünner und rauer,",
+        "und am Rand wächst Knochen nach. Das tut weh, auch wenn Hunde nicht jammern.",
+        "Sie sind steif nach dem Liegen, zögern an der Treppe, werden grummelig bei Berührung.",
+        "Alt allein tut nicht weh.",
+        "Arthrose geht nicht weg, aber man kann sie bremsen und den Schmerz behandeln."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Das Versprechen auf der Dose",
+      "title": "„Knorpelaufbau“ – hat beim Hund *niemand* gezeigt",
+      "sub": "Knorpel hat keine Blutgefäße und kaum teilungsfähige Zellen. Er heilt schlecht.",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Woher das Versprechen kommt",
+          "items": [
+            "Knorpelzellen in der Laborschale",
+            "Tierversuche mit verletzten Gelenken",
+            "Weniger Verlust ist kein Aufbau"
+          ]
+        },
+        "right": {
+          "h": "Was beim Arthrose-Hund belegt ist",
+          "items": [
+            "Kein Futter baut kaputten Knorpel auf",
+            "Stammzellen: Forschung, Spritzen, kein Futter",
+            "Erst Diagnose, dann Pulver"
+          ]
+        }
+      },
+      "vo": "Knorpelaufbau steht auf vielen Dosen. Knorpel hat aber keine Blutgefäße und kaum Zellen, die sich noch teilen. Die Versprechen kommen aus der Laborschale. Dass ein Pulver beim Arthrose-Hund kaputten Knorpel wieder aufbaut, hat niemand gezeigt. Und bevor du etwas kaufst: erst wissen, was es ist. Kreuzband, Bandscheibe, Tumor sieht man von außen nicht.",
+      "captions": [
+        "Knorpelaufbau steht auf vielen Dosen.",
+        "Knorpel hat aber keine Blutgefäße und kaum Zellen, die sich noch teilen.",
+        "Die Versprechen kommen aus der Laborschale.",
+        "Dass ein Pulver beim Arthrose-Hund kaputten Knorpel aufbaut, hat niemand gezeigt.",
+        "Und bevor du etwas kaufst: erst wissen, was es ist.",
+        "Kreuzband, Bandscheibe, Tumor sieht man von außen nicht."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Der stärkste Hebel",
+      "title": "*Zwei Kilo* bringen mehr als jede Dose",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "6 %",
+            "label": "weniger Körpergewicht – ab hier läuft ein übergewichtiger Arthrose-Hund messbar besser",
+            "tone": "good"
+          },
+          {
+            "value": "2 kg",
+            "label": "sind das beim Labrador mit 35 Kilo",
+            "tone": "good"
+          },
+          {
+            "value": "40 kcal",
+            "label": "stecken in einem Teelöffel Öl",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Jedes Kilo zu viel drückt bei jedem Schritt aufs kranke Gelenk. Schon ab etwa sechs Prozent weniger Körpergewicht laufen übergewichtige Arthrose-Hunde messbar besser. Beim Labrador mit 35 Kilo sind das gut zwei Kilo. Aber nicht einfach weniger in den Napf: Fett und Extras sparen. Eiweiß, Vitamine und Mineralstoffe bleiben.",
+      "captions": [
+        "Jedes Kilo zu viel drückt bei jedem Schritt aufs kranke Gelenk.",
+        "Schon ab etwa sechs Prozent weniger Körpergewicht laufen Arthrose-Hunde messbar besser.",
+        "Beim Labrador mit 35 Kilo sind das gut zwei Kilo.",
+        "Aber nicht einfach weniger in den Napf: Fett und Extras sparen.",
+        "Eiweiß, Vitamine und Mineralstoffe bleiben."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Der alte Irrtum",
+      "title": "Weniger Eiweiß für Senioren? *Quatsch*",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "items": [
+          "**Muskeln halten das Gelenk stabil** – weniger Muskel, mehr Wackeln, mehr Schmerz",
+          "**Die Waage lügt** – Muskeln gehen, Fett kommt, das Gewicht bleibt gleich",
+          "**Mit den Händen prüfen** – Wirbelsäule, Hinterhand, Schläfen",
+          "**Eher mehr Eiweiß** – weniger nur bei Nierenwerten, nicht wegen des Geburtsdatums",
+          "**Mehrmals täglich kurz bewegen** – vom Eiweiß allein wächst kein Muskel"
+        ]
+      },
+      "vo": "Alte Hunde sollen weniger Eiweiß kriegen, wegen der Nieren? Für gesunde Senioren stimmt das nicht. Sie verlieren Muskeln, und die Waage zeigt es nicht, weil Fett dazukommt. Die Muskeln aber halten das Gelenk stabil. Also eher mehr Eiweiß, weniger nur bei kranken Nierenwerten. Und bewegen: mehrmals am Tag kurz.",
+      "captions": [
+        "Alte Hunde sollen weniger Eiweiß kriegen, wegen der Nieren?",
+        "Für gesunde Senioren stimmt das nicht.",
+        "Sie verlieren Muskeln, und die Waage zeigt es nicht, weil Fett dazukommt.",
+        "Die Muskeln aber halten das Gelenk stabil.",
+        "Also eher mehr Eiweiß, weniger nur bei kranken Nierenwerten.",
+        "Und bewegen: mehrmals am Tag kurz."
+      ]
+    },
+    {
+      "dur": 28,
+      "kicker": "Was belegt ist",
+      "title": "Omega-3 ja. Glucosamin *nein*. Der Rest: kommt drauf an.",
+      "visual": {
+        "type": "table",
+        "stagger": 0.6,
+        "head": [
+          "Mittel",
+          "Studienlage",
+          "Was daraus folgt"
+        ],
+        "rows": [
+          [
+            "Omega-3 (EPA/DHA)",
+            "klare Wirkung auf den Schmerz",
+            "damit anfangen, Wochen Geduld"
+          ],
+          [
+            "Leinöl",
+            "nur Vorstufe ALA",
+            "fürs Gelenk nicht ausreichend"
+          ],
+          [
+            "Grünlippmuschel",
+            "ein Extrakt mit Krill: besser als Placebo",
+            "gilt nur für diesen Extrakt"
+          ],
+          [
+            "Kollagen",
+            "eine Studie: bessere Belastung",
+            "nur für dieses Kollagen"
+          ],
+          [
+            "Glucosamin/Chondroitin",
+            "keine Wirkung gegen Schmerz",
+            "Fachleute raten ab"
+          ],
+          [
+            "Kräuter",
+            "wenige, gemischte Studien",
+            "mit der Praxis absprechen"
+          ]
+        ]
+      },
+      "vo": "Am besten belegt sind Omega-3-Fettsäuren EPA und DHA aus Fisch-, Krill- oder Algenöl. Sie bremsen die Entzündung, manche Hunde brauchen damit weniger Schmerzmittel. Leinöl reicht dafür nicht. Für Grünlippmuschel und Kollagen gibt es je eine ordentliche neue Studie, aber die gilt nur für das geprüfte Produkt. Und Glucosamin und Chondroitin? In der Gesamtschau keine Wirkung gegen Schmerz. Fachleute raten inzwischen ab.",
+      "captions": [
+        "Am besten belegt sind Omega-3-Fettsäuren EPA und DHA aus Fisch-, Krill- oder Algenöl.",
+        "Sie bremsen die Entzündung, manche Hunde brauchen damit weniger Schmerzmittel.",
+        "Leinöl reicht dafür nicht.",
+        "Für Grünlippmuschel und Kollagen gibt es je eine ordentliche neue Studie,",
+        "aber die gilt nur für das geprüfte Produkt.",
+        "Und Glucosamin und Chondroitin? In der Gesamtschau keine Wirkung gegen Schmerz.",
+        "Fachleute raten inzwischen ab."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Was auf der Flasche nicht steht",
+      "title": "Die *Arthrose-Menge* ist nicht die Fell-Menge",
+      "visual": {
+        "type": "check",
+        "stagger": 0.5,
+        "yes": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          "Etikett-Dosis = normale Ergänzung, Arthrose braucht mehr – mit der Praxis absprechen",
+          "Langsam aufbauen, Vitamin E mitdenken, Kalorien einrechnen",
+          "Mehrere Wochen Geduld – nach zehn Tagen ist nichts zu sehen",
+          "Nur eine Sache auf einmal anfangen – sonst weißt du nie, was es war"
+        ]
+      },
+      "vo": "Die Menge auf der Ölflasche ist für den gesunden Hund gedacht. Bei Arthrose liegt die Menge, die etwas bringt, deutlich höher, und die besprichst du mit der Praxis. Wer nach zehn Tagen aufgibt, hat viel zu früh aufgehört. Und immer nur eine Sache auf einmal anfangen, sonst weißt du nie, was es war.",
+      "captions": [
+        "Die Menge auf der Ölflasche ist für den gesunden Hund gedacht.",
+        "Bei Arthrose liegt die Menge, die etwas bringt, deutlich höher,",
+        "und die besprichst du mit der Praxis.",
+        "Wer nach zehn Tagen aufgibt, hat viel zu früh aufgehört.",
+        "Und immer nur eine Sache auf einmal anfangen, sonst weißt du nie, was es war."
+      ]
+    },
+    {
+      "dur": 16,
+      "kicker": "Erfolgskontrolle ohne Kraftmessplatte",
+      "title": "Drei Dinge aufschreiben – und nach *sechs Wochen* vergleichen",
+      "visual": {
+        "type": "list",
+        "mode": "ok",
+        "stagger": 0.6,
+        "items": [
+          "Wie kommt er morgens hoch?",
+          "Wie nimmt er die Treppe?",
+          "Wie weit läuft er die gewohnte Runde gern mit?",
+          "Kurzes Video, immer an derselben Stelle",
+          "Notieren: abgenommen? Schmerzmittel geändert? öfter geschwommen?"
+        ]
+      },
+      "vo": "Du brauchst keine Kraftmessplatte. Such dir zwei, drei Dinge aus: Wie kommt er morgens hoch, wie nimmt er die Treppe, wie weit läuft er gern mit. Kurz filmen, immer an derselben Stelle, nach vier bis sechs Wochen vergleichen. Tut sich nichts, lass es weg.",
+      "captions": [
+        "Du brauchst keine Kraftmessplatte. Such dir zwei, drei Dinge aus:",
+        "Wie kommt er morgens hoch, wie nimmt er die Treppe, wie weit läuft er gern mit.",
+        "Kurz filmen, immer an derselben Stelle, nach vier bis sechs Wochen vergleichen.",
+        "Tut sich nichts, lass es weg."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Zum Schluss",
+      "title": "Kein neues Gelenk. Aber *weniger Schmerz* und gern laufen.",
+      "sub": "Den ganzen Artikel mit Studien, Tabelle und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Ein Hund braucht kein neues Gelenk, um morgens leichter hochzukommen. Gewicht runter, Eiweiß drin lassen, Omega-3 richtig dosiert, Bewegung jeden Tag. Und wenn er plötzlich anders ist: Denk an Schmerzen, nicht an Charakter.",
+      "captions": [
+        "Ein Hund braucht kein neues Gelenk, um morgens leichter hochzukommen.",
+        "Gewicht runter, Eiweiß drin lassen, Omega-3 richtig dosiert, Bewegung jeden Tag.",
+        "Und wenn er plötzlich anders ist: Denk an Schmerzen, nicht an Charakter."
+      ]
+    }
+  ]
+}

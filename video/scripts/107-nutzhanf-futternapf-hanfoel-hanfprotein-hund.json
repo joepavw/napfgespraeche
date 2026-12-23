@@ -1,0 +1,273 @@
+{
+  "episodeLabel": "Wissen aus Folge #107",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Nutzhanf im Napf: Was Hanföl und Hanfprotein *können* – und was nicht",
+      "sub": "Zu Gast: Lars Scheimann alias Dr. Hanf",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Hanf im Futternapf. Bei dem Wort geht bei vielen erst mal die Augenbraue hoch. Lars Scheimann, in Duisburg als Dr. Hanf bekannt, baut seit Jahren Nutzhanf für Tiere an. Drei Minuten: was die Pflanze kann und was nicht.",
+      "captions": [
+        "Hanf im Futternapf. Bei dem Wort geht bei vielen erst mal die Augenbraue hoch.",
+        "Lars Scheimann, in Duisburg als Dr. Hanf bekannt, baut seit Jahren Nutzhanf für Tiere an.",
+        "Drei Minuten: was die Pflanze kann und was nicht."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Das Feld",
+      "title": "Nutzhanf wächst *ohne* Pflanzenschutz",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "500 m",
+            "label": "Höhe im Naturpark Our, Luxemburg – fernab von Straßen",
+            "tone": "good"
+          },
+          {
+            "value": "0",
+            "label": "Herbizide und Pestizide – nur etwas Stickstoff zu Beginn",
+            "tone": "good"
+          },
+          {
+            "value": "≈ ¼",
+            "label": "des Wasserbedarfs von Baumwolle je Kilo Rohware",
+            "tone": "good"
+          }
+        ]
+      },
+      "vo": "Lars' Hanf steht auf fünfhundert Metern im Naturpark Our in Luxemburg, weit weg von Straßen. Die Parzellen sind beim Staat registriert, das Labor kommt mehrmals im Jahr. Pflanzenschutz braucht die Pflanze nicht, nur etwas Stickstoff am Anfang. Und beim Wasser braucht Hanf grob ein Viertel dessen, was Baumwolle je Kilo verschlingt.",
+      "captions": [
+        "Lars' Hanf steht auf fünfhundert Metern im Naturpark Our in Luxemburg, weit weg von Straßen.",
+        "Die Parzellen sind beim Staat registriert, das Labor kommt mehrmals im Jahr.",
+        "Pflanzenschutz braucht die Pflanze nicht, nur etwas Stickstoff am Anfang.",
+        "Und beim Wasser braucht Hanf grob ein Viertel dessen, was Baumwolle je Kilo verschlingt."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Vom Samen in die Tüte",
+      "title": "Drei Produkte aus *einem* Samen",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Schonernte",
+            "p": "Samen „wie ein rohes Ei“: wenig Reibung, Schontrocknung, klimatisierte Silos."
+          },
+          {
+            "t": "Kalt pressen",
+            "p": "Hanföl – ohne hohe Temperaturen, damit die Fettsäuren bleiben."
+          },
+          {
+            "t": "Presskuchen",
+            "p": "wird zu Hanfprotein-Pulver vermahlen."
+          },
+          {
+            "t": "Sticks",
+            "p": "gepresstes Pulver, 100 % Hanf – bei Lars heißen sie Petitos."
+          }
+        ]
+      },
+      "vo": "Geerntet wird schonend, Lars sagt: wie ein rohes Ei. Wenig Reibung, Schontrocknung, klimatisierte Silos. Dann wird kalt gepresst. Heraus kommt Hanföl. Der Presskuchen wird zu Hanfprotein-Pulver vermahlen. Und aus dem Pulver werden Sticks gepresst, hundert Prozent Hanf. Alles drei ist Ergänzung, kein Alleinfutter.",
+      "captions": [
+        "Geerntet wird schonend, Lars sagt: wie ein rohes Ei.",
+        "Wenig Reibung, Schontrocknung, klimatisierte Silos. Dann wird kalt gepresst.",
+        "Heraus kommt Hanföl. Der Presskuchen wird zu Hanfprotein-Pulver vermahlen.",
+        "Und aus dem Pulver werden Sticks gepresst, hundert Prozent Hanf.",
+        "Alles drei ist Ergänzung, kein Alleinfutter."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Das Fettsäuremuster",
+      "title": "Hanföl ist gut – aber *kein* Fischöl-Ersatz",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Wo die Grenze liegt",
+          "items": [
+            "Omega-3 nur als Alpha-Linolensäure",
+            "Hunde bauen daraus kaum EPA und DHA",
+            "gegen Entzündung bleibt es bei Fisch-, Krill- oder Algenöl"
+          ]
+        },
+        "right": {
+          "h": "Was Hanföl mitbringt",
+          "items": [
+            "Omega-6 zu Omega-3 etwa 2,5 bis 3 zu 1",
+            "dazu etwas Gamma-Linolensäure",
+            "zieht in Haut und Fell ein, Leinöl liegt obenauf"
+          ]
+        }
+      },
+      "vo": "Hanföl hat ein Verhältnis von Omega-6 zu Omega-3 von etwa zweieinhalb bis drei zu eins. Für ein Pflanzenöl ist das ungewöhnlich günstig. Aber: Das Omega-3 darin ist Alpha-Linolensäure, eine Vorstufe. Der Hund baut daraus nur wenig EPA und DHA. Wer Entzündungen bremsen will, etwa an den Gelenken, braucht weiter Fisch-, Krill- oder Algenöl. Hanföl ersetzt das nicht.",
+      "captions": [
+        "Hanföl hat ein Verhältnis von Omega-6 zu Omega-3 von etwa zweieinhalb bis drei zu eins.",
+        "Für ein Pflanzenöl ist das ungewöhnlich günstig.",
+        "Aber: Das Omega-3 darin ist Alpha-Linolensäure, eine Vorstufe.",
+        "Der Hund baut daraus nur wenig EPA und DHA.",
+        "Wer Entzündungen bremsen will, braucht weiter Fisch-, Krill- oder Algenöl.",
+        "Hanföl ersetzt das nicht."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Das Eiweiß",
+      "title": "Edestin: gutes Eiweiß, *kein* Wundereiweiß",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "≈ 25 %",
+            "label": "Protein im Hanfsamen – Edestin und Albumin als Hauptfraktionen",
+            "tone": "good"
+          },
+          {
+            "value": "84–97 %",
+            "label": "Verdaulichkeit, je nach Produkt",
+            "tone": "good"
+          },
+          {
+            "value": "49–66 %",
+            "label": "Eiweißqualität (PDCAAS) – Lysin ist knapp",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Lars sagt es selbst: Ich bin kein Labor. Die Analytik sagt: Hanfsamen bestehen zu etwa einem Viertel aus Protein, alle essenziellen Aminosäuren sind drin, die Verdaulichkeit liegt bei 84 bis 97 Prozent. Die Eiweißqualität aber nur bei 49 bis 66 Prozent, weil Lysin knapp ist. Als Ergänzung zum Fleisch gut. Als Ersatz nicht.",
+      "captions": [
+        "Lars sagt es selbst: Ich bin kein Labor.",
+        "Die Analytik sagt: Hanfsamen bestehen zu etwa einem Viertel aus Protein,",
+        "alle essenziellen Aminosäuren sind drin, die Verdaulichkeit liegt bei 84 bis 97 Prozent.",
+        "Die Eiweißqualität aber nur bei 49 bis 66 Prozent, weil Lysin knapp ist.",
+        "Als Ergänzung zum Fleisch gut. Als Ersatz nicht."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "In den Napf",
+      "title": "So bekommst du es in den Hund",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "items": [
+          "**Nassfutter, BARF:** Pulver und Öl einfach unterrühren",
+          "**Trockenfutter:** Pulver, Öl, Schuss Wasser – ein cremiges Leckerchen",
+          "**Mäkler:** Sticks eine Woche durch Butter ziehen, dann ohne (Sabines Trick)",
+          "**Menge:** Packungsempfehlung, nicht Lars' Teelöffel – Öl in die Fettbilanz rechnen",
+          "**Akzeptanz:** 6–7 von 10 Hunden sofort, der Rest braucht Tage"
+        ]
+      },
+      "vo": "Bei Nassfutter oder BARF rührst du Pulver und Öl einfach unter. Bei Trockenfutter klebt alles, da machst du ein Leckerchen draus: Pulver, Öl, ein Schuss Wasser, wird cremig und nussig. Für Mäkler hat Sabine einen Trick: Sticks eine Woche durch Butter ziehen, danach gehen sie auch ohne. Die Menge nimmst du von der Packung. Und das Öl gehört in die Fettbilanz der Ration.",
+      "captions": [
+        "Bei Nassfutter oder BARF rührst du Pulver und Öl einfach unter.",
+        "Bei Trockenfutter klebt alles, da machst du ein Leckerchen draus:",
+        "Pulver, Öl, ein Schuss Wasser, wird cremig und nussig.",
+        "Für Mäkler hat Sabine einen Trick: Sticks eine Woche durch Butter ziehen, danach ohne.",
+        "Die Menge nimmst du von der Packung. Und das Öl gehört in die Fettbilanz der Ration."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Die häufigste Frage",
+      "title": "Wird der Hund davon *high*? Nein.",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "0,3 %",
+            "label": "THC-Obergrenze für Nutzhanf in der EU",
+            "tone": "good"
+          },
+          {
+            "value": "0,007 %",
+            "label": "THC in Lars' Pflanzen laut Laborkontrolle",
+            "tone": "good"
+          },
+          {
+            "value": "Samen",
+            "label": "ist das Produkt – nicht die Blüte",
+            "tone": "good"
+          }
+        ]
+      },
+      "vo": "Die häufigste Frage in Lars' Laden: Wird mein Hund davon high? Nein. Nutzhanf darf in der EU höchstens 0,3 Prozent THC haben, Lars' Pflanzen liegen bei 0,007. Und das Produkt ist der Samen, nicht die Blüte. Medizinischer Hanf wächst anders: Weibchen allein, unbefruchtet. Auf dem Nutzhanffeld stehen Männchen und Weibchen gemischt und bilden Samen.",
+      "captions": [
+        "Die häufigste Frage in Lars' Laden: Wird mein Hund davon high? Nein.",
+        "Nutzhanf darf in der EU höchstens 0,3 Prozent THC haben, Lars' Pflanzen liegen bei 0,007.",
+        "Und das Produkt ist der Samen, nicht die Blüte.",
+        "Medizinischer Hanf wächst anders: Weibchen allein, unbefruchtet.",
+        "Auf dem Nutzhanffeld stehen Männchen und Weibchen gemischt und bilden Samen."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Lagerung",
+      "title": "Hanf wird schnell *ranzig* – so nicht",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Produkt",
+          "Lagern",
+          "Nach dem Öffnen"
+        ],
+        "rows": [
+          [
+            "Hanföl",
+            "immer Kühlschrank",
+            "in ca. 8 Wochen aufbrauchen"
+          ],
+          [
+            "Pulver",
+            "Eisfach – gefriert nicht",
+            "gut verschließen, zügig weg"
+          ],
+          [
+            "Sticks",
+            "kühl bis Eisfach",
+            "wie Pulver"
+          ],
+          [
+            "Beim Kochen",
+            "nie erhitzen",
+            "kalt unters abgekühlte Futter"
+          ]
+        ]
+      },
+      "vo": "Hanföl besteht zu rund achtzig Prozent aus mehrfach ungesättigten Fettsäuren, und die oxidieren schnell. Deshalb: Öl immer in den Kühlschrank, nach dem Öffnen in etwa acht Wochen aufbrauchen. Pulver und Sticks ins Eisfach. Nie erhitzen. Wer kocht, rührt Öl und Pulver erst ins kalte Futter.",
+      "captions": [
+        "Hanföl besteht zu rund achtzig Prozent aus mehrfach ungesättigten Fettsäuren,",
+        "und die oxidieren schnell.",
+        "Deshalb: Öl immer in den Kühlschrank, nach dem Öffnen in etwa acht Wochen aufbrauchen.",
+        "Pulver und Sticks ins Eisfach. Nie erhitzen.",
+        "Wer kocht, rührt Öl und Pulver erst ins kalte Futter."
+      ]
+    },
+    {
+      "dur": 10,
+      "kicker": "Das Fazit",
+      "title": "Herkunft. Verarbeitung. *Gesamtration.*",
+      "sub": "Der ganze Artikel mit Faktencheck und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Nutzhanf ist eine Futterpflanze. Wie bei jeder Zutat zählen Herkunft, saubere Verarbeitung und ob sie sinnvoll in die Gesamtration passt. Und bei einem kranken Tier gilt: erst mit Tierarzt oder Ernährungsberater sprechen.",
+      "captions": [
+        "Nutzhanf ist eine Futterpflanze. Wie bei jeder Zutat zählen Herkunft,",
+        "saubere Verarbeitung und ob sie sinnvoll in die Gesamtration passt.",
+        "Und bei einem kranken Tier gilt: erst mit Tierarzt oder Ernährungsberater sprechen."
+      ]
+    }
+  ]
+}
