@@ -7,7 +7,7 @@ declare(strict_types=1);
 
 $to        = 'podcast@napfgespraeche.de';                       // Empfänger
 $fromName  = 'Napfgespräche Website';
-$fromMail  = 'website@napfgespraeche.de'; // Absender muss auf einer Domain im All-Inkl-Account liegen; gleiche Domain wie der Empfänger = SPF-sauber
+$fromMail  = 'podcast@napfgespraeche.de'; // existierendes Postfach im All-Inkl-Account – manche Server verwerfen sonst still
 $subjectPrefix = '[Napfgespräche] ';
 
 header('Content-Type: application/json; charset=utf-8');
@@ -61,7 +61,7 @@ $encSubject = '=?UTF-8?B?' . base64_encode($subject) . '?=';
 $encFrom    = '=?UTF-8?B?' . base64_encode($fromName) . '?=';
 $headers = [
     "From: $encFrom <$fromMail>",
-    "Reply-To: $name <$email>",
+    'Reply-To: ' . '=?UTF-8?B?' . base64_encode($name) . "?= <$email>",
     'MIME-Version: 1.0',
     'Content-Type: text/plain; charset=UTF-8',
     'Content-Transfer-Encoding: 8bit',
