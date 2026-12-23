@@ -73,7 +73,7 @@ const groups = [...new Set(FOODS.foods.map((f) => f.group))];
 
   function addRow(id = FOODS[0].id, grams = '') {
     const el = document.createElement('div'); el.className = 'row';
-    el.innerHTML = `<select class="input ing">${options}</select><input class="input g" type="number" min="0" step="1" placeholder="g/Tag" value="${grams}" /><button type="button" class="btn del" aria-label="Zeile entfernen">✕</button>`;
+    el.innerHTML = `<select class="input ing" aria-label="Zutat">${options}</select><input class="input g" type="number" min="0" step="1" aria-label="Gramm pro Tag" placeholder="g/Tag" value="${grams}" /><button type="button" class="btn del" aria-label="Zeile entfernen">✕</button>`;
     (el.querySelector('.ing') as HTMLSelectElement).value = id;
     el.querySelector('.del')!.addEventListener('click', () => { el.remove(); if (!rows.querySelectorAll('.row:not(.row--head)').length) addRow(); });
     rows.appendChild(el);
@@ -185,7 +185,7 @@ const groups = [...new Set(FOODS.foods.map((f) => f.group))];
   @media (max-width: 720px) {
     .calc__tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; border-bottom: 0; overflow: visible; white-space: normal; }
     .calc__tabs a { border: 1px solid var(--color-divider); border-radius: 999px; padding: 10px 12px; text-align: center; margin: 0; line-height: 1.2; }
-    .calc__tabs a[aria-current] { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+    .calc__tabs a[aria-current] { background: var(--color-accent); border-color: var(--color-accent); color: #171f27; }
     .calc__tabs a:last-child:nth-child(odd) { grid-column: 1 / -1; }
   }
   .calc__form { gap: var(--space-6); }

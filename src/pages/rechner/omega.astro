@@ -56,7 +56,7 @@ const oils = SOURCES.filter((s) => ['lachsoel', 'fischoel', 'krill', 'algenoel']
   const options = groups.map((g) => `<optgroup label="${g}">${SOURCES.filter((s) => s.group === g).map((s) => `<option value="${s.id}">${s.name}</option>`).join('')}</optgroup>`).join('');
   function header() { const h = document.createElement('div'); h.className = 'row row--head'; h.innerHTML = '<span>Zutat</span><span>g/Tag</span><span>EPA g/100 g</span><span>DHA g/100 g</span><span></span>'; rows.appendChild(h); }
   function addRow(id = 'rind', grams = '') { const s = SOURCES.find((x) => x.id === id)!; const el = document.createElement('div'); el.className = 'row';
-    el.innerHTML = `<select class="input ing">${options}</select><input class="input g" type="number" min="0" step="1" placeholder="g" value="${grams}" /><input class="input epa" type="number" min="0" step="0.01" value="${s.epa}" /><input class="input dha" type="number" min="0" step="0.01" value="${s.dha}" /><button type="button" class="btn del">✕</button>`;
+    el.innerHTML = `<select class="input ing" aria-label="Zutat">${options}</select><input class="input g" type="number" min="0" step="1" aria-label="Gramm pro Tag" placeholder="g" value="${grams}" /><input class="input epa" type="number" aria-label="EPA g je 100 g" min="0" step="0.01" value="${s.epa}" /><input class="input dha" type="number" aria-label="DHA g je 100 g" min="0" step="0.01" value="${s.dha}" /><button type="button" class="btn del" aria-label="Zeile entfernen">✕</button>`;
     (el.querySelector('.ing') as HTMLSelectElement).value = id;
     el.querySelector('.ing')!.addEventListener('change', (e) => { const x = SOURCES.find((y) => y.id === (e.target as HTMLSelectElement).value)!; (el.querySelector('.epa') as HTMLInputElement).value = String(x.epa); (el.querySelector('.dha') as HTMLInputElement).value = String(x.dha); });
     el.querySelector('.del')!.addEventListener('click', () => { el.remove(); if (rows.children.length < 2) addRow(); }); rows.appendChild(el); }
@@ -96,7 +96,7 @@ const oils = SOURCES.filter((s) => ['lachsoel', 'fischoel', 'krill', 'algenoel']
   @media (max-width: 720px) {
     .calc .calc__tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; border-bottom: 0; overflow: visible; white-space: normal; }
     .calc .calc__tabs a { border: 1px solid var(--color-divider); border-radius: 999px; padding: 10px 12px; text-align: center; margin: 0; line-height: 1.2; }
-    .calc .calc__tabs a[aria-current] { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+    .calc .calc__tabs a[aria-current] { background: var(--color-accent); border-color: var(--color-accent); color: #171f27; }
     .calc .calc__tabs a:last-child:nth-child(odd) { grid-column: 1 / -1; }
   }
   .calc .calc__form { gap: var(--space-6); }
