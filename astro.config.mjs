@@ -1,9 +1,10 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import preact from '@astrojs/preact';
 
 export default defineConfig({
   site: 'https://napfgespraeche.de',
-  integrations: [sitemap({ filter: (page) => !/\/(community|impressum|datenschutz)\/?$/.test(page) })],
+  integrations: [preact(), sitemap({ filter: (page) => !/\/(community|impressum|datenschutz|app)\/?$/.test(page) })],
   output: 'static',
 });
