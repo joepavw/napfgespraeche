@@ -6,7 +6,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]; OUT = ROOT / 'public/videos'; TMP = ROOT / 'video/tmp/demo'; TMP.mkdir(parents=True, exist_ok=True)
 BASE = 'http://localhost:4322'
-W, H = 1280, 800
+W, H = 900, 620
 
 OVERLAY = """
 (() => {
@@ -99,7 +99,7 @@ def record(name):
         d = Demo(pg); time.sleep(.8); fn(d); time.sleep(.8)
         webm = pathlib.Path(pg.video.path()); ctx.close(); b.close()
     mp4 = OUT / f'demo-{name}.mp4'; jpg = OUT / f'demo-{name}.jpg'
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '0.6', '-i', str(webm), '-an', '-c:v', 'libx264', '-crf', '26', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-r', '30', str(mp4)], check=True)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '0.6', '-i', str(webm), '-an', '-c:v', 'libx264', '-crf', '26', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-r', '30', '-vf', 'scale=1280:-2', str(mp4)], check=True)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '2', '-i', str(mp4), '-frames:v', '1', '-q:v', '4', str(jpg)], check=True)
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(mp4)], capture_output=True, text=True).stdout.strip())
     webm.unlink(missing_ok=True); print(name, f'{dur:.0f} s', f'{mp4.stat().st_size / 1e6:.1f} MB')
