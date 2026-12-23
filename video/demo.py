@@ -14,12 +14,13 @@ OVERLAY = """
   c.style.cssText = 'position:fixed;left:0;top:0;width:26px;height:26px;border-radius:50%;background:rgba(245,53,126,.85);box-shadow:0 0 0 6px rgba(245,53,126,.25);pointer-events:none;z-index:2147483647;transform:translate(-50%,-50%);transition:left .35s ease,top .35s ease';
   document.body.appendChild(c);
   const b = document.createElement('div'); b.id = '__step';
-  b.style.cssText = 'position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#f5357e;color:#fff;font:600 20px/1.3 Poppins,system-ui,sans-serif;padding:12px 22px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.4);z-index:2147483646;opacity:0;transition:opacity .3s;max-width:80vw;text-align:center';
+  b.style.cssText = 'position:fixed;left:0;right:0;top:0;background:#0f151b;color:#fff;font:600 22px/1.3 Poppins,system-ui,sans-serif;padding:14px 24px;border-bottom:3px solid #f5357e;box-shadow:0 8px 24px rgba(0,0,0,.5);z-index:2147483646;opacity:0;transition:opacity .3s;text-align:center';
   document.body.appendChild(b);
   window.__cursor = (x, y) => { c.style.left = x + 'px'; c.style.top = y + 'px'; };
   window.__click = () => { c.animate([{ transform: 'translate(-50%,-50%) scale(1)' }, { transform: 'translate(-50%,-50%) scale(.6)' }, { transform: 'translate(-50%,-50%) scale(1)' }], { duration: 300 }); };
   window.__step = (t) => { if (!t) { b.style.opacity = 0; return; } b.textContent = t; b.style.opacity = 1; };
   document.documentElement.style.scrollBehavior = 'auto';
+  const st = document.createElement('style'); st.textContent = '.calc__demo{display:none!important} .site-header,header.site{display:none!important} body{padding-top:0!important}'; document.head.appendChild(st);
 })();
 """
 
