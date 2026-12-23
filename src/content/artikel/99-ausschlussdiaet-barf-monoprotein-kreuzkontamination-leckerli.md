@@ -9,6 +9,8 @@ topics: ["Allergie & Ausschlussdiät", "BARF", "Futterdeklaration", "Katze"]
 species: ["Hund", "Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 8
+video:
+  duration: 174
 takeaways:
   - "BARF ist für die Ausschlussdiät die ideale Detektivarbeit: wenige, klar benannte Zutaten, kein verstecktes Erbsenprotein, kein undefiniertes Aroma, keine tierische Quelle, die heimlich mitläuft. Pferd und Kaninchen sind für die meisten Hunde echte neue Proteinquellen."
   - "Falle 1, das Paradox: Gute Komplettmenüs sind oft zu komplett. Zehn pflanzliche Zutaten heißen bei einer Reaktion zehn Verdächtige. In der strengen Phase ein pures Einzelprotein füttern, die Vielfalt kommt später zurück."

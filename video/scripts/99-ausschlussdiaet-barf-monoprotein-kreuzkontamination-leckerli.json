@@ -1,0 +1,253 @@
+{
+  "episodeLabel": "Wissen aus Folge #99",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Ausschlussdiät mit BARF: Die Kontrolle *zurück* im Napf",
+      "sub": "… und die vier Stellen, an denen sie trotzdem scheitert",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Bei der Dose weißt du oft nicht genau, was drin ist. Beim Barfen schon. Für eine Ausschlussdiät ist das die ideale Ausgangslage, wenige, klar benannte Zutaten. Wenn du vier Dinge beachtest. Drei Minuten.",
+      "captions": [
+        "Bei der Dose weißt du oft nicht genau, was drin ist. Beim Barfen schon.",
+        "Für eine Ausschlussdiät ist das die ideale Ausgangslage, wenige, klar benannte Zutaten.",
+        "Wenn du vier Dinge beachtest. Drei Minuten."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Falle 1: das Paradox",
+      "title": "Die guten Menüs sind zu *komplett*",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Komplettmenü in der strengen Phase",
+          "items": [
+            "Gemüse, Öle, Kräuter, Zusätze",
+            "Leinöl, Algenkalk, Moringa – ein pflanzliches Protein",
+            "zehn Zutaten, zehn Verdächtige"
+          ]
+        },
+        "right": {
+          "h": "Pures Einzelprotein",
+          "items": [
+            "eine Fleischsorte, sonst nichts",
+            "der sauberste Einstieg",
+            "Vielfalt kommt später zurück"
+          ]
+        }
+      },
+      "vo": "Erstens, das Paradox: Gerade die guten BARF-Menüs sind oft zu komplett. Gemüse, Öle, Kräuter, Zusätze. Im Alltag goldrichtig, in der strengen Phase ein Problem. Sabine sagt: Wenn zehn pflanzliche Zutaten dabei sind und der Hund reagiert, hast du zehn Verdächtige statt einem. Also am Anfang ein pures Einzelprotein. Die Vielfalt kommt später zurück.",
+      "captions": [
+        "Erstens, das Paradox: Gerade die guten BARF-Menüs sind oft zu komplett.",
+        "Gemüse, Öle, Kräuter, Zusätze. Im Alltag goldrichtig, in der strengen Phase ein Problem.",
+        "Wenn zehn pflanzliche Zutaten dabei sind und der Hund reagiert, hast du zehn Verdächtige.",
+        "Also am Anfang ein pures Einzelprotein. Die Vielfalt kommt später zurück."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Falle 2: hinter den Kulissen",
+      "title": "*Kreuzkontamination*: Wenn in „Pferd“ noch Rind steckt",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Dieselbe Anlage",
+            "p": "Erst Rind, dann Pferd – Spuren wandern mit."
+          },
+          {
+            "t": "Dasselbe Brett",
+            "p": "Rohes Hähnchen schneiden, dann ohne Abwasch den Salat – die Keime sind im Salat."
+          },
+          {
+            "t": "Die Frage an den Anbieter",
+            "p": "„Wie stellen Sie sicher, dass in Pferd nur Pferd ist?“ Ein guter hat eine klare Antwort."
+          }
+        ]
+      },
+      "vo": "Zweitens: Ein Futter kann sortenrein gemeint sein und trotzdem Spuren von anderem Fleisch enthalten, wenn auf derselben Anlage erst Rind und dann Pferd läuft. Kreuzkontamination. Wie das Schneidebrett: rohes Hähnchen, dann ohne Abwasch der Salat. Für einen Allergiker macht das die Diät wertlos. Frag den Anbieter, wie er das verhindert. Ein guter hat eine klare Antwort. Wer ausweicht, hat vermutlich keine Garantie.",
+      "captions": [
+        "Zweitens: Ein Futter kann sortenrein gemeint sein und trotzdem Spuren von anderem Fleisch",
+        "enthalten, wenn auf derselben Anlage erst Rind und dann Pferd läuft. Kreuzkontamination.",
+        "Wie das Schneidebrett: rohes Hähnchen, dann ohne Abwasch der Salat.",
+        "Für einen Allergiker macht das die Diät wertlos. Frag den Anbieter, wie er das verhindert.",
+        "Ein guter hat eine klare Antwort. Wer ausweicht, hat vermutlich keine Garantie."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Falle 3: die häufigste",
+      "title": "Die *Leckerlis*",
+      "visual": {
+        "type": "list",
+        "mode": "no",
+        "stagger": 0.7,
+        "items": [
+          "der Kaustreifen mit Rind",
+          "das Trainingsleckerli mit Huhn",
+          "das Schweineohr zwischendurch",
+          "das Stück Wurst von Oma, den Kindern, dem Gatten"
+        ],
+        "sub": "Alles, was in den Hund geht, kommt aus derselben Quelle. Auch die Belohnung."
+      },
+      "vo": "Drittens, und daran scheitern die meisten Ausschlussdiäten: die Leckerlis. Du kannst das perfekteste Einzelprotein füttern. Wenn nebenbei ein Kaustreifen mit Rind läuft, ein Leckerli mit Huhn, ein Schweineohr, ist die ganze Detektivarbeit hinüber. Alles, was in den Hund geht, kommt aus derselben Quelle. Auch die Belohnung. Anstrengend, aber begrenzt. In diesen Wochen muss die Diät wasserdicht sein.",
+      "captions": [
+        "Drittens, und daran scheitern die meisten Ausschlussdiäten: die Leckerlis.",
+        "Du kannst das perfekteste Einzelprotein füttern. Wenn nebenbei ein Kaustreifen mit Rind läuft,",
+        "ein Leckerli mit Huhn, ein Schweineohr, ist die ganze Detektivarbeit hinüber.",
+        "Alles, was in den Hund geht, kommt aus derselben Quelle. Auch die Belohnung.",
+        "Anstrengend, aber begrenzt. In diesen Wochen muss die Diät wasserdicht sein."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Falle 4: die Vollständigkeit",
+      "title": "Einseitig ja, unvollständig nein: das *Beutetierprinzip*",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Baustein",
+          "Beispiel Pferd",
+          "Liefert"
+        ],
+        "rows": [
+          [
+            "Muskelfleisch",
+            "Pferdefleisch",
+            "Protein"
+          ],
+          [
+            "Innereien derselben Art",
+            "Pferdeleber, -niere, -milz",
+            "Vitamin A und D, Kupfer, Eisen, B-Vitamine"
+          ],
+          [
+            "Calciumquelle derselben Art",
+            "gewolftes Pferdebrustbein",
+            "Calcium und Phosphor"
+          ],
+          [
+            "Fett derselben Art",
+            "Pferdefett",
+            "Energie"
+          ]
+        ]
+      },
+      "vo": "Viertens: Du fütterst über Wochen absichtlich einseitig, und das ist in Ordnung, solange die Grundversorgung stimmt. Nur Muskelfleisch ist das nicht. Die Lösung heißt Beutetierprinzip: Muskelfleisch vom Pferd, Innereien vom Pferd, Pferdebrustbein als Calciumquelle, Pferdefett für die Energie. Eine echte Monoprotein-Ration, die trotzdem breit versorgt. Wer rohes Fleisch nicht verträgt, nimmt schonend im Vakuum gegartes Frischfutter. Dieselbe Kontrolle, kein Roh.",
+      "captions": [
+        "Viertens: Du fütterst über Wochen absichtlich einseitig,",
+        "und das ist in Ordnung, solange die Grundversorgung stimmt. Nur Muskelfleisch ist das nicht.",
+        "Die Lösung heißt Beutetierprinzip: Muskelfleisch, Innereien, Brustbein und Fett vom Pferd.",
+        "Eine echte Monoprotein-Ration, die trotzdem breit versorgt.",
+        "Wer rohes Fleisch nicht verträgt, nimmt schonend im Vakuum gegartes Frischfutter."
+      ]
+    },
+    {
+      "dur": 16,
+      "kicker": "Die Katze",
+      "title": "Kein kleiner Hund – und *Fisch* ist oft das Problem",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "Taurin",
+            "label": "zwingend – für Herz und Augen, sie kann es nicht selbst bilden",
+            "tone": "good"
+          },
+          {
+            "value": "Fisch",
+            "label": "bei Katzen eine der häufigsten Allergiequellen (Mueller 2016: Rind, Fisch, Huhn)",
+            "tone": "hot"
+          },
+          {
+            "value": "Lachs",
+            "label": "„Sensitiv mit Lachs“ ist für Katzen oft der falsche Weg",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Die Katze ist kein kleiner Hund. Bei ihr muss zwingend Taurin drin sein. Und ausgerechnet Fisch ist bei Katzen eine der häufigsten Allergiequellen, neben Rind und Huhn. Sensitiv mit Lachs ist für Katzen deshalb oft der falsche Weg.",
+      "captions": [
+        "Die Katze ist kein kleiner Hund. Bei ihr muss zwingend Taurin drin sein.",
+        "Und ausgerechnet Fisch ist bei Katzen eine der häufigsten Allergiequellen, neben Rind und Huhn.",
+        "Sensitiv mit Lachs ist für Katzen deshalb oft der falsche Weg."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Zwischen den Zeilen",
+      "title": "Das Wort „hydrolysiert“ hat keine *Mindestgröße*",
+      "visual": {
+        "type": "quote",
+        "text": "Die Diätfutter-Verordnung sagt nur „hydrolysierte Proteinquellen“. Wie klein die Bruchstücke sein müssen, steht nirgends."
+      },
+      "sub": "Verordnung (EU) 2020/354 – der Buchstabe des Gesetzes, nicht sein Sinn",
+      "vo": "Joes Detail: Hydrolysiert heißt, das Eiweiß wird so klein zerlegt, dass der Türsteher, das Immunsystem, es nicht mehr erkennt. Die Verordnung, die Diätfutter regelt, schreibt aber keine Mindestgröße vor. Ein Hersteller darf ein Eiweiß ein bisschen zerteilen, hydrolysiert draufschreiben, und ist rechtlich sauber, obwohl der Türsteher die Stücke noch erkennt. Von außen kannst du das nicht prüfen.",
+      "captions": [
+        "Joes Detail: Hydrolysiert heißt, das Eiweiß wird so klein zerlegt,",
+        "dass der Türsteher, das Immunsystem, es nicht mehr erkennt.",
+        "Die Verordnung, die Diätfutter regelt, schreibt aber keine Mindestgröße vor.",
+        "Ein Hersteller darf ein Eiweiß ein bisschen zerteilen und hydrolysiert draufschreiben,",
+        "obwohl der Türsteher die Stücke noch erkennt. Von außen kannst du das nicht prüfen."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Vor dem Regal",
+      "title": "Drei Checks fürs Etikett, drei fürs BARF",
+      "visual": {
+        "type": "check",
+        "stagger": 0.45,
+        "yes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "items": [
+          "„Diätfuttermittel“ mit Fütterungsdauer 3–8 Wochen – nicht nur „hypoallergen“",
+          "Eine tierische Quelle mit Prozent, kein Erbsen-, Kartoffel-, Sojaprotein",
+          "Fleischsorte für deinen Hund wirklich neu",
+          "BARF: in der strengen Phase pur",
+          "BARF: Anbieter nach Vermischung gefragt",
+          "BARF: Leckerlis aus derselben Quelle"
+        ]
+      },
+      "vo": "Drei Checks fürs Etikett. Steht Diätfuttermittel drauf, mit drei bis acht Wochen Fütterungsdauer? Hypoallergen allein ist Werbung. Ist es eine einzige tierische Quelle, ohne Erbsen- oder Kartoffelprotein? Ist die Sorte für deinen Hund wirklich neu? Und beim Barfen: pur, Anbieter gefragt, Leckerlis aus derselben Quelle. Sechsmal Ja, dann hast du eine saubere Diät.",
+      "captions": [
+        "Drei Checks fürs Etikett. Steht Diätfuttermittel drauf, mit drei bis acht Wochen Dauer?",
+        "Hypoallergen allein ist Werbung.",
+        "Ist es eine einzige tierische Quelle, ohne Erbsen- oder Kartoffelprotein?",
+        "Ist die Sorte für deinen Hund wirklich neu?",
+        "Und beim Barfen: pur, Anbieter gefragt, Leckerlis aus derselben Quelle.",
+        "Sechsmal Ja, dann hast du eine saubere Diät."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Das Fazit",
+      "title": "Eine Ausschlussdiät gehört in *fachliche Begleitung*.",
+      "sub": "Den ganzen Artikel mit Checkliste und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "BARF kann bei der Ausschlussdiät ein starker Weg sein, weil du die Kontrolle über die Zutaten hast. Pur füttern, nachfragen, Leckerlis nicht vergessen. Und die Diät selbst planst du mit deiner Ernährungsberatung.",
+      "captions": [
+        "BARF kann bei der Ausschlussdiät ein starker Weg sein, weil du die Kontrolle hast.",
+        "Pur füttern, nachfragen, Leckerlis nicht vergessen.",
+        "Und die Diät selbst planst du mit deiner Ernährungsberatung."
+      ]
+    }
+  ]
+}
