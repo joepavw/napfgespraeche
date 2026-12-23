@@ -1,22 +1,19 @@
 ---
 import Base from '../layouts/Base.astro';
-import { provider as p } from '../content/legal';
+import { provider as p, creator as c } from '../content/legal';
 ---
-<Base title="Impressum – Napfgespräche" description="Impressum der Website napfgespraeche.de – Pet & VoiceWorker UG (haftungsbeschränkt), Hesel.">
+<Base title="Impressum – Napfgespräche" description="Impressum der Website napfgespraeche.de – Sabine Thöne-Groß, Hamburg.">
   <section class="section container legal">
     <h1 class="h-display">Impressum</h1>
     <h2>Angaben gemäß § 5 DDG</h2>
-    <p>{p.firma}<br />{p.strasse}<br />{p.plz} {p.ort}</p>
-    <h2>Vertreten durch</h2>
-    <p>Geschäftsführer: {p.vertreter}</p>
+    <p>{p.name}<br />{p.zusatz}<br />{p.strasse}<br />{p.plz} {p.ort}</p>
     <h2>Kontakt</h2>
-    <p>Telefon: <a href={`tel:${p.telefon.link}`}>{p.telefon.anzeige}</a><br />E-Mail: <a href={`mailto:${p.email}`}>{p.email}</a></p>
-    <h2>Registereintrag</h2>
-    <p>Eintragung im Handelsregister<br />Registergericht: {p.registergericht}<br />Registernummer: {p.registernummer}</p>
-    <h2>Umsatzsteuer-ID</h2>
-    <p>Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz: {p.ustId}</p>
+    <p>{p.telefon && <>Telefon: <a href={`tel:${p.telefon.link}`}>{p.telefon.anzeige}</a><br /></>}E-Mail: <a href={`mailto:${p.email}`}>{p.email}</a><br />Oder über das <a href="/kontakt">Kontaktformular</a>.</p>
+    {p.ustId && <><h2>Umsatzsteuer-ID</h2><p>Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz: {p.ustId}</p></>}
     <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
-    <p>{p.verantwortlich}, Anschrift wie oben</p>
+    <p>{p.verantwortlich[0]}, {p.strasse}, {p.plz} {p.ort}<br />{p.verantwortlich[1]}, {c.strasse}, {c.plz} {c.ort}</p>
+    <h2>Konzeption, Gestaltung und technische Umsetzung</h2>
+    <p>{c.firma}<br />{c.person}<br />{c.strasse}, {c.plz} {c.ort}<br />Telefon: <a href={`tel:${c.telefon.link}`}>{c.telefon.anzeige}</a> · <a href={c.web} rel="noopener">joerahn.com</a><br />Registergericht: {c.registergericht}, {c.registernummer} · USt-IdNr.: {c.ustId}</p>
     <h2>Podcast</h2>
     <p>Die Napfgespräche werden von Joe Rahn und Sabine Thöne-Groß produziert und über Podigee (Podigee GmbH, Berlin) ausgeliefert.</p>
     <h2>Verbraucherstreitbeilegung</h2>

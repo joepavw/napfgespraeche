@@ -8,7 +8,7 @@ import { provider as p } from '../content/legal';
     <h1 class="h-display">Datenschutzerklärung</h1>
 
     <h2>1. Verantwortlicher</h2>
-    <p>{p.firma}<br />{p.strasse}, {p.plz} {p.ort}<br />Telefon: {p.telefon.anzeige}<br />E-Mail: <a href={`mailto:${p.email}`}>{p.email}</a></p>
+    <p>{p.name}<br />{p.strasse}, {p.plz} {p.ort}<br />{p.telefon && <>Telefon: {p.telefon.anzeige}<br /></>}E-Mail: <a href={`mailto:${p.email}`}>{p.email}</a></p>
 
     <h2>2. Kurz gesagt</h2>
     <p>Diese Website setzt keine Tracking-Cookies und bindet keine Analyse- oder Werbedienste ein. Drei Dienste von Drittanbietern werden genutzt: der KI-Wissenschat (Elfsight), die Terminbuchung (Calendly) und der Podcast-Player (Podigee). Calendly wird erst nach deinem Klick geladen. Außerdem gibt es ein Kontaktformular.</p>
