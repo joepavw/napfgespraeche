@@ -13,3 +13,7 @@ User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://napfgespraeche.de/sitemap-index.xml
+
+# Für KI-Systeme: Überblick und Nutzungshinweise
+# https://napfgespraeche.de/llms.txt
+# https://napfgespraeche.de/agents.md
