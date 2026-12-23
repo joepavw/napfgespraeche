@@ -214,6 +214,7 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
 
     <footer class="site-footer">
       <span>© {new Date().getFullYear()} Napfgespräche · Beuteküche</span>
+      <a class="sponsor" href="https://canina.de/" target="_blank" rel="noopener sponsored" aria-label="Sponsor: Canina pharma GmbH"><span>Mit Unterstützung von</span><img src="/images/canina-logo.svg" alt="Canina pharma" width="60" height="28" loading="lazy" /></a>
       <div><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></div>
     </footer>
     <!-- Kopierschutz: Textauswahl, Kopieren, Rechtsklick und Bild-Drag unterbunden; Formularfelder bleiben frei. -->
@@ -263,6 +264,9 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
     font-size: 14px; color: var(--color-neutral-700);
   }
   .site-footer div { display: flex; gap: var(--space-6); }
+  .site-footer .sponsor { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--color-neutral-700); font-size: 12px; }
+  .site-footer .sponsor img { height: 28px; width: auto; opacity: .85; transition: opacity .2s; }
+  .site-footer .sponsor:hover img { opacity: 1; }
 
   .nav-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--color-divider); border-radius: var(--radius-md); background: transparent; cursor: pointer; padding: 10px; flex-direction: column; justify-content: space-between; }
   .nav-toggle span { display: block; height: 2px; background: var(--color-text); border-radius: 2px; transition: transform .25s, opacity .25s; }
