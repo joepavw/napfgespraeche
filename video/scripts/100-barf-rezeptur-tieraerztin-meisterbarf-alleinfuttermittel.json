@@ -1,0 +1,222 @@
+{
+  "episodeLabel": "Wissen aus Folge #100",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "„Mit Experten entwickelt“: Wie eine BARF-Rezeptur *wirklich* entsteht",
+      "sub": "Zu Gast: Florian Kellner (Meisterbarf) und Tierärztin Dr. Astrid Dahl",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Auf fast jeder Futterpackung steht: tierärztlich begleitet, mit Experten entwickelt. Fragt man, wer das ist, wird es oft still. Joe hat mit einem Hersteller und seiner Tierärztin darüber gesprochen, was passiert, bevor Alleinfuttermittel aufs Etikett darf. Drei Minuten.",
+      "captions": [
+        "Auf fast jeder Futterpackung steht: tierärztlich begleitet, mit Experten entwickelt.",
+        "Fragt man, wer das ist, wird es oft still.",
+        "Was passiert, bevor Alleinfuttermittel aufs Etikett darf? Drei Minuten."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Das Studium",
+      "title": "Vier Semester Tierernährung – und *keine* einzige Ration gerechnet",
+      "visual": {
+        "type": "quote",
+        "text": "„Eine Ration berechnen? Nein, überhaupt nicht. Das habe ich mir über die Jahre selbst angeeignet.“"
+      },
+      "vo": "Wer eine Ration zusammenstellt, entscheidet über Calcium, Phosphor, Taurin, Vitamin D. Ein Rechenfehler fällt nicht nach zwei Tagen auf, sondern vielleicht nach zwei Jahren. Und Ernährung ist im Tiermedizinstudium ein Randthema. Astrid Dahl erinnert sich an vier Semester Tierernährung, aber keine einzige durchgerechnete Ration. Das hat sie sich später selbst beigebracht. Deshalb: Wer steht hinter dem Etikett, und mit welcher Zusatzausbildung?",
+      "captions": [
+        "Wer eine Ration zusammenstellt, entscheidet über Calcium, Phosphor, Taurin, Vitamin D.",
+        "Ein Rechenfehler fällt nicht nach zwei Tagen auf, sondern vielleicht nach zwei Jahren.",
+        "Und Ernährung ist im Tiermedizinstudium ein Randthema.",
+        "Astrid Dahl erinnert sich an vier Semester Tierernährung, aber keine einzige Ration.",
+        "Deshalb: Wer steht hinter dem Etikett, und mit welcher Zusatzausbildung?"
+      ],
+      "sub": "Dr. Astrid Dahl, Tierärztin, über ihr Studium"
+    },
+    {
+      "dur": 28,
+      "kicker": "Vom Rechenblatt zum Alleinfuttermittel",
+      "title": "So entsteht eine Rezeptur",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Rechnen",
+            "p": "Rohwaren mit Analysewerten in Anlehnung an FEDIAF kombinieren – je Lebensphase. Wochen Arbeit."
+          },
+          {
+            "t": "Weender Analyse",
+            "p": "Rohprotein, Rohfett, Rohasche – der Schnellweg im Labor."
+          },
+          {
+            "t": "Detailanalyse",
+            "p": "Jeder Einzelnährstoff, so lange, bis die Zielwerte stehen. Rückstellproben je Charge."
+          },
+          {
+            "t": "Kalibrieren",
+            "p": "4–6 Wochen am Hund, bei Welpen mit Waage und Wachstumskurve. Ein Pauschalfutter gibt es nicht."
+          }
+        ]
+      },
+      "vo": "Keine Feinwaage in der Küche, sondern ein mathematisches Exempel. Rohwaren mit ihren Analysewerten werden so kombiniert, dass der Bedarf nach FEDIAF gedeckt ist, je Lebensphase. Ohne synthetische Pulver, mit einer natürlichen Vormischung. Wochen Rechenarbeit. Dann die Weender Analyse: Rohprotein, Rohfett, Rohasche. Dann die Detailanalyse jedes Nährstoffs, bis die Zielwerte stehen. Rückstellproben je Charge. Und trotzdem gibt es kein Pauschalfutter: Nach vier bis sechs Wochen wird am Hund kalibriert, bei Welpen mit Waage und Wachstumskurve.",
+      "captions": [
+        "Keine Feinwaage in der Küche, sondern ein mathematisches Exempel.",
+        "Rohwaren mit ihren Analysewerten werden so kombiniert, dass der Bedarf nach FEDIAF gedeckt ist.",
+        "Ohne synthetische Pulver, mit einer natürlichen Vormischung. Wochen Rechenarbeit.",
+        "Dann die Weender Analyse: Rohprotein, Rohfett, Rohasche.",
+        "Dann die Detailanalyse jedes Nährstoffs, bis die Zielwerte stehen. Rückstellproben je Charge.",
+        "Trotzdem gibt es kein Pauschalfutter: Nach vier bis sechs Wochen wird am Hund kalibriert,",
+        "bei Welpen mit Waage und Wachstumskurve."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Keime",
+      "title": "In der Produktion – und bei dir in der Küche",
+      "visual": {
+        "type": "table",
+        "stagger": 0.8,
+        "head": [
+          "",
+          "In der Produktion",
+          "Bei dir zu Hause"
+        ],
+        "rows": [
+          [
+            "Hygiene",
+            "Schleusen, Haarnetz, kein Schmuck, keine langen Nägel",
+            "saubere Werkzeuge, keine alten Spüllappen, Hände waschen"
+          ],
+          [
+            "Keime",
+            "HACCP-Konzept gegen Verschleppung, wird kontrolliert",
+            "unter Luftzufuhr auftauen – Sauerstoff bremst **Clostridien**"
+          ],
+          [
+            "Regeln",
+            "Pflichtangaben nach VO (EG) 767/2009, Rückstellproben",
+            "nicht in der Sonne, nicht tagelang im Kühlschrank"
+          ]
+        ]
+      },
+      "vo": "Angst vor Keimen? Für Hähnchen in der Familienküche gelten dieselben Regeln wie für den Hund. In der Produktion: Hygieneschleusen, Haarnetz, ein kontrolliertes HACCP-Konzept. Zu Hause entscheidet der Umgang: unter Luftzufuhr auftauen, weil Sauerstoff Gasbildner wie Clostridien bremst. Nicht in der Sonne, nicht tagelang im Kühlschrank. Wenn Joe im Kotbefund gebarfter Hunde Clostridien sieht, liegt das meist nicht am Produkt, sondern daran, wie es behandelt wurde.",
+      "captions": [
+        "Angst vor Keimen? Für Hähnchen in der Familienküche gelten dieselben Regeln wie für den Hund.",
+        "In der Produktion: Hygieneschleusen, Haarnetz, ein kontrolliertes HACCP-Konzept.",
+        "Zu Hause entscheidet der Umgang: unter Luftzufuhr auftauen,",
+        "weil Sauerstoff Gasbildner wie Clostridien bremst.",
+        "Nicht in der Sonne, nicht tagelang im Kühlschrank.",
+        "Clostridien im Kotbefund liegen meist nicht am Produkt, sondern am Umgang damit."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Was die Tierärztin streicht",
+      "title": "Regeln aus der Allergiepraxis",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "items": [
+          "**Pferdeinnereien** nicht täglich – cadmiumbelastet",
+          "**Tiefrotes Fleisch** mit hellen Sorten entzerren",
+          "**Pansen** raus für Grasallergiker – er ist grasbeschichtet",
+          "**Monoprotein** heißt: kein Geflügelfett, kein Lachsöl dazu",
+          "**Kartoffel, Süßkartoffel** tauchen in Austestungen auffällig oft auf"
+        ]
+      },
+      "vo": "Hersteller und Tierärztin sind sich nicht immer einig, und das ist gut so. Pferdeinnereien hat Astrid gestrichen: laut ihr hoch cadmiumbelastet, nichts für jeden Tag. Tiefrotes Fleisch bitte mit hellen Sorten abwechseln. Pansen, das beliebteste Fleisch im Hundefutter, ist grasbeschichtet und für Grasallergiker das K.-o.-Kriterium. Und Monoprotein heißt eine Fleischsorte, Punkt. Kein Geflügelfett, kein Lachsöl mittendrin. Im Trockenfutter sieht man das ständig.",
+      "captions": [
+        "Hersteller und Tierärztin sind sich nicht immer einig, und das ist gut so.",
+        "Pferdeinnereien hat Astrid gestrichen: laut ihr hoch cadmiumbelastet, nichts für jeden Tag.",
+        "Tiefrotes Fleisch bitte mit hellen Sorten abwechseln.",
+        "Pansen ist grasbeschichtet und für Grasallergiker das K.-o.-Kriterium.",
+        "Und Monoprotein heißt eine Fleischsorte, Punkt. Kein Geflügelfett, kein Lachsöl mittendrin.",
+        "Im Trockenfutter sieht man das ständig."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Fett",
+      "title": "Der Wert, auf den du auf der Packung *schauen* musst",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "18 %",
+            "label": "Fett in einer Sorte Lamm – geht, aber nicht jeden Tag",
+            "tone": "hot"
+          },
+          {
+            "value": "< 1 %",
+            "label": "Fett im Brühbarf oder nur Gemüse am Tag danach – dann stimmt die Summe",
+            "tone": "good"
+          },
+          {
+            "value": "3–5",
+            "label": "Proteinquellen in der Hinterhand, die der Hund noch nie hatte – für den Allergiefall",
+            "tone": ""
+          }
+        ]
+      },
+      "vo": "Astrids Appell gilt den Analysedaten, vor allem dem Fett. Lamm mit achtzehn Prozent Fett geht, aber dann am nächsten Tag Gemüse oder ein Brühbarf mit unter einem Prozent. Jeden Tag hohe Fettgehalte bringen Probleme. Und Abwechslung: Würdest du dreimal täglich dasselbe essen, nur weil rechtlich alles drin ist? Dazu drei bis fünf Proteinquellen in der Hinterhand, die der Hund noch nie hatte, falls später eine Allergie kommt.",
+      "captions": [
+        "Astrids Appell gilt den Analysedaten, vor allem dem Fett.",
+        "Lamm mit 18 Prozent Fett geht, aber dann am nächsten Tag Gemüse oder Brühbarf unter 1 Prozent.",
+        "Jeden Tag hohe Fettgehalte bringen Probleme.",
+        "Würdest du dreimal täglich dasselbe essen, nur weil rechtlich alles drin ist?",
+        "Dazu drei bis fünf Proteinquellen in der Hinterhand, falls später eine Allergie kommt."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Vor dem Regal",
+      "title": "Woran du Substanz erkennst",
+      "visual": {
+        "type": "check",
+        "stagger": 0.5,
+        "yes": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          "Verstehst du jede Zutat? Sonst nachfragen.",
+          "Alleinfuttermittel oder Ergänzungsfuttermittel – was steht drauf?",
+          "Analysedaten auf der Packung, vor allem Fett",
+          "Wer ist der Experte, und was qualifiziert ihn?",
+          "Gesundheitsberatung macht der Tierarzt, nicht der Hersteller"
+        ]
+      },
+      "vo": "Flos Rat: Schau, was drin ist, und ob du es verstehst. Alleinfuttermittel oder Ergänzungsfuttermittel, das steht drauf und macht einen Unterschied. Analysedaten lesen. Und fragen, wer der Experte ist. Was Meisterbarf ausdrücklich nicht macht: gesundheitliche Beratung. Lieber einmal mehr Nein als einmal Ja, sagt Flo, und verweist an Tierärzte und Ernährungsberater. Diese Ehrlichkeit haben die Werbesätze auf den Packungen meistens nicht.",
+      "captions": [
+        "Flos Rat: Schau, was drin ist, und ob du es verstehst.",
+        "Alleinfuttermittel oder Ergänzungsfuttermittel, das steht drauf und macht einen Unterschied.",
+        "Analysedaten lesen. Und fragen, wer der Experte ist.",
+        "Gesundheitliche Beratung macht der Hersteller nicht: Lieber einmal mehr Nein als einmal Ja.",
+        "Diese Ehrlichkeit haben die Werbesätze auf den Packungen meistens nicht."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Das Fazit",
+      "title": "Frag nach, wer *gerechnet* hat.",
+      "sub": "Den ganzen Artikel mit Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Ein Etikett ist ein Versprechen. Substanz erkennst du daran, ob jemand sagen kann, wer gerechnet hat, womit, und wie oft nachgemessen wurde. Bei jedem Hersteller.",
+      "captions": [
+        "Ein Etikett ist ein Versprechen.",
+        "Substanz erkennst du daran, ob jemand sagen kann, wer gerechnet hat, womit,",
+        "und wie oft nachgemessen wurde. Bei jedem Hersteller."
+      ]
+    }
+  ]
+}

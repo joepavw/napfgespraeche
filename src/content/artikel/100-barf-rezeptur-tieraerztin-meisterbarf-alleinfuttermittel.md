@@ -9,6 +9,8 @@ topics: ["BARF", "Futterdeklaration", "Allergie & Ausschlussdiät", "Fütterungs
 species: ["Hund", "Katze"]
 author: "Joe Rahn"
 readingTime: 8
+video:
+  duration: 172
 takeaways:
   - "Ernährung ist im Tiermedizinstudium ein Randthema. Astrid Dahl erinnert sich an etwa vier Semester Tierernährung, aber keine einzige durchgerechnete Ration. Wer „tierärztlich entwickelt“ auf der Packung liest, darf fragen: von wem, und mit welcher Zusatzausbildung?"
   - "Eine Rezeptur ist ein mathematisches Exempel in Anlehnung an die FEDIAF-Richtlinien: Rohwaren mit ihren Analysewerten so kombinieren, dass der Bedarf je Lebensphase gedeckt ist. Bei Meisterbarf hat das für die natürliche Vormischung (u. a. Moringa-Pulver) Wochen Rechenarbeit plus Laboranalysen gekostet."
