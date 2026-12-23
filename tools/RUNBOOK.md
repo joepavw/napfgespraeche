@@ -129,3 +129,8 @@ der Artikel ist die redaktionelle Ebene, die Folgenseite das Original.
 ## 5. Bedien-Animationen der Rechner
 `public/videos/demo-<energie|calcium|etikett|omega|ration>.mp4` entstehen mit `python3 video/demo.py` (Server auf :4322 mit `dist/`).
 Nach Änderungen an einer Rechner-Oberfläche das jeweilige Demo neu aufnehmen: `python3 video/demo.py calcium`.
+
+## 6. Nach dem Push: IndexNow
+Sobald der Deploy durch ist (`gh api …/actions/runs` → `completed success`), die neuen Seiten melden:
+`python3 tools/indexnow.py https://napfgespraeche.de/wissen/<slug>/ https://napfgespraeche.de/folgen/<slug>/ …`
+(ohne Argumente = ganze Sitemap). Google bekommt die Seiten über die Sitemap in der Search Console.
