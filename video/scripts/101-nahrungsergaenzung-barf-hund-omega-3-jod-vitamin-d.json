@@ -1,0 +1,280 @@
+{
+  "episodeLabel": "Wissen aus Folge #101",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Welche Nahrungsergänzung braucht ein *gebarfter* Hund?",
+      "sub": "Die drei Lücken, die eine Fleischration fast immer hat",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Du erzählst, dass du barfst, und zwei Minuten später hast du zehn Pulver auf dem Zettel. Braucht dein Hund das? Meistens nicht. Was eine gute Rohration schon liefert, wo sie Lücken hat, und wann Ergänzung sinnvoll ist.",
+      "captions": [
+        "Du erzählst, dass du barfst, und zwei Minuten später hast du zehn Pulver auf dem Zettel.",
+        "Braucht dein Hund das? Meistens nicht.",
+        "Was eine gute Rohration schon liefert, wo sie Lücken hat, und wann Ergänzung sinnvoll ist."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Die Basis",
+      "title": "Eine *durchdachte* Ration liefert fast alles",
+      "visual": {
+        "type": "list",
+        "mode": "ok",
+        "stagger": 0.7,
+        "items": [
+          "**Abwechslung**: Fisch, helles und dunkles Fleisch – verschiedene Aminosäuremuster",
+          "**Innereien dosiert**: Leber (Vitamin A, Kupfer), Niere (Selen), Milz (Eisen)",
+          "**Calcium** über Knochen – oder Ersatz: Knochenmehl, Eierschale, Algenkalk",
+          "**Fett** als Energieträger und Träger der fettlöslichen Vitamine"
+        ]
+      },
+      "vo": "Eine gut geplante Ration liefert erstaunlich viel, unter einer Bedingung: Sie ist durchdacht. Abwechselnde Fleischsorten, Innereien dosiert, Calcium über Knochen oder Ersatz, und Fett. Der Wolf frisst das ganze Beutetier. Wer nur Muskelfleisch in den Napf legt, imitiert das nicht. Joes Golden Retriever aus der Beratung bekam anderthalb Jahre nur Muskelfleisch. Er hatte O-Beine.",
+      "captions": [
+        "Eine gut geplante Ration liefert erstaunlich viel, unter einer Bedingung: Sie ist durchdacht.",
+        "Abwechselnde Fleischsorten, Innereien dosiert, Calcium über Knochen oder Ersatz, und Fett.",
+        "Der Wolf frisst das ganze Beutetier. Wer nur Muskelfleisch gibt, imitiert das nicht.",
+        "Joes Golden Retriever aus der Beratung bekam anderthalb Jahre nur Muskelfleisch.",
+        "Er hatte O-Beine."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Die drei Lücken",
+      "title": "Was eine Fleischration fast *nie* genug liefert",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "Omega-3",
+            "label": "EPA und DHA – Landtiere aus konventioneller Haltung liefern vor allem Omega-6. Praktisch immer zu niedrig.",
+            "tone": "hot"
+          },
+          {
+            "value": "Jod",
+            "label": "im Fleisch kaum enthalten – fast immer über Seealge, in kleinen, genau dosierten Mengen",
+            "tone": "hot"
+          },
+          {
+            "value": "Vitamin D",
+            "label": "der Hund bildet es über die Haut kaum – er ist aufs Futter angewiesen",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Drei Lücken hat fast jede Fleischration. Omega-drei, also EPA und DHA: Muskelfleisch liefert davon praktisch nie genug. Jod: im Fleisch kaum enthalten, kommt über Seealge, genau dosiert. Und Vitamin D: Der Hund bildet es über die Haut kaum, er ist aufs Futter angewiesen. Dazu Calcium, wenn keine Knochen gefüttert werden, und oft Zink.",
+      "captions": [
+        "Drei Lücken hat fast jede Fleischration.",
+        "Omega-3, also EPA und DHA: Muskelfleisch liefert davon praktisch nie genug.",
+        "Jod: im Fleisch kaum enthalten, kommt über Seealge, genau dosiert.",
+        "Und Vitamin D: Der Hund bildet es über die Haut kaum, er ist aufs Futter angewiesen.",
+        "Dazu Calcium, wenn keine Knochen gefüttert werden, und oft Zink."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Die Rechnung",
+      "title": "Ein 30-Kilo-Hund nach FEDIAF",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Nährstoff",
+          "Minimum je 1.000 kcal",
+          "normal aktiv, 1.410 kcal"
+        ],
+        "rows": [
+          [
+            "Protein",
+            "45 g",
+            "ca. 63 g"
+          ],
+          [
+            "Fett",
+            "13,75 g",
+            "ca. 19 g"
+          ],
+          [
+            "Linolsäure",
+            "3,3 g",
+            "ca. 4,6 g"
+          ],
+          [
+            "Calcium",
+            "1,25 g",
+            "ca. 1,8 g"
+          ],
+          [
+            "Phosphor",
+            "1 g",
+            "ca. 1,4 g"
+          ]
+        ]
+      },
+      "vo": "Beispiel: ein gesunder Dreißig-Kilo-Hund. Erhaltungsbedarf nach FEDIAF: rund zwölfhundert bis vierzehnhundert Kilokalorien am Tag, je nach Aktivität. Die Mindestwerte gelten je tausend Kilokalorien: fünfundvierzig Gramm Protein, knapp vierzehn Gramm Fett, ein Komma zwei fünf Gramm Calcium, ein Gramm Phosphor. Dann Spurenelemente in Milligramm, Selen in Mikrogramm, Vitamine in Einheiten. Eine Wissenschaft für sich. Kein Wunder, dass sechzig Prozent der BARF-Rationen Abweichungen hatten.",
+      "captions": [
+        "Beispiel: ein gesunder 30-Kilo-Hund.",
+        "Erhaltungsbedarf nach FEDIAF: rund 1.200 bis 1.400 Kilokalorien am Tag, je nach Aktivität.",
+        "Die Mindestwerte gelten je 1.000 Kilokalorien: 45 g Protein, knapp 14 g Fett,",
+        "1,25 g Calcium, 1 g Phosphor. Dann Spurenelemente, Selen, Vitamine.",
+        "Eine Wissenschaft für sich. Kein Wunder, dass 60 Prozent der BARF-Rationen Abweichungen hatten."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Wann ergänzen?",
+      "title": "Drei Gründe – und die Fütterungsmethode ist *keiner* davon",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Steigender Bedarf",
+            "p": "Welpen, Trächtigkeit, Laktation, Senioren, Sporthunde, kranke Tiere"
+          },
+          {
+            "t": "Rechnerische Lücke",
+            "p": "Die Ration liefert einen Nährstoff nicht: Jod, Vitamin D, Omega-3, Calcium ohne Knochen"
+          },
+          {
+            "t": "Therapeutisch",
+            "p": "Wegen einer Erkrankung – ein Trockenfutterhund bekäme dasselbe"
+          }
+        ]
+      },
+      "vo": "Ergänzen ist in drei Situationen sinnvoll. Bei steigendem Bedarf: Welpen, säugende Hündinnen, Senioren, Sporthunde. Bei einer rechnerischen Lücke, die ich gezielt schließe, nicht mit der Gießkanne. Und therapeutisch, wegen einer Erkrankung. Verkehrt herum wäre: Ich barfe, also gebe ich ein Gelenkpräparat. Richtig: Mein Hund hat ein Gelenkthema, deshalb bekommt er etwas dafür. Die Erkrankung ist der Grund, nicht die Fütterungsmethode.",
+      "captions": [
+        "Ergänzen ist in drei Situationen sinnvoll.",
+        "Bei steigendem Bedarf: Welpen, säugende Hündinnen, Senioren, Sporthunde.",
+        "Bei einer rechnerischen Lücke, die ich gezielt schließe, nicht mit der Gießkanne.",
+        "Und therapeutisch, wegen einer Erkrankung.",
+        "Verkehrt herum wäre: Ich barfe, also gebe ich ein Gelenkpräparat.",
+        "Richtig: Mein Hund hat ein Gelenkthema, deshalb bekommt er etwas dafür.",
+        "Die Erkrankung ist der Grund, nicht die Fütterungsmethode."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Der Öl-Mythos",
+      "title": "Nicht viele Öle, sondern das *richtige*",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Ein Schuss von allem",
+          "items": [
+            "Leinöl, Hanföl, Kokosöl: kein EPA, kein DHA",
+            "der Hund wandelt Alpha-Linolensäure kaum um",
+            "jede Menge Extrakalorien, Fettwerte im Blut steigen"
+          ]
+        },
+        "right": {
+          "h": "Gezielt dosiert",
+          "items": [
+            "Fisch- oder Algenöl: EPA und DHA",
+            "eine Quelle, eine Menge",
+            "mehr Omega-3 heißt mehr Vitamin E"
+          ]
+        }
+      },
+      "vo": "Öl ist gesund, also ein Schuss von allem? Nein. Für den Hund zählen EPA und DHA, und die stecken fast nur in Fisch- oder Algenöl. Leinöl liefert Alpha-Linolensäure, die der Hund kaum umwandelt, die Katze gar nicht. Literweise Leinöl deckt kein Omega-drei ab, nur Extrakalorien. Also eine gezielt dosierte Quelle, nicht fünf Flaschen. Und wer Omega-drei anhebt, braucht mehr Vitamin E.",
+      "captions": [
+        "Öl ist gesund, also ein Schuss von allem? Nein.",
+        "Für den Hund zählen EPA und DHA, und die stecken fast nur in Fisch- oder Algenöl.",
+        "Leinöl liefert Alpha-Linolensäure, die der Hund kaum umwandelt, die Katze gar nicht.",
+        "Literweise Leinöl deckt kein Omega-3 ab, nur Extrakalorien.",
+        "Also eine gezielt dosierte Quelle, nicht fünf Flaschen.",
+        "Und wer Omega-3 anhebt, braucht mehr Vitamin E."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Warum mehr nicht besser ist",
+      "title": "Fettlösliche Vitamine werden *gespeichert*",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Vitamin",
+          "Speicher",
+          "Folge"
+        ],
+        "rows": [
+          [
+            "A",
+            "Leber, Monate",
+            "Überversorgung durch zu viel Leber möglich"
+          ],
+          [
+            "D, E",
+            "Leber, Fettgewebe, Wochen bis Monate",
+            "Überdosierung besonders problematisch"
+          ],
+          [
+            "K, B-Vitamine",
+            "klein",
+            "müssen regelmäßig kommen"
+          ],
+          [
+            "Zink / Calcium",
+            "–",
+            "zu viel stört Kupfer bzw. andere Mineralstoffe"
+          ]
+        ]
+      },
+      "vo": "Ein bisschen zu viel schadet doch nicht? Doch. Vitamin A, D und E werden gespeichert, das schwemmt nicht aus wie Wasser. Vitamin A liegt monatelang in der Leber. Vitamin K und die B-Vitamine brauchen dagegen regelmäßigen Nachschub. Und: Zu viel Zink stört Kupfer, zu viel Calcium die anderen Mineralstoffe. Wer pauschal supplementiert, schafft ein Ungleichgewicht, wo vorher keins war.",
+      "captions": [
+        "Ein bisschen zu viel schadet doch nicht? Doch.",
+        "Vitamin A, D und E werden gespeichert, das schwemmt nicht aus wie Wasser.",
+        "Vitamin A liegt monatelang in der Leber.",
+        "Vitamin K und die B-Vitamine brauchen dagegen regelmäßigen Nachschub.",
+        "Zu viel Zink stört Kupfer, zu viel Calcium die anderen Mineralstoffe.",
+        "Wer pauschal supplementiert, schafft ein Ungleichgewicht, wo vorher keins war."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Vier Denkfehler",
+      "title": "Was in der Hunderunde erzählt wird",
+      "visual": {
+        "type": "list",
+        "mode": "no",
+        "stagger": 0.6,
+        "items": [
+          "„Ich supplementiere alles, dann bin ich sicher.“",
+          "„Natürliche Zutaten enthalten automatisch alles.“",
+          "„In meiner Facebook-Gruppe wurde es empfohlen.“",
+          "„Mehr Supplemente, bessere Versorgung.“"
+        ]
+      },
+      "vo": "Ich supplementiere alles, dann bin ich sicher. Falsch. Natürliche Zutaten enthalten automatisch alles. Falsch, Muskelfleisch ist natürlich, und trotzdem fehlen Calcium, Jod, Omega-drei. In meiner Gruppe wurde es empfohlen. Für einen anderen Hund. Mehr Supplemente, bessere Versorgung. Nein. Richtige Versorgung, nicht größte Menge.",
+      "captions": [
+        "Ich supplementiere alles, dann bin ich sicher. Falsch.",
+        "Natürliche Zutaten enthalten automatisch alles. Falsch,",
+        "Muskelfleisch ist natürlich, und trotzdem fehlen Calcium, Jod, Omega-3.",
+        "In meiner Gruppe wurde es empfohlen. Für einen anderen Hund.",
+        "Mehr Supplemente, bessere Versorgung. Nein. Richtige Versorgung, nicht größte Menge."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Das Fazit",
+      "title": "Kein Bedarf, keine Ergänzung.",
+      "sub": "Den ganzen Artikel mit Rechentabelle und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Erst die Basis, dann gezielt ergänzen. Ein Hund mit sauberer Ration und zwei gezielten Ergänzungen ist besser versorgt als einer mit zehn Präparaten. Die Berechnung sagt dir, welche zwei das sind.",
+      "captions": [
+        "Erst die Basis, dann gezielt ergänzen.",
+        "Ein Hund mit sauberer Ration und zwei gezielten Ergänzungen ist besser versorgt",
+        "als einer mit zehn Präparaten. Die Berechnung sagt dir, welche zwei das sind."
+      ]
+    }
+  ]
+}

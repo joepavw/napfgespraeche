@@ -9,6 +9,8 @@ topics: ["Nahrungsergänzung", "BARF", "Fette & Öle", "Calcium & Mineralstoffe"
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 9
+video:
+  duration: 176
 takeaways:
   - "Eine gut geplante BARF-Ration liefert schon fast alles: Energie, Protein, essenzielle Aminosäuren, Fett, Vitamine, Mineralstoffe. Aber nur, wenn sie wirklich durchdacht ist: abwechslungsreiche Fleischsorten, dosierte Innereien, Calcium über Knochen oder Ersatz, gute Fette."
   - "Drei Lücken hat eine reine Fleischration fast immer: Omega-3 (EPA und DHA) praktisch immer, Jod fast immer ohne Alge, Vitamin D häufig, weil der Hund es über die Haut kaum bilden kann. Dazu Calcium bei knochenfreier Fütterung und manchmal Zink."
