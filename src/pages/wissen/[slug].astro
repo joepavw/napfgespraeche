@@ -130,7 +130,7 @@ const related = (await getCollection('artikel', ({ data, id }) => !data.draft &&
 </Base>
 
 <style>
-  .art { max-width: 820px; padding-top: clamp(40px, 6vw, 72px); padding-bottom: clamp(40px, 6vw, 72px); }
+  .art { max-width: calc(820px + 2 * var(--gutter)); padding: clamp(40px, 6vw, 72px) var(--gutter); }
   .art__head .kicker { margin-bottom: var(--space-2); }
   .art__lead { margin-top: var(--space-4); font-size: 19px; line-height: 1.6; color: var(--color-neutral-700); }
   .art__meta { margin-top: var(--space-4); display: flex; gap: 8px; flex-wrap: wrap; font-size: 14px; color: var(--color-neutral-700); }
