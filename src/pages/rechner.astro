@@ -10,6 +10,7 @@ import { dogGroups, catGroups } from '../content/breeds';
     <h1 class="h-display">Energiebedarf &amp; Futtermenge</h1>
     <p>Wie viele Kalorien braucht dein Tier am Tag – und wie viel Gramm Futter sind das? Gerechnet nach <strong>NRC 2006</strong> und <strong>FEDIAF</strong>, mit sichtbarem Rechenweg.</p>
     <nav class="calc__tabs" aria-label="Rechner"><a href="/rechner" aria-current="page">Energiebedarf</a><a href="/rechner/calcium">Calcium &amp; Phosphor</a><a href="/rechner/etikett">Etiketten-Check</a><a href="/rechner/omega">Omega-3</a><a href="/rechner/ration">BARF &amp; Kochen</a></nav>
+    <figure class="calc__demo"><video src="/videos/demo-energie.mp4" poster="/videos/demo-energie.jpg" muted autoplay loop playsinline controls preload="metadata" aria-label="So funktioniert der Rechner – Bedienung in 30 Sekunden"></video><figcaption>So funktioniert der Rechner – in 30 Sekunden einmal durchgeklickt.</figcaption></figure>
   </div>
 
   <form id="calc-form" class="card calc__form" novalidate>
@@ -450,6 +451,9 @@ import { dogGroups, catGroups } from '../content/breeds';
   .calc__tabs { display: flex; flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; scrollbar-width: none; gap: 2px; margin-top: var(--space-5); border-bottom: 1px solid var(--color-divider); }
   .calc__tabs a { padding: 10px 10px; font-size: 14px; flex: 0 0 auto; text-decoration: none; color: var(--color-neutral-700); border-bottom: 2px solid transparent; margin-bottom: -1px; font-weight: 600; }
   .calc__tabs a[aria-current] { color: var(--color-text); border-color: var(--color-accent); }
+  .calc__demo { margin-top: var(--space-5); max-width: 560px; }
+  .calc__demo video { width: 100%; aspect-ratio: 16 / 10; border-radius: var(--radius-md); border: 1px solid var(--color-divider); background: var(--color-surface); display: block; }
+  .calc__demo figcaption { font-size: 13px; color: var(--color-neutral-700); margin-top: 8px; line-height: 1.45; }
   @media (max-width: 720px) {
     .calc__tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; border-bottom: 0; overflow: visible; white-space: normal; }
     .calc__tabs a { border: 1px solid var(--color-divider); border-radius: 999px; padding: 10px 12px; text-align: center; margin: 0; line-height: 1.2; }

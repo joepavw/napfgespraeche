@@ -125,3 +125,7 @@ Jede Feed-Folge bekommt beim Build automatisch eine Seite mit Player, Shownotes 
 `tools/transcripts/<nr>.txt` – also: **jedes erzeugte Transkript committen**, dann erscheint es nach dem nächsten Deploy auf der
 Folgenseite (Schema PodcastEpisode mit `transcript`). Keine Inhalte aus dem Transkript 1:1 in den Wissen-Artikel übernehmen –
 der Artikel ist die redaktionelle Ebene, die Folgenseite das Original.
+
+## 5. Bedien-Animationen der Rechner
+`public/videos/demo-<energie|calcium|etikett|omega|ration>.mp4` entstehen mit `python3 video/demo.py` (Server auf :4322 mit `dist/`).
+Nach Änderungen an einer Rechner-Oberfläche das jeweilige Demo neu aufnehmen: `python3 video/demo.py calcium`.
