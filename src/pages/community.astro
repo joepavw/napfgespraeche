@@ -218,7 +218,7 @@ const questions = [
     try {
       const res = await fetch('/kontakt.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: name || 'Community-Interessent:in', email, topic: 'Community-Interessenliste', message: `Bitte in die Interessenliste der Community aufnehmen.\nE-Mail: ${email}${name ? `\nVorname: ${name}` : ''}\nEinwilligung: ja (Infos zu Start und Konditionen)`, consent: true, website: honey, t: started }) });
       const data = await res.json().catch(() => ({}));
-      if (res.ok && data.ok) { form.reset(); result.textContent = 'Danke – du stehst auf der Liste. Wir melden uns, sobald Start und Konditionen feststehen.'; }
+      if (res.ok && data.ok) { (window as any).napfTrack?.('kontakt', { formular: 'interessenliste' }); form.reset(); result.textContent = 'Danke – du stehst auf der Liste. Wir melden uns, sobald Start und Konditionen feststehen.'; }
       else result.textContent = data.error || 'Das hat nicht geklappt. Schreib uns kurz an podcast@napfgespraeche.de.';
     } catch { result.textContent = 'Keine Verbindung. Bitte später noch einmal versuchen oder an podcast@napfgespraeche.de schreiben.'; }
     finally { btn.disabled = false; }

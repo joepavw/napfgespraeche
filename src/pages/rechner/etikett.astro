@@ -98,6 +98,7 @@ const schema = [{ '@type': 'WebApplication', name: 'Etiketten-Check für Hunde- 
     const badge = (s: string) => s === 'ok' ? '<span class="pill pill--ok">im Rahmen</span>' : s === 'low' ? '<span class="pill pill--bad">unter Minimum</span>' : s === 'high' ? '<span class="pill pill--bad">über Maximum</span>' : '<span class="pill">–</span>';
     $('rows').innerHTML = r.lines.map((l) => `<tr><td>${l.label}${l.note ? `<br><small class="muted">${l.note}</small>` : ''}</td><td>${l.value == null ? '–' : f(l.value, 2) + ' ' + l.unit + '/100 g'}</td><td><b>${l.per1000 == null ? '–' : f(l.per1000, 2) + ' ' + l.unit}</b></td><td>${l.min == null ? '–' : f(l.min, 2)}</td><td>${l.maxLabel ?? (l.max == null ? '–' : f(l.max, 2))}</td><td>${l.nrc == null ? '–' : f(l.nrc, 2)}</td><td>${badge(l.status)}</td></tr>`).join('');
     $('flags').innerHTML = r.flags.map((x) => `<p>${x}</p>`).join('');
+    (window as any).napfTrack?.('rechner', { rechner: 'etikett', tierart: $('species').value });
     const o = $('out'); o.hidden = false; o.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 </script>

@@ -100,6 +100,7 @@ import Base from '../layouts/Base.astro';
       const res = await fetch('/kontakt.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
       const json = await res.json().catch(() => ({ ok: false }));
       if (res.ok && json.ok) {
+        (window as any).napfTrack?.('kontakt', { formular: 'kontakt' });
         form.hidden = true; success.hidden = false; success.scrollIntoView({ behavior: 'smooth', block: 'start' });
       } else {
         status.textContent = json.error || 'Senden fehlgeschlagen – bitte später erneut versuchen.';

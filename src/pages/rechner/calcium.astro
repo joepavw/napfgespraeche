@@ -131,6 +131,7 @@ const groups = [...new Set(INGREDIENTS.map((i) => i.group))];
     $('r-steps').innerHTML = rs.map((r) => `<li>${r.name}: ${fmt(r.grams, 0)} g → ${fmt(r.ca * r.grams / 100, 0)} mg Ca, ${fmt(r.p * r.grams / 100, 0)} mg P</li>`).join('')
       + (supg ? `<li>${sup.name}: ${fmt(supg, 1)} g → ${fmt(sup.ca * supg, 0)} mg Ca, ${fmt(sup.p * supg, 0)} mg P</li>` : '')
       + `<li><strong>Summe:</strong> ${fmt(res.caMg, 0)} mg Ca, ${fmt(res.pMg, 0)} mg P am Tag</li><li>Je 1.000 kcal (÷ ${fmt(kcal, 0)} kcal × 1.000): Ca ${fmt(res.caPer1000)} g, P ${fmt(res.pPer1000)} g</li><li>Verhältnis Ca : P = ${fmt(res.caMg, 0)} ÷ ${fmt(res.pMg, 0)} = ${res.ratio == null ? '–' : fmt(res.ratio)} : 1</li><li>Bedarf (${res.req.label}): FEDIAF 2021 Ca ${fmt(res.req.caMin)}${res.req.caMax ? `–${fmt(res.req.caMax)}` : '+'} g, P ${fmt(res.req.pMin)}${res.req.pMax ? `–${fmt(res.req.pMax)}` : '+'} g je 1.000 kcal, Ca:P ${res.req.ratioMin}–${fmt(res.req.ratioMax)} : 1; NRC 2006 RA Ca ${fmt(res.req.nrcCa)} g, P ${fmt(res.req.nrcP)} g je 1.000 kcal</li>`;
+    (window as any).napfTrack?.('rechner', { rechner: 'calcium', tierart: species, canina: !canina.hidden });
     const out = $('ca-result'); out.hidden = false; out.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
   $('reset').addEventListener('click', () => { setTimeout(() => { rows.innerHTML = ''; header(); addRow(); $('ca-result').hidden = true; }, 0); });

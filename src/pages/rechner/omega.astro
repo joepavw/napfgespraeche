@@ -78,6 +78,7 @@ const oils = SOURCES.filter((s) => ['lachsoel', 'fischoel', 'krill', 'algenoel']
     const V: [string, number, string][] = [['Linolsäure (n-6)', r.la, ''], ['Arachidonsäure (n-6)', r.aa, ''], ['GLA (n-6)', r.gla, ''], ['ALA (n-3, pflanzlich)', r.ala, 'zählt kaum für EPA/DHA'], ['EPA (n-3)', r.epa, ''], ['DHA (n-3)', r.dha, '']];
     $('vals').innerHTML = V.map(([l, v, n]) => `<div class="val">${l}<b>${fmt(v, 2)} g</b>${n ? `<small>${n}</small>` : ''}</div>`).join('');
     $('hints').innerHTML = r.hints.map((h) => `<p>${h}</p>`).join('');
+    (window as any).napfTrack?.('rechner', { rechner: 'omega' });
     const o = $('out'); o.hidden = false; o.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
   $('reset').addEventListener('click', () => setTimeout(() => { rows.innerHTML = ''; header(); addRow(); $('out').hidden = true; }, 0));

@@ -165,6 +165,7 @@ const groups = [...new Set(FOODS.foods.map((f) => f.group))];
     // Rechenweg
     $('r-steps').innerHTML = rs.map((r) => `<li>${r.food.name}: ${fmt(r.grams, r.grams < 1 ? 2 : 0)} g → ${fmt((r.food.v.protein ?? 0) * r.grams / 100, 1)} g Protein, ${fmt((r.food.v.fat ?? 0) * r.grams / 100, 1)} g Fett, ${fmt((r.food.v.ca ?? 0) * r.grams / 100, 0)} mg Ca, ${fmt((r.food.v.p ?? 0) * r.grams / 100, 0)} mg P</li>`).join('')
       + `<li><strong>Summe:</strong> ${fmt(res.grams, 0)} g Futter, ${fmt(res.protein, 0)} g Protein, ${fmt(res.fat, 0)} g Fett, ${fmt(res.nfe, 0)} g NfE, ${fmt(res.fiber, 1)} g Rohfaser, ${fmt(res.dmGrams, 0)} g Trockenmasse</li><li>Energie (modifizierte Atwater-Faktoren): 3,5 × ${fmt(res.protein, 0)} + 8,5 × ${fmt(res.fat, 0)} + 3,5 × ${fmt(res.nfe, 0)} = <strong>${fmt(res.kcal, 0)} kcal ME</strong> (BLS-Lebensmittelwert zum Vergleich: ${fmt(res.kcalBls, 0)} kcal)</li><li>Jeder Nährstoff ÷ ${fmt(res.kcal, 0)} kcal × 1.000 = Gehalt je 1.000 kcal, verglichen mit FEDIAF 2021 für ${species === 'dog' ? 'Hund' : 'Katze'}, ${STAGE_LABEL[stage]}${cooked ? ' (gekocht: Taurin −40 %, B1 und Folsäure −30 % angesetzt)' : ''}</li>`;
+    (window as any).napfTrack?.('rechner', { rechner: 'ration', tierart: species, luecken: deficits.length });
     const out = $('ra-result'); out.hidden = false; out.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
   $('reset').addEventListener('click', () => { setTimeout(() => { loadPreset('empty'); $('ra-result').hidden = true; }, 0); });

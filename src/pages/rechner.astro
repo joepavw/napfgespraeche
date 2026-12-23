@@ -438,6 +438,7 @@ import { dogGroups, catGroups } from '../content/breeds';
     $('r-steps').innerHTML = steps.map((s) => `<li>${s}</li>`).join('');
     $('r-notes').innerHTML = notes.map((n) => `<p>${n}</p>`).join('');
     try { sessionStorage.setItem('napf-kcal', String(Math.round(kcal))); } catch {}
+    (window as any).napfTrack?.('rechner', { rechner: 'energie', tierart: $('species').value });
     const res = $('calc-result'); res.hidden = false; res.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 </script>

@@ -51,6 +51,14 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
     <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'} />
     <link rel="canonical" href={canonical} />
     <meta name="google-site-verification" content="0JAv13Q68Ift5Ex8SAoV6ZaNc08vG8voIUWbMlJ-5Xc" />
+    <script is:inline>
+      // Google Consent Mode v2 – Standard: alles verweigert, bis der Besucher im Banner zustimmt.
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ dataLayer.push(arguments); }
+      gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', functionality_storage: 'denied', personalization_storage: 'denied', security_storage: 'granted', wait_for_update: 500 });
+      gtag('js', new Date());
+      window.napfTrack = (event, props) => { try { window.dataLayer.push(Object.assign({ event }, props || {})); } catch (e) {} };
+    </script>
     <meta property="og:site_name" content="Napfgespräche" />
     <meta property="og:locale" content="de_DE" />
     <meta property="og:type" content={ogType} />
@@ -223,10 +231,35 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
       })();
     </script>
 
+    <!-- Cookie-Hinweis: Google Tag Manager / Analytics erst nach Zustimmung -->
+    <div id="consent" class="consent" role="dialog" aria-modal="false" aria-labelledby="consent-h" hidden>
+      <div class="consent__box">
+        <strong id="consent-h">Statistik erlauben?</strong>
+        <p>Wir nutzen Google Analytics, um zu sehen, welche Rechner und Folgen genutzt werden. Dafür werden Cookies gesetzt und Daten an Google übertragen – nur, wenn du zustimmst. Technisch Notwendiges läuft ohne Cookies. <a href="/datenschutz">Mehr dazu</a></p>
+        <div class="consent__btns"><button type="button" class="btn btn-primary" id="consent-yes">Statistik erlauben</button><button type="button" class="btn" id="consent-no">Nur notwendige</button></div>
+      </div>
+    </div>
+    <script is:inline>
+      (() => {
+        const GTM = 'GTM-W9N2R3MS', KEY = 'napf-consent';
+        const box = document.getElementById('consent');
+        let loaded = false;
+        const load = () => { if (loaded) return; loaded = true; window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' }); const s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM; document.head.appendChild(s); };
+        const grant = () => { gtag('consent', 'update', { analytics_storage: 'granted', functionality_storage: 'granted' }); load(); };
+        const set = (v) => { try { localStorage.setItem(KEY, JSON.stringify({ v, t: Date.now() })); } catch (e) {} box.hidden = true; if (v === 'yes') grant(); };
+        let saved = null; try { saved = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {}
+        if (saved && saved.v && Date.now() - saved.t < 180 * 864e5) { if (saved.v === 'yes') grant(); } else if (!location.pathname.startsWith('/app')) { box.hidden = false; }
+        document.getElementById('consent-yes').addEventListener('click', () => set('yes'));
+        document.getElementById('consent-no').addEventListener('click', () => set('no'));
+        document.addEventListener('click', (e) => { if (e.target.closest && e.target.closest('a[href="#cookie-einstellungen"]')) { e.preventDefault(); box.hidden = false; } });
+        window.napfConsent = () => saved && saved.v;
+      })();
+    </script>
+
     <footer class="site-footer">
       <span>© {new Date().getFullYear()} Napfgespräche · Beuteküche</span>
       <a class="sponsor" href="https://canina.de/" target="_blank" rel="noopener sponsored" aria-label="Sponsor: Canina pharma GmbH"><span>Mit Unterstützung von</span><img src="/images/canina-logo.svg" alt="Canina pharma" width="60" height="28" loading="lazy" /></a>
-      <div><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></div>
+      <div><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a><a href="#cookie-einstellungen">Cookies</a></div>
     </footer>
     <!-- Kopierschutz: Textauswahl, Kopieren, Rechtsklick und Bild-Drag unterbunden; Formularfelder bleiben frei. -->
     <script is:inline>
@@ -278,6 +311,14 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
   .site-footer .sponsor { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--color-neutral-700); font-size: 12px; }
   .site-footer .sponsor img { height: 28px; width: auto; opacity: .85; transition: opacity .2s; }
   .site-footer .sponsor:hover img { opacity: 1; }
+  .consent { position: fixed; left: 16px; bottom: 16px; z-index: 9000; max-width: 420px; }
+  .consent__box { background: var(--color-surface); border: 1px solid var(--color-accent); border-radius: var(--radius-md); padding: 18px 20px; box-shadow: 0 20px 60px rgba(0,0,0,.5); display: flex; flex-direction: column; gap: 10px; font-size: 14px; line-height: 1.5; }
+  .consent__box strong { font-family: var(--font-heading); font-size: 17px; }
+  .consent__box p { margin: 0; color: var(--color-neutral-700); }
+  .consent__box a { color: var(--color-accent-700); }
+  .consent__btns { display: flex; gap: 10px; flex-wrap: wrap; }
+  .consent__btns .btn { padding: 8px 14px; font-size: 14px; }
+  @media (max-width: 720px) { .consent { left: 10px; right: 10px; bottom: 96px; max-width: none; } }
   @media (max-width: 720px) { .site-footer { flex-direction: column; align-items: flex-start; gap: var(--space-4); padding-bottom: 190px; } .site-footer .sponsor { order: 2; } .site-footer div { order: 3; } }
 
   .nav-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--color-divider); border-radius: var(--radius-md); background: transparent; cursor: pointer; padding: 10px; flex-direction: column; justify-content: space-between; }
