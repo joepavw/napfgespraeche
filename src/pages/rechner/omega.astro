@@ -1,0 +1,119 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SOURCES } from '../../lib/omega';
+const schema = [{ '@type': 'WebApplication', name: 'Omega-3-Rechner für Hund und Katze', description: 'Berechnet das Omega-3-zu-Omega-6-Verhältnis einer Ration und die EPA/DHA-Versorgung je kg Körpergewicht – und wie viel Lachs-, Fisch- oder Algenöl fehlt.', applicationCategory: 'HealthApplication', operatingSystem: 'Web', isAccessibleForFree: true, inLanguage: 'de', offers: { '@type': 'Offer', price: 0, priceCurrency: 'EUR' }, provider: { '@id': 'https://napfgespraeche.de/#organization' } }];
+const oils = SOURCES.filter((s) => ['lachsoel', 'fischoel', 'krill', 'algenoel'].includes(s.id));
+---
+<Base title="Omega-3-Rechner: Fettsäuren im Napf richtig einstellen – Napfgespräche" description="Wie steht das Omega-3-zu-Omega-6-Verhältnis in der Ration deines Hundes oder deiner Katze? Der Rechner bilanziert Linolsäure, ALA, EPA und DHA aus Fleisch, Fisch und Ölen, zeigt die EPA/DHA-Menge je kg Körpergewicht und sagt, wie viel Lachs- oder Algenöl fehlt." schema={schema}>
+<section class="section container calc">
+  <div class="calc__intro">
+    <div class="kicker">Rationsrechner · Baustein 4</div>
+    <h1 class="h-display">Omega-3-Rechner</h1>
+    <p>Fette für die Power, Öle für die Balance. Fleisch aus Kraftfuttermast liefert Omega-3 zu Omega-6 im Verhältnis 1 : 13 – Ziel sind 1 : 2 bis 1 : 4. Trag die Fettquellen deiner Ration ein, und der Rechner zeigt das Verhältnis, die EPA- und DHA-Menge je Kilo Körpergewicht und die Ölmenge, die fehlt. Hintergrund: <a href="/wissen/69-fett-und-oel-im-hundenapf/">Folge #69</a>.</p>
+    <nav class="calc__tabs" aria-label="Rechner"><a href="/rechner">Energiebedarf</a><a href="/rechner/calcium">Calcium &amp; Phosphor</a><a href="/rechner/etikett">Etiketten-Check</a><a href="/rechner/omega" aria-current="page">Omega-3</a></nav>
+  </div>
+
+  <form id="f" class="card calc__form" novalidate>
+    <fieldset><legend>Tier &amp; Ziel</legend>
+      <div class="grid">
+        <div class="field"><label for="weight">Körpergewicht (kg)</label><input id="weight" class="input" type="number" min="0.5" max="120" step="0.1" placeholder="z. B. 24" /></div>
+        <div class="field"><label for="goal">Ziel</label><select id="goal" class="input"><option value="erhaltung">Erhaltung (50–75 mg EPA+DHA je kg)</option><option value="therapie">Therapeutisch: Haut, Gelenke, Niere, Verhalten (100–200 mg je kg)</option></select></div>
+        <div class="field"><label for="kcal">Energiebedarf (kcal/Tag, optional)</label><input id="kcal" class="input" type="number" min="50" placeholder="für den Fettanteil an der Energie" /></div>
+        <div class="field"><label for="oil">Öl für die Ergänzung</label><select id="oil" class="input">{oils.map((o) => <option value={o.id}>{o.name}</option>)}</select></div>
+      </div>
+    </fieldset>
+    <fieldset><legend>Fettquellen in der Tagesration</legend>
+      <div id="rows" class="rows"></div>
+      <div class="calc__actions"><button type="button" id="add" class="btn">+ Zutat</button><small class="muted">Fettsäuregehalte sind Durchschnittswerte (BLS 4.0, USDA); bei Ölen und Fertigfutter die EPA/DHA-Werte vom Etikett überschreiben.</small></div>
+    </fieldset>
+    <div class="calc__actions"><button class="btn btn-primary" type="submit">Fettsäuren bilanzieren</button><button class="btn" type="reset" id="reset">Zurücksetzen</button></div>
+    <p id="err" class="calc__error" role="alert" hidden></p>
+  </form>
+
+  <section id="out" class="result" aria-live="polite" hidden>
+    <div class="result__head"><div class="kicker">Ergebnis</div><h2 id="r-v">–</h2></div>
+    <div class="result__tiles">
+      <div class="tile" id="t-ratio"><div class="tile__label">Omega-3 : Omega-6</div><div class="tile__value"><span id="r-ratio">–</span></div><div class="tile__sub">Ziel 1 : 2 bis 1 : 4</div></div>
+      <div class="tile" id="t-epa"><div class="tile__label">EPA + DHA</div><div class="tile__value"><span id="r-epa">–</span> <small>mg/kg KM</small></div><div class="tile__sub" id="r-epa-sub"></div></div>
+      <div class="tile"><div class="tile__label">Fett gesamt</div><div class="tile__value"><span id="r-fat">–</span> <small>g/Tag</small></div><div class="tile__sub" id="r-fat-sub"></div></div>
+    </div>
+    <div class="card fix" id="fix"></div>
+    <div class="card"><h3 class="h3">Fettsäuren im Detail (g/Tag)</h3><div class="vals" id="vals"></div></div>
+    <div id="hints" class="result__notes"></div>
+  </section>
+
+  <div class="calc__disclaimer">
+    <p>Richtwerte: NRC 2006 empfiehlt für erwachsene Hunde etwa 30 mg EPA+DHA je kg metabolischem Körpergewicht (≈ 50 mg je kg bei 20 kg); therapeutische Dosierungen von 100–200 mg je kg stammen aus der veterinärmedizinischen Literatur zu Haut, Gelenken und Niere und gehören in fachliche Begleitung. Das Verhältnis 1 : 2 bis 1 : 4 ist das Praxisziel der Napfgespräche. Der Rechner ersetzt keinen Fettsäurestatus im Blut – den bieten wir in der <a href="/leistungen">Beratung</a> an.</p>
+  </div>
+</section>
+</Base>
+
+<script>
+  import { SOURCES, evaluateOmega, fmt } from '../../lib/omega';
+  const $ = (id: string) => document.getElementById(id) as any;
+  const rows = $('rows'); const groups = [...new Set(SOURCES.map((s) => s.group))];
+  const options = groups.map((g) => `<optgroup label="${g}">${SOURCES.filter((s) => s.group === g).map((s) => `<option value="${s.id}">${s.name}</option>`).join('')}</optgroup>`).join('');
+  function header() { const h = document.createElement('div'); h.className = 'row row--head'; h.innerHTML = '<span>Zutat</span><span>g/Tag</span><span>EPA g/100 g</span><span>DHA g/100 g</span><span></span>'; rows.appendChild(h); }
+  function addRow(id = 'rind', grams = '') { const s = SOURCES.find((x) => x.id === id)!; const el = document.createElement('div'); el.className = 'row';
+    el.innerHTML = `<select class="input ing">${options}</select><input class="input g" type="number" min="0" step="1" placeholder="g" value="${grams}" /><input class="input epa" type="number" min="0" step="0.01" value="${s.epa}" /><input class="input dha" type="number" min="0" step="0.01" value="${s.dha}" /><button type="button" class="btn del">✕</button>`;
+    (el.querySelector('.ing') as HTMLSelectElement).value = id;
+    el.querySelector('.ing')!.addEventListener('change', (e) => { const x = SOURCES.find((y) => y.id === (e.target as HTMLSelectElement).value)!; (el.querySelector('.epa') as HTMLInputElement).value = String(x.epa); (el.querySelector('.dha') as HTMLInputElement).value = String(x.dha); });
+    el.querySelector('.del')!.addEventListener('click', () => { el.remove(); if (rows.children.length < 2) addRow(); }); rows.appendChild(el); }
+  header(); addRow('rind_fett', '300'); addRow('huhn', '100'); addRow('lachsoel', '3');
+  $('add').addEventListener('click', () => addRow());
+  try { const k = sessionStorage.getItem('napf-kcal'); if (k) $('kcal').value = k; } catch {}
+  $('f').addEventListener('submit', (e: Event) => {
+    e.preventDefault(); const err = $('err'); err.hidden = true;
+    const w = Number($('weight').value); if (!(w > 0)) { err.textContent = 'Bitte das Körpergewicht eingeben.'; err.hidden = false; return; }
+    const rs = [...rows.querySelectorAll('.row:not(.row--head)')].map((r: any) => ({ src: SOURCES.find((s) => s.id === r.querySelector('.ing').value)!, grams: Number(r.querySelector('.g').value) || 0, override: { epa: Number(r.querySelector('.epa').value) || 0, dha: Number(r.querySelector('.dha').value) || 0 } })).filter((r) => r.grams > 0);
+    if (!rs.length) { err.textContent = 'Bitte mindestens eine Zutat mit Menge eingeben.'; err.hidden = false; return; }
+    const kcal = Number($('kcal').value) || undefined; const oil = SOURCES.find((s) => s.id === $('oil').value)!;
+    const r = evaluateOmega(rs, w, kcal, $('goal').value, oil);
+    $('r-v').textContent = r.verdict;
+    $('r-ratio').textContent = r.ratio == null ? '–' : `1 : ${fmt(r.ratio, 1)}`; $('t-ratio').className = 'tile ' + (r.ratio != null && r.ratio >= 1 && r.ratio <= 4 ? 'tile--ok' : 'tile--bad');
+    $('r-epa').textContent = r.epaDhaPerKg == null ? '–' : fmt(r.epaDhaPerKg, 0); $('t-epa').className = 'tile ' + (r.epaDhaPerKg != null && r.epaDhaPerKg >= r.targetMgPerKg[0] && r.epaDhaPerKg <= 300 ? 'tile--ok' : 'tile--bad'); $('r-epa-sub').textContent = `${fmt((r.epa + r.dha) * 1000, 0)} mg/Tag · Ziel ${r.targetMgPerKg[0]}–${r.targetMgPerKg[1]} mg/kg`;
+    $('r-fat').textContent = fmt(r.fat, 1); $('r-fat-sub').textContent = r.fatPct != null ? `${fmt(r.fatPct, 0)} % der Energie · ${fmt(r.fat / w, 1)} g je kg KM` : `${fmt(r.fat / w, 1)} g je kg KM`;
+    $('fix').innerHTML = r.neededOil ? `<strong>+ ${fmt(r.neededOil.grams, 1)} g ${r.neededOil.name}</strong> pro Tag, um die Untergrenze von ${r.targetMgPerKg[0]} mg EPA+DHA je kg zu erreichen. <span class="muted">Langsam einschleichen (über 1–2 Wochen), Vitamin E dazu, Wirkung nach 6–8 Wochen beurteilen.</span>` : `<strong>Keine zusätzliche Ölgabe nötig</strong> für das gewählte Ziel.`;
+    const V: [string, number, string][] = [['Linolsäure (n-6)', r.la, ''], ['Arachidonsäure (n-6)', r.aa, ''], ['GLA (n-6)', r.gla, ''], ['ALA (n-3, pflanzlich)', r.ala, 'zählt kaum für EPA/DHA'], ['EPA (n-3)', r.epa, ''], ['DHA (n-3)', r.dha, '']];
+    $('vals').innerHTML = V.map(([l, v, n]) => `<div class="val">${l}<b>${fmt(v, 2)} g</b>${n ? `<small>${n}</small>` : ''}</div>`).join('');
+    $('hints').innerHTML = r.hints.map((h) => `<p>${h}</p>`).join('');
+    const o = $('out'); o.hidden = false; o.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  $('reset').addEventListener('click', () => setTimeout(() => { rows.innerHTML = ''; header(); addRow(); $('out').hidden = true; }, 0));
+</script>
+
+<style is:global>
+  .calc { max-width: 960px; display: flex; flex-direction: column; gap: var(--space-8); }
+  .calc .calc__intro { max-width: 680px; } .calc .calc__intro .kicker { margin-bottom: var(--space-2); } .calc .calc__intro p { margin-top: var(--space-3); font-size: 17px; line-height: 1.6; }
+  .calc .calc__tabs { display: flex; gap: 6px; margin-top: var(--space-5); border-bottom: 1px solid var(--color-divider); flex-wrap: wrap; }
+  .calc .calc__tabs a { padding: 10px 14px; text-decoration: none; color: var(--color-neutral-700); border-bottom: 2px solid transparent; margin-bottom: -1px; font-weight: 600; }
+  .calc .calc__tabs a[aria-current] { color: var(--color-text); border-color: var(--color-accent); }
+  .calc .calc__form { gap: var(--space-6); }
+  .calc fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: var(--space-3); }
+  .calc legend { font-family: var(--font-heading); font-weight: 600; font-size: 20px; color: var(--color-accent-700); padding: 0; margin-bottom: var(--space-2); }
+  .calc .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: var(--space-4); }
+  .calc .field { display: flex; flex-direction: column; gap: 6px; } .calc .field label { font-size: 14px; color: var(--color-neutral-700); }
+  .calc select.input { appearance: auto; background: var(--color-surface); color: var(--color-text); } .calc select.input option, .calc select.input optgroup { background: var(--color-surface); color: var(--color-text); }
+  .calc .rows { display: flex; flex-direction: column; gap: 8px; }
+  .calc .rows .row { display: grid; grid-template-columns: 1fr 100px 120px 120px 44px; gap: 8px; align-items: center; }
+  .calc .rows .row--head { font-size: 12px; color: var(--color-neutral-700); letter-spacing: .06em; text-transform: uppercase; } .calc .rows .row--head span { padding-left: 4px; }
+  .calc .rows .row .btn.del { padding: 8px 0; justify-content: center; }
+  @media (max-width: 720px) { .calc .rows .row { grid-template-columns: 1fr 1fr; } .calc .rows .row--head { display: none; } .calc .rows .row .ing { grid-column: 1 / -1; } }
+  .calc .calc__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; } .calc .calc__actions small { font-size: 12px; color: var(--color-neutral-700); max-width: 60ch; line-height: 1.45; }
+  .calc .calc__error { color: var(--color-accent-700); font-weight: 600; }
+  .calc .result { border-top: 1px solid var(--color-accent); padding-top: var(--space-6); display: flex; flex-direction: column; gap: var(--space-5); scroll-margin-top: 90px; }
+  .calc .result__head h2 { font-weight: 700; font-size: clamp(22px, 3vw, 32px); }
+  .calc .result__tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: var(--space-4); }
+  .calc .tile { border: 1px solid var(--color-divider); border-radius: var(--radius-md); padding: var(--space-4); display: flex; flex-direction: column; gap: 4px; }
+  .calc .tile--ok { border-color: #5ad38c; } .calc .tile--bad { border-color: var(--color-accent); }
+  .calc .tile__label { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--color-accent-700); }
+  .calc .tile__value { font-family: var(--font-heading); font-size: 34px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; } .calc .tile__value small { font-size: 14px; font-weight: 400; color: var(--color-neutral-700); }
+  .calc .tile__sub { font-size: 13px; color: var(--color-neutral-700); }
+  .calc .fix { font-size: 17px; line-height: 1.5; } .calc .fix .muted { color: var(--color-neutral-700); font-size: 14px; }
+  .calc .h3 { font-size: 15px; letter-spacing: .06em; text-transform: uppercase; color: var(--color-accent-700); margin: 0 0 12px; }
+  .calc .vals { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+  .calc .val { background: rgba(255,255,255,.04); border: 1px solid var(--color-divider); border-radius: var(--radius-md); padding: 10px 12px; font-size: 13px; } .calc .val b { display: block; font-size: 18px; } .calc .val small { color: var(--color-neutral-700); }
+  .calc .result__notes { display: flex; flex-direction: column; gap: var(--space-3); border-left: 2px solid var(--color-accent); padding-left: var(--space-4); line-height: 1.6; } .calc .result__notes:empty { display: none; }
+  .calc .calc__disclaimer { border-top: 1px solid var(--color-divider); padding-top: var(--space-6); } .calc .calc__disclaimer p { font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); max-width: 70ch; }
+  .calc .muted { color: var(--color-neutral-700); }
+</style>

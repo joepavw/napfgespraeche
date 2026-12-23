@@ -1,0 +1,141 @@
+---
+import Base from '../../layouts/Base.astro';
+const schema = [{ '@type': 'WebApplication', name: 'Etiketten-Check für Hunde- und Katzenfutter', description: 'Rechnet die Deklaration eines Fertigfutters in Energie, Kohlenhydratanteil (NfE), Trockensubstanz-Gehalte und Nährstoffe je 1.000 kcal um und vergleicht sie mit FEDIAF 2021 und NRC 2006.', applicationCategory: 'HealthApplication', operatingSystem: 'Web', isAccessibleForFree: true, inLanguage: 'de', offers: { '@type': 'Offer', price: 0, priceCurrency: 'EUR' }, provider: { '@id': 'https://napfgespraeche.de/#organization' } }];
+---
+<Base title="Etiketten-Check: Was steckt wirklich im Futter? – Napfgespräche" description="Deklaration eingeben, Wahrheit lesen: Der Etiketten-Check rechnet analytische Bestandteile und Zusatzstoffe in Energie, Kohlenhydratanteil, Trockenmasse und Nährstoffe je 1.000 kcal um – gegen FEDIAF 2021 und NRC 2006. Für Trocken- und Nassfutter, Hund und Katze." schema={schema}>
+<section class="section container calc">
+  <div class="calc__intro">
+    <div class="kicker">Rationsrechner · Baustein 3</div>
+    <h1 class="h-display">Etiketten-Check</h1>
+    <p>Auf der Packung stehen Prozente. Dein Tier frisst Kalorien. Der Etiketten-Check rechnet die Deklaration um – in Energie, in den Kohlenhydratanteil, den kein Hersteller hinschreibt, in Trockenmasse-Gehalte und in Nährstoffe je 1.000 kcal, verglichen mit FEDIAF 2021 und NRC 2006.</p>
+    <nav class="calc__tabs" aria-label="Rechner"><a href="/rechner">Energiebedarf</a><a href="/rechner/calcium">Calcium &amp; Phosphor</a><a href="/rechner/etikett" aria-current="page">Etiketten-Check</a><a href="/rechner/omega">Omega-3</a></nav>
+  </div>
+
+  <form id="f" class="card calc__form" novalidate>
+    <fieldset><legend>Tier</legend>
+      <div class="grid">
+        <div class="field"><label for="species">Tierart</label><select id="species" class="input"><option value="dog">Hund</option><option value="cat">Katze</option></select></div>
+        <div class="field"><label for="stage">Lebensphase</label><select id="stage" class="input"><option value="adult">Erwachsen</option><option value="growth_early">Wachstum bis 14 Wochen</option><option value="growth_late">Wachstum ab 14 Wochen</option><option value="repro">Trächtig / säugend</option></select></div>
+        <div class="field"><label for="kcal">Energiebedarf (kcal/Tag, optional)</label><input id="kcal" class="input" type="number" min="50" max="8000" placeholder="aus dem Energierechner" /><small>Für die Tagesmenge in Gramm. <a href="/rechner">Energierechner</a></small></div>
+      </div>
+    </fieldset>
+
+    <fieldset><legend>Analytische Bestandteile (%)</legend>
+      <div class="grid g5">
+        <div class="field"><label for="moist">Feuchtigkeit</label><input id="moist" class="input" type="number" min="0" max="95" step="0.1" placeholder="Trocken ≈ 10" /></div>
+        <div class="field"><label for="cp">Rohprotein</label><input id="cp" class="input" type="number" min="0" max="100" step="0.1" /></div>
+        <div class="field"><label for="cf">Rohfett</label><input id="cf" class="input" type="number" min="0" max="100" step="0.1" /></div>
+        <div class="field"><label for="cfib">Rohfaser</label><input id="cfib" class="input" type="number" min="0" max="50" step="0.1" /></div>
+        <div class="field"><label for="ash">Rohasche</label><input id="ash" class="input" type="number" min="0" max="30" step="0.1" /></div>
+      </div>
+      <div class="grid g5">
+        <div class="field"><label for="ca">Calcium (%)</label><input id="ca" class="input" type="number" min="0" step="0.01" /></div>
+        <div class="field"><label for="p">Phosphor (%)</label><input id="p" class="input" type="number" min="0" step="0.01" /></div>
+        <div class="field"><label for="na">Natrium (%)</label><input id="na" class="input" type="number" min="0" step="0.01" /></div>
+        <div class="field"><label for="mg">Magnesium (%)</label><input id="mg" class="input" type="number" min="0" step="0.01" /></div>
+        <div class="field"><label for="taurin">Taurin (%)</label><input id="taurin" class="input" type="number" min="0" step="0.01" /></div>
+        <div class="field"><label for="omega3">Omega-3 (%)</label><input id="omega3" class="input" type="number" min="0" step="0.01" /></div>
+        <div class="field"><label for="omega6">Omega-6 (%)</label><input id="omega6" class="input" type="number" min="0" step="0.01" /></div>
+      </div>
+      <small class="muted">Feuchtigkeit fehlt bei Trockenfutter oft – dann 10 % eintragen. Alles außer den fünf Pflichtangaben ist optional; nicht deklarierte Werte bleiben leer.</small>
+    </fieldset>
+
+    <fieldset><legend>Ernährungsphysiologische Zusatzstoffe (je kg)</legend>
+      <div class="grid g5">
+        <div class="field"><label for="vitD">Vitamin D3 (IE/kg)</label><input id="vitD" class="input" type="number" min="0" /></div>
+        <div class="field"><label for="vitE">Vitamin E (mg/kg)</label><input id="vitE" class="input" type="number" min="0" /></div>
+        <div class="field"><label for="zn">Zink (mg/kg)</label><input id="zn" class="input" type="number" min="0" /></div>
+        <div class="field"><label for="cu">Kupfer (mg/kg)</label><input id="cu" class="input" type="number" min="0" /></div>
+        <div class="field"><label for="iod">Jod (mg/kg)</label><input id="iod" class="input" type="number" min="0" /></div>
+      </div>
+      <small class="muted">Nur Zusatzstoffe, nicht der natürliche Gehalt – deshalb liegen Jod, Zink und Kupfer in Wahrheit etwas höher als hier gerechnet.</small>
+    </fieldset>
+
+    <div class="calc__actions"><button class="btn btn-primary" type="submit">Etikett prüfen</button><button class="btn" type="reset">Zurücksetzen</button></div>
+    <p id="err" class="calc__error" role="alert" hidden></p>
+  </form>
+
+  <section id="out" class="result" aria-live="polite" hidden>
+    <div class="result__head"><div class="kicker">Ergebnis</div><h2 id="r-h">Das steckt drin</h2></div>
+    <div class="result__tiles">
+      <div class="tile"><div class="tile__label">Energie</div><div class="tile__value"><span id="r-kcal">–</span> <small>kcal/100 g</small></div><div class="tile__sub" id="r-g"></div></div>
+      <div class="tile" id="t-nfe"><div class="tile__label">Kohlenhydrate (NfE)</div><div class="tile__value"><span id="r-nfe">–</span> <small>% der Energie</small></div><div class="tile__sub" id="r-nfe-sub"></div></div>
+      <div class="tile"><div class="tile__label">Energie aus Protein · Fett</div><div class="tile__value"><span id="r-pf">–</span></div><div class="tile__sub">Fleischfresser-Profil: Fett und Protein tragen, Kohlenhydrate füllen</div></div>
+    </div>
+    <div class="card"><h3 class="h3">In der Trockenmasse (<span id="r-dm"></span> % TS)</h3><div class="bars" id="bars"></div></div>
+    <div class="card"><h3 class="h3">Nährstoffe je 1.000 kcal – gegen FEDIAF 2021</h3>
+      <table class="t"><thead><tr><th>Nährstoff</th><th>deklariert</th><th>je 1.000 kcal</th><th>FEDIAF min</th><th>max</th><th>NRC</th><th>Bewertung</th></tr></thead><tbody id="rows"></tbody></table>
+      <small class="muted">Minimum = FEDIAF 2021 für die gewählte Lebensphase; Maximum = EU-Höchstgehalt für Zusatzstoffe je kg Futter bzw. FEDIAF je 1.000 kcal. NRC 2006 = Recommended Allowance. „–“ = nicht deklariert oder kein Bedarfswert.</small></div>
+    <div id="flags" class="result__notes"></div>
+  </section>
+
+  <div class="calc__disclaimer">
+    <p>Der Etiketten-Check rechnet mit den modifizierten Atwater-Faktoren (3,5 / 8,5 / 3,5 kcal je g Protein, Fett, NfE) und vergleicht mit FEDIAF 2021 bzw. NRC 2006. Er bewertet nur, was deklariert ist – die Qualität der Zutaten, Verdaulichkeit und Verarbeitung sieht er nicht. Bei Fragen zu einem konkreten Futter oder einem kranken Tier: <a href="/termin?l=rationscheck">Rationscheck</a>.</p>
+  </div>
+</section>
+</Base>
+
+<script>
+  import { evaluateLabel, type Stage } from '../../lib/etikett';
+  const $ = (id: string) => document.getElementById(id) as any;
+  const n = (id: string) => { const v = $(id).value; return v === '' ? undefined : Number(v); };
+  const f = (x: number | null | undefined, d = 2) => x == null ? '–' : new Intl.NumberFormat('de-DE', { maximumFractionDigits: d }).format(x);
+  try { const k = sessionStorage.getItem('napf-kcal'); if (k) $('kcal').value = k; } catch {}
+  $('f').addEventListener('submit', (e: Event) => {
+    e.preventDefault(); const err = $('err'); err.hidden = true;
+    const req = ['moist', 'cp', 'cf', 'cfib', 'ash']; if (req.some((k) => n(k) == null)) { err.textContent = 'Bitte die fünf analytischen Bestandteile eintragen (Feuchtigkeit, Rohprotein, Rohfett, Rohfaser, Rohasche).'; err.hidden = false; return; }
+    const kg = (id: string) => { const v = n(id); return v == null ? undefined : v / 10; }; // je kg → je 100 g
+    const vitD = n('vitD'); // IE/kg → µg/100 g (1 µg = 40 IE)
+    const r = evaluateLabel($('species').value, $('stage').value as Stage, { moist: n('moist')!, cp: n('cp')!, cf: n('cf')!, cfib: n('cfib')!, ash: n('ash')!, ca: n('ca'), p: n('p'), na: n('na'), mg: n('mg'), taurin: n('taurin'), omega3: n('omega3'), omega6: n('omega6'), vitD: vitD == null ? undefined : vitD / 40 / 10, vitE: kg('vitE'), zn: kg('zn'), cu: kg('cu'), iod: kg('iod') }, n('kcal'));
+    if ('error' in r) { err.textContent = r.error; err.hidden = false; return; }
+    $('r-kcal').textContent = f(r.kcal100, 0); $('r-g').textContent = r.gramsPerDay ? `≈ ${f(r.gramsPerDay, 0)} g/Tag für ${f(n('kcal'), 0)} kcal` : 'Energiebedarf eintragen → Tagesmenge';
+    $('r-nfe').textContent = f(r.energyShare.nfe, 0); $('t-nfe').className = 'tile ' + (r.energyShare.nfe > 30 ? 'tile--bad' : 'tile--ok'); $('r-nfe-sub').textContent = `${f(r.nfe, 1)} g je 100 g · ${f(r.dmPct.nfe, 0)} % der Trockenmasse`;
+    $('r-pf').textContent = `${f(r.energyShare.protein, 0)} % · ${f(r.energyShare.fat, 0)} %`;
+    $('r-dm').textContent = f(r.dm, 0);
+    const B = [['Protein', r.dmPct.protein], ['Fett', r.dmPct.fat], ['NfE', r.dmPct.nfe], ['Rohfaser', r.dmPct.fiber], ['Rohasche', r.dmPct.ash]] as [string, number][];
+    $('bars').innerHTML = B.map(([l, v]) => `<div class="bar"><span>${l}</span><i style="width:${Math.min(100, v)}%"></i><b>${f(v, 1)} %</b></div>`).join('');
+    const badge = (s: string) => s === 'ok' ? '<span class="pill pill--ok">im Rahmen</span>' : s === 'low' ? '<span class="pill pill--bad">unter Minimum</span>' : s === 'high' ? '<span class="pill pill--bad">über Maximum</span>' : '<span class="pill">–</span>';
+    $('rows').innerHTML = r.lines.map((l) => `<tr><td>${l.label}${l.note ? `<br><small class="muted">${l.note}</small>` : ''}</td><td>${l.value == null ? '–' : f(l.value, 2) + ' ' + l.unit + '/100 g'}</td><td><b>${l.per1000 == null ? '–' : f(l.per1000, 2) + ' ' + l.unit}</b></td><td>${l.min == null ? '–' : f(l.min, 2)}</td><td>${l.maxLabel ?? (l.max == null ? '–' : f(l.max, 2))}</td><td>${l.nrc == null ? '–' : f(l.nrc, 2)}</td><td>${badge(l.status)}</td></tr>`).join('');
+    $('flags').innerHTML = r.flags.map((x) => `<p>${x}</p>`).join('');
+    const o = $('out'); o.hidden = false; o.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+</script>
+
+<style is:global>
+.calc { max-width: 960px; display: flex; flex-direction: column; gap: var(--space-8); }
+.calc__intro { max-width: 680px; } .calc__intro .kicker { margin-bottom: var(--space-2); } .calc__intro p { margin-top: var(--space-3); font-size: 17px; line-height: 1.6; }
+.calc__tabs { display: flex; gap: 6px; margin-top: var(--space-5); border-bottom: 1px solid var(--color-divider); flex-wrap: wrap; }
+.calc__tabs a { padding: 10px 14px; text-decoration: none; color: var(--color-neutral-700); border-bottom: 2px solid transparent; margin-bottom: -1px; font-weight: 600; }
+.calc__tabs a[aria-current] { color: var(--color-text); border-color: var(--color-accent); }
+.calc__form { gap: var(--space-6); }
+.calc fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: var(--space-3); }
+.calc legend { font-family: var(--font-heading); font-weight: 600; font-size: 20px; color: var(--color-accent-700); padding: 0; margin-bottom: var(--space-2); }
+.calc .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: var(--space-4); }
+.calc .grid.g5 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); }
+.calc .field { display: flex; flex-direction: column; gap: 6px; } .calc .field label { font-size: 14px; color: var(--color-neutral-700); } .calc .field small { font-size: 12px; color: var(--color-neutral-700); }
+.calc select.input { appearance: auto; background: var(--color-surface); color: var(--color-text); } .calc select.input option { background: var(--color-surface); color: var(--color-text); }
+.calc fieldset > small { font-size: 12px; color: var(--color-neutral-700); line-height: 1.45; }
+.calc__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); } .calc__error { color: var(--color-accent-700); font-weight: 600; }
+.calc .result { border-top: 1px solid var(--color-accent); padding-top: var(--space-6); display: flex; flex-direction: column; gap: var(--space-5); scroll-margin-top: 90px; }
+.calc .result__head h2 { font-weight: 700; font-size: clamp(22px, 3vw, 32px); }
+.calc .result__tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: var(--space-4); }
+.calc .tile { border: 1px solid var(--color-divider); border-radius: var(--radius-md); padding: var(--space-4); display: flex; flex-direction: column; gap: 4px; }
+.calc .tile--ok { border-color: #5ad38c; } .calc .tile--bad { border-color: var(--color-accent); }
+.calc .tile__label { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--color-accent-700); }
+.calc .tile__value { font-family: var(--font-heading); font-size: 34px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; } .calc .tile__value small { font-size: 14px; font-weight: 400; color: var(--color-neutral-700); }
+.calc .tile__sub { font-size: 13px; color: var(--color-neutral-700); }
+.calc .h3 { font-size: 15px; letter-spacing: .06em; text-transform: uppercase; color: var(--color-accent-700); margin: 0 0 12px; }
+.calc .bars { display: flex; flex-direction: column; gap: 8px; }
+.calc .bar { display: grid; grid-template-columns: 90px 1fr 70px; gap: 10px; align-items: center; font-size: 14px; }
+.calc .bar i { display: block; height: 12px; border-radius: 6px; background: var(--color-accent); opacity: .85; }
+.calc .bar b { text-align: right; font-variant-numeric: tabular-nums; }
+.calc .t { width: 100%; border-collapse: collapse; font-size: 14px; } .calc .t th, .calc .t td { text-align: left; padding: 8px 8px; border-bottom: 1px solid var(--color-divider); vertical-align: top; }
+.calc .t th { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--color-neutral-700); }
+.calc .t small { font-size: 12px; }
+.calc .pill { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12px; border: 1px solid var(--color-divider); white-space: nowrap; }
+.calc .pill--ok { color: #5ad38c; border-color: rgba(90,211,140,.5); } .calc .pill--bad { color: var(--color-accent-700); border-color: var(--color-accent); }
+.calc .result__notes { display: flex; flex-direction: column; gap: var(--space-3); border-left: 2px solid var(--color-accent); padding-left: var(--space-4); line-height: 1.6; } .calc .result__notes:empty { display: none; }
+.calc__disclaimer { border-top: 1px solid var(--color-divider); padding-top: var(--space-6); } .calc__disclaimer p { font-size: 14px; line-height: 1.6; color: var(--color-neutral-700); max-width: 70ch; }
+.calc .muted { color: var(--color-neutral-700); }
+  @media (max-width: 720px) { .calc .t thead { display: none } .calc .t td { display: block border: 0 padding: 2px 0 } .calc .t tr { display: block border-bottom: 1px solid var(--color-divider) padding: 8px 0 } }
+</style>
