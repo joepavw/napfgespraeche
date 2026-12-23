@@ -164,17 +164,19 @@ const questions = [
       <div>
         <p class="eyebrow">Die Community entsteht</p>
         <h2>Sei dabei, wenn wir starten.</h2>
-        <p>Du möchtest mehr erfahren? Die geplante Interessenliste soll dich unverbindlich informieren, sobald der Start und die Konditionen feststehen.</p>
-        <p class="microcopy">Noch keine verbindliche Anmeldung, kein Kauf und keine Zahlung.</p>
+        <p>Trag dich ein – wir sagen dir Bescheid, sobald Start und Konditionen feststehen.</p>
+        <p class="microcopy">Unverbindlich: keine Anmeldung, kein Kauf, keine Zahlung.</p>
       </div>
       <div class="join-card">
         <h3>Unverbindliche Interessenliste</h3>
-        <p class="preview-notice"><strong>Formularvorschau:</strong> Bitte verwende nur eine Testadresse. Wir erheben und speichern hier noch keine Daten.</p>
-        <form id="community-form">
-          <label for="community-email">E-Mail-Adresse (Testadresse)</label>
-          <input id="community-email" class="input" type="email" placeholder="beispiel@example.org" required autocomplete="off" />
-          <label class="consent"><input type="checkbox" required /><span>Ich möchte in der späteren Live-Version Informationen zum Community-Start erhalten.</span></label>
-          <button type="submit" class="action action-primary">Interesse vormerken (Test)</button>
+        <form id="community-form" novalidate>
+          <label for="community-name">Vorname (optional)</label>
+          <input id="community-name" class="input" type="text" placeholder="z. B. Anna" autocomplete="given-name" />
+          <label for="community-email">E-Mail-Adresse</label>
+          <input id="community-email" class="input" type="email" placeholder="du@beispiel.de" required autocomplete="email" />
+          <label class="consent"><input id="community-consent" type="checkbox" required /><span>Ich möchte per E-Mail erfahren, wann die Community startet und was sie kostet. Meine Angaben werden dafür gespeichert; Abmeldung jederzeit per Mail an podcast@napfgespraeche.de. <a href="/datenschutz">Datenschutz</a></span></label>
+          <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px" />
+          <button type="submit" class="action action-primary">Interesse vormerken</button>
         </form>
         <p id="community-result" class="result" role="status" hidden></p>
       </div>
@@ -200,13 +202,26 @@ const questions = [
   });
   const form = document.getElementById('community-form') as HTMLFormElement | null;
   const result = document.getElementById('community-result');
-  form?.addEventListener('submit', (event) => {
+  const started = Math.floor(Date.now() / 1000);
+  form?.addEventListener('submit', async (event) => {
     event.preventDefault();
-    form.reset();
-    if (result) {
-      result.hidden = false;
-      result.textContent = 'Das Formular wurde erfolgreich getestet. Es wurde keine E-Mail verschickt und du wurdest nicht in eine Liste eingetragen.';
-    }
+    if (!result) return;
+    const email = (document.getElementById('community-email') as HTMLInputElement).value.trim();
+    const name = (document.getElementById('community-name') as HTMLInputElement).value.trim();
+    const consent = (document.getElementById('community-consent') as HTMLInputElement).checked;
+    const honey = (form.querySelector('input[name="website"]') as HTMLInputElement).value;
+    result.hidden = false;
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { result.textContent = 'Bitte eine gültige E-Mail-Adresse eintragen.'; return; }
+    if (!consent) { result.textContent = 'Bitte bestätige, dass wir dich zum Community-Start informieren dürfen.'; return; }
+    result.textContent = 'Wird eingetragen …';
+    const btn = form.querySelector('button[type=submit]') as HTMLButtonElement; btn.disabled = true;
+    try {
+      const res = await fetch('/kontakt.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: name || 'Community-Interessent:in', email, topic: 'Community-Interessenliste', message: `Bitte in die Interessenliste der Community aufnehmen.\nE-Mail: ${email}${name ? `\nVorname: ${name}` : ''}\nEinwilligung: ja (Infos zu Start und Konditionen)`, consent: true, website: honey, t: started }) });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.ok) { form.reset(); result.textContent = 'Danke – du stehst auf der Liste. Wir melden uns, sobald Start und Konditionen feststehen.'; }
+      else result.textContent = data.error || 'Das hat nicht geklappt. Schreib uns kurz an podcast@napfgespraeche.de.';
+    } catch { result.textContent = 'Keine Verbindung. Bitte später noch einmal versuchen oder an podcast@napfgespraeche.de schreiben.'; }
+    finally { btn.disabled = false; }
   });
 </script>
 
