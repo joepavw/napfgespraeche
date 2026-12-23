@@ -117,3 +117,8 @@ img { display: block; max-width: 100%; }
   position: absolute; width: 1px; height: 1px; overflow: hidden;
   clip: rect(0 0 0 0); white-space: nowrap;
 }
+
+/* Kopierschutz: keine Textauswahl außerhalb von Formularfeldern (nicht in der Praxis-App) */
+body:not(.app-body) { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+body:not(.app-body) input, body:not(.app-body) textarea, body:not(.app-body) select, body:not(.app-body) [contenteditable="true"] { -webkit-user-select: text; user-select: text; }
+body:not(.app-body) img, body:not(.app-body) video { -webkit-user-drag: none; pointer-events: auto; }

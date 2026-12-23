@@ -216,6 +216,24 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
       <span>© {new Date().getFullYear()} Napfgespräche · Beuteküche</span>
       <div><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></div>
     </footer>
+    <!-- Kopierschutz: Textauswahl, Kopieren, Rechtsklick und Bild-Drag unterbunden; Formularfelder bleiben frei. -->
+    <script is:inline>
+      (() => {
+        if (location.pathname.startsWith('/app')) return;
+        const editable = (el) => !!el && !!el.closest && !!el.closest('input, textarea, select, [contenteditable="true"]');
+        const notice = () => `© Napfgespräche – dieser Inhalt ist urheberrechtlich geschützt. Quelle: ${location.href}`;
+        document.addEventListener('copy', (e) => { if (editable(e.target)) return; e.preventDefault(); try { e.clipboardData.setData('text/plain', notice()); } catch {} });
+        document.addEventListener('cut', (e) => { if (!editable(e.target)) e.preventDefault(); });
+        document.addEventListener('contextmenu', (e) => { if (!editable(e.target)) e.preventDefault(); });
+        document.addEventListener('dragstart', (e) => { if (!editable(e.target)) e.preventDefault(); });
+        document.addEventListener('keydown', (e) => {
+          const k = e.key.toLowerCase();
+          if ((e.ctrlKey || e.metaKey) && (k === 's' || k === 'u' || k === 'p' || (k === 'a' && !editable(e.target)))) e.preventDefault();
+          if ((e.ctrlKey || e.metaKey) && e.shiftKey && (k === 'i' || k === 'j' || k === 'c')) e.preventDefault();
+          if (k === 'f12') e.preventDefault();
+        });
+      })();
+    </script>
   </body>
 </html>
 
