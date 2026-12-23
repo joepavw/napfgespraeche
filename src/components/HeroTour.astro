@@ -36,7 +36,7 @@
       <div class="pill a d1"><span class="dot"></span>Frag die Napfgespräche</div>
       <div class="cursor s3cursor"></div>
       <div class="chat">
-        <div class="ch"><img src="/images/logo.png" alt="" width="20" height="20">Napfgespräche Bot</div>
+        <div class="ch"><img src="/images/logo.png" alt="" width="20" height="20">Napfgespräche Wissensassistent</div>
         <div class="body">
           <div class="bub bot">Hallo! Stell mir deine Frage zu den Sendungen.</div>
           <div class="bub me" id="q"></div>
@@ -52,7 +52,7 @@
         <p class="p a d3">Der Assistent antwortet mit dem, was Joe und Sabine in den Folgen erklärt haben – und nennt die Folge.</p>
       </div>
       <div class="chat">
-        <div class="ch"><img src="/images/logo.png" alt="" width="20" height="20">Napfgespräche Bot</div>
+        <div class="ch"><img src="/images/logo.png" alt="" width="20" height="20">Napfgespräche Wissensassistent</div>
         <div class="body">
           <div class="bub me">Warum ist Ca : P beim Welpen so wichtig?</div>
           <div class="bub bot typing" id="typing"><i></i><i></i><i></i></div>
@@ -61,10 +61,32 @@
       </div>
     </section>
 
+
+    <!-- Szene 5: Wissen & Folgen -->
+    <section class="scene s5w" data-dur="9500">
+      <div class="guide">
+        <div class="tkicker a d1">Schritt 4 · Nachlesen und nachhören</div>
+        <h2 class="a d2" style="font-size:clamp(16px,2.6cqw,30px)">Zu jeder Folge ein <em>Fachartikel</em> – mit Faktencheck und Erklärvideo</h2>
+        <p class="p a d3">Und jede Sendung hat ihre eigene Seite mit Player, Shownotes und vollständigem Transkript zum Nachlesen.</p>
+      </div>
+      <div class="wcards">
+        <div class="wcard a d2">
+          <div class="wvid"><span>▶</span><em>Erklärvideo · 3 Min.</em></div>
+          <b>Calcium-Phosphor-Verhältnis: Warum die Menge vor dem Verhältnis kommt</b>
+          <div class="wmeta"><span>✓ Faktencheck</span><span>✓ Quellen</span><span>✓ FAQ</span></div>
+        </div>
+        <div class="wcard a d4">
+          <div class="wkick">Folge #104 · Transkript</div>
+          <p class="wtr">„… entscheidend ist die gesamte Tagesration mit Calcium <i>und</i> Phosphor. Bei Fertigfutter wird das vorab gerechnet, beim Barfen liegt es bei uns …“</p>
+          <div class="wmeta"><span>Player</span><span>Shownotes</span><span>3.400 Wörter</span></div>
+        </div>
+      </div>
+    </section>
+
     <!-- Szene 5: Darm-Kompass -->
     <section class="scene s5k" data-dur="9000">
       <div class="guide">
-        <div class="tkicker a d1">Schritt 4 · Darm-Kompass</div>
+        <div class="tkicker a d1">Schritt 5 · Darm-Kompass</div>
         <h2 class="a d2" style="font-size:clamp(16px,2.6cqw,30px)">Vom Symptom zur <em>richtigen Folge</em></h2>
         <p class="p a d3">Anzeichen anklicken – der Kompass zeigt mögliche Darmprobleme, Folgeerkrankungen und die Sendungen dazu.</p>
       </div>
@@ -80,24 +102,40 @@
       </div>
     </section>
 
-    <!-- Szene 6: Rechner & Termin -->
-    <section class="scene s5 s6" data-dur="9000">
-      <div class="tkicker a d1">Schritt 5 · Rechnen und buchen</div>
-      <h2 class="a d1" style="font-size:clamp(16px,2.6cqw,30px)">Vom Wissen zur <em>konkreten Zahl</em></h2>
+
+    <!-- Szene 7: Fünf Rechner -->
+    <section class="scene s5 s7" data-dur="10000">
+      <div class="tkicker a d1">Schritt 6 · Fünf Rechner</div>
+      <h2 class="a d1" style="font-size:clamp(16px,2.6cqw,30px)">Vom Wissen zur <em>konkreten Zahl</em> – nach NRC &amp; FEDIAF</h2>
+      <div class="rgrid">
+        <div class="rcard a d2"><h4>Energiebedarf</h4><div class="rval"><b>1.040</b> kcal/Tag · <b>281</b> g</div></div>
+        <div class="rcard a d3"><h4>Calcium &amp; Phosphor</h4><div class="rval">Ca:P <b>1,14 : 1</b> → <b>3,4 g</b> Eierschale</div></div>
+        <div class="rcard a d3"><h4>Etiketten-Check</h4><div class="rval"><b>45 %</b> Energie aus Kohlenhydraten</div></div>
+        <div class="rcard a d4"><h4>Omega-3</h4><div class="rval">ω-3:ω-6 <b>1 : 5,3</b> → <b>+3 g</b> Lachsöl</div></div>
+        <div class="rcard rwide a d5"><h4>BARF- &amp; Kochrechner <small>· 40+ Nährstoffe aus dem BLS 4.0</small></h4>
+          <div class="ampel"><span class="ok">Protein</span><span class="ok">Calcium</span><span class="ok">Zink</span><span class="bad">Jod 16 %</span><span class="low">Vit. E 88 %</span><span class="ok">EPA+DHA</span></div>
+          <div class="rfix">Es fehlt Jod → <b>Seealgenmehl</b> oder <b>Barfer's Best</b></div></div>
+      </div>
+    </section>
+
+    <!-- Szene 8: Beratung -->
+    <section class="scene s5 s8" data-dur="8000">
+      <div class="tkicker a d1">Schritt 7 · Persönlich weiter</div>
+      <h2 class="a d1" style="font-size:clamp(16px,2.6cqw,30px)">Wo es <em>individuell</em> wird, übernehmen Joe und Sabine</h2>
       <div class="tcards">
         <div class="tcard a d2">
-          <h4>Rationsrechner</h4>
-          <p class="p">Gewicht, Rasse, Aktivität, Kastration – nach NRC &amp; FEDIAF.</p>
-          <div class="tile"><div>Energiebedarf<b>1.040</b>kcal/Tag</div><div>Futtermenge<b>281</b>g/Tag</div></div>
+          <h4>Rationscheck</h4>
+          <p class="p">Deine Ration, einmal komplett durchgerechnet – mit Rückmeldung in Klartext.</p>
+          <div class="tile"><div>Dauer<b>30</b>Minuten</div><div>Preis<b>69 €</b>einmalig</div></div>
         </div>
         <div class="tcard a d3">
-          <h4>Darm-Kompass</h4>
-          <p class="p">Anzeichen anklicken, Vermutung bekommen.</p>
-          <div class="kmini"><span>✓ explosiver Durchfall</span><span>✓ Heißhunger</span><b>→ Vermutung: SIBO &amp; BAM</b><em>Folgen #67 · #68 · #70</em></div>
+          <h4>Ernährungsberatung</h4>
+          <p class="p">Anamnese, Befunde, Plan in drei Schritten – für Hund und Katze.</p>
+          <div class="kmini"><span>✓ Anamnese</span><span>✓ Befunde</span><b>→ Futterplan mit Rechenweg</b><em>als PDF</em></div>
         </div>
         <div class="tcard a d4">
-          <h4>Beratungstermin</h4>
-          <p class="p">Termin online wählen, Bestätigung sofort.</p>
+          <h4>Termin online</h4>
+          <p class="p">Zeit wählen, Bestätigung sofort.</p>
           <div class="cal"><span>Mo</span><span>Di</span><span>Mi</span><span>Do</span><span>Fr</span><span>Sa</span><span>So</span><span>1</span><span class="free">2</span><span>3</span><span class="free">4</span><span class="pick">5</span><span>6</span><span>7</span></div>
         </div>
       </div>
@@ -108,7 +146,7 @@
       <div>
         <img class="logo a d1" src="/images/logo.png" alt="Napfgespräche-Logo">
         <h2 class="a d2">Hören. Fragen. <em>Verstehen.</em></h2>
-        <p class="p a d3" style="margin-top:10px">Hören → Fragen → Antwort mit Folgenbezug → Darm-Kompass → Rechner → Beratung</p>
+        <p class="p a d3" style="margin-top:10px">Hören → Fragen → Nachlesen → Darm-Kompass → Rechner → Beratung</p>
         <div class="tbtn a d4" style="margin-top:18px">napfgespraeche.de</div>
       </div>
     </section>
@@ -132,8 +170,10 @@
     'Schritt 1: Die aktuelle Folge liegt auf der Startseite – hören, Themen lesen.',
     'Schritt 2: Unten rechts „Frag die Napfgespräche“ anklicken und die Frage eintippen.',
     'Schritt 3: Die Antwort kommt aus den Sendungen – mit Angabe der Folge.',
-    'Schritt 4: Darm-Kompass – Anzeichen anklicken, Einordnung und passende Folgen bekommen.',
-    'Schritt 5: Rationsrechner für die Zahl, Terminbuchung für die persönliche Beratung.',
+    'Schritt 4: Zu jeder Folge ein Fachartikel mit Faktencheck und Erklärvideo – und die Folgenseite mit Transkript.',
+    'Schritt 5: Darm-Kompass – Anzeichen anklicken, Einordnung und passende Folgen bekommen.',
+    'Schritt 6: Fünf Rechner – Energiebedarf, Calcium & Phosphor, Etiketten-Check, Omega-3, BARF & Kochen.',
+    'Schritt 7: Rationscheck, Ernährungsberatung und Terminbuchung für alles, was individuell ist.',
     'Hören. Fragen. Verstehen.'
   ];
   const prog = document.getElementById('prog');
@@ -218,13 +258,13 @@
 @keyframes blink{50%{opacity:.2}}
 /* Steuerung */
 .tour .ctrl{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.tour .s6 .tcards{grid-template-columns:repeat(3,1fr);gap:8px}
-.tour .s6 .tcard{padding:clamp(8px,1.4cqw,14px);gap:5px}
-.tour .s6 .tcard h4{font-size:clamp(11px,1.6cqw,16px)}
-.tour .s6 .tcard .p{font-size:clamp(9px,1.15cqw,12px);line-height:1.35}
-.tour .s6 .tile div{padding:6px}
-.tour .s6 .cal span{font-size:clamp(7px,.9cqw,9px)}
-@container (max-width: 640px){.tour .s6 .tcard .p{display:none}}
+.tour .s6 .tcards,.tour .s8 .tcards{grid-template-columns:repeat(3,1fr);gap:8px}
+.tour .s6 .tcard,.tour .s8 .tcard{padding:clamp(8px,1.4cqw,14px);gap:5px}
+.tour .s6 .tcard h4,.tour .s8 .tcard h4{font-size:clamp(11px,1.6cqw,16px)}
+.tour .s6 .tcard .p,.tour .s8 .tcard .p{font-size:clamp(9px,1.15cqw,12px);line-height:1.35}
+.tour .s6 .tile div,.tour .s8 .tile div{padding:6px}
+.tour .s6 .cal span,.tour .s8 .cal span{font-size:clamp(7px,.9cqw,9px)}
+@container (max-width: 640px){.tour .s6 .tcard .p,.tour .s8 .tcard .p{display:none}}
 
 .tour .kmini{display:flex;flex-direction:column;gap:3px;margin-top:4px;background:var(--bg);border-radius:6px;padding:8px;font-size:clamp(9px,1.1cqw,11px);color:var(--muted)}
 .tour .kmini b{color:var(--accent);font-size:clamp(10px,1.3cqw,13px);margin-top:2px}
@@ -240,10 +280,10 @@
   .tour .s3,.tour .s4,.tour .s5k{grid-template-columns:1fr;align-items:start;align-content:start;gap:10px}
   .tour .chat{max-width:none;justify-self:stretch}
   .tour .s3 .pill{bottom:14px;right:14px}
-  .tour .s6 .tcards{grid-template-columns:1fr 1fr;gap:6px}
-  .tour .s6 .tcard:nth-child(3){grid-column:1 / -1}
-  .tour .s6 .tcard .p{display:none}
-  .tour .s6 .cal{display:none}
+  .tour .s6 .tcards,.tour .s8 .tcards{grid-template-columns:1fr 1fr;gap:6px}
+  .tour .s6 .tcard:nth-child(3),.tour .s8 .tcard:nth-child(3){grid-column:1 / -1}
+  .tour .s6 .tcard .p,.tour .s8 .tcard .p{display:none}
+  .tour .s6 .cal,.tour .s8 .cal{display:none}
   .tour h2{font-size:clamp(16px,5cqw,22px)!important}
   .tour .p{font-size:12px}
   .tour .tkicker{font-size:10px;letter-spacing:.1em}
@@ -316,6 +356,41 @@
 .tour .ctrl button{padding:6px 12px;min-height:36px;font-size:14px}
 .tour .cap{font-size:13px}
 .tour .prog{min-width:120px}
+
+/* Wissen & Folgen */
+.tour .s5w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,3cqw,28px);align-items:center}
+.tour .s5w .guide{display:flex;flex-direction:column;gap:10px}
+.tour .wcards{display:flex;flex-direction:column;gap:10px}
+.tour .wcard{background:#141316;border:1px solid var(--line);border-radius:12px;padding:clamp(10px,1.6cqw,14px);display:flex;flex-direction:column;gap:6px;font-size:clamp(10px,1.3cqw,13px)}
+.tour .wcard b{font-size:clamp(11px,1.5cqw,15px);line-height:1.25}
+.tour .wvid{aspect-ratio:16/5;border-radius:8px;background:linear-gradient(135deg,#222c36,#171f27);display:flex;align-items:center;justify-content:center;gap:10px;color:#fff}
+.tour .wvid span{width:28px;height:28px;border-radius:50%;background:var(--accent);display:grid;place-items:center;font-size:12px}
+.tour .wvid em{font-style:normal;color:var(--muted);font-size:clamp(9px,1.2cqw,12px)}
+.tour .wkick{color:var(--accent2);font-size:clamp(9px,1.2cqw,11px);letter-spacing:.1em;text-transform:uppercase}
+.tour .wtr{margin:0;color:var(--muted);line-height:1.45;font-style:italic}
+.tour .wtr i{font-style:normal;color:var(--text)}
+.tour .wmeta{display:flex;flex-wrap:wrap;gap:4px}
+.tour .wmeta span{border:1px solid var(--line);border-radius:999px;padding:2px 8px;font-size:clamp(9px,1.1cqw,11px);color:var(--muted)}
+/* Fünf Rechner */
+.tour .rgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.tour .rcard{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:clamp(8px,1.4cqw,12px);display:flex;flex-direction:column;gap:6px}
+.tour .rcard h4{margin:0;font-size:clamp(10px,1.5cqw,15px)}
+.tour .rcard h4 small{font-weight:400;color:var(--muted);font-size:clamp(9px,1.1cqw,12px)}
+.tour .rval{font-size:clamp(9px,1.2cqw,12px);color:var(--muted);line-height:1.4}
+.tour .rval b{color:var(--accent);font-size:clamp(11px,1.6cqw,16px)}
+.tour .rwide{grid-column:1 / -1;border-color:var(--accent)}
+.tour .ampel{display:flex;flex-wrap:wrap;gap:5px}
+.tour .ampel span{border-radius:999px;padding:3px 9px;font-size:clamp(9px,1.1cqw,11px);background:var(--bg);border:1px solid #5ad38c;color:#5ad38c}
+.tour .ampel span.bad{border-color:var(--accent);color:var(--accent2)}
+.tour .ampel span.low{border-color:#f3c44c;color:#f3c44c}
+.tour .rfix{font-size:clamp(10px,1.3cqw,13px);color:var(--muted)}
+.tour .rfix b{color:var(--text)}
+@container (max-width: 560px){
+  .tour .s5w{grid-template-columns:1fr;align-content:start;gap:10px}
+  .tour .s5w .wcard:first-child .wvid{display:none}
+  .tour .rgrid{grid-template-columns:1fr 1fr;gap:6px}
+  .tour .rcard .rval{font-size:10px}
+}
 @media (prefers-reduced-motion:reduce){.tour *,.tour *::before,.tour *::after{animation:none!important;transition:none!important}}
 .tour .s5k{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,3cqw,28px);align-items:center}
 .tour .s5k .guide{display:flex;flex-direction:column;gap:10px}
