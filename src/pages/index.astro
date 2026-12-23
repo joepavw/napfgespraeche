@@ -28,7 +28,7 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
       <h1>Die Folge ist vorbei. <em>Deine Fragen</em> nicht!</h1>
       <p class="lead">Du kennst das mit Sicherheit auch: Du hast einen Podcast gehört, willst die Stelle oder den Inhalt noch mal wiederfinden und tiefer auf das Thema eingehen.</p>
       <p class="lead">Frag unseren Wissensassistenten alles zu den Sendungen: Er findet die Stelle wieder, erklärt den Zusammenhang und zeigt dir, was das konkret für deinen Hund oder deine Katze bedeutet – vom Futter bis zum Verhalten.</p>
-      <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primary" href="#wissenschat">Fragen zu den Folgen</a><a class="btn btn-primary" href="/rechner">Futtermenge berechnen</a><a class="btn btn-primary" href="/blog">Folgenarchiv</a></div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primary" href="#wissenschat">Fragen zu den Folgen</a><a class="btn btn-primary" href="/rechner">Futtermenge berechnen</a><a class="btn btn-primary" href="/folgen/">Folgenarchiv</a></div>
       <div class="tags">
         <span class="tag">✓ Wissen aus den Sendungen</span>
         <span class="tag">✓ Rechner für die Futtermenge</span>
@@ -53,7 +53,7 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
         <h3>{episode.link ? <a href={episode.link} class="episode__link">{episode.title}</a> : episode.title}</h3>
         <p class="episode__teaser">{episode.teaser}</p>
         <a class="btn btn-primary" href="#wissenschat" data-chat-prefill={`Zu Folge${episode.number ? ` #${episode.number}` : ''} „${episode.title}“: `}>Frage zu dieser Folge stellen</a>
-        <a href="/blog">Weitere Folgen und Wissen →</a>
+        <a href="/folgen/">Weitere Folgen und Wissen →</a>
         <div class="player">
           {playerSrc ? (
             <iframe title={`Podigee Player – Folge #${episode.number}`} src={playerSrc} allow="autoplay; encrypted-media" loading="lazy"></iframe>
@@ -102,7 +102,7 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
       <div class="science__text">
         <div class="kicker">Wissenschaftliche Basis</div>
         <h2 class="h-display">Fundiert gerechnet. <em>Verständlich erklärt!</em></h2>
-        <p lang="de">Der Wissenschat dient der Orientierung. Antworten können fehlerhaft sein; bei Erkrankungen und individuellen Rationen ist eine fachliche Beratung nötig.</p>
+        <p lang="de">Der Wissensassistent dient der Orientierung. Antworten können fehlerhaft sein; bei Erkrankungen und individuellen Rationen ist eine fachliche Beratung nötig.</p>
         <div class="formula">
           <div class="formula__label">Beispiel: Erhaltungsbedarf Hund</div>
           <div>Stoffwechselgewicht = KM<sup>0,75</sup></div>
@@ -240,11 +240,11 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
       <div class="updates__text">
         <div class="kicker">Bleib auf dem Laufenden</div>
         <h2 class="h-display">Neue Folge, neues Wissen – direkt zu dir.</h2>
-        <p>Trag dich im Wissenschat ein: Du bekommst Bescheid, wenn eine neue Folge erscheint, dazu die Kernaussagen in drei Sätzen und was sie für deinen Napf bedeuten. Kein Spam, jederzeit abbestellbar.</p>
+        <p>Trag dich im Wissensassistenten ein: Du bekommst Bescheid, wenn eine neue Folge erscheint, dazu die Kernaussagen in drei Sätzen und was sie für deinen Napf bedeuten. Kein Spam, jederzeit abbestellbar.</p>
       </div>
       <div class="updates__action">
         <a href="#wissenschat" class="btn btn-primary" data-chat-message="Ich möchte auf dem Laufenden bleiben und mich für die E-Mail-Updates zu neuen Folgen eintragen.">Jetzt eintragen</a>
-        <span class="updates__hint">Öffnet den Wissenschat – dort trägst du dich mit Name und E-Mail ein. Wenn du magst, verrätst du uns auch, wer bei dir im Napf frisst.</span>
+        <span class="updates__hint">Öffnet den Wissensassistenten – dort trägst du dich mit Name und E-Mail ein. Wenn du magst, verrätst du uns auch, wer bei dir im Napf frisst.</span>
       </div>
     </div>
   </section>

@@ -3,6 +3,7 @@ import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import CommunityInvite from '../../components/CommunityInvite.astro';
 import { people, podcastSeries, faqSchema } from '../../content/people';
+import { fetchEpisodes } from '../../lib/podigee';
 
 export async function getStaticPaths() {
   const posts = await getCollection('artikel', ({ data }) => !data.draft);
@@ -15,12 +16,14 @@ const d = post.data;
 const url = `https://napfgespraeche.de/wissen/${post.id}/`;
 const fmt = (x: Date) => x.toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
 const authorIds = d.author.includes('&') ? [people.joe, people.sabine] : d.author.startsWith('Joe') ? [people.joe] : [people.sabine];
+const ep = (await fetchEpisodes()).find((x) => x.number === d.episode) ?? null;
+const episodePage = ep ? `/folgen/${ep.slug}/` : d.episodeUrl;
 const schema = [
   { '@type': 'Article', '@id': url + '#article', headline: d.title, description: d.description, url,
     datePublished: d.pubDate.toISOString().slice(0, 10), dateModified: (d.updated ?? d.pubDate).toISOString().slice(0, 10),
     inLanguage: 'de', author: authorIds.map((p) => ({ '@id': p['@id'] })), publisher: { '@id': 'https://napfgespraeche.de/#organization' },
     about: d.topics, image: 'https://napfgespraeche.de/images/og.jpg', isBasedOn: d.episodeUrl, mainEntityOfPage: url },
-  { '@type': 'PodcastEpisode', name: d.episodeTitle, url: d.episodeUrl, episodeNumber: d.episode, partOfSeries: { '@id': 'https://napfgespraeche.de/#podcast' } },
+  { '@type': 'PodcastEpisode', name: d.episodeTitle, url: ep ? 'https://napfgespraeche.de' + episodePage : d.episodeUrl, sameAs: d.episodeUrl, episodeNumber: d.episode, partOfSeries: { '@id': 'https://napfgespraeche.de/#podcast' } },
   podcastSeries, faqSchema(d.faq), ...authorIds,
 ];
 const video = d.video ? { src: `/videos/${post.id}.mp4`, poster: `/videos/${post.id}.jpg`, vtt: `/videos/${post.id}.vtt`, iso: `PT${Math.floor(d.video.duration / 60)}M${Math.round(d.video.duration % 60)}S`, min: `${Math.floor(d.video.duration / 60)}:${String(Math.round(d.video.duration % 60)).padStart(2, '0')}` } : null;
@@ -46,7 +49,7 @@ const related = (await getCollection('artikel', ({ data, id }) => !data.draft &&
         <span class="art__topics">{d.topics.map((t) => <a href={`/wissen/?thema=${encodeURIComponent(t)}`}>{t}</a>)}</span>
       </div>
       <div class="art__actions">
-        <a class="btn btn-primary" href={d.episodeUrl} rel="noopener">Folge #{d.episode} hören</a>
+        <a class="btn btn-primary" href={episodePage}>Folge #{d.episode} hören & Transkript</a>
         <a class="btn" href="#wissenschat" data-chat-prefill={`Zu Folge #${d.episode} „${d.episodeTitle}“: `}>Frage zur Folge stellen</a>
       </div>
     </header>
@@ -103,8 +106,8 @@ const related = (await getCollection('artikel', ({ data, id }) => !data.draft &&
       <div class="kicker">Die Folge zum Artikel</div>
       <h2>#{d.episode} – {d.episodeTitle}</h2>
       <div class="art__actions">
-        <a class="btn btn-primary" href={d.episodeUrl} rel="noopener">Bei Podigee hören</a>
-        <a class="btn" href="/blog">Alle Folgen</a>
+        <a class="btn btn-primary" href={episodePage}>Zur Folge mit Transkript</a>
+        <a class="btn" href="/folgen/">Alle Folgen</a>
         <a class="btn" href="/termin">Beratung buchen</a>
       </div>
     </section>

@@ -16,6 +16,35 @@ export interface Episode {
   playerSrc: string;    // Embed-URL für den Player
   image?: string;
   pubDate?: string;
+  slug: string;         // interne Folgenseite /folgen/<slug>/
+  duration: number;     // Sekunden
+  audioUrl: string;
+  descriptionHtml: string; // bereinigte Shownotes (p, ul, li, a, strong, em, br)
+}
+
+export const slugify = (s: string) => s.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 70).replace(/-+$/, '');
+
+/** Shownotes-HTML auf sichere Tags reduzieren. */
+function sanitize(html: string, teaser = ''): string {
+  let h = html.trim();
+  // Podigee-Eigenheiten: Untertitel als erste Textzeile, Überschrift „#103 – Titel,“ mitten im Satz, fehlende Leerzeichen nach Satzende
+  if (teaser && h.startsWith(teaser)) h = h.slice(teaser.length).trim();
+  h = h.replace(/<h[1-6][^>]*>\s*#\s*\d+[^<]*<\/h[1-6]>\s*/gi, '');
+  h = h.replace(/(In dieser (?:Folge|Episode|Sendung)),?\s*<\/p>\s*<p>\s*/gi, '$1 ');
+  h = h.replace(/([a-zäöüß][.!?])([A-ZÄÖÜ][a-zäöü])/g, '$1 $2');
+  return h
+    .replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<style[\s\S]*?<\/style>/gi, '')
+    .replace(/<(\/?)(h[1-6])[^>]*>/gi, '<$1strong>')
+    .replace(/<a\s+[^>]*href="(https?:[^"]+)"[^>]*>/gi, '<a href="$1" rel="noopener nofollow" target="_blank">')
+    .replace(/<(?!\/?(p|ul|ol|li|a|strong|em|b|i|br)\b)[^>]+>/gi, '')
+    .replace(/<(p|li)>\s*<\/\1>/gi, '')
+    .trim();
+}
+
+function parseDuration(v: unknown): number {
+  const s = String(v ?? '').trim(); if (!s) return 0;
+  if (/^\d+$/.test(s)) return Number(s);
+  const parts = s.split(':').map(Number); return parts.reduce((a, b) => a * 60 + b, 0);
 }
 
 const strip = (s: string) => s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
@@ -49,9 +78,9 @@ export async function fetchEpisodes(): Promise<Episode[]> {
     const rawTitle: string = String(item.title ?? '').trim();
     // Folgennummer: itunes:episode oder "… - #109" im Titel
     const fromTag = Number(item['itunes:episode']);
-    const m = rawTitle.match(/#\s*(\d+)\s*$/);
+    const m = rawTitle.match(/#\s*(\d+)\s*$/) || rawTitle.match(/^#\s*(\d+)/);
     const number = Number.isFinite(fromTag) && fromTag > 0 ? fromTag : m ? Number(m[1]) : null;
-    const title = rawTitle.replace(/\s*[-–—]?\s*#\s*\d+\s*$/, '').trim();
+    const title = rawTitle.replace(/\s*[-–—]?\s*#\s*\d+\s*$/, '').replace(/^#\s*\d+\s*[-–—:]?\s*/, '').trim();
 
     const link: string = String(item.link ?? '').trim().replace(/\/+$/, '');
     const descHtml: string = String(item['content:encoded'] ?? item.description ?? item['itunes:summary'] ?? '');
@@ -72,6 +101,10 @@ export async function fetchEpisodes(): Promise<Episode[]> {
       playerSrc: link ? `${link}/embed?context=external` : '',
       image,
       pubDate: item.pubDate,
+      slug: `${number ?? 'folge'}-${slugify(title)}`,
+      duration: parseDuration(item['itunes:duration']),
+      audioUrl: String(item.enclosure?.['@_url'] ?? '').split('?')[0],
+      descriptionHtml: sanitize(descHtml, strip(String(item['itunes:subtitle'] ?? ''))),
     }];
     }).sort((a,b) => (Date.parse(b.pubDate || '') || 0) - (Date.parse(a.pubDate || '') || 0));
   } catch (err) {

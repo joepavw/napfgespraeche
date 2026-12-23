@@ -119,3 +119,9 @@ dahin ohne Ton; die Untertitel kommen **nicht** aus dem Bild, sondern als WebVTT
 - Whisper: `faster-whisper` kann MP3 nicht direkt lesen → `episode.py` wandelt nach WAV; dauert ~15 % der Folgenlänge.
 - Zahlenkacheln (`stats`): Werte kurz halten (≤ 9 Zeichen), sonst Umbruch.
 - Keine Fotos von Dritten, keine Markenlogos ins Video. Nur `public/images/logo.png`, `joe-rahn.jpg`, `sabine.jpg`.
+
+## 4. Folgenseiten (/folgen/<nr>-<slug>/)
+Jede Feed-Folge bekommt beim Build automatisch eine Seite mit Player, Shownotes und Transkript. Das Transkript kommt aus
+`tools/transcripts/<nr>.txt` – also: **jedes erzeugte Transkript committen**, dann erscheint es nach dem nächsten Deploy auf der
+Folgenseite (Schema PodcastEpisode mit `transcript`). Keine Inhalte aus dem Transkript 1:1 in den Wissen-Artikel übernehmen –
+der Artikel ist die redaktionelle Ebene, die Folgenseite das Original.

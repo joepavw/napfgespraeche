@@ -1,0 +1,129 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import CommunityInvite from '../../components/CommunityInvite.astro';
+import { fetchEpisodes, type Episode } from '../../lib/podigee';
+import { loadTranscript } from '../../lib/transcript';
+import { people, podcastSeries } from '../../content/people';
+
+export async function getStaticPaths() {
+  const episodes = await fetchEpisodes();
+  return episodes.map((e, i) => ({ params: { slug: e.slug }, props: { e, prev: episodes[i + 1] ?? null, next: episodes[i - 1] ?? null } }));
+}
+const { e, prev, next } = Astro.props as { e: Episode; prev: Episode | null; next: Episode | null };
+const artikel = await getCollection('artikel', ({ data }) => !data.draft && data.episode === e.number);
+const article = artikel[0] ?? null;
+const transcript = loadTranscript(e.number);
+const url = `https://napfgespraeche.de/folgen/${e.slug}/`;
+const pub = e.pubDate ? new Date(e.pubDate) : null;
+const fmt = (x: Date) => x.toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' });
+const min = Math.round(e.duration / 60);
+const iso = e.duration ? `PT${Math.floor(e.duration / 60)}M${e.duration % 60}S` : undefined;
+const title = e.number ? `#${e.number} ${e.title}` : e.title;
+const desc = (e.teaser || e.body[0] || `Folge ${e.number} der Napfgespräche`).replace(/&amp;/g, '&').slice(0, 300);
+const schema: Record<string, unknown>[] = [
+  { '@type': 'PodcastEpisode', '@id': url + '#episode', name: e.title, episodeNumber: e.number ?? undefined, url, description: desc,
+    datePublished: pub ? pub.toISOString().slice(0, 10) : undefined, timeRequired: iso, inLanguage: 'de',
+    partOfSeries: { '@id': 'https://napfgespraeche.de/#podcast' }, sameAs: e.link,
+    associatedMedia: e.audioUrl ? { '@type': 'AudioObject', contentUrl: e.audioUrl, encodingFormat: 'audio/mpeg', duration: iso } : undefined,
+    author: [{ '@id': people.joe['@id'] }, { '@id': people.sabine['@id'] }], publisher: { '@id': 'https://napfgespraeche.de/#organization' },
+    transcript: transcript ? transcript.paragraphs.join('\n\n') : undefined,
+    ...(article ? { subjectOf: { '@type': 'Article', url: `https://napfgespraeche.de/wissen/${article.id}/`, headline: article.data.title } } : {}) },
+  podcastSeries, people.joe, people.sabine,
+];
+---
+<Base title={`${title} – Napfgespräche Podcast`} description={desc} schema={schema} ogType="article">
+  <article class="ep container">
+    <header class="ep__head">
+      <div class="kicker">Napfgespräche · {e.number ? `Folge #${e.number}` : 'Folge'}{pub && ` · ${fmt(pub)}`}{min > 0 && ` · ${min} Min.`}</div>
+      <h1 class="h-display">{e.title}</h1>
+      {e.teaser && <p class="ep__lead" set:html={e.teaser} />}
+      <div class="ep__actions">
+        <a class="btn btn-primary" href="#player">Anhören</a>
+        {transcript && <a class="btn" href="#transkript">Transkript lesen</a>}
+        {article && <a class="btn" href={`/wissen/${article.id}/`}>Fachartikel zur Folge</a>}
+        <a class="btn" href="#wissenschat" data-chat-prefill={`Zu Folge${e.number ? ` #${e.number}` : ''} „${e.title}“: `}>Frage stellen</a>
+      </div>
+    </header>
+
+    <div class="ep__player" id="player">
+      {e.playerSrc ? <iframe title={`Podigee Player – ${title}`} src={e.playerSrc} allow="autoplay; encrypted-media" loading="lazy"></iframe> : <a href={e.link} rel="noopener">Bei Podigee hören</a>}
+      <p class="ep__links">Auch bei <a href={e.link} rel="noopener">Podigee</a>{e.audioUrl && <> · <a href={e.audioUrl} rel="noopener">MP3</a></>} · <a href="https://napfgespraeche.podigee.io/feed/mp3" rel="noopener">RSS</a></p>
+    </div>
+
+    <div class="ep__grid">
+      <div class="ep__main">
+        {article && (
+          <aside class="card ep__article">
+            <div class="kicker">Zum Nachlesen</div>
+            <h2>{article.data.title}</h2>
+            <p>{article.data.description}</p>
+            <a class="btn btn-primary" href={`/wissen/${article.id}/`}>Artikel mit Faktencheck{article.data.video ? ' und Erklärvideo' : ''} lesen</a>
+          </aside>
+        )}
+
+        <section class="ep__notes" aria-labelledby="shownotes">
+          <h2 id="shownotes">Worum es geht</h2>
+          {e.descriptionHtml ? <div class="ep__html" set:html={e.descriptionHtml} /> : e.body.map((p) => <p set:html={p} />)}
+        </section>
+
+        {transcript ? (
+          <section class="ep__transcript" id="transkript" aria-labelledby="transkript-h">
+            <h2 id="transkript-h">Transkript der Folge</h2>
+            <p class="ep__hint">Automatisch erstelltes Transkript ({transcript.words.toLocaleString('de-DE')} Wörter), leicht bereinigt. Gesprochene Sprache – kleine Fehler bei Fachbegriffen und Namen sind möglich; im Zweifel gilt das Audio.</p>
+            <details class="ep__details" open={transcript.paragraphs.length <= 12}>
+              <summary>{transcript.paragraphs.length <= 12 ? 'Transkript' : 'Vollständiges Transkript ein- und ausklappen'}</summary>
+              <div class="ep__text">{transcript.paragraphs.map((p) => <p>{p}</p>)}</div>
+            </details>
+          </section>
+        ) : (
+          <section class="ep__transcript" id="transkript">
+            <h2>Transkript</h2>
+            <p class="ep__hint">Das Transkript zu dieser Folge wird gerade erstellt und erscheint hier automatisch.</p>
+          </section>
+        )}
+      </div>
+
+      <aside class="ep__side">
+        <div class="card">
+          <div class="kicker">Mehr Folgen</div>
+          {next && <p><span class="muted">Nächste</span><br /><a href={`/folgen/${next.slug}/`}>#{next.number} {next.title}</a></p>}
+          {prev && <p><span class="muted">Vorherige</span><br /><a href={`/folgen/${prev.slug}/`}>#{prev.number} {prev.title}</a></p>}
+          <p><a href="/folgen/">Alle Folgen →</a></p>
+        </div>
+        <div class="card">
+          <div class="kicker">Hosts</div>
+          <p><a href="/ueber-uns/#joe">Joe Rahn</a> – Tierpsychologe, Diätetiker, Ernährungsberater<br /><a href="/ueber-uns/#sabine">Sabine Thöne-Groß</a> – Ernährungsberaterin BARF, Beuteküche</p>
+        </div>
+      </aside>
+    </div>
+
+    <CommunityInvite />
+  </article>
+</Base>
+
+<style>
+  .ep { max-width: 1100px; padding: clamp(40px, 6vw, 80px) var(--gutter); display: flex; flex-direction: column; gap: var(--space-8); }
+  .ep__head { max-width: 760px; display: flex; flex-direction: column; gap: var(--space-4); }
+  .ep__lead { font-size: 18px; line-height: 1.6; color: var(--color-neutral-700); }
+  .ep__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .ep__player iframe { width: 100%; height: 160px; border: 0; border-radius: var(--radius-md); background: var(--color-surface); }
+  .ep__links { font-size: 13px; color: var(--color-neutral-700); margin-top: 8px; }
+  .ep__grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: var(--space-8); align-items: start; }
+  .ep__main { display: flex; flex-direction: column; gap: var(--space-8); min-width: 0; }
+  .ep__article { gap: var(--space-3); border: 1px solid var(--color-accent); }
+  .ep__article h2 { font-size: 22px; }
+  .ep__article .btn { align-self: flex-start; }
+  .ep__notes h2, .ep__transcript h2 { font-size: 26px; margin-bottom: var(--space-4); }
+  .ep__html :global(p), .ep__notes p { line-height: 1.7; margin-bottom: 1em; font-size: 17px; }
+  .ep__html :global(ul) { padding-left: 1.3em; margin-bottom: 1em; line-height: 1.7; }
+  .ep__html :global(a) { color: var(--color-accent-700); }
+  .ep__hint { font-size: 14px; color: var(--color-neutral-700); line-height: 1.55; margin-bottom: var(--space-4); }
+  .ep__details summary { cursor: pointer; font-family: var(--font-heading); font-weight: 600; font-size: 17px; padding: 12px 0; border-top: 1px solid var(--color-divider); border-bottom: 1px solid var(--color-divider); }
+  .ep__text { padding-top: var(--space-4); max-width: 72ch; }
+  .ep__text p { line-height: 1.75; margin-bottom: 1em; font-size: 16px; }
+  .ep__side { display: flex; flex-direction: column; gap: var(--space-4); position: sticky; top: 90px; }
+  .ep__side .card { gap: var(--space-3); font-size: 15px; line-height: 1.55; }
+  .ep__side .muted { color: var(--color-neutral-700); font-size: 13px; }
+  @media (max-width: 900px) { .ep__grid { grid-template-columns: 1fr; } .ep__side { position: static; } }
+</style>

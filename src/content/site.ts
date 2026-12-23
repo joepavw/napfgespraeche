@@ -25,7 +25,7 @@ export const site = {
 
   steps: [
     { title: 'Folge hören', text: 'Sabine Thöne-Groß und Joe Rahn erklären ein Thema.' },
-    { title: 'Frage stellen', text: 'Stelle deine Frage im Wissenschat und prüfe die Antwort anhand der verlinkten Quellen.' },
+    { title: 'Frage stellen', text: 'Stelle deine Frage im Wissensassistenten und prüfe die Antwort anhand der verlinkten Quellen.' },
     { title: 'Tierdaten eintippen', text: 'Tierart, Gewicht, Alter, Aktivität – einfach per Auswahl oder als Zahl.' },
     { title: 'Ergebnis erhalten', text: 'Übersichtliche Ergebniskarte – und bei Bedarf der Weg zur persönlichen Beratung.' },
     { title: 'Individuelle Beratung', text: 'Buche ein individuelles, kostenpflichtiges Beratungsgespräch – direkt online.' },
@@ -47,11 +47,11 @@ export const site = {
     { title: 'Die Napfgespräche', text: 'Inhalte und Einordnungen aus den Sendungen – mit Folgenbezug.',
       url: 'https://napfgespraeche.podigee.io/',
       org: 'Podcast mit Joe Rahn und Sabine Thöne-Groß',
-      note: 'Über 110 Folgen, in denen wir die Quellen oben auf den Alltag am Napf herunterbrechen. Der Wissenschat antwortet aus diesen Folgen und nennt die Nummer – so kannst du jede Aussage nachhören.' },
+      note: 'Über 110 Folgen, in denen wir die Quellen oben auf den Alltag am Napf herunterbrechen. Der Wissensassistent antwortet aus diesen Folgen und nennt die Nummer – so kannst du jede Aussage nachhören.' },
   ],
 
   faqs: [
-    { q: 'Woher kennt der Assistent die Inhalte?', a: 'Der Wissenschat soll auf freigegebenen Sendungsinhalten und Fachartikeln basieren. Die Vollständigkeit und Aktualität seiner Wissensbasis wird noch geprüft.' },
+    { q: 'Woher kennt der Assistent die Inhalte?', a: 'Der Wissensassistent soll auf freigegebenen Sendungsinhalten und Fachartikeln basieren. Die Vollständigkeit und Aktualität seiner Wissensbasis wird noch geprüft.' },
     { q: 'Wie genau sind die Berechnungen?', a: 'Es sind Richtwerte nach anerkannten Formeln (NRC, Meyer/Zentek). Der tatsächliche Bedarf eines Tieres kann um 20–30 % abweichen – Gewicht und Figur sind der beste Kontrollwert.' },
     { q: 'Ersetzt der Chat eine Ernährungsberatung?', a: 'Nein. Er hilft beim Verstehen und Einordnen. Für eine vollständige, bilanzierte Ration oder bei Erkrankungen ist eine persönliche Beratung richtig.' },
     { q: 'Was passiert mit meinen Angaben?', a: 'Der Chat wird erst nach deinem Klick über Elfsight geladen. Bitte gib keine personenbezogenen Daten ein. Angaben zur Verarbeitung durch den Anbieter findest du in dessen Datenschutzhinweisen.' },

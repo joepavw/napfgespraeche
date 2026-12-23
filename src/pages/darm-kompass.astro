@@ -78,7 +78,7 @@ const data = JSON.stringify({ symptoms, consequences, conditions, episodes });
   <div class="kompass__disclaimer">
     <p>Der Darm-Kompass ist eine Orientierung auf Basis der Napfgespräche-Folgen – keine Diagnose. Er ersetzt weder die tierärztliche Untersuchung (Kotprobe, Blutbild, Ultraschall) noch eine individuelle Rationsprüfung. Nutze ihn, um die richtige Folge zu finden, die richtigen Fragen zu stellen und zu entscheiden, wann du Hilfe brauchst.</p>
     <div style="display:flex;gap:12px;flex-wrap:wrap">
-      <a href="#wissenschat" class="btn btn-primary">Frage an den Wissenschat</a>
+      <a href="#wissenschat" class="btn btn-primary">Frage an den Wissensassistenten</a>
       <a href="/termin" class="btn btn-primary">Beratungstermin buchen</a>
       <a href="/rechner" class="btn">Zum Rechner</a>
     </div>
@@ -120,7 +120,7 @@ const data = JSON.stringify({ symptoms, consequences, conditions, episodes });
       .map((k) => { const hit = k.signs.filter((s) => sel.includes(s)); const redHits = hit.filter((id) => D.symptoms.find((s) => s.id === id)?.redFlag).length; return { k, hit, score: hit.length / k.signs.length + hit.length * 0.15 + redHits * 0.2 + (k.species === sp ? 0.1 : 0) }; })
       .filter((x) => x.hit.length > 0)
       .sort((a, b) => b.score - a.score);
-    if (!scored.length) { list.innerHTML = '<p class="hint">Dazu gibt es keine passende Darm-Einordnung in den Folgen – stell die Frage dem Wissenschat oder buche eine Beratung.</p>'; result.hidden = false; return; }
+    if (!scored.length) { list.innerHTML = '<p class="hint">Dazu gibt es keine passende Darm-Einordnung in den Folgen – stell die Frage dem Wissensassistenten oder buche eine Beratung.</p>'; result.hidden = false; return; }
     const top = scored.slice(0, 4);
     const label = (id) => D.symptoms.find((s) => s.id === id)?.short || id;
     const listDe = (arr) => arr.length <= 1 ? arr.join('') : arr.slice(0, -1).join(', ') + ' und ' + arr[arr.length - 1];
@@ -134,7 +134,7 @@ const data = JSON.stringify({ symptoms, consequences, conditions, episodes });
         <div class="verdict__head"><span class="verdict__kicker">Unsere Vermutung</span><span class="verdict__grade">${grade[0]}</span></div>
         <h3>${esc(first.k.title)}</h3>
         <p>Die Kombination aus <strong>${esc(listDe(first.hit.map(label)))}</strong> passt in den Napfgesprächen am ehesten zu diesem Bild${alts.length ? ` – alternativ denkbar: ${alts.map((x) => `<em>${esc(x.k.title)}</em> (${x.hit.length} ${x.hit.length === 1 ? 'Anzeichen' : 'Anzeichen'})`).join(', ')}` : ''}.</p>
-        ${missing.length ? `<p class="verdict__check"><strong>Erhärten würde sich die Vermutung bei zusätzlich:</strong> ${esc(listDe(missing.map(label)))}. Beobachte dein Tier darauf ein paar Tage – oder frag den Wissenschat gezielt danach.</p>` : `<p class="verdict__check"><strong>Alle typischen Anzeichen sind ausgewählt.</strong> Jetzt gehört das Bild in die Praxis bzw. in eine Beratung, um es zu bestätigen.</p>`}
+        ${missing.length ? `<p class="verdict__check"><strong>Erhärten würde sich die Vermutung bei zusätzlich:</strong> ${esc(listDe(missing.map(label)))}. Beobachte dein Tier darauf ein paar Tage – oder frag den Wissensassistenten gezielt danach.</p>` : `<p class="verdict__check"><strong>Alle typischen Anzeichen sind ausgewählt.</strong> Jetzt gehört das Bild in die Praxis bzw. in eine Beratung, um es zu bestätigen.</p>`}
         <p class="verdict__note">Eine Vermutung auf Basis der Sendungen, keine Diagnose – die Bestätigung bringt die tierärztliche Untersuchung.</p>
       </article>`;
     list.innerHTML = verdict + top.map(({ k, hit }, i) => `
@@ -147,7 +147,7 @@ const data = JSON.stringify({ symptoms, consequences, conditions, episodes });
         <div class="cond__tip"><strong>Erster Schritt laut Sendung:</strong> ${esc(k.tip)}</div>
         <div class="cond__cons"><strong>Mögliche Folgeerkrankungen:</strong> ${k.consequences.map((c) => `<span class="tag">${esc(D.consequences.find((x) => x.id === c)?.label || c)}</span>`).join(' ')}</div>
         <div class="cond__eps"><strong>Folgen dazu:</strong> ${k.episodes.filter((n) => D.episodes[n]).map((n) => `<a href="${D.episodes[n].l}" target="_blank" rel="noopener">#${n} ${esc(D.episodes[n].t)}</a>`).join('')}</div>
-        <a href="#wissenschat" class="btn btn-primary cond__ask">Dazu den Wissenschat fragen</a>
+        <a href="#wissenschat" class="btn btn-primary cond__ask">Dazu den Wissensassistenten fragen</a>
       </article>`).join('');
     result.hidden = false; result.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
