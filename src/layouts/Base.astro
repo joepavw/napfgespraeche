@@ -104,12 +104,12 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
     <!-- Elfsight AI Chatbot | Napfgespräche Bot -->
     <div id="wissenschat" class="elfsight-app-149e4cb3-0223-4ea2-afd6-97d79786bf71"></div>
     <script is:inline>
-      // Wissensassistent erst nach erster Interaktion oder nach 4 s Leerlauf laden – hält den Erstaufbau frei von Drittskripten.
+      // Wissensassistent erst bei der ersten Interaktion (Mausbewegung, Scrollen, Tippen) laden – hält den Erstaufbau frei von Drittskripten.
       (() => {
         let done = false;
         const load = () => { if (done) return; done = true; if (document.querySelector('script[src*="elfsightcdn.com/platform.js"]')) return; const s = document.createElement('script'); s.src = 'https://elfsightcdn.com/platform.js'; s.async = true; document.body.appendChild(s); };
-        ['pointerdown', 'touchstart', 'keydown', 'scroll'].forEach((ev) => addEventListener(ev, load, { once: true, passive: true }));
-        setTimeout(load, 4000);
+        ['pointerdown', 'pointermove', 'touchstart', 'keydown', 'scroll'].forEach((ev) => addEventListener(ev, load, { once: true, passive: true }));
+        if (location.hash === '#wissenschat') load();
       })();
     </script>
     <script is:inline>

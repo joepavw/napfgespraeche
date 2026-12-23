@@ -108,11 +108,11 @@
       <div class="tkicker a d1">Schritt 6 · Fünf Rechner</div>
       <h2 class="a d1" style="font-size:clamp(16px,2.6cqw,30px)">Vom Wissen zur <em>konkreten Zahl</em> – nach NRC &amp; FEDIAF</h2>
       <div class="rgrid">
-        <div class="rcard a d2"><h4>Energiebedarf</h4><div class="rval"><b>1.040</b> kcal/Tag · <b>281</b> g</div></div>
-        <div class="rcard a d3"><h4>Calcium &amp; Phosphor</h4><div class="rval">Ca:P <b>1,14 : 1</b> → <b>3,4 g</b> Eierschale</div></div>
-        <div class="rcard a d3"><h4>Etiketten-Check</h4><div class="rval"><b>45 %</b> Energie aus Kohlenhydraten</div></div>
-        <div class="rcard a d4"><h4>Omega-3</h4><div class="rval">ω-3:ω-6 <b>1 : 5,3</b> → <b>+3 g</b> Lachsöl</div></div>
-        <div class="rcard rwide a d5"><h4>BARF- &amp; Kochrechner <small>· 40+ Nährstoffe aus dem BLS 4.0</small></h4>
+        <div class="rcard a d2"><h3 class="h4">Energiebedarf</h3><div class="rval"><b>1.040</b> kcal/Tag · <b>281</b> g</div></div>
+        <div class="rcard a d3"><h3 class="h4">Calcium &amp; Phosphor</h3><div class="rval">Ca:P <b>1,14 : 1</b> → <b>3,4 g</b> Eierschale</div></div>
+        <div class="rcard a d3"><h3 class="h4">Etiketten-Check</h3><div class="rval"><b>45 %</b> Energie aus Kohlenhydraten</div></div>
+        <div class="rcard a d4"><h3 class="h4">Omega-3</h3><div class="rval">ω-3:ω-6 <b>1 : 5,3</b> → <b>+3 g</b> Lachsöl</div></div>
+        <div class="rcard rwide a d5"><h3 class="h4">BARF- &amp; Kochrechner <small>· 40+ Nährstoffe aus dem BLS 4.0</small></h3>
           <div class="ampel"><span class="ok">Protein</span><span class="ok">Calcium</span><span class="ok">Zink</span><span class="bad">Jod 16 %</span><span class="low">Vit. E 88 %</span><span class="ok">EPA+DHA</span></div>
           <div class="rfix">Es fehlt Jod → <b>Seealgenmehl</b> oder <b>Barfer's Best</b></div></div>
       </div>
@@ -124,17 +124,17 @@
       <h2 class="a d1" style="font-size:clamp(16px,2.6cqw,30px)">Wo es <em>individuell</em> wird, übernehmen Joe und Sabine</h2>
       <div class="tcards">
         <div class="tcard a d2">
-          <h4>Rationscheck</h4>
+          <h3 class="h4">Rationscheck</h3>
           <p class="p">Deine Ration, einmal komplett durchgerechnet – mit Rückmeldung in Klartext.</p>
           <div class="tile"><div>Dauer<b>30</b>Minuten</div><div>Preis<b>69 €</b>einmalig</div></div>
         </div>
         <div class="tcard a d3">
-          <h4>Ernährungsberatung</h4>
+          <h3 class="h4">Ernährungsberatung</h3>
           <p class="p">Anamnese, Befunde, Plan in drei Schritten – für Hund und Katze.</p>
           <div class="kmini"><span>✓ Anamnese</span><span>✓ Befunde</span><b>→ Futterplan mit Rechenweg</b><em>als PDF</em></div>
         </div>
         <div class="tcard a d4">
-          <h4>Termin online</h4>
+          <h3 class="h4">Termin online</h3>
           <p class="p">Zeit wählen, Bestätigung sofort.</p>
           <div class="cal"><span>Mo</span><span>Di</span><span>Mi</span><span>Do</span><span>Fr</span><span>Sa</span><span>So</span><span>1</span><span class="free">2</span><span>3</span><span class="free">4</span><span class="pick">5</span><span>6</span><span>7</span></div>
         </div>
@@ -260,7 +260,7 @@
 .tour .ctrl{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .tour .s6 .tcards,.tour .s8 .tcards{grid-template-columns:repeat(3,1fr);gap:8px}
 .tour .s6 .tcard,.tour .s8 .tcard{padding:clamp(8px,1.4cqw,14px);gap:5px}
-.tour .s6 .tcard h4,.tour .s8 .tcard h4{font-size:clamp(11px,1.6cqw,16px)}
+.tour .s6 .tcard .h4,.tour .s8 .tcard .h4{font-size:clamp(11px,1.6cqw,16px)}
 .tour .s6 .tcard .p,.tour .s8 .tcard .p{font-size:clamp(9px,1.15cqw,12px);line-height:1.35}
 .tour .s6 .tile div,.tour .s8 .tile div{padding:6px}
 .tour .s6 .cal span,.tour .s8 .cal span{font-size:clamp(7px,.9cqw,9px)}
@@ -342,7 +342,7 @@
 .tour .s5{display:flex;flex-direction:column;gap:14px}
 .tour .tcards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .tour .tcard{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:8px}
-.tour .tcard h4{margin:0;font-size:clamp(13px,1.8cqw,18px)}
+.tour .tcard .h4{margin:0;font-size:clamp(13px,1.8cqw,18px)}
 .tour .tcard .p{font-size:clamp(10px,1.3cqw,13px)}
 .tour .tile{display:flex;gap:10px;margin-top:4px}
 .tour .tile div{flex:1;background:var(--bg);border-radius:6px;padding:8px;font-size:clamp(9px,1.1cqw,11px);color:var(--muted)}
@@ -374,8 +374,8 @@
 /* Fünf Rechner */
 .tour .rgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .tour .rcard{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:clamp(8px,1.4cqw,12px);display:flex;flex-direction:column;gap:6px}
-.tour .rcard h4{margin:0;font-size:clamp(10px,1.5cqw,15px)}
-.tour .rcard h4 small{font-weight:400;color:var(--muted);font-size:clamp(9px,1.1cqw,12px)}
+.tour .rcard .h4{margin:0;font-size:clamp(10px,1.5cqw,15px)}
+.tour .rcard .h4 small{font-weight:400;color:var(--muted);font-size:clamp(9px,1.1cqw,12px)}
 .tour .rval{font-size:clamp(9px,1.2cqw,12px);color:var(--muted);line-height:1.4}
 .tour .rval b{color:var(--accent);font-size:clamp(11px,1.6cqw,16px)}
 .tour .rwide{grid-column:1 / -1;border-color:var(--accent)}
