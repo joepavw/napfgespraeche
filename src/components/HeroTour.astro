@@ -226,7 +226,11 @@
   document.getElementById('prev').addEventListener('click', () => show(i - 1));
   document.getElementById('next').addEventListener('click', () => show(i + 1));
   document.getElementById('restart').addEventListener('click', () => { playing = true; playBtn.textContent = '⏸ Pause'; show(0); });
-  show(0);
+  // Erst nach dem Laden starten: Szene 1 steht sofort, die Bewegung folgt im ersten Leerlauf.
+  playing = false; show(0); scenes[0].querySelectorAll('.a').forEach((a) => { a.style.animation = 'none'; a.style.opacity = '1'; a.style.transform = 'none'; });
+  const start = () => { if (playing) return; playing = true; scenes[0].querySelectorAll('.a').forEach((a) => { a.style.animation = ''; a.style.opacity = ''; a.style.transform = ''; }); show(0); };
+  const kick = () => ('requestIdleCallback' in window ? requestIdleCallback(start, { timeout: 1200 }) : setTimeout(start, 600));
+  if (document.readyState === 'complete') kick(); else addEventListener('load', kick, { once: true });
 })();
 </script>
 
@@ -239,7 +243,7 @@
 .tour .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:20px}
 .tour .tkicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2)}
 /* Bildschirm */
-.tour .screen{position:relative;aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.tour .screen{position:relative;contain:layout paint style;aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
 .tour .bar{height:34px;background:#141316;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px;padding:0 14px;font-size:12px;color:var(--muted)}
 .tour .bar b{display:inline-block;width:10px;height:10px;border-radius:50%;background:#3a383d}
 .tour .bar .url{margin-left:12px;flex:1;background:#0f151b;border-radius:6px;padding:4px 10px;font-size:11px;color:#8a888d}
@@ -309,10 +313,10 @@
 .tour .player{margin-top:10px;background:#fff;color:#1a191c;border-radius:8px;padding:12px;display:flex;align-items:center;gap:12px}
 .tour .player .pl{width:40px;height:40px;border-radius:50%;background:var(--accent);display:grid;place-items:center;color:#fff;flex:none}
 .tour .wave{flex:1;display:flex;align-items:center;gap:3px;height:28px}
-.tour .wave i{flex:1;background:#c2216d;border-radius:2px;height:30%;animation:wave 1s ease-in-out infinite;animation-play-state:paused}
+.tour .wave i{flex:1;background:#c2216d;border-radius:2px;height:100%;transform:scaleY(.3);transform-origin:center;will-change:transform;animation:wave 1s ease-in-out infinite;animation-play-state:paused}
 .tour .scene.on .wave i{animation-play-state:running}
 .tour .wave i:nth-child(2n){animation-delay:.15s}.tour .wave i:nth-child(3n){animation-delay:.3s}.tour .wave i:nth-child(5n){animation-delay:.45s}
-@keyframes wave{50%{height:100%}}
+@keyframes wave{50%{transform:scaleY(1)}}
 .tour .s2 .txt{color:var(--muted);font-size:clamp(10px,1.4cqw,14px);line-height:1.55}
 .tour .s2 .txt b{color:var(--text)}
 .tour .s3 .cursor{position:absolute;z-index:3;width:22px;height:22px;border-radius:50%;border:2px solid #fff;background:rgba(245,53,126,.5);right:0;bottom:0;animation:move 2.6s ease forwards;animation-play-state:paused;opacity:0}
