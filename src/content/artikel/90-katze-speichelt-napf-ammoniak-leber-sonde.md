@@ -9,6 +9,8 @@ topics: ["Katze", "Senior & Krankheit", "Fütterungspraxis", "Diagnostik"]
 species: ["Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 7
+video:
+  duration: 166
 takeaways:
   - "Speichelt eine Katze vor dem vollen Napf, ist das kein Appetit. Bei einer leberkranken Katze ist es ein Zeichen für Übelkeit und für Ammoniak, das im Gehirn angekommen ist. Sofort zum Tierarzt, Blutwerte, Leber abklären."
   - "Die Leber entgiftet Ammoniak im Harnstoffzyklus. Sind die Leberzellen mit Fett vollgestopft, steigt der Ammoniakspiegel im Blut. Im Gehirn wird Ammoniak in den Astrozyten zu Glutamin, das Wasser zieht, die Zellen schwellen an: hepatische Enzephalopathie."

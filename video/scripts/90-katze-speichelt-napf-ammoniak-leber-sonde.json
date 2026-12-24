@@ -1,0 +1,241 @@
+{
+  "episodeLabel": "Wissen aus Folge #90",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Wenn die Katze vor dem vollen Napf *speichelt*",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Beim Hund ist Sabbern Vorfreude. Bei der Katze mit kranker Leber ist es ein Notruf des Gehirns. Drei Minuten über Ammoniak, einen Laborwert mit sechs Stunden Halbwertszeit und eine Katze, die nicht fressen will.",
+      "captions": [
+        "Beim Hund ist Sabbern Vorfreude. Bei der Katze mit kranker Leber ist es ein Notruf des Gehirns.",
+        "Drei Minuten über Ammoniak, einen Laborwert mit sechs Stunden Halbwertszeit",
+        "und eine Katze, die nicht fressen will."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Das Zauberwort",
+      "title": "Wie Ammoniak ins *Gehirn* kommt",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Leber blockiert",
+            "p": "Fett in den Leberzellen, der Harnstoffzyklus stockt, Ammoniak steigt im Blut"
+          },
+          {
+            "t": "Blut-Hirn-Schranke",
+            "p": "Ammoniak überwindet sie und erreicht die Astrozyten"
+          },
+          {
+            "t": "Glutamin",
+            "p": "Die Stützzellen wandeln es um, Glutamin zieht Wasser, die Zellen schwellen"
+          },
+          {
+            "t": "Enzephalopathie",
+            "p": "Hirnödem, Übelkeit, Speicheln, Zittern, Rückzug"
+          }
+        ]
+      },
+      "vo": "Normalerweise entgiftet die Leber Ammoniak im Harnstoffzyklus. Sind die Leberzellen mit Fett vollgestopft, steigt der Ammoniakspiegel im Blut. Sabine riecht das, wie im Pferdestall. Schlimmer ist, wo es hinwandert: über die Blut-Hirn-Schranke in die Astrozyten, dort wird es zu Glutamin. Glutamin zieht Wasser, die Zellen schwellen an. Hepatische Enzephalopathie. Speicheln ist eines ihrer Leitsymptome. Keine Vorfreude. Übelkeit.",
+      "captions": [
+        "Normalerweise entgiftet die Leber Ammoniak im Harnstoffzyklus.",
+        "Sind die Leberzellen mit Fett vollgestopft, steigt der Ammoniakspiegel im Blut.",
+        "Sabine riecht das, wie im Pferdestall. Schlimmer ist, wo es hinwandert:",
+        "über die Blut-Hirn-Schranke in die Astrozyten, dort wird es zu Glutamin.",
+        "Glutamin zieht Wasser, die Zellen schwellen an. Hepatische Enzephalopathie.",
+        "Speicheln ist eines ihrer Leitsymptome. Keine Vorfreude. Übelkeit."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Der Laborwert",
+      "title": "Sechs Stunden",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "6 h",
+            "label": "Halbwertszeit der alkalischen Phosphatase bei der Katze",
+            "tone": "hot"
+          },
+          {
+            "value": "2–3 Tage",
+            "label": "Halbwertszeit derselben ALP beim Hund",
+            "tone": ""
+          },
+          {
+            "value": "Jetzt",
+            "label": "Ein hoher ALP-Wert bei der Katze entsteht gerade: Die Leberzellen drücken die Gallenwege ab",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Die alkalische Phosphatase hat bei der Katze eine Halbwertszeit von etwa sechs Stunden, beim Hund zwei bis drei Tage. Ein hoher ALP-Wert bei der Katze ist kein Relikt von letzter Woche, er entsteht gerade: Die Leberzellen drücken die Gallenwege ab. Joes Satz dazu: Speicheln plus hohe ALP, dann brennt die Hütte.",
+      "captions": [
+        "Die alkalische Phosphatase hat bei der Katze eine Halbwertszeit von etwa sechs Stunden,",
+        "beim Hund zwei bis drei Tage.",
+        "Ein hoher ALP-Wert bei der Katze ist kein Relikt von letzter Woche, er entsteht gerade:",
+        "Die Leberzellen drücken die Gallenwege ab.",
+        "Joes Satz dazu: Speicheln plus hohe ALP, dann brennt die Hütte."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Der fatale Fehler",
+      "title": "Weniger Protein zur *Leberentlastung*?",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Was Joe in der Beratung hört",
+          "items": [
+            "„Ich brauche ein Futter mit weniger Protein, das die Leber entlastet“",
+            "„Ich bin ganz anders informiert worden“, bis hinein in Tierarztpraxen"
+          ]
+        },
+        "right": {
+          "h": "Was die Katze braucht",
+          "items": [
+            "Obligater Karnivor: Protein baut die Transportcontainer, die das Fett aus der Leber holen",
+            "30 bis 40 Prozent der Energie aus hochwertigem Protein",
+            "Einzige Ausnahme: Enzephalopathie so schwer, dass die Katze im Koma liegt"
+          ]
+        }
+      },
+      "vo": "Leberkrank, also weniger Protein? Diesen Satz hört Joe in der Beratung ständig, und bei der Katze mit Lipidose ist er der fatale Fehler. Katzen sind obligate Karnivoren. Ohne hochwertiges Protein baut die Leber die Transportcontainer nicht, mit denen sie das Fett herausschleust. 30 bis 40 Prozent der Energie sollten aus Protein kommen. Einzige Ausnahme: eine Enzephalopathie so schwer, dass die Katze im Koma liegt.",
+      "captions": [
+        "Leberkrank, also weniger Protein? Diesen Satz hört Joe in der Beratung ständig,",
+        "und bei der Katze mit Lipidose ist er der fatale Fehler.",
+        "Katzen sind obligate Karnivoren. Ohne hochwertiges Protein baut die Leber",
+        "die Transportcontainer nicht, mit denen sie das Fett herausschleust.",
+        "30 bis 40 Prozent der Energie sollten aus Protein kommen.",
+        "Einzige Ausnahme: eine Enzephalopathie so schwer, dass die Katze im Koma liegt."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Tabu",
+      "title": "Zwangsfütterung mit der Spritze",
+      "visual": {
+        "type": "list",
+        "mode": "no",
+        "stagger": 0.9,
+        "items": [
+          "Führt zu **noch mehr Speicheln**",
+          "Erzeugt eine **lebenslange Futteraversion**, die bleibt, wenn die Katze längst gesund ist",
+          "Die Katze zieht sich zurück, Krallen und Zähne inklusive",
+          "Der tägliche **Kampf um den Napf** zerstört die Bindung"
+        ]
+      },
+      "vo": "Wie bekommt man das in eine Katze, die speichelt und zittert? Nicht mit der Spritze ins Maul. Zwangsfütterung führt zu noch mehr Speicheln und zu einer lebenslangen Futteraversion. Die Katze verbindet den Napf mit dem Zwang und frisst später nicht, wenn sie längst könnte. Der tägliche Kampf um das Futter zerstört die Bindung.",
+      "captions": [
+        "Wie bekommt man das in eine Katze, die speichelt und zittert? Nicht mit der Spritze ins Maul.",
+        "Zwangsfütterung führt zu noch mehr Speicheln und zu einer lebenslangen Futteraversion.",
+        "Die Katze verbindet den Napf mit dem Zwang und frisst später nicht, wenn sie längst könnte.",
+        "Der tägliche Kampf um das Futter zerstört die Bindung."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Goldstandard für zu Hause",
+      "title": "Die *Ösophagostomiesonde*",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Was",
+          "Wie"
+        ],
+        "rows": [
+          [
+            "Legen",
+            "Nur vom Tierarzt, kurze Vollnarkose, durch die Haut am Hals in die Speiseröhre"
+          ],
+          [
+            "Zu Hause",
+            "Die Katze erholt sich in gewohnter Umgebung, oft über Wochen"
+          ],
+          [
+            "Futter",
+            "Hochkalorisch, proteinreich, mit Wasser angerührt, dazu L-Carnitin, SAMe, Vitamin B12"
+          ],
+          [
+            "Medikamente",
+            "Flüssig, direkt über die Sonde, kein Kampf"
+          ],
+          [
+            "Pflege",
+            "Nach jeder Mahlzeit mit Wasser spülen"
+          ]
+        ]
+      },
+      "vo": "Joes Lösung klingt gruselig und ist für die Katze die entspannteste: die Ösophagostomiesonde. Ein Tierarzt legt sie in kurzer Narkose durch die Haut am Hals in die Speiseröhre. Dann geht die Katze nach Hause, Sabine rechnet mit sechs bis acht Wochen. Über die Sonde kommen proteinreiches Futter, L-Carnitin, SAMe, Vitamin B12 und flüssige Medikamente. Nach jeder Mahlzeit mit Wasser spülen. Nach der Einweisung läuft das meist routiniert.",
+      "captions": [
+        "Joes Lösung klingt gruselig und ist für die Katze die entspannteste: die Ösophagostomiesonde.",
+        "Ein Tierarzt legt sie in kurzer Narkose durch die Haut am Hals in die Speiseröhre.",
+        "Dann geht die Katze nach Hause, Sabine rechnet mit sechs bis acht Wochen.",
+        "Über die Sonde kommen proteinreiches Futter, L-Carnitin, SAMe, Vitamin B12",
+        "und flüssige Medikamente. Nach jeder Mahlzeit mit Wasser spülen.",
+        "Nach der Einweisung läuft das meist routiniert."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Lebenswichtig",
+      "title": "Langsam anfüttern: das *Refeeding-Syndrom*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "25 %",
+            "label": "des Energiebedarfs am ersten Tag nach der Hungerphase",
+            "tone": "good"
+          },
+          {
+            "value": "3–5 Tage",
+            "label": "langsam auf die volle Ration steigern",
+            "tone": "good"
+          },
+          {
+            "value": "K P Mg",
+            "label": "Kalium, Phosphat, Magnesium rutschen bei Insulinschub in die Zellen, rote Blutkörperchen können platzen",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Nach einer Hungerphase nicht zu schnell zu viel. Plötzliche Nahrung löst einen Insulinschub aus, der Kalium, Phosphat und Magnesium in die Zellen schiebt. Im Blut sinken die Werte so tief, dass rote Blutkörperchen platzen können. Deshalb am ersten Tag ein Viertel des Energiebedarfs, dann über drei bis fünf Tage steigern. Den Plan macht der Tierarzt.",
+      "captions": [
+        "Nach einer Hungerphase nicht zu schnell zu viel.",
+        "Plötzliche Nahrung löst einen Insulinschub aus,",
+        "der Kalium, Phosphat und Magnesium in die Zellen schiebt.",
+        "Im Blut sinken die Werte so tief, dass rote Blutkörperchen platzen können.",
+        "Deshalb am ersten Tag ein Viertel des Energiebedarfs, dann über drei bis fünf Tage steigern.",
+        "Den Plan macht der Tierarzt."
+      ]
+    },
+    {
+      "dur": 14,
+      "kicker": "Zum Schluss",
+      "title": "Speicheln ist kein Hunger. Es ist *Übelkeit*.",
+      "sub": "Den ganzen Artikel mit Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Speicheln bei der Katze ist kein Hunger, sondern Übelkeit. Nicht abwarten, zum Tierarzt, Leberwerte prüfen. Die Katzenleber kann sich erholen, wenn sie Protein, Bausteine und Zeit bekommt. Achtet auf das Speicheln. Es erzählt euch mehr über die Leber, als ihr denkt.",
+      "captions": [
+        "Speicheln bei der Katze ist kein Hunger, sondern Übelkeit.",
+        "Nicht abwarten, zum Tierarzt, Leberwerte prüfen.",
+        "Die Katzenleber kann sich erholen, wenn sie Protein, Bausteine und Zeit bekommt.",
+        "Achtet auf das Speicheln. Es erzählt euch mehr über die Leber, als ihr denkt."
+      ]
+    }
+  ]
+}
