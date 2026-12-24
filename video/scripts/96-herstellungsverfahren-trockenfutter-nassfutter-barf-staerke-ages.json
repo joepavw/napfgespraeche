@@ -1,0 +1,267 @@
+{
+  "episodeLabel": "Wissen aus Folge #96",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Herstellungsverfahren: Warum der *Prozess* bestimmt, was im Darm passiert",
+      "sub": "Extruder, Dose, BARF und schonendes Garen",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Siebzig Prozent frisches Fleisch, hoher Proteingehalt, alles gut? Die Zutatenliste sagt dir nicht, was Hitze, Druck und Feuchtigkeit mit dem Futter gemacht haben. Drei Minuten über Extruder, Dose, BARF und schonendes Garen.",
+      "captions": [
+        "Siebzig Prozent frisches Fleisch, hoher Proteingehalt, alles gut?",
+        "Die Zutatenliste sagt dir nicht, was Hitze, Druck und Feuchtigkeit",
+        "mit dem Futter gemacht haben.",
+        "Drei Minuten über Extruder, Dose, BARF und schonendes Garen."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Der Platzhirsch",
+      "title": "Was im Extruder mit der Stärke passiert",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Druck und Hitze",
+            "p": "Fleisch, Getreide oder Kartoffel werden durch Düsen gepresst. Stärke ist das Bindemittel der Krokette."
+          },
+          {
+            "t": "Verkleisterung",
+            "p": "Die Stärkekristalle schmelzen auf und nehmen Wasser auf. Gelatinisierung."
+          },
+          {
+            "t": "Glukoseflut",
+            "p": "Danach über 98 % im Dünndarm verdaulich. Hoher glykämischer Index."
+          },
+          {
+            "t": "Der Kreislauf",
+            "p": "Insulin hoch, Blutzucker fällt, der Hund hat wieder Hunger. „Mein Hund ist so verfressen.“"
+          }
+        ]
+      },
+      "vo": "Im Extruder wandert alles unter massivem Druck und großer Hitze durch Düsen. Ohne Stärke keine Krokette, sie ist das Bindemittel. Roh liegt Stärke in harten Kristallen vor, die die Amylase kaum knackt. Im Extruder schmelzen sie auf: Verkleisterung. Danach ist die Stärke zu über 98 Prozent verdaulich und flutet als Glukose an. Insulin hoch, Blutzucker runter, der Hund hat wieder Hunger. Mein Hund ist so verfressen, hört Sabine an der Hotline. Oft steckt diese Welle dahinter.",
+      "captions": [
+        "Im Extruder wandert alles unter massivem Druck und großer Hitze durch Düsen.",
+        "Ohne Stärke keine Krokette, sie ist das Bindemittel.",
+        "Roh liegt Stärke in harten Kristallen vor, die die Amylase kaum knackt.",
+        "Im Extruder schmelzen sie auf: Verkleisterung.",
+        "Danach ist die Stärke zu über 98 Prozent verdaulich und flutet als Glukose an.",
+        "Insulin hoch, Blutzucker runter, der Hund hat wieder Hunger.",
+        "Mein Hund ist so verfressen, hört Sabine an der Hotline. Oft steckt diese Welle dahinter."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Die Eiweißseite",
+      "title": "Wo der Gestank herkommt",
+      "visual": {
+        "type": "list",
+        "stagger": 0.8,
+        "items": [
+          "Bindegewebsreiches oder **hitzegeschädigtes Protein** wird im Dünndarm nicht gespalten",
+          "Es wandert in den **Dickdarm**, dort stürzen sich die Bakterien darauf: Eiweißfäulnis",
+          "Dabei entstehen **Ammoniak**, Putrescin, Cadaverin und **Schwefelwasserstoff**",
+          "Die Folge: übel riechende Blähungen, weicher Kot, mal hart, mal dünn"
+        ]
+      },
+      "vo": "Dann das Eiweiß. Bindegewebsreiches oder hitzegeschädigtes Protein wird im Dünndarm nicht gespalten. Es wandert in den Dickdarm, und dort stürzen sich die Bakterien darauf. Eiweißfäulnis. Dabei entstehen Ammoniak, Putrescin, Cadaverin und Schwefelwasserstoff. Das ist der Grund für die übel riechenden Blähungen und den weichen Kot, mit denen die Hotline täglich klingelt. Zusätze obendrauf ändern am Grundstock nichts.",
+      "captions": [
+        "Dann das Eiweiß. Bindegewebsreiches oder hitzegeschädigtes Protein",
+        "wird im Dünndarm nicht gespalten.",
+        "Es wandert in den Dickdarm, und dort stürzen sich die Bakterien darauf. Eiweißfäulnis.",
+        "Dabei entstehen Ammoniak, Putrescin, Cadaverin und Schwefelwasserstoff.",
+        "Das ist der Grund für die übel riechenden Blähungen und den weichen Kot,",
+        "mit denen die Hotline täglich klingelt. Zusätze obendrauf ändern am Grundstock nichts."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Die Dose",
+      "title": "Sättigung mit *Schattenseite*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "70–80 %",
+            "label": "Wasser in der Dose: niedrige Energiedichte, die Magendehnung macht satt",
+            "tone": "good"
+          },
+          {
+            "value": "Platz 1",
+            "label": "Dosen hatten in 67 untersuchten Fertigfuttern die höchsten Maillard-Werte, vor Pellets und Extrudat",
+            "tone": "hot"
+          },
+          {
+            "value": "122×",
+            "label": "so viel HMF nimmt ein Hund täglich über Fertigfutter auf wie ein erwachsener Mensch (van Rooijen 2014)",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Die Dose hat einen echten Vorteil: siebzig bis achtzig Prozent Wasser, viel Volumen, die Magendehnung macht satt. Dafür wird sie im Autoklaven unter Druck über hundert Grad durchgegart, damit sie jahrelang hält. In dieser langen feuchten Hitze reagieren Zucker und Proteine: die Maillard-Reaktion. Es entstehen AGEs, kreuzvernetzte Proteine, die der Hund nicht mehr spalten kann. In einer Analyse von 67 Fertigfuttern lagen Dosen vorn, vor Pellets und Extrudat.",
+      "captions": [
+        "Die Dose hat einen echten Vorteil: siebzig bis achtzig Prozent Wasser, viel Volumen,",
+        "die Magendehnung macht satt. Dafür wird sie im Autoklaven unter Druck",
+        "über hundert Grad durchgegart, damit sie jahrelang hält.",
+        "In dieser langen feuchten Hitze reagieren Zucker und Proteine: die Maillard-Reaktion.",
+        "Es entstehen AGEs, kreuzvernetzte Proteine, die der Hund nicht mehr spalten kann.",
+        "In einer Analyse von 67 Fertigfuttern lagen Dosen vorn, vor Pellets und Extrudat."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "BARF",
+      "title": "Rohes Fleisch ja, rohe Stärke *nein*",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Rohes Gemüse, rohe Flocken",
+          "items": [
+            "Stärke bleibt kristallin",
+            "im Dünndarm kaum verdaulich",
+            "im Dickdarm: osmotische Verschiebung, Dysbiose"
+          ]
+        },
+        "right": {
+          "h": "Andünsten oder kochen",
+          "items": [
+            "Stärke verkleistert",
+            "Fleisch darf roh bleiben",
+            "Pürieren allein reicht nicht"
+          ]
+        }
+      },
+      "vo": "Beim BARF hat Fleisch eine exzellente native Proteinstruktur. Erwischt wird die Rohfütterung beim pflanzlichen Anteil. Rohes Gemüse und unaufgeschlossene Flocken sind resistente Stärke: kristallin, im Dünndarm kaum verdaulich, im Dickdarm sorgt sie für osmotische Verschiebungen und Dysbiosen. Reicht es, das im Mixer fein zu pürieren? Nein. Stärke braucht Hitze. Andünsten oder kochen, das Fleisch darf roh bleiben.",
+      "captions": [
+        "Beim BARF hat Fleisch eine exzellente native Proteinstruktur.",
+        "Erwischt wird die Rohfütterung beim pflanzlichen Anteil.",
+        "Rohes Gemüse und unaufgeschlossene Flocken sind resistente Stärke: kristallin,",
+        "im Dünndarm kaum verdaulich, im Dickdarm sorgt sie für osmotische Verschiebungen und Dysbiosen.",
+        "Reicht es, das im Mixer fein zu pürieren? Nein. Stärke braucht Hitze.",
+        "Andünsten oder kochen, das Fleisch darf roh bleiben."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Der Vergleich",
+      "title": "Vier Verfahren, vier Ergebnisse im Darm",
+      "visual": {
+        "type": "table",
+        "stagger": 0.8,
+        "head": [
+          "Verfahren",
+          "Stärke",
+          "Protein und AGEs"
+        ],
+        "rows": [
+          [
+            "**Extrusion**",
+            "verkleistert, schnelle Glukose",
+            "je nach Rohstoff hitzegeschädigt, AGEs vorhanden"
+          ],
+          [
+            "**Dose** (Autoklav)",
+            "verkleistert",
+            "kreuzvernetzt, AGEs im Schnitt am höchsten"
+          ],
+          [
+            "**BARF roh**",
+            "kristallin, kaum verdaulich",
+            "nativ, sehr gut verdaulich, keine AGEs"
+          ],
+          [
+            "**Schonend gegart** < 90 °C",
+            "verkleistert",
+            "leicht denaturiert, hochverdaulich, AGEs minimal"
+          ]
+        ]
+      },
+      "vo": "Und damit zur Fütterungsform, für die Joe sich begeistert: schonendes Garen unter neunzig Grad, im eigenen Saft, auch sous-vide. Gerade so viel Temperatur, dass die Stärke sauber verkleistert. Keine Scherkräfte, keine stundenlange Überhitzung. Die Proteine denaturieren nur leicht und bleiben hochverdaulich, die Fettsäuren werden geschont, die AGE-Bildung bleibt minimal. Maximale Entlastung für den Dickdarm.",
+      "captions": [
+        "Und damit zur Fütterungsform, für die Joe sich begeistert:",
+        "schonendes Garen unter neunzig Grad, im eigenen Saft, auch sous-vide.",
+        "Gerade so viel Temperatur, dass die Stärke sauber verkleistert.",
+        "Keine Scherkräfte, keine stundenlange Überhitzung.",
+        "Die Proteine denaturieren nur leicht und bleiben hochverdaulich,",
+        "die Fettsäuren werden geschont, die AGE-Bildung bleibt minimal.",
+        "Maximale Entlastung für den Dickdarm."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Die Formel für den Küchentisch",
+      "title": "So viel Stärke steckt *wirklich* im Futter",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "NfE",
+            "p": "100 − Feuchtigkeit − Rohprotein − Rohfett − Rohfaser − Rohasche. Fehlt die Feuchtigkeit: 10 % ansetzen."
+          },
+          {
+            "t": "Trockenmasse",
+            "p": "100 − Feuchtigkeit"
+          },
+          {
+            "t": "Stärke in der TM",
+            "p": "NfE ÷ Trockenmasse × 100"
+          },
+          {
+            "t": "Beispiel Dose",
+            "p": "5 % NfE, 75 % Feuchte → 25 % TM → 5 ÷ 25 × 100 = **20 %**"
+          }
+        ]
+      },
+      "vo": "Zum Nachrechnen. Erst die NfE, also Stärke und Zucker: hundert minus Feuchtigkeit, Rohprotein, Rohfett, Rohfaser und Rohasche. Dann die Trockenmasse: hundert minus Feuchtigkeit. Dann NfE geteilt durch Trockenmasse mal hundert. Eine Dose mit fünf Prozent NfE und fünfundsiebzig Prozent Feuchtigkeit hat fünfundzwanzig Prozent Trockenmasse, also zwanzig Prozent Stärke darin. Findest du bei einem Extrudat über vierzig oder fünfzig Prozent, weißt du, was das für den Glukosehaushalt heißt.",
+      "captions": [
+        "Zum Nachrechnen. Erst die NfE, also Stärke und Zucker:",
+        "hundert minus Feuchtigkeit, Rohprotein, Rohfett, Rohfaser und Rohasche.",
+        "Dann die Trockenmasse: hundert minus Feuchtigkeit.",
+        "Dann NfE geteilt durch Trockenmasse mal hundert.",
+        "Eine Dose mit fünf Prozent NfE und fünfundsiebzig Prozent Feuchtigkeit",
+        "hat fünfundzwanzig Prozent Trockenmasse, also zwanzig Prozent Stärke darin.",
+        "Findest du bei einem Extrudat über vierzig oder fünfzig Prozent,",
+        "weißt du, was das für den Glukosehaushalt heißt."
+      ]
+    },
+    {
+      "dur": 16,
+      "kicker": "Ergänzen hilft, ändert aber nichts am Verfahren",
+      "title": "Joes Vergleich",
+      "visual": {
+        "type": "quote",
+        "text": "„Wer Fleisch und Schokolade isst und hinterher gute Vitamine nachwirft, hat den Blödsinn trotzdem gegessen.“"
+      },
+      "vo": "Ergänzungen und Öle runden jede Ration ab und schließen Lücken. Das Herstellungsverfahren ändern sie nicht. Die Glukoseflut und die AGEs bleiben. Wer Fleisch und Schokolade isst und hinterher gute Vitamine nachwirft, hat den Blödsinn trotzdem gegessen.",
+      "captions": [
+        "Ergänzungen und Öle runden jede Ration ab und schließen Lücken.",
+        "Das Herstellungsverfahren ändern sie nicht. Die Glukoseflut und die AGEs bleiben.",
+        "Wer Fleisch und Schokolade isst und hinterher gute Vitamine nachwirft,",
+        "hat den Blödsinn trotzdem gegessen."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Zum Schluss",
+      "title": "Schau auf den *Prozess*, nicht nur auf die Zutaten.",
+      "sub": "Den ganzen Artikel mit Vergleichstabelle, Formel und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Physik bestimmt die Biologie im Napf. Schau auf den Prozess, nicht nur auf die Zutaten. Dann weißt du auch, warum der Bulli öfter pupst als die anderen.",
+      "captions": [
+        "Physik bestimmt die Biologie im Napf. Schau auf den Prozess, nicht nur auf die Zutaten.",
+        "Dann weißt du auch, warum der Bulli öfter pupst als die anderen."
+      ]
+    }
+  ]
+}

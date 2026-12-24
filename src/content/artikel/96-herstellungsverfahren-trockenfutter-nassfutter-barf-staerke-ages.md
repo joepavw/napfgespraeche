@@ -9,6 +9,8 @@ topics: ["Futterdeklaration", "Darm & Mikrobiom", "BARF", "Fütterungspraxis"]
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 8
+video:
+  duration: 182
 takeaways:
   - "Die Zutatenliste zeigt dir das Futter auf Frischsubstanz-Basis, so wie es in den Napf kommt. Sie verrät nichts darüber, was Hitze, Druck und Feuchtigkeit mit Stärke, Eiweiß und Fett gemacht haben."
   - "Im Extruder wird Stärke verkleistert. Danach ist sie zu über 98 Prozent im Dünndarm verdaulich und flutet als Glukose an. Hoher Blutzucker, Insulin, Unterzucker, Hunger. Der „verfressene“ Hund hat oft genau diesen Kreislauf."
