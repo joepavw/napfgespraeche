@@ -19,7 +19,7 @@ const playerSrc = episode.playerSrc;
 const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
   ...(live ? [{ '@type': 'PodcastEpisode', name: live.title, url: live.link, episodeNumber: live.number, datePublished: live.pubDate ? new Date(live.pubDate).toISOString().slice(0, 10) : undefined, description: live.teaser, partOfSeries: { '@id': 'https://napfgespraeche.de/#podcast' } }] : [])];
 ---
-<Base title="Napfgespräche – Die Folge ist vorbei. Deine Fragen nicht!" description="Der Wissensassistent zum Napfgespräche-Podcast: Frag alles zu den Sendungen rund um die Ernährung von Hund und Katze – fundiert nach NRC und Meyer/Zentek, ohne Anmeldung." schema={schema}>
+<Base title="Napfgespräche – Experten über Ernährung von Hunden und Katzen und smarte Supplemente" description="Der Podcast von Joe Rahn und Sabine Thöne-Groß: Ernährung von Hund und Katze, BARF, Darmgesundheit und smarte Supplemente – mit Fachartikeln, Transkripten, fünf kostenlosen Rechnern und einem Wissensassistenten, der jede Folge kennt." schema={schema}>
 
   <!-- Hero -->
   <section class="hero container">

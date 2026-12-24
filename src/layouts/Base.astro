@@ -16,12 +16,12 @@ const { title, description, schema = [], ogImage = '/images/og.jpg', ogType = 'w
 const siteUrl = (Astro.site?.toString() ?? 'https://napfgespraeche.de/').replace(/\/$/, '');
 const canonical = siteUrl + (Astro.url.pathname.replace(/\/$/, '') || '') + (Astro.url.pathname === '/' ? '/' : '/');
 const org = {
-  '@type': 'Organization', '@id': siteUrl + '/#organization', name: 'Napfgespräche', url: siteUrl + '/',
+  '@type': 'Organization', '@id': siteUrl + '/#organization', name: 'Napfgespräche', slogan: 'Experten über Ernährung von Hunden und Katzen und smarte Supplemente', url: siteUrl + '/',
   logo: { '@type': 'ImageObject', url: siteUrl + '/images/logo.png' },
   email: 'podcast@napfgespraeche.de',
   founder: [{ '@id': siteUrl + '/ueber-uns/#joe' }, { '@id': siteUrl + '/ueber-uns/#sabine' }],
 };
-const website = { '@type': 'WebSite', '@id': siteUrl + '/#website', url: siteUrl + '/', name: 'Napfgespräche', inLanguage: 'de', publisher: { '@id': siteUrl + '/#organization' } };
+const website = { '@type': 'WebSite', '@id': siteUrl + '/#website', url: siteUrl + '/', name: 'Napfgespräche', alternateName: 'Napfgespräche – Experten über Ernährung von Hunden und Katzen und smarte Supplemente', description: 'Podcast und Wissensportal zur Ernährung von Hund und Katze: BARF, Darmgesundheit, Fertigfutter und smarte Supplemente.', inLanguage: 'de', publisher: { '@id': siteUrl + '/#organization' } };
 const crumbs = Astro.url.pathname === '/' ? null : {
   '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl + '/' },
