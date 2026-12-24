@@ -1,0 +1,251 @@
+{
+  "episodeLabel": "Wissen aus Folge #89",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Hepatische Lipidose: Warum eine dicke Katze *niemals* hungern darf",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Ein Tier, das darauf spezialisiert ist, Energie aus Fett zu ziehen, wird genau durch dieses Fett getötet, sobald es aufhört zu fressen. Joe nennt das den metabolischen Kurzschluss. Drei Minuten über die Fettleber der Katze.",
+      "captions": [
+        "Ein Tier, das darauf spezialisiert ist, Energie aus Fett zu ziehen,",
+        "wird genau durch dieses Fett getötet, sobald es aufhört zu fressen.",
+        "Joe nennt das den metabolischen Kurzschluss. Drei Minuten über die Fettleber der Katze."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Der Denkfehler",
+      "title": "„Dann hungert sie sich halt mal *gesund*“",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Hund",
+          "items": [
+            "Kann ein paar Tage Fasten einbauen",
+            "Fährt die Abbau-Enzyme bei Hunger herunter"
+          ]
+        },
+        "right": {
+          "h": "Katze",
+          "items": [
+            "Obligater Fleischfresser, auf ständige Proteinzufuhr programmiert",
+            "Kann die katabolen Enzyme auch bei Hunger nicht drosseln",
+            "Fasten ist lebensgefährlich"
+          ]
+        }
+      },
+      "vo": "Die ist sowieso ein bisschen dick, dann hungert sie sich halt mal gesund. Beim Hund kann man ein paar Tage Fasten einbauen. Bei der Katze geht das partout nicht. Sie ist obligater Fleischfresser, auf ständige Proteinzufuhr programmiert, und ihre Abbau-Enzyme laufen auch bei Hunger weiter. Dieser Gedanke ist lebensgefährlich.",
+      "captions": [
+        "Die ist sowieso ein bisschen dick, dann hungert sie sich halt mal gesund.",
+        "Beim Hund kann man ein paar Tage Fasten einbauen. Bei der Katze geht das partout nicht.",
+        "Sie ist obligater Fleischfresser, auf ständige Proteinzufuhr programmiert,",
+        "und ihre Abbau-Enzyme laufen auch bei Hunger weiter. Dieser Gedanke ist lebensgefährlich."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "In der Leberzelle",
+      "title": "Das Fett kommt rein, aber nicht mehr *raus*",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Hunger",
+            "p": "Fett flutet aus dem Körpergewebe in die Leber"
+          },
+          {
+            "t": "Keine Container",
+            "p": "Für den Export braucht die Leber Apolipoproteine, ohne Nahrung fehlen die Bausteine"
+          },
+          {
+            "t": "Zellen schwellen",
+            "p": "Die Hepatozyten laufen voll und drücken die Gallenwege ab"
+          },
+          {
+            "t": "Stillstand",
+            "p": "Die Leber stellt die Arbeit ein, physisch verstopft"
+          }
+        ]
+      },
+      "vo": "Normalerweise ist die Leber eine Durchgangsstation: Fett kommt rein, wird verpackt und wieder exportiert. Für die Transportcontainer braucht sie Apolipoproteine, also Protein. Hört die Katze auf zu fressen, fehlen die Bausteine, während das Fett massenhaft aus dem Körpergewebe anflutet. Es kommt nicht mehr heraus. Die Leberzellen schwellen an, drücken die Gallenwege ab, und die Leber stellt die Arbeit ein.",
+      "captions": [
+        "Normalerweise ist die Leber eine Durchgangsstation:",
+        "Fett kommt rein, wird verpackt und wieder exportiert.",
+        "Für die Transportcontainer braucht sie Apolipoproteine, also Protein.",
+        "Hört die Katze auf zu fressen, fehlen die Bausteine,",
+        "während das Fett massenhaft aus dem Körpergewebe anflutet. Es kommt nicht mehr heraus.",
+        "Die Leberzellen schwellen an, drücken die Gallenwege ab, und die Leber stellt die Arbeit ein."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Die Leber ist das Opfer",
+      "title": "Über 90 Prozent sind *sekundär*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "> 90 %",
+            "label": "der Lipidosen haben eine andere Ursache dahinter (Cornell Feline Health Center)",
+            "tone": "hot"
+          },
+          {
+            "value": "IBD",
+            "label": "chronische Darmentzündung und Pankreatitis sind die häufigsten Grunderkrankungen",
+            "tone": ""
+          },
+          {
+            "value": "Opfer",
+            "label": "Die Leber ist das Opfer, nicht der Täter. Wer die Werte prüft, sucht die Ursache",
+            "tone": "good"
+          }
+        ]
+      },
+      "vo": "Die Katze hört nicht ohne Grund auf zu fressen. Über 90 Prozent der Lipidosen sind sekundär, die Endstrecke eines anderen Problems. Häufig stecken eine chronische Darmentzündung oder eine Pankreatitis dahinter. Sabine ergänzt Umweltgifte und Mykotoxine als Vorstress, das ist ihre Einschätzung aus der Praxis. Und ihr Satz dazu: Die Leber ist das Opfer, nicht der Täter.",
+      "captions": [
+        "Die Katze hört nicht ohne Grund auf zu fressen.",
+        "Über 90 Prozent der Lipidosen sind sekundär, die Endstrecke eines anderen Problems.",
+        "Häufig stecken eine chronische Darmentzündung oder eine Pankreatitis dahinter.",
+        "Sabine ergänzt Umweltgifte und Mykotoxine als Vorstress, das ist ihre Einschätzung aus der Praxis.",
+        "Und ihr Satz dazu: Die Leber ist das Opfer, nicht der Täter."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Die 48 Stunden",
+      "title": "Alarmgrenze, nicht *Stoppuhr*",
+      "visual": {
+        "type": "list",
+        "stagger": 0.9,
+        "items": [
+          "In der Folge: Nach **24 bis 48 Stunden** Futterverweigerung bricht das Kartenhaus zusammen",
+          "In Fastenstudien zeigt sich die Verfettung histologisch nach etwa **zwei Wochen**",
+          "Trotzdem gilt: Eine Katze, die **zwei Tage nicht frisst**, mäkelt nicht. Sie gehört zum Tierarzt",
+          "Ist die **Gelbsucht** sichtbar, ist der Prozess voll im Gange"
+        ]
+      },
+      "vo": "In der Folge heißt es, nach 24 bis 48 Stunden Futterverweigerung breche das Kartenhaus zusammen. Das ist zugespitzt. In Fastenstudien zeigt sich die Verfettung nach etwa zwei Wochen. Die Botschaft bleibt richtig: Eine Katze, die zwei Tage nicht frisst, mäkelt nicht. Das kann man nicht aussitzen. Ist die Gelbsucht sichtbar, ist der Prozess voll im Gange.",
+      "captions": [
+        "In der Folge heißt es, nach 24 bis 48 Stunden Futterverweigerung",
+        "breche das Kartenhaus zusammen. Das ist zugespitzt.",
+        "In Fastenstudien zeigt sich die Verfettung nach etwa zwei Wochen.",
+        "Die Botschaft bleibt richtig: Eine Katze, die zwei Tage nicht frisst, mäkelt nicht.",
+        "Das kann man nicht aussitzen. Ist die Gelbsucht sichtbar, ist der Prozess voll im Gange."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Leberschutz",
+      "title": "L-Carnitin, Taurin, *SAMe*",
+      "visual": {
+        "type": "table",
+        "stagger": 0.8,
+        "head": [
+          "Stoff",
+          "Was er in der Zelle tut"
+        ],
+        "rows": [
+          [
+            "L-Carnitin",
+            "Schleust Fettsäuren in die Mitochondrien, wo sie verbrannt werden. Ohne L-Carnitin setzt sich das Fett fest"
+          ],
+          [
+            "Taurin",
+            "Essenzielle Aminosäure der Katze, geht bei Inappetenz schnell verloren"
+          ],
+          [
+            "SAMe",
+            "Hebt den Glutathionspiegel, das wichtigste Antioxidans gegen den oxidativen Stress des Fetts"
+          ],
+          [
+            "Vitamin B12",
+            "Bei vielen Lipidose-Katzen im Mangel, wird standardmäßig ergänzt"
+          ]
+        ]
+      },
+      "vo": "L-Carnitin schleust eingelagertes Fett in die Mitochondrien, wo es verbrannt wird. Ohne L-Carnitin setzt sich das Fett fest. Dazu Taurin und S-Adenosylmethionin, SAMe. Beide heben den Glutathionspiegel, das wichtigste Antioxidans gegen den Stress, den das Fett in der Zelle verursacht. In den Leitlinien stehen genau diese Stoffe, zusammen mit Vitamin B12. Dosierungen gehören in die Hand des Tierarztes.",
+      "captions": [
+        "L-Carnitin schleust eingelagertes Fett in die Mitochondrien, wo es verbrannt wird.",
+        "Ohne L-Carnitin setzt sich das Fett fest. Dazu Taurin und S-Adenosylmethionin, SAMe.",
+        "Beide heben den Glutathionspiegel, das wichtigste Antioxidans gegen den Stress,",
+        "den das Fett in der Zelle verursacht.",
+        "In den Leitlinien stehen genau diese Stoffe, zusammen mit Vitamin B12.",
+        "Dosierungen gehören in die Hand des Tierarztes."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Pulsing",
+      "title": "Nicht dauerhaft, sondern in *Hochrisikophasen*",
+      "visual": {
+        "type": "check",
+        "stagger": 0.8,
+        "yes": [
+          0,
+          1,
+          2
+        ],
+        "items": [
+          "Kontrollierte Diät einer übergewichtigen Katze: Auch langsam mobilisiertes Fett geht zur Leber",
+          "Akute Appetitlosigkeit über 24 Stunden, egal aus welchem Grund",
+          "Nach dem Absetzen von Appetitanregern noch einige Tage weiter",
+          "Dauergabe das ganze Jahr: nicht nötig"
+        ]
+      },
+      "vo": "Joes Pulsing-Konzept: Leberschutz nicht dauerhaft, sondern impulsweise in Hochrisikophasen. Während einer kontrollierten Diät, weil auch langsam mobilisiertes Fett zur Leber wandert. Bei akuter Appetitlosigkeit über 24 Stunden, egal aus welchem Grund. Und nach dem Absetzen von Appetitanregern noch einige Tage. Kurz, intensiv, abgesprochen mit dem Tierarzt.",
+      "captions": [
+        "Joes Pulsing-Konzept: Leberschutz nicht dauerhaft, sondern impulsweise in Hochrisikophasen.",
+        "Während einer kontrollierten Diät, weil auch langsam mobilisiertes Fett zur Leber wandert.",
+        "Bei akuter Appetitlosigkeit über 24 Stunden, egal aus welchem Grund.",
+        "Und nach dem Absetzen von Appetitanregern noch einige Tage.",
+        "Kurz, intensiv, abgesprochen mit dem Tierarzt."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Drei Dinge für den Kühlschrank",
+      "title": "Was Halter *mitnehmen*",
+      "visual": {
+        "type": "list",
+        "mode": "ok",
+        "stagger": 0.9,
+        "items": [
+          "Eine **adipöse Katze darf niemals hungern**",
+          "Abnehmen nur im **Schneckentempo**, mit fachlicher Begleitung",
+          "**Sucht die Ursache**: Darm, Bauchspeicheldrüse, Blutwerte. Aber wartet nicht auf das Blutbild"
+        ]
+      },
+      "vo": "Erstens: Eine adipöse Katze darf niemals hungern. Zweitens: Abnehmen nur im Schneckentempo, mit fachlicher Begleitung und Leberschutz. Drittens: Sucht die Ursache, im Darm, in der Bauchspeicheldrüse, in den Blutwerten. Aber wartet nicht auf das Blutbild, wenn die Katze das Fressen einstellt. Sofort handeln.",
+      "captions": [
+        "Erstens: Eine adipöse Katze darf niemals hungern.",
+        "Zweitens: Abnehmen nur im Schneckentempo, mit fachlicher Begleitung und Leberschutz.",
+        "Drittens: Sucht die Ursache, im Darm, in der Bauchspeicheldrüse, in den Blutwerten.",
+        "Aber wartet nicht auf das Blutbild, wenn die Katze das Fressen einstellt. Sofort handeln."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Zum Schluss",
+      "title": "Katzen sterben *leise*. Sie ziehen sich zurück.",
+      "sub": "Den ganzen Artikel mit Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Sabine hat es einmal erlebt. Ein Frauchen sagte, die Katze wird schon nicht vom vollen Teller verhungern. Doch. Katzen sterben leise, sie ziehen sich zurück. Eine Katze, die nicht frisst, wird sofort untersucht.",
+      "captions": [
+        "Sabine hat es einmal erlebt.",
+        "Ein Frauchen sagte, die Katze wird schon nicht vom vollen Teller verhungern. Doch.",
+        "Katzen sterben leise, sie ziehen sich zurück.",
+        "Eine Katze, die nicht frisst, wird sofort untersucht."
+      ]
+    }
+  ]
+}

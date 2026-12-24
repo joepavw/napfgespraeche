@@ -9,6 +9,8 @@ topics: ["Katze", "Senior & Krankheit", "Fütterungspraxis", "Nahrungsergänzung
 species: ["Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 7
+video:
+  duration: 180
 takeaways:
   - "Die hepatische Lipidose ist kein bisschen Übergewicht, sondern ein Organversagen. Die Katze ist ein obligater Fleischfresser, ihr Stoffwechsel ist auf ständige Proteinzufuhr programmiert und fährt die Abbau-Enzyme auch bei Hunger nicht herunter."
   - "Hört die Katze auf zu fressen, flutet Fett aus dem Körpergewebe in die Leber. Für den Export braucht die Leber Apolipoproteine, die Transportcontainer. Ohne Nahrung fehlen die Bausteine dafür, das Fett bleibt in der Zelle hängen, die Leberzellen schwellen an und drücken die Gallenwege ab."
