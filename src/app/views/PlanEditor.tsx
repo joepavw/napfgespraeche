@@ -102,7 +102,7 @@ function EnergyModal({ p, onClose }: { p: Plan; onClose: () => void }) {
 /* ---------------- Druckansicht ---------------- */
 function PlanPrint({ p }: { p: Plan }) {
   const d = db.value; const k = d.cases.find((x) => x.id === p.caseId)!; const a = d.animals.find((x) => x.id === k.animalId)!; const c = d.clients.find((x) => x.id === k.clientId)!;
-  const author = p.createdBy === 'joe' ? 'Joe Rahn · Tierpsychologe & Diätetiker' : 'Sabine Thöne-Groß · Ernährungsberaterin';
+  const author = p.createdBy === 'joe' ? 'Joe Rahn · Tierpsychologe, Diätetiker & Ernährungsberater' : 'Sabine Thöne-Groß · Ernährungsberaterin';
   return <div>
     <div class="row noprint" style="margin-bottom:14px"><a class="btn" href={`#/plan/${p.id}`}>← Zurück zum Editor</a><button class="btn p" onClick={() => window.print()}>Als PDF drucken</button><span class="muted" style="font-size:13px">Im Druckdialog „Als PDF speichern“ wählen – Ränder „Standard“, Kopf-/Fußzeilen aus.</span></div>
     <div class="print">

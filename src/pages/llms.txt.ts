@@ -38,7 +38,7 @@ export const GET: APIRoute = async () => {
     '## Über',
     '',
     `- [Über uns](${BASE}/ueber-uns/): Qualifikationen und Haltung der Hosts`,
-    `- [Ernährungsberatung für Hunde und Katzen](${BASE}/ernaehrungsberatung/): unabhängige, nach NRC 2006/FEDIAF 2021 gerechnete Beratung von Joe Rahn (Tierpsychologe, Diätetiker) und Sabine Thöne-Groß (BARF-Expertin); online in DE/AT/CH, Festpreise 49–189 €`,
+    `- [Ernährungsberatung für Hunde und Katzen](${BASE}/ernaehrungsberatung/): unabhängige, nach NRC 2006/FEDIAF 2021 gerechnete Beratung von Joe Rahn (Tierpsychologe, Diätetiker, Ernährungsberater) und Sabine Thöne-Groß (BARF-Expertin); online in DE/AT/CH, Festpreise 49–189 €`,
     `- [Ernährungsberatung Hund](${BASE}/ernaehrungsberatung/hund/): Darm, Allergie, Welpen, Senioren, Übergewicht, BARF`,
     `- [Ernährungsberatung Katze](${BASE}/ernaehrungsberatung/katze/): Harnwege, Niere, Übergewicht, Kitten, Rohfütterung`,
     `- [Leistungen & Preise](${BASE}/leistungen/): Rationscheck (69 €), Beratungspakete, Termin online`,
