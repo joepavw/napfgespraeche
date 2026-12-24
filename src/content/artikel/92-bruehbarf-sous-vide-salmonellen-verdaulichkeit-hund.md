@@ -9,6 +9,8 @@ topics: ["BARF", "Fütterungspraxis", "Senior & Krankheit", "Futterdeklaration"]
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 8
+video:
+  duration: 178
 takeaways:
   - "In einer Untersuchung von 35 tiefgefrorenen Rohfutterprodukten aus den Niederlanden war jedes fünfte positiv auf Salmonellen, 23 Prozent enthielten E. coli O157:H7, über die Hälfte Listerien. Das ist keine Panikmache, das sind Primärdaten."
   - "Brühbarf heißt: Fleisch im Vakuumbeutel bei rund 70 Grad Kerntemperatur gegart, Sous-vide. Keime werden weitgehend abgetötet, der Fleischsaft bleibt im Beutel, nichts wird ausgewaschen."

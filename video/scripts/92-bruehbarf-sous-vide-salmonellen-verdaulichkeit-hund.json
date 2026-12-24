@@ -1,0 +1,249 @@
+{
+  "episodeLabel": "Wissen aus Folge #92",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Brühbarf unter der Lupe: Salmonellen, Verdaulichkeit und der *Wolf im Kopf*",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Die einen sagen, Brühbarf ist BARF für Ängstliche. Die anderen schwören drauf. Joe hat die Studien geholt. Drei Minuten über Keime, Verdaulichkeit und die Frage, ob das noch BARF ist.",
+      "captions": [
+        "Die einen sagen, Brühbarf ist BARF für Ängstliche. Die anderen schwören drauf.",
+        "Joe hat die Studien geholt.",
+        "Drei Minuten über Keime, Verdaulichkeit und die Frage, ob das noch BARF ist."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Jede fünfte Probe",
+      "title": "Was in 35 Rohfutterprodukten *gefunden* wurde",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "20 %",
+            "label": "der tiefgefrorenen Rohfutterprodukte waren positiv auf Salmonellen (7 von 35, acht Marken, Niederlande 2018)",
+            "tone": "hot"
+          },
+          {
+            "value": "23 %",
+            "label": "enthielten E. coli O157:H7, über die Hälfte Listeria monocytogenes",
+            "tone": "hot"
+          },
+          {
+            "value": "80 %",
+            "label": "trugen ESBL-bildende E. coli, also Keime mit Antibiotikaresistenz",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Erst die Zahl, die Joes Klienten nachts wachhält. 35 tiefgefrorene Rohfutterprodukte von acht Marken wurden in den Niederlanden untersucht. Jedes fünfte war positiv auf Salmonellen. 23 Prozent enthielten E. coli O157, über die Hälfte Listerien, 80 Prozent E. coli mit Antibiotikaresistenz. Kein Glaskugellesen. Primärquelle.",
+      "captions": [
+        "Erst die Zahl, die Joes Klienten nachts wachhält.",
+        "35 tiefgefrorene Rohfutterprodukte von acht Marken wurden in den Niederlanden untersucht.",
+        "Jedes fünfte war positiv auf Salmonellen.",
+        "23 Prozent enthielten E. coli O157, über die Hälfte Listerien,",
+        "80 Prozent E. coli mit Antibiotikaresistenz. Kein Glaskugellesen. Primärquelle."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Sous-vide",
+      "title": "Was Brühbarf eigentlich *ist*",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Vakuumbeutel",
+            "p": "Das Fleisch wird im eigenen Saft verschlossen, kein Sauerstoff, kein Auswaschen"
+          },
+          {
+            "t": "Rund 70 Grad",
+            "p": "Kerntemperatur über definierte Zeit, wie beim Sous-vide in der Küche"
+          },
+          {
+            "t": "Keime weitgehend weg",
+            "p": "Salmonellen und E. coli werden abgetötet, die Oberfläche ist saniert"
+          },
+          {
+            "t": "Nährstoffe bleiben",
+            "p": "Keine zerstörerische Hitze wie beim Kochen oder in der Dose"
+          }
+        ]
+      },
+      "vo": "Brühbarf heißt: Fleisch im Vakuumbeutel, bei rund 70 Grad Kerntemperatur gegart. Sous-vide. Kein Sauerstoff, keine Vitamine im Kochwasser. Salmonellen und E. coli werden weitgehend abgetötet, die Nährstoffdichte bleibt. Für Joe die Antwort auf das Zoonosenrisiko in Haushalten mit Kindern, Senioren oder kranken Menschen.",
+      "captions": [
+        "Brühbarf heißt: Fleisch im Vakuumbeutel, bei rund 70 Grad Kerntemperatur gegart. Sous-vide.",
+        "Kein Sauerstoff, keine Vitamine im Kochwasser.",
+        "Salmonellen und E. coli werden weitgehend abgetötet, die Nährstoffdichte bleibt.",
+        "Für Joe die Antwort auf das Zoonosenrisiko",
+        "in Haushalten mit Kindern, Senioren oder kranken Menschen."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Der Wolf hat nicht gewonnen",
+      "title": "Roh ist nicht automatisch *am besten* verdaulich",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "94,6 %",
+            "label": "Proteinverdaulichkeit eines mild gegarten Futters (acht Hunde, Algya 2018)",
+            "tone": "good"
+          },
+          {
+            "value": "88,3 %",
+            "label": "Proteinverdaulichkeit des Rohfutters in derselben Studie. Hoch, aber sechs Punkte weniger",
+            "tone": "hot"
+          },
+          {
+            "value": "85,1 %",
+            "label": "Extrudiertes Trockenfutter zum Vergleich",
+            "tone": ""
+          }
+        ]
+      },
+      "vo": "Man denkt, roh sei am leichtesten verdaulich. Der Wolf. Joe nennt das Wolfsmythologie: Unsere Hunde sehen wölfisch aus, verdauen aber längst anders. In einer Studie an acht Hunden lag die Proteinverdaulichkeit eines mild gegarten Futters bei 94,6 Prozent, die des Rohfutters bei 88,3. Beides hoch. Aber sechs Punkte sind nicht nichts.",
+      "captions": [
+        "Man denkt, roh sei am leichtesten verdaulich. Der Wolf.",
+        "Joe nennt das Wolfsmythologie:",
+        "Unsere Hunde sehen wölfisch aus, verdauen aber längst anders.",
+        "In einer Studie an acht Hunden lag die Proteinverdaulichkeit",
+        "eines mild gegarten Futters bei 94,6 Prozent, die des Rohfutters bei 88,3.",
+        "Beides hoch. Aber sechs Punkte sind nicht nichts."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Das Wollknäuel",
+      "title": "Warum milde Hitze die Verdauung *abkürzt*",
+      "visual": {
+        "type": "list",
+        "stagger": 0.8,
+        "items": [
+          "Ein Protein ist ein **verknoteter Faden**",
+          "Hitze um 70 Grad **denaturiert** es: Der Knäuel wird entwirrt",
+          "Die Enzyme im Darm kommen **leichter an die Aminosäuren**",
+          "Eine energetische Abkürzung, vor allem wenn die **Verdauungskraft im Alter nachlässt**"
+        ]
+      },
+      "vo": "Joe nimmt dafür ein Wollknäuel. Ein Protein ist ein verknoteter Faden. Milde Hitze um 70 Grad entwirrt ihn, und die Enzyme im Darm kommen leichter an die Aminosäuren. Eine Abkürzung für den Körper. Sabines Knoll wurde neunzehneinhalb. Die letzten zwei Jahre vertrug er rohes Fleisch nicht mehr. Im Alter wird gegartes Fleisch zur eingebauten Verdauungshilfe.",
+      "captions": [
+        "Joe nimmt dafür ein Wollknäuel. Ein Protein ist ein verknoteter Faden.",
+        "Milde Hitze um 70 Grad entwirrt ihn,",
+        "und die Enzyme im Darm kommen leichter an die Aminosäuren. Eine Abkürzung für den Körper.",
+        "Sabines Knoll wurde neunzehneinhalb.",
+        "Die letzten zwei Jahre vertrug er rohes Fleisch nicht mehr.",
+        "Im Alter wird gegartes Fleisch zur eingebauten Verdauungshilfe."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Kann ich das nicht im Topf machen?",
+      "title": "Topf zu Hause oder Sous-vide",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Im Topf aufkochen",
+          "items": [
+            "Oxidation durch Sauerstoff, Vitamine wandern ins Kochwasser",
+            "Keine definierte Kerntemperatur über definierte Zeit",
+            "Schlachtkeime vom Schlachthof, wenn die Kühlkette vorher nicht stimmte",
+            "Und es stinkt durch die ganze Wohnung"
+          ]
+        },
+        "right": {
+          "h": "Sous-vide im Vakuumbeutel",
+          "items": [
+            "Kein Sauerstoff, nichts wird ausgewaschen",
+            "Kontrollierte Temperatur, kontrollierte Zeit",
+            "Durchgehende Kühlkette von der Produktion bis zur Lieferung",
+            "Riecht nach Hühnerfrikassee, nicht nach gekochtem Pansen"
+          ]
+        }
+      },
+      "vo": "Kann ich das nicht im Topf kochen? Joe sagt: Vorsicht. Im Topf oxidiert das Fleisch, Vitamine gehen ins Kochwasser, und ohne definierte Temperatur und Zeit ist die Keimsicherheit Glückssache. Schlachtkeime sind drauf, wenn die Kühlkette vorher nicht stimmte. Und wer einmal Pansen im Mehrfamilienhaus gekocht hat, weiß, warum der Nachbar nicht mehr grüßt. Die Hühnerbrustwürfel aus dem Beutel riechen nach Frikassee.",
+      "captions": [
+        "Kann ich das nicht im Topf kochen? Joe sagt: Vorsicht.",
+        "Im Topf oxidiert das Fleisch, Vitamine gehen ins Kochwasser,",
+        "und ohne definierte Temperatur und Zeit ist die Keimsicherheit Glückssache.",
+        "Schlachtkeime sind drauf, wenn die Kühlkette vorher nicht stimmte.",
+        "Und wer einmal Pansen im Mehrfamilienhaus gekocht hat,",
+        "weiß, warum der Nachbar nicht mehr grüßt.",
+        "Die Hühnerbrustwürfel aus dem Beutel riechen nach Frikassee."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Was man sagen darf",
+      "title": "Brühbarf *heilt* nichts",
+      "visual": {
+        "type": "list",
+        "mode": "no",
+        "stagger": 0.8,
+        "items": [
+          "**„Heilt die Allergie“**: verboten, ein Futter kann das nicht",
+          "**„Verhütet, behandelt, heilt“**: Heilversprechen sind im Futtermittelrecht untersagt",
+          "**„Langzeitstudien über 15 Jahre“**: gibt es nicht, das Konzept ist neu",
+          "Erlaubt und richtig: **unterstützt die Verdauung durch bessere Bioverfügbarkeit**"
+        ]
+      },
+      "vo": "Jetzt die Bremse. Brühbarf heilt keine Allergie, kein Futter kann das, und Heilversprechen sind im Futtermittelrecht verboten. Langzeitstudien über fünfzehn Jahre gibt es nicht, das Konzept ist neu. Belegt sind Keimreduktion, Verdaulichkeit, Akzeptanz. Der Satz, der erlaubt ist: Brühbarf unterstützt die physiologische Verdauung durch eine optimierte Bioverfügbarkeit.",
+      "captions": [
+        "Jetzt die Bremse. Brühbarf heilt keine Allergie, kein Futter kann das,",
+        "und Heilversprechen sind im Futtermittelrecht verboten.",
+        "Langzeitstudien über fünfzehn Jahre gibt es nicht, das Konzept ist neu.",
+        "Belegt sind Keimreduktion, Verdaulichkeit, Akzeptanz.",
+        "Der Satz, der erlaubt ist: Brühbarf unterstützt die physiologische Verdauung",
+        "durch eine optimierte Bioverfügbarkeit."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Für wen",
+      "title": "Ein Werkzeug für *speziellere* Fälle",
+      "visual": {
+        "type": "list",
+        "mode": "ok",
+        "stagger": 0.7,
+        "items": [
+          "**Senioren**, deren Verdauungskraft nachlässt",
+          "**Welpen, Kitten und Katzen**",
+          "**Mäkelige Hunde**, die rohes Fleisch nicht anrühren",
+          "**Haushalte** mit Kindern, Schwangeren, Immungeschwächten",
+          "**Unterwegs** ohne Tiefkühltruhe im Wohnmobil"
+        ]
+      },
+      "vo": "Für wen? Für Senioren, deren Verdauung nachlässt. Für Welpen, Kitten und Katzen. Für mäkelige Hunde, die beim gegarten Fleisch dastehen, als gäbe es kein Morgen. Für Haushalte mit Kindern, Schwangeren oder Immungeschwächten. Und für alle ohne Tiefkühltruhe im Wohnmobil.",
+      "captions": [
+        "Für wen? Für Senioren, deren Verdauung nachlässt. Für Welpen, Kitten und Katzen.",
+        "Für mäkelige Hunde, die beim gegarten Fleisch dastehen, als gäbe es kein Morgen.",
+        "Für Haushalte mit Kindern, Schwangeren oder Immungeschwächten.",
+        "Und für alle ohne Tiefkühltruhe im Wohnmobil."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Zum Schluss",
+      "title": "Kein Wundermittel. Angewandte Lebensmitteltechnologie *für den Napf*.",
+      "sub": "Den ganzen Artikel mit Studien, Zahlen und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Wessen Hund roh seit Jahren problemlos verdaut, für den ändert sich nichts. Für alle anderen ist Brühbarf kein Wundermittel, sondern angewandte Lebensmitteltechnologie für den Napf.",
+      "captions": [
+        "Wessen Hund roh seit Jahren problemlos verdaut, für den ändert sich nichts.",
+        "Für alle anderen ist Brühbarf kein Wundermittel,",
+        "sondern angewandte Lebensmitteltechnologie für den Napf."
+      ]
+    }
+  ]
+}
