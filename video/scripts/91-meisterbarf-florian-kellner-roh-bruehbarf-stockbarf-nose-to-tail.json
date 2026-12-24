@@ -1,0 +1,245 @@
+{
+  "episodeLabel": "Wissen aus Folge #91",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Roh, gebrüht oder getrocknet: Das *Drei-Säulen-Modell* von Meisterbarf",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Florian Kellner hat Haustierkost mitgegründet und mit Meisterbarf neu angefangen. Joe und Sabine fragen ihn, warum nicht jeder Hund roh verträgt und was ein Jutebeutel mit Nachhaltigkeit zu tun hat. Meisterbarf ist Sponsor des Podcasts.",
+      "captions": [
+        "Florian Kellner hat Haustierkost mitgegründet und mit Meisterbarf neu angefangen.",
+        "Joe und Sabine fragen ihn, warum nicht jeder Hund roh verträgt",
+        "und was ein Jutebeutel mit Nachhaltigkeit zu tun hat. Meisterbarf ist Sponsor des Podcasts."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Ratsam statt roh",
+      "title": "BARF heißt hier etwas *anderes*",
+      "visual": {
+        "type": "quote",
+        "text": "„Nicht jeder Hund und nicht jede Katze verträgt roh. Überbrüh es doch mal.“"
+      },
+      "vo": "Als Florian anfing, war Rohfütterung für ihn das Nonplusultra. Eine befreundete Tierärztin brachte ihn auf etwas anderes: Nicht jeder Hund und nicht jede Katze verträgt roh. Überbrüh es doch mal, sagte sie, dann wird es für viele Tiere leichter verdaulich. Seitdem heißt BARF bei Meisterbarf biologisch artgerecht ratsam füttern.",
+      "captions": [
+        "Als Florian anfing, war Rohfütterung für ihn das Nonplusultra.",
+        "Eine befreundete Tierärztin brachte ihn auf etwas anderes:",
+        "Nicht jeder Hund und nicht jede Katze verträgt roh.",
+        "Überbrüh es doch mal, sagte sie, dann wird es für viele Tiere leichter verdaulich.",
+        "Seitdem heißt BARF bei Meisterbarf biologisch artgerecht ratsam füttern."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Drei Säulen",
+      "title": "Roh, Brühbarf, Stockbarf",
+      "visual": {
+        "type": "table",
+        "stagger": 0.8,
+        "head": [
+          "Säule",
+          "Was es ist",
+          "Für wen"
+        ],
+        "rows": [
+          [
+            "Klassisches BARF",
+            "Rohes Fleisch, Innereien, Knochen",
+            "Tiere, die roh problemlos vertragen"
+          ],
+          [
+            "Brühbarf",
+            "Im Vakuumbeutel bei 70 Grad gegart, Sous-vide",
+            "Sensible Verdauung, Senioren, Risikohaushalte"
+          ],
+          [
+            "Stockbarf",
+            "Gefriergetrocknetes Fleisch und Innereien",
+            "Urlaub, Wandern, Training, Leckerli ohne Zusätze"
+          ]
+        ]
+      },
+      "vo": "Drei Säulen. Erstens das klassische BARF: rohes Fleisch, Innereien, Knochen, gewolft, gewürfelt oder im Ganzen. Zweitens Brühbarf, im Vakuumbeutel bei 70 Grad gegart. Drittens Stockbarf, gefriergetrocknetes Fleisch und Innereien, für den Rucksack beim Wandern und als Leckerli ohne Zusätze. Der Name kommt vom norddeutschen Stockfisch der Seefahrer, nicht von einem Stock, um den Fleisch gewickelt wird.",
+      "captions": [
+        "Drei Säulen. Erstens das klassische BARF: rohes Fleisch, Innereien, Knochen,",
+        "gewolft, gewürfelt oder im Ganzen.",
+        "Zweitens Brühbarf, im Vakuumbeutel bei 70 Grad gegart.",
+        "Drittens Stockbarf, gefriergetrocknetes Fleisch und Innereien,",
+        "für den Rucksack beim Wandern und als Leckerli ohne Zusätze.",
+        "Der Name kommt vom norddeutschen Stockfisch der Seefahrer,",
+        "nicht von einem Stock, um den Fleisch gewickelt wird."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Sous-vide",
+      "title": "Drei Vorteile, ein *Geruch*",
+      "visual": {
+        "type": "list",
+        "stagger": 0.8,
+        "items": [
+          "**Leichter verdaulich** für viele Tiere",
+          "**Hygienisch weitgehend sauber**: Salmonellen und E. coli werden abgetötet",
+          "**Nährstoffschonend**: gegart, nicht gekocht wie eine Dose",
+          "Riecht nach **Hühnerfrikassee**, nicht nach gekochtem Pansen im Treppenhaus"
+        ]
+      },
+      "vo": "Drei Vorteile des Garens im Vakuumbeutel: leichter verdaulich. Hygienisch weitgehend sauber, weil Salmonellen und E. coli abgetötet werden, wichtig bei Kindern, Schwangeren oder Immungeschwächten im Haus. Und nährstoffschonend, anders als die Dose. Küchenhygiene gilt trotzdem. Der Nebeneffekt: Die gebrühten Hühnerbrustwürfel riechen nach Frikassee, nicht nach Pansen im Treppenhaus.",
+      "captions": [
+        "Drei Vorteile des Garens im Vakuumbeutel: leichter verdaulich.",
+        "Hygienisch weitgehend sauber, weil Salmonellen und E. coli abgetötet werden,",
+        "wichtig bei Kindern, Schwangeren oder Immungeschwächten im Haus.",
+        "Und nährstoffschonend, anders als die Dose. Küchenhygiene gilt trotzdem.",
+        "Der Nebeneffekt: Die gebrühten Hühnerbrustwürfel riechen nach Frikassee,",
+        "nicht nach Pansen im Treppenhaus."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Känguru, Lama, Strauß",
+      "title": "Warum es *exotische* Proteine gibt",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Allergietest",
+            "p": "Der Hund dürfte eigentlich nur noch Wasser und Tic Tac"
+          },
+          {
+            "t": "Fleisch-Hopping",
+            "p": "Alle vier bis sechs Wochen reagiert der Körper auf die nächste Sorte"
+          },
+          {
+            "t": "Opferprotein",
+            "p": "Ein Protein, das der Körper noch nie gesehen hat, trägt die Darmsanierung"
+          },
+          {
+            "t": "Zurück zum Normalen",
+            "p": "Ist der Darm aufgebaut, geht eine normale Fleischsorte wieder"
+          }
+        ]
+      },
+      "vo": "Allergien treten bei Hund und Katze immer häufiger auf, meist gegen bestimmte Proteine. Der Hund kommt mit einem Test zurück, nach dem er nur noch Wasser und Tic Tac dürfte. Dann braucht man ein Protein, das das Immunsystem noch nie gesehen hat. Känguru, Lama, Strauß. Sabine hat für einen Hund eine Dreiviertelstunde gebraucht, bis sie auf Hering kam.",
+      "captions": [
+        "Allergien treten bei Hund und Katze immer häufiger auf, meist gegen bestimmte Proteine.",
+        "Der Hund kommt mit einem Test zurück,",
+        "nach dem er nur noch Wasser und Tic Tac dürfte.",
+        "Dann braucht man ein Protein, das das Immunsystem noch nie gesehen hat.",
+        "Känguru, Lama, Strauß.",
+        "Sabine hat für einen Hund eine Dreiviertelstunde gebraucht, bis sie auf Hering kam."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Nose to Tail",
+      "title": "Filet auf den Teller, *Pansen* in den Napf",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Was Joe tierschutzwidrig nennt",
+          "items": [
+            "Ein Tier schlachten und Teile wegwerfen, weil sie gerade nicht gebraucht werden",
+            "Marken, die diesen Gedanken nicht in der Produktion haben"
+          ]
+        },
+        "right": {
+          "h": "Wie Meisterbarf es macht",
+          "items": [
+            "Fleischabschnitte aus der Lebensmittelgewinnung: zu fettig, zu knorpelig, für den Handel überlagert",
+            "Pansen, Leber, Niere, Knochen, die kaum noch jemand isst",
+            "Haut und Felle gehen in die Lederproduktion"
+          ]
+        }
+      },
+      "vo": "Meisterbarf arbeitet mit Fleischabschnitten aus der Lebensmittelgewinnung. Zu fettig, zu knorpelig, für den Handel überlagert. Oder Teile, die kaum noch jemand isst: Pansen, Leber, Niere. Filet für den Menschen, Abschnitte und Knochen in den Napf, Felle in die Lederproduktion. Für Joe ist das Pflicht. Wird ein Tier geschlachtet, muss die Wertschätzung komplett sein. Wegschmeißen geht gar nicht.",
+      "captions": [
+        "Meisterbarf arbeitet mit Fleischabschnitten aus der Lebensmittelgewinnung.",
+        "Zu fettig, zu knorpelig, für den Handel überlagert.",
+        "Oder Teile, die kaum noch jemand isst: Pansen, Leber, Niere.",
+        "Filet für den Menschen, Abschnitte und Knochen in den Napf, Felle in die Lederproduktion.",
+        "Für Joe ist das Pflicht. Wird ein Tier geschlachtet, muss die Wertschätzung komplett sein.",
+        "Wegschmeißen geht gar nicht."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Qualität",
+      "title": "Kranke Tiere, Stacheldraht und der *Gullydeckel*",
+      "visual": {
+        "type": "list",
+        "stagger": 0.8,
+        "items": [
+          "In Deutschland dürfen **kranke Tiere** nicht verarbeitet werden, weder für Lebensmittel noch für Futter",
+          "Trotzdem: Eine Kuh frisst Stacheldraht oder eine Eisverpackung, das kann im **Pansen** hängen",
+          "**Metalldetektor, Lichtkontrolle, Vier-Augen-Prinzip**. Und wenn etwas passiert, wird darüber geredet",
+          "Ein alter Metzger: „Man kann auch einen Gullydeckel verarbeiten, den siehst du nachher nicht mehr“"
+        ]
+      },
+      "vo": "In Deutschland dürfen keine kranken Tiere verarbeitet werden, der Amtsveterinär zieht sie aus dem Verkehr. Trotzdem frisst eine Kuh mal Stacheldraht oder eine Eisverpackung, und das kann im Pansen hängen. Metalldetektoren, Lichtkontrolle, Vier-Augen-Prinzip fangen das meiste ab. Perfekt ist niemand. Ein alter Metzgermeister sagte Florian: Man kann auch einen Gullydeckel verarbeiten, den siehst du nachher nicht mehr. Bei erkennbaren Stücken schon.",
+      "captions": [
+        "In Deutschland dürfen keine kranken Tiere verarbeitet werden,",
+        "der Amtsveterinär zieht sie aus dem Verkehr.",
+        "Trotzdem frisst eine Kuh mal Stacheldraht oder eine Eisverpackung,",
+        "und das kann im Pansen hängen.",
+        "Metalldetektoren, Lichtkontrolle, Vier-Augen-Prinzip fangen das meiste ab. Perfekt ist niemand.",
+        "Ein alter Metzgermeister sagte Florian: Man kann auch einen Gullydeckel verarbeiten,",
+        "den siehst du nachher nicht mehr. Bei erkennbaren Stücken schon."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Versand",
+      "title": "Acht Kilo, sieben Grad, ein *Jutebeutel*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "8 kg",
+            "label": "Mindestbestellung, damit die eigene Kühlmasse die Ware kühlschrankkalt hält. Probierpaket: 4 kg per Express",
+            "tone": ""
+          },
+          {
+            "value": "< 7 °C",
+            "label": "So muss es ankommen. Gekühlt heißt nicht gefroren, dann darf es wieder in die Truhe",
+            "tone": "good"
+          },
+          {
+            "value": "Jute",
+            "label": "Kälteisolierender Beutel statt Styropor, klimaneutral mit DHL GoGreen, Produktion mit Ökostrom",
+            "tone": "good"
+          }
+        ]
+      },
+      "vo": "Acht Kilo Mindestbestellung sind Physik: Die eigene Kühlmasse hält die Ware unter sieben Grad, kühlschrankkalt, nicht gefroren. Zum Probieren gibt es vier Kilo per Express. Verschickt wird im Jutebeutel statt Styropor, klimaneutral mit DHL GoGreen. Kunden machen daraus Schlafplätze und Vogelscheuchen. Eine wollte ihre Garage damit dämmen.",
+      "captions": [
+        "Acht Kilo Mindestbestellung sind Physik:",
+        "Die eigene Kühlmasse hält die Ware unter sieben Grad, kühlschrankkalt, nicht gefroren.",
+        "Zum Probieren gibt es vier Kilo per Express.",
+        "Verschickt wird im Jutebeutel statt Styropor, klimaneutral mit DHL GoGreen.",
+        "Kunden machen daraus Schlafplätze und Vogelscheuchen. Eine wollte ihre Garage damit dämmen."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Zum Schluss",
+      "title": "Bei Meisterbarf ist der Name *Programm*.",
+      "sub": "Das ganze Gespräch als Artikel mit Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Joe bringt es auf den Punkt: Bei Meisterbarf ist der Name Programm. Florian gibt das Lob weiter, an die beiden Fleischermeister in der Produktion.",
+      "captions": [
+        "Joe bringt es auf den Punkt: Bei Meisterbarf ist der Name Programm.",
+        "Florian gibt das Lob weiter, an die beiden Fleischermeister in der Produktion."
+      ]
+    }
+  ]
+}

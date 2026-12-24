@@ -9,6 +9,8 @@ topics: ["BARF", "Allergie & Ausschlussdiät", "Fütterungspraxis", "Futterdekla
 species: ["Hund", "Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 8
+video:
+  duration: 180
 takeaways:
   - "BARF heißt bei Meisterbarf nicht mehr nur biologisch artgerechte Rohfütterung, sondern biologisch artgerecht ratsam füttern. Hintergrund ist die Erfahrung einer befreundeten Tierärztin: Nicht jeder Hund und nicht jede Katze verträgt roh."
   - "Drei Säulen: klassisches BARF mit rohem Fleisch und Knochen, Brühbarf im Sous-vide-Verfahren bei 70 Grad im Vakuumbeutel und Stockbarf, also gefriergetrocknetes Fleisch und Innereien. Der Name kommt vom norddeutschen Stockfisch, nicht von einem Stock."
