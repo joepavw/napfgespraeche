@@ -1,0 +1,237 @@
+{
+  "episodeLabel": "Wissen aus Folge #88",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Marine Superfoods: Was aus dem Meer *wirklich* wirkt",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Superfood ist ein Marketingwort, der Begriff ist nicht geschützt. Dahinter steckt trotzdem Wissenschaft. Sabine sortiert für Joe Fischöl, Algenöl, Spirulina, Knotentang, Algenkalk und Grünlippmuschel. Drei Minuten, Schnorchel auf.",
+      "captions": [
+        "Superfood ist ein Marketingwort, der Begriff ist nicht geschützt.",
+        "Dahinter steckt trotzdem Wissenschaft. Sabine sortiert für Joe Fischöl, Algenöl,",
+        "Spirulina, Knotentang, Algenkalk und Grünlippmuschel. Drei Minuten, Schnorchel auf."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Omega-3 ist nicht gleich Omega-3",
+      "title": "Warum Leinöl beim Hund *verpufft*",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "ALA aus Leinöl, Hanföl",
+          "items": [
+            "Nur die Vorstufe",
+            "Umwandlung in EPA und DHA beim Hund sehr begrenzt, laut Sabine unter fünf Prozent",
+            "Bei der Katze fast gar nicht"
+          ]
+        },
+        "right": {
+          "h": "EPA und DHA aus Fisch oder Algen",
+          "items": [
+            "Werden sofort verwertet",
+            "Entzündungsmodulierend",
+            "Belegt bei Herz, Niere, Gelenken, Welpenentwicklung"
+          ]
+        }
+      },
+      "vo": "Drei Omega-3-Fettsäuren zählen: ALA, EPA und DHA. ALA steckt in Leinöl und Hanföl, viele Hersteller werben damit. Der Hund wandelt sie nur sehr begrenzt um, Sabine nennt unter fünf Prozent, die Katze fast gar nicht. Der größte Teil verpufft. EPA und DHA aus Fisch oder Algen werden sofort verwertet und sind bei Herz, Niere, Gelenken und Welpenentwicklung belegt.",
+      "captions": [
+        "Drei Omega-3-Fettsäuren zählen: ALA, EPA und DHA.",
+        "ALA steckt in Leinöl und Hanföl, viele Hersteller werben damit.",
+        "Der Hund wandelt sie nur sehr begrenzt um, Sabine nennt unter fünf Prozent,",
+        "die Katze fast gar nicht. Der größte Teil verpufft.",
+        "EPA und DHA aus Fisch oder Algen werden sofort verwertet",
+        "und sind bei Herz, Niere, Gelenken und Welpenentwicklung belegt."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Fischöl oder Algenöl",
+      "title": "Direkt an die *Quelle*",
+      "visual": {
+        "type": "list",
+        "stagger": 0.8,
+        "items": [
+          "**Fischöl**: günstig, wirksam, aber riesige Qualitätsunterschiede. Ranzig, belastet, falsch deklariert",
+          "Nur frisch, kaltgepresst, mit **natürlichem Vitamin E** stabilisiert, mit Herkunftsnachweis",
+          "**Algenöl**: Fische fressen Algen, dort entsteht EPA und DHA. Vegan, frei von Quecksilber, biochemisch gleichwertig",
+          "Algen wachsen ohne Süßwasser, Dünger und Ackerfläche"
+        ]
+      },
+      "vo": "Fischöl aus Lachs, Hering oder Sardine ist günstig und wirksam, aber die Qualitätsunterschiede sind enorm. Billiges Öl kann ranzig sein, belastet, oder der Omega-3-Gehalt stimmt nicht. Also frisch, kaltgepresst, mit natürlichem Vitamin E stabilisiert, mit Herkunftsnachweis. Algenöl geht direkt an die Quelle: Fische fressen Algen, dort entsteht EPA und DHA. Vegan, frei von Quecksilber, biochemisch gleichwertig. Joe wusste das nicht, und sagt es.",
+      "captions": [
+        "Fischöl aus Lachs, Hering oder Sardine ist günstig und wirksam,",
+        "aber die Qualitätsunterschiede sind enorm.",
+        "Billiges Öl kann ranzig sein, belastet, oder der Omega-3-Gehalt stimmt nicht.",
+        "Also frisch, kaltgepresst, mit natürlichem Vitamin E stabilisiert, mit Herkunftsnachweis.",
+        "Algenöl geht direkt an die Quelle: Fische fressen Algen, dort entsteht EPA und DHA.",
+        "Vegan, frei von Quecksilber, biochemisch gleichwertig. Joe wusste das nicht, und sagt es."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Dosierung",
+      "title": "Wie viel für einen *20-Kilo-Hund*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "30–50 mg",
+            "label": "EPA+DHA je Kilo Körpergewicht zur Erhaltung, Sabines Faustzahl. 20 kg: 600 bis 1.000 mg am Tag",
+            "tone": "good"
+          },
+          {
+            "value": "50–100 mg",
+            "label": "je Kilo bei entzündlichen Erkrankungen. Die Referenz Bauer 2011 liegt für Herz, Haut und Niere ähnlich, für Arthrose höher",
+            "tone": ""
+          },
+          {
+            "value": "EPA+DHA",
+            "label": "zählt auf dem Etikett. „Fischöl gesamt“ sagt nichts",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Viele schütten das Öl nach Gefühl ins Futter. Sabines Faustzahl: 30 bis 50 Milligramm EPA plus DHA je Kilo zur Erhaltung, 50 bis 100 bei entzündlichen Erkrankungen. Ein 20-Kilo-Hund liegt damit bei 600 bis 1.000 Milligramm am Tag. Die veterinärmedizinische Referenz liegt für Herz, Haut und Niere ähnlich, für Arthrose höher. Auf dem Etikett zählt die Summe EPA plus DHA. Fischöl gesamt sagt nichts.",
+      "captions": [
+        "Viele schütten das Öl nach Gefühl ins Futter.",
+        "Sabines Faustzahl: 30 bis 50 Milligramm EPA plus DHA je Kilo zur Erhaltung,",
+        "50 bis 100 bei entzündlichen Erkrankungen.",
+        "Ein 20-Kilo-Hund liegt damit bei 600 bis 1.000 Milligramm am Tag.",
+        "Die veterinärmedizinische Referenz liegt für Herz, Haut und Niere ähnlich, für Arthrose höher.",
+        "Auf dem Etikett zählt die Summe EPA plus DHA. Fischöl gesamt sagt nichts."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Algen",
+      "title": "Spirulina, Chlorella, Knotentang und die *Jodfalle*",
+      "visual": {
+        "type": "table",
+        "stagger": 0.8,
+        "head": [
+          "Alge",
+          "Was drin ist",
+          "Worauf achten"
+        ],
+        "rows": [
+          [
+            "Spirulina",
+            "Bis zu 70 % Protein, B-Vitamine, Eisen, Zink, Phycocyanin",
+            "Nur biozertifiziert"
+          ],
+          [
+            "Chlorella",
+            "Bindet Schwermetalle im Darm, Wachstumsfaktor",
+            "Daten aus Labor und Nager"
+          ],
+          [
+            "Knotentang",
+            "Fucoidane, präbiotisch, Jodquelle fürs BARF",
+            "Jod deklariert, ca. 0,15 % der Tagesration"
+          ],
+          [
+            "Algenkalk",
+            "Lithothamnium: Calcium für Barfer",
+            "Wenig Jod, Herstellerangabe beachten"
+          ]
+        ]
+      },
+      "vo": "Spirulina ist ein Cyanobakterium mit bis zu 70 Prozent Protein und dem blauen Antioxidans Phycocyanin. Chlorella bindet Schwermetalle im Darm, Daten aus Labor und Nagern. Knotentang liefert Fucoidane und das Jod, das Barfer brauchen. Jodüberdosierung ist das Hauptrisiko bei Algen: nur mit deklariertem Gehalt, etwa 0,15 Prozent der Tagesration, viele nehmen einen Salzstreuer. Algenkalk aus Lithothamnium ist die Calciumquelle für Barfer und enthält wenig Jod.",
+      "captions": [
+        "Spirulina ist ein Cyanobakterium mit bis zu 70 Prozent Protein",
+        "und dem blauen Antioxidans Phycocyanin.",
+        "Chlorella bindet Schwermetalle im Darm, Daten aus Labor und Nagern.",
+        "Knotentang liefert Fucoidane und das Jod, das Barfer brauchen.",
+        "Jodüberdosierung ist das Hauptrisiko bei Algen: nur mit deklariertem Gehalt,",
+        "etwa 0,15 Prozent der Tagesration, viele nehmen einen Salzstreuer.",
+        "Algenkalk aus Lithothamnium ist die Calciumquelle für Barfer und enthält wenig Jod."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Grünlippmuschel",
+      "title": "Grünlippmuschel ist nicht gleich *Grünlippmuschel*",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Entfettetes Muschelpulver",
+          "items": [
+            "Abfallprodukt der Muschelöl-Extraktion",
+            "Glykosaminoglykane noch drin, entzündungshemmende Kraft fast null",
+            "Wird trotzdem als Grünlippmuschel deklariert"
+          ]
+        },
+        "right": {
+          "h": "Vollpulver Perna canaliculus",
+          "items": [
+            "Seltene Omega-3-Fettsäuren wie ETA, wirken auf den LOX-Weg",
+            "Glucosamin, Chondroitin, Antioxidantien",
+            "45 Hunde, 8 Wochen: weniger Schmerz, mehr Beweglichkeit"
+          ]
+        }
+      },
+      "vo": "Das hat nichts gebracht, hört Joe von Haltern alter Hunde. Oft lag es am Produkt. Viele Hersteller nutzen entfettetes Muschelpulver, ein Abfallprodukt der Ölextraktion. Knorpelbausteine sind drin, die entzündungshemmende Kraft fehlt. Im Vollpulver stecken seltene Omega-3-Fettsäuren wie ETA, die auf den LOX-Weg wirken, während Ibuprofen COX hemmt. In einer finnischen Studie an 45 Hunden mit Arthrose brachten acht Wochen Grünlippmuschel weniger Schmerz und mehr Beweglichkeit. Weniger als Carprofen, aber ohne Nebenwirkungen.",
+      "captions": [
+        "Das hat nichts gebracht, hört Joe von Haltern alter Hunde. Oft lag es am Produkt.",
+        "Viele Hersteller nutzen entfettetes Muschelpulver, ein Abfallprodukt der Ölextraktion.",
+        "Knorpelbausteine sind drin, die entzündungshemmende Kraft fehlt.",
+        "Im Vollpulver stecken seltene Omega-3-Fettsäuren wie ETA, die auf den LOX-Weg wirken,",
+        "während Ibuprofen COX hemmt.",
+        "In einer finnischen Studie an 45 Hunden mit Arthrose brachten acht Wochen Grünlippmuschel",
+        "weniger Schmerz und mehr Beweglichkeit. Weniger als Carprofen, aber ohne Nebenwirkungen."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Einkaufen",
+      "title": "Drei Dinge beim *Kauf*",
+      "visual": {
+        "type": "check",
+        "stagger": 0.9,
+        "yes": [
+          0,
+          1,
+          2
+        ],
+        "items": [
+          "**Transparenz**: Herkunft, Zertifikate, MSC als Mindeststandard, Algenöl als nachhaltigste Option",
+          "**Deklaration**: Wie viel EPA und DHA steckt wirklich in einer Portion",
+          "**Frische**: lichtgeschützt, kein ranziger Geruch, kurze Haltbarkeit nach dem Öffnen",
+          "Pulver bei Algen und Muscheln oft besser als Kapseln"
+        ]
+      },
+      "vo": "Beim Kauf drei Dinge. Transparenz: Herkunft, Zertifikate, beim Fischöl MSC als Mindeststandard, Kleinfische und Algenöl haben die bessere Ökobilanz. Deklaration: Wie viel EPA und DHA steckt wirklich in einer Portion. Und Frische: lichtgeschützt, kein ranziger Geruch, kurze Haltbarkeit nach dem Öffnen. Pulver ist bei Algen und Muscheln oft besser als Kapseln.",
+      "captions": [
+        "Beim Kauf drei Dinge. Transparenz: Herkunft, Zertifikate, beim Fischöl MSC als Mindeststandard,",
+        "Kleinfische und Algenöl haben die bessere Ökobilanz.",
+        "Deklaration: Wie viel EPA und DHA steckt wirklich in einer Portion.",
+        "Und Frische: lichtgeschützt, kein ranziger Geruch, kurze Haltbarkeit nach dem Öffnen.",
+        "Pulver ist bei Algen und Muscheln oft besser als Kapseln."
+      ]
+    },
+    {
+      "dur": 14,
+      "kicker": "Zum Schluss",
+      "title": "Kein Werbegag, kein Wundermittel. Man muss wissen, *was man kauft*.",
+      "sub": "Den ganzen Artikel mit Dosierungen und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Joes Zusammenfassung: Marine Superfoods sind kein Werbegag, aber man muss wissen, was man kauft. Sabines Ergänzung, extra für Joe: kein Wundermittel, sondern potente Nahrungsergänzung mit belastbarer Forschung dahinter.",
+      "captions": [
+        "Joes Zusammenfassung: Marine Superfoods sind kein Werbegag,",
+        "aber man muss wissen, was man kauft. Sabines Ergänzung, extra für Joe:",
+        "kein Wundermittel, sondern potente Nahrungsergänzung mit belastbarer Forschung dahinter."
+      ]
+    }
+  ]
+}

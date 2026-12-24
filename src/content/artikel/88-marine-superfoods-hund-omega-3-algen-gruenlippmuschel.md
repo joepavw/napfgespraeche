@@ -9,6 +9,8 @@ topics: ["Nahrungsergänzung", "Fette & Öle", "Gelenke & Arthrose", "BARF"]
 species: ["Hund", "Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 9
+video:
+  duration: 174
 takeaways:
   - "Superfood ist kein geschützter Begriff. Gemeint sind Zutaten aus Meer und Süßwasser mit hoher Dichte an bioaktiven Stoffen: EPA und DHA aus Fisch und Algen, Astaxanthin, Fucoidane aus Braunalgen, Glucosamin und Chondroitin aus Muscheln, Phycocyanin aus Spirulina."
   - "Leinöl bringt dem Hund wenig Omega-3-Wirkung. Die Vorstufe ALA wird nur begrenzt in EPA und DHA umgewandelt, Sabine nennt unter fünf Prozent, bei Katzen fast gar nicht. EPA und DHA kommen direkt aus Fisch oder Algen und werden sofort verwertet."
