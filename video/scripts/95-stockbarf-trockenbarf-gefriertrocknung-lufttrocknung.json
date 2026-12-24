@@ -1,0 +1,233 @@
+{
+  "episodeLabel": "Wissen aus Folge #95",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Stockbarf auf dem Prüfstand: Gefriertrocknung, Lufttrocknung und was auf der Tüte *fehlt*",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Trockenbarf, Air Dried, Freeze Dried, Stockbarf. Im Regal klingt alles gleich, hergestellt wird es völlig verschieden. Drei Minuten darüber, was die Begriffe bedeuten, was mit den Nährstoffen passiert und wann aus einer praktischen Tüte eine Mangelernährung wird.",
+      "captions": [
+        "Trockenbarf, Air Dried, Freeze Dried, Stockbarf.",
+        "Im Regal klingt alles gleich, hergestellt wird es völlig verschieden.",
+        "Drei Minuten darüber, was die Begriffe bedeuten, was mit den Nährstoffen passiert",
+        "und wann aus einer praktischen Tüte eine Mangelernährung wird."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Schublade auf",
+      "title": "Was die Wörter bedeuten, und was *nicht*",
+      "visual": {
+        "type": "list",
+        "stagger": 0.8,
+        "items": [
+          "**Trockenbarf**: Oberbegriff für jedes BARF-Produkt, dem Wasser entzogen wurde, egal wie",
+          "**Stockbarf**: ursprünglich ein Markenname von Meisterbarf, heute wie „Tempo“ für gefriergetrocknetes BARF benutzt",
+          "**Freeze Dried**: gefriergetrocknet · **Air Dried**: luftgetrocknet",
+          "Auf der Packung steht oft nur „Trockenbarf“. Das Verfahren muss nicht deklariert werden"
+        ]
+      },
+      "vo": "Erst die Begriffe. Trockenbarf ist der Oberbegriff für jedes BARF-Produkt, dem Wasser entzogen wurde, egal wie. Stockbarf war ursprünglich ein Markenname von Meisterbarf, einem Sponsor des Podcasts, und wird heute benutzt wie Tempo für Taschentuch. Freeze Dried heißt gefriergetrocknet, Air Dried luftgetrocknet. Auf der Packung steht oft nur Trockenbarf, denn das Verfahren muss nicht deklariert werden. Nicht jedes Trockenbarf ist gleich hergestellt.",
+      "captions": [
+        "Erst die Begriffe. Trockenbarf ist der Oberbegriff für jedes BARF-Produkt,",
+        "dem Wasser entzogen wurde, egal wie.",
+        "Stockbarf war ursprünglich ein Markenname von Meisterbarf, einem Sponsor des Podcasts,",
+        "und wird heute benutzt wie Tempo für Taschentuch.",
+        "Freeze Dried heißt gefriergetrocknet, Air Dried luftgetrocknet.",
+        "Auf der Packung steht oft nur Trockenbarf, denn das Verfahren muss nicht deklariert werden.",
+        "Nicht jedes Trockenbarf ist gleich hergestellt."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Zwei Welten",
+      "title": "Gefriertrocknung oder Lufttrocknung",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Lufttrocknung (Air Dried)",
+          "items": [
+            "warme Luft über Stunden oder Tage",
+            "deutlich mehr Temperatur als beim Gefriertrocknen",
+            "wird trotzdem oft als „Trockenbarf“ in denselben Topf geworfen"
+          ]
+        },
+        "right": {
+          "h": "Gefriertrocknung (Freeze Dried)",
+          "items": [
+            "schockgefrostet, dann Vakuumkammer",
+            "Eis wird direkt zu Dampf: Sublimation",
+            "Muskelfasern, Vitamine und Enzyme bleiben weitgehend erhalten"
+          ]
+        }
+      },
+      "vo": "Bei der Lufttrocknung bekommt das Fleisch über Stunden oder Tage warme Luft. Weniger heiß als Trockenfutter, aber deutlich wärmer als die Königsklasse, die Gefriertrocknung. Da wird das Fleisch schockgefrostet und kommt in eine Vakuumkammer. Im Unterdruck geht das Eis direkt in Dampf über, ohne vorher flüssig zu werden. Sublimation. Keine zerstörerische Hitze, Muskelfasern, Vitamine und Enzyme bleiben weitgehend erhalten. Das Fleisch sieht aus wie vorher, nur federleicht.",
+      "captions": [
+        "Bei der Lufttrocknung bekommt das Fleisch über Stunden oder Tage warme Luft.",
+        "Weniger heiß als Trockenfutter, aber deutlich wärmer als die Königsklasse,",
+        "die Gefriertrocknung. Da wird das Fleisch schockgefrostet und kommt in eine Vakuumkammer.",
+        "Im Unterdruck geht das Eis direkt in Dampf über, ohne vorher flüssig zu werden. Sublimation.",
+        "Keine zerstörerische Hitze, Muskelfasern, Vitamine und Enzyme bleiben weitgehend erhalten.",
+        "Das Fleisch sieht aus wie vorher, nur federleicht."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Die Maillard-Reaktion",
+      "title": "Hitze macht Kruste – und *AGEs*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "122×",
+            "label": "so viel HMF, ein Maillard-Produkt, nimmt ein Hund täglich über Fertigfutter auf wie ein erwachsener Mensch (van Rooijen 2014)",
+            "tone": "hot"
+          },
+          {
+            "value": "Dose",
+            "label": "hatte in 67 untersuchten Fertigfuttern die höchsten Werte, dann Pellets, dann Extrudat",
+            "tone": "hot"
+          },
+          {
+            "value": "0 Hitze",
+            "label": "Gefriertrocknung: Der Mechanismus für die AGE-Bildung fehlt. Nicht gemessen, aus dem Verfahren plausibel",
+            "tone": "good"
+          }
+        ]
+      },
+      "vo": "Wenn Eiweiß und Kohlenhydrate stark erhitzt werden, entstehen AGEs, dieselbe Reaktion wie die Kruste auf dem Steak. In der Folge hieß es, beim Hund sei das hundertzwanzigfach größer als beim Menschen. Richtig ist: Hunde nehmen über Fertigfutter hundertzweiundzwanzigmal so viel HMF auf wie erwachsene Menschen. Die höchsten Werte hatten Dosen, dann Pellets, dann Extrudat. Bei der Gefriertrocknung fehlt die Hitze und damit der Mechanismus. Beim Hund steht die Forschung dazu am Anfang.",
+      "captions": [
+        "Wenn Eiweiß und Kohlenhydrate stark erhitzt werden, entstehen AGEs,",
+        "dieselbe Reaktion wie die Kruste auf dem Steak.",
+        "In der Folge hieß es, beim Hund sei das hundertzwanzigfach größer als beim Menschen.",
+        "Richtig ist: Hunde nehmen über Fertigfutter hundertzweiundzwanzigmal so viel HMF auf",
+        "wie erwachsene Menschen. Die höchsten Werte hatten Dosen, dann Pellets, dann Extrudat.",
+        "Bei der Gefriertrocknung fehlt die Hitze und damit der Mechanismus.",
+        "Beim Hund steht die Forschung dazu am Anfang."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Die bunte Tüte",
+      "title": "Vier Versprechen, die du *streichen* kannst",
+      "visual": {
+        "type": "list",
+        "mode": "no",
+        "stagger": 0.8,
+        "items": [
+          "**Unterstützt die Verdauung**: Eingeweicht verdaut es sich nicht besser als frisches Fleisch",
+          "**Ideal für die Zahnpflege**: Die Brocken zerbröseln im Speichel, kein Abrieb",
+          "**Natürlich, naturnah, artgerecht**: rechtlich nicht geschützt, darf jeder drucken",
+          "**Identisch mit frisch**: Nach dem Wasserentzug oxidieren Vitamine und Fette in der Tüte weiter"
+        ]
+      },
+      "vo": "Jetzt die bunten Tüten. Unterstützt die Verdauung? Ein getrocknetes Stück Fleisch, das im Magen Wasser zieht, verdaut sich nicht besser als frisches. Ideal für die Zahnpflege? Die Brocken werden im Speichel sofort mürbe, kein Abrieb. Natürlich, naturnah, artgerecht? Rechtlich nicht geschützt. Und identisch mit frisch ist auch Gefriergetrocknetes nicht: In einer schlecht verschlossenen Tüte oxidieren Vitamine und Fettsäuren weiter.",
+      "captions": [
+        "Jetzt die bunten Tüten. Unterstützt die Verdauung?",
+        "Ein getrocknetes Stück Fleisch, das im Magen Wasser zieht,",
+        "verdaut sich nicht besser als frisches.",
+        "Ideal für die Zahnpflege? Die Brocken werden im Speichel sofort mürbe, kein Abrieb.",
+        "Natürlich, naturnah, artgerecht? Rechtlich nicht geschützt.",
+        "Und identisch mit frisch ist auch Gefriergetrocknetes nicht:",
+        "In einer schlecht verschlossenen Tüte oxidieren Vitamine und Fettsäuren weiter."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Die echten Pluspunkte",
+      "title": "Für wen Stockbarf eine *gute* Idee ist",
+      "visual": {
+        "type": "list",
+        "mode": "ok",
+        "stagger": 0.7,
+        "items": [
+          "**Urlaub und Camping** ohne Tiefkühltruhe",
+          "**Wandern** von Hütte zu Hütte: federleicht, ein Bach reicht",
+          "**Training und Hitze**: kein Fett in der Tasche, nichts verdirbt",
+          "**Mäkelige Senioren und kranke Hunde**: der konzentrierte Geruch weckt den Appetit",
+          "**Ausschlussdiät**, wenn es ein *echtes* Monoproteinprodukt ist"
+        ]
+      },
+      "vo": "Wo es glänzt: im Urlaub und beim Camping ohne Tiefkühltruhe. Beim Wandern, federleicht im Rucksack, ein Bach zum Einweichen reicht. Im Training und bei Hitze, kein Fett in der Tasche. Bei mäkeligen Senioren und kranken Hunden, die der konzentrierte Geruch wieder an den Napf holt. Und bei der Ausschlussdiät, wenn es ein echtes Monoproteinprodukt ist.",
+      "captions": [
+        "Wo es glänzt: im Urlaub und beim Camping ohne Tiefkühltruhe.",
+        "Beim Wandern, federleicht im Rucksack, ein Bach zum Einweichen reicht.",
+        "Im Training und bei Hitze, kein Fett in der Tasche.",
+        "Bei mäkeligen Senioren und kranken Hunden,",
+        "die der konzentrierte Geruch wieder an den Napf holt.",
+        "Und bei der Ausschlussdiät, wenn es ein echtes Monoproteinprodukt ist."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Der wichtigste Warnhinweis",
+      "title": "Snack oder Alleinfutter?",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Ergänzungsfuttermittel oder Snack",
+          "items": [
+            "meist nur getrocknetes Muskelfleisch",
+            "wochenlang als Hauptfutter: Mangel an Mineralstoffen, Spurenelementen, Vitaminen",
+            "besonders kritisch bei Welpen, tragenden Hündinnen, Nieren- und Leberpatienten"
+          ]
+        },
+        "right": {
+          "h": "Alleinfuttermittel",
+          "items": [
+            "steht so auf der Packung",
+            "Innereien und Knochen im BARF-Verhältnis mit Prozenten deklariert",
+            "sonst: gezielt ergänzen"
+          ]
+        }
+      },
+      "vo": "Sabines Ausrufezeichen-Absatz: Viele Produkte, die als Trockenbarf oder Stockbarf verkauft werden, sind rechtlich Ergänzungsfuttermittel oder schlicht Snacks. Drin ist meist nur Muskelfleisch. Wochenlang als Hauptfutter gegeben, fehlen Mineralstoffe, Spurenelemente und Vitamine aus Innereien, Knochen und Ölen. Besonders kritisch bei Welpen, tragenden Hündinnen und Hunden mit Nieren- oder Leberproblemen. Also prüfen: Steht Alleinfuttermittel drauf? Sind Innereien und Knochen mit Prozenten deklariert? Wenn nicht, gezielt ergänzen.",
+      "captions": [
+        "Sabines Ausrufezeichen-Absatz: Viele Produkte, die als Trockenbarf oder Stockbarf",
+        "verkauft werden, sind rechtlich Ergänzungsfuttermittel oder schlicht Snacks.",
+        "Drin ist meist nur Muskelfleisch. Wochenlang als Hauptfutter gegeben, fehlen Mineralstoffe,",
+        "Spurenelemente und Vitamine aus Innereien, Knochen und Ölen.",
+        "Besonders kritisch bei Welpen, tragenden Hündinnen und Hunden mit Nieren- oder Leberproblemen.",
+        "Also prüfen: Steht Alleinfuttermittel drauf?",
+        "Sind Innereien und Knochen mit Prozenten deklariert? Wenn nicht, gezielt ergänzen."
+      ]
+    },
+    {
+      "dur": 14,
+      "kicker": "Kein Verfahren kann zaubern",
+      "title": "Sabines Satz dazu",
+      "visual": {
+        "type": "quote",
+        "text": "„Aus schlechtem Fleisch wird durch Gefriertrocknung kein Premiumfutter.“"
+      },
+      "vo": "Und egal wie schonend getrocknet wurde: Aus schlechtem Fleisch wird durch Gefriertrocknung kein Premiumfutter. Die Qualität steht und fällt mit den Rohstoffen und mit einer ehrlichen Deklaration auf der Rückseite.",
+      "captions": [
+        "Und egal wie schonend getrocknet wurde:",
+        "Aus schlechtem Fleisch wird durch Gefriertrocknung kein Premiumfutter.",
+        "Die Qualität steht und fällt mit den Rohstoffen",
+        "und mit einer ehrlichen Deklaration auf der Rückseite."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Zum Schluss",
+      "title": "Dreh die Tüte um. Vergiss den glücklichen Hund auf der *Vorderseite*.",
+      "sub": "Den ganzen Artikel mit Verfahren, Checkliste und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Als Reiseproviant und hochwertiges Leckerli ein Top, mit minimaler thermischer Belastung. Wer die Sprüche ausblendet und die Rückseite liest, kann es wunderbar und sicher nutzen.",
+      "captions": [
+        "Als Reiseproviant und hochwertiges Leckerli ein Top, mit minimaler thermischer Belastung.",
+        "Wer die Sprüche ausblendet und die Rückseite liest, kann es wunderbar und sicher nutzen."
+      ]
+    }
+  ]
+}

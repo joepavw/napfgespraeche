@@ -9,6 +9,8 @@ topics: ["BARF", "Futterdeklaration", "Fütterungspraxis"]
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 8
+video:
+  duration: 178
 takeaways:
   - "Trockenbarf ist der Oberbegriff für alle BARF-Produkte, denen Wasser entzogen wurde. Stockbarf war ursprünglich ein Markenname von Meisterbarf und wird inzwischen wie Tempo für gefriergetrocknetes BARF benutzt. Gleich hergestellt ist deshalb noch lange nichts."
   - "Gefriertrocknung: schockfrosten, Vakuum, das Eis geht direkt in Dampf über. Fast keine Hitze, Struktur, Vitamine und Enzyme bleiben weitgehend erhalten. Lufttrocknung: warme Luft über Stunden oder Tage, deutlich mehr Temperatur. Auf der Packung steht oft bei beidem nur „Trockenbarf“."
