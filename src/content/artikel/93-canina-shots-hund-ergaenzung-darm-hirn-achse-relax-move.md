@@ -9,6 +9,8 @@ topics: ["Nahrungsergänzung", "Stress & Verhalten", "Darm & Mikrobiom", "Gelenk
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 8
+video:
+  duration: 174
 takeaways:
   - "Ein Futter für alle gibt es nicht. Ein Seniorhund, ein Junghund im Training und ein gestresster Tierschutzhund haben verschiedene Bedürfnisse, und die füllt kein Napf allein. Das ist die Idee hinter gezielter Ergänzung, und sie ist älter als jedes Produkt."
   - "Die Shots sind Pulvermischungen in der Dose, mit Messlöffel und Shotglas: Wasser bis zur Linie, Pulver rein, schütteln. Fünf Sorten: Move (Gelenke), Power (Energie), Relax (Gelassenheit), Senior (Konzentration), Detox (Leber, Stoffwechsel)."
