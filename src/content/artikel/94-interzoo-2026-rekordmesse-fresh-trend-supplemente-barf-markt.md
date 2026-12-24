@@ -9,6 +9,8 @@ topics: ["Nahrungsergänzung", "BARF", "Katze", "Fütterungspraxis"]
 species: ["Hund", "Katze"]
 author: "Joe Rahn"
 readingTime: 7
+video:
+  duration: 176
 takeaways:
   - "Die Interzoo 2026 war die größte bisher: rund 2.400 Aussteller aus etwa 70 Ländern und etwa 39.000 Fachbesucher, 2024 waren es 2.150 Aussteller und 37.000 Besucher. Alle Hallen belegt, so Tim Spanke von Canina."
   - "Der stärkste Fokus lag auf Wellness, Pflege und Gesundheit. Prävention ist das Segment, in das jetzt auch die großen Futterhersteller drängen. Für dich heißt das: mehr Auswahl, aber auch mehr Produkte, die vor allem ein Regalfach füllen."
