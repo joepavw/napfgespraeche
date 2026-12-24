@@ -236,17 +236,18 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
     <div id="consent" class="consent" role="dialog" aria-modal="false" aria-labelledby="consent-h" hidden>
       <div class="consent__box">
         <strong id="consent-h">Statistik erlauben?</strong>
-        <p>Wir nutzen Google Analytics, um zu sehen, welche Rechner und Folgen genutzt werden. Dafür werden Cookies gesetzt und Daten an Google übertragen – nur, wenn du zustimmst. Technisch Notwendiges läuft ohne Cookies. <a href="/datenschutz">Mehr dazu</a></p>
+        <p>Wir nutzen Google Analytics und Mouseflow, um zu sehen, welche Rechner und Folgen genutzt werden und wo die Seite hakt. Dafür werden Cookies gesetzt und Nutzungsdaten übertragen – nur, wenn du zustimmst. Technisch Notwendiges läuft ohne Cookies. <a href="/datenschutz">Mehr dazu</a></p>
         <div class="consent__btns"><button type="button" class="btn btn-primary" id="consent-yes">Statistik erlauben</button><button type="button" class="btn" id="consent-no">Nur notwendige</button></div>
       </div>
     </div>
     <script is:inline>
       (() => {
-        const GTM = 'GTM-W9N2R3MS', KEY = 'napf-consent';
+        const GTM = 'GTM-W9N2R3MS', MOUSEFLOW = '', KEY = 'napf-consent'; // MOUSEFLOW = Website-ID aus dem Mouseflow-Snippet
         const box = document.getElementById('consent');
         let loaded = false;
         const load = () => { if (loaded) return; loaded = true; window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' }); const s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM; document.head.appendChild(s); };
-        const grant = () => { gtag('consent', 'update', { analytics_storage: 'granted', functionality_storage: 'granted' }); load(); };
+        const loadMf = () => { if (!MOUSEFLOW || window._mfq) return; window._mfq = []; const s = document.createElement('script'); s.async = true; s.src = 'https://cdn.mouseflow.com/projects/' + MOUSEFLOW + '.js'; document.head.appendChild(s); };
+        const grant = () => { gtag('consent', 'update', { analytics_storage: 'granted', functionality_storage: 'granted' }); load(); loadMf(); };
         const set = (v) => { try { localStorage.setItem(KEY, JSON.stringify({ v, t: Date.now() })); } catch (e) {} box.hidden = true; if (v === 'yes') grant(); };
         let saved = null; try { saved = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {}
         if (saved && saved.v && Date.now() - saved.t < 180 * 864e5) { if (saved.v === 'yes') grant(); } else if (!location.pathname.startsWith('/app')) { box.hidden = false; }
