@@ -9,6 +9,8 @@ topics: ["Futterdeklaration", "Fütterungspraxis", "Katze", "BARF"]
 species: ["Hund", "Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 9
+video:
+  duration: 180
 takeaways:
   - "Die Kohlenhydrate stehen auf keiner Packung. Du rechnest sie selbst aus: 100 minus Rohprotein, Rohfett, Rohasche, Rohfaser und Feuchtigkeit. Bei einem typischen Trockenfutter bleibt über die Hälfte übrig."
   - "Alleinfuttermittel ist eine Zulassungskategorie, kein Versprechen. Die bayerische Futtermittelüberwachung hat 2023 bis 2025 zwölf von siebzehn geprüften Alleinfuttern für Hund und Katze als nicht bedarfsdeckend eingestuft."

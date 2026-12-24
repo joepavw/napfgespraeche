@@ -1,0 +1,270 @@
+{
+  "episodeLabel": "Wissen aus Folge #97",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Futterdeklaration lesen: Was Dose und Tüte *wirklich* verraten",
+      "sub": "… und wo die Werbung anfängt",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Premium, natürlich, Alleinfuttermittel. Klingt gut, sagt wenig. Wir drehen heute Dose und Tüte um und zeigen dir, was die Deklaration wirklich verrät und wo die Werbung anfängt. Drei Minuten, die dir den nächsten Futterkauf leichter machen.",
+      "captions": [
+        "Premium, natürlich, Alleinfuttermittel. Klingt gut, sagt wenig.",
+        "Wir drehen heute Dose und Tüte um und zeigen dir,",
+        "was die Deklaration wirklich verrät und wo die Werbung anfängt.",
+        "Drei Minuten, die dir den nächsten Futterkauf leichter machen."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Die Zahl, die fehlt",
+      "title": "Die Kohlenhydrate stehen auf *keiner* Packung",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "ca. 52 %",
+            "label": "Kohlenhydrate im Rechenbeispiel aus der Folge – als solche nirgends deklariert",
+            "tone": "hot"
+          },
+          {
+            "value": "12 von 17",
+            "label": "Alleinfuttermittel, die die bayerische Futtermittelüberwachung 2023–2025 als nicht bedarfsdeckend einstufte",
+            "tone": "hot"
+          },
+          {
+            "value": "bis 25 %",
+            "label": "rechtlich zulässige Abweichung einzelner Analysewerte vom gedruckten Wert"
+          }
+        ]
+      },
+      "vo": "Auf der Rückseite steht ein Kasten mit Rohprotein, Rohfett, Rohasche, Rohfaser und Feuchtigkeit. Eine Zahl fehlt darin: die Kohlenhydrate. Im Beispiel aus der Folge sind es rund 52 Prozent, über die Hälfte des Futters, und nirgends steht es drauf. Und Alleinfuttermittel heißt nicht ausgewogen. Die bayerische Futtermittelüberwachung hat zwölf von siebzehn geprüften Alleinfuttern als nicht bedarfsdeckend eingestuft.",
+      "captions": [
+        "Auf der Rückseite steht ein Kasten mit Rohprotein, Rohfett, Rohasche, Rohfaser",
+        "und Feuchtigkeit. Eine Zahl fehlt darin: die Kohlenhydrate.",
+        "Im Beispiel aus der Folge sind es rund 52 Prozent, über die Hälfte des Futters,",
+        "und nirgends steht es drauf. Und Alleinfuttermittel heißt nicht ausgewogen.",
+        "Die bayerische Futtermittelüberwachung hat zwölf von siebzehn geprüften Alleinfuttern",
+        "als nicht bedarfsdeckend eingestuft."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Der Rechentrick",
+      "title": "Dein Kohlenhydratdetektor in vier Schritten",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Ablesen",
+            "p": "Rohprotein, Rohfett, Rohasche, Rohfaser, Feuchtigkeit. Fehlt die Feuchtigkeit beim Trockenfutter: 10 % ansetzen."
+          },
+          {
+            "t": "Zusammenzählen",
+            "p": "Beispiel: 20 + 10 + 7 + 3 + 8 = 48"
+          },
+          {
+            "t": "Von 100 abziehen",
+            "p": "100 − 48 = 52 % Stärke und Zucker (NfE)"
+          },
+          {
+            "t": "Einordnen",
+            "p": "Katze: kaum Bedarf. Hund: kann es verwerten, braucht aber nicht die halbe Ration."
+          }
+        ]
+      },
+      "vo": "Du rechnest sie selbst aus. Erstens: die fünf Werte ablesen. Fehlt die Feuchtigkeit, setzt du zehn Prozent an. Zweitens: zusammenzählen. Zwanzig, zehn, sieben, drei und acht macht achtundvierzig. Drittens: von hundert abziehen. Bleiben zweiundfünfzig Prozent Stärke und Zucker. Viertens: einordnen. Die Katze hat kaum Kohlenhydratbedarf. Der Hund kann Stärke verwerten, aber verwerten heißt nicht brauchen.",
+      "captions": [
+        "Du rechnest sie selbst aus. Erstens: die fünf Werte ablesen.",
+        "Fehlt die Feuchtigkeit, setzt du zehn Prozent an.",
+        "Zweitens: zusammenzählen. Zwanzig, zehn, sieben, drei und acht macht achtundvierzig.",
+        "Drittens: von hundert abziehen. Bleiben zweiundfünfzig Prozent Stärke und Zucker.",
+        "Viertens: einordnen. Die Katze hat kaum Kohlenhydratbedarf.",
+        "Der Hund kann Stärke verwerten, aber verwerten heißt nicht brauchen."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Drei Stufen",
+      "title": "Offen, halboffen, geschlossen: Siehst du überhaupt etwas?",
+      "visual": {
+        "type": "table",
+        "stagger": 0.9,
+        "head": [
+          "Deklaration",
+          "So steht es da",
+          "Was du erkennst"
+        ],
+        "rows": [
+          [
+            "**Offen**",
+            "50 % Huhn, davon 30 % Brust, 12 % Herz, 8 % Leber …",
+            "alles, du kannst nachrechnen"
+          ],
+          [
+            "**Halboffen**",
+            "50 % Hühnerfleisch (Herzen, Leber, Mägen), Getreide, Öle",
+            "die Richtung, nicht die Mengen"
+          ],
+          [
+            "**Geschlossen**",
+            "Fleisch und tierische Nebenerzeugnisse (4 % Huhn), Getreide, Öle und Fette",
+            "praktisch nichts: die Blackbox"
+          ]
+        ]
+      },
+      "vo": "Dann die Zusammensetzung. Offen heißt: jede Zutat einzeln mit Prozentzahl, Brust, Herz, Leber. Du kannst nachrechnen. Halboffen wird unscharf: fünfzig Prozent Hühnerfleisch, in Klammern Herzen, Leber, Mägen, ohne eigene Zahl. Geschlossen ist die Blackbox: Fleisch und tierische Nebenerzeugnisse, vier Prozent Huhn, Getreide, Öle und Fette. Offen heißt nicht automatisch hochwertig. Offen heißt, du kannst es prüfen.",
+      "captions": [
+        "Dann die Zusammensetzung. Offen heißt: jede Zutat einzeln mit Prozentzahl,",
+        "Brust, Herz, Leber. Du kannst nachrechnen.",
+        "Halboffen wird unscharf: fünfzig Prozent Hühnerfleisch,",
+        "in Klammern Herzen, Leber, Mägen, ohne eigene Zahl.",
+        "Geschlossen ist die Blackbox: Fleisch und tierische Nebenerzeugnisse,",
+        "vier Prozent Huhn, Getreide, Öle und Fette.",
+        "Offen heißt nicht automatisch hochwertig. Offen heißt, du kannst es prüfen."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Die Wortspiele",
+      "title": "Ein weggelassenes Wort, ein *anderer* Inhalt",
+      "visual": {
+        "type": "list",
+        "stagger": 0.9,
+        "items": [
+          "**Hühnerfleisch** ist Muskelfleisch – **Hühnchen** darf auch Innereien und Mägen enthalten",
+          "**mit** Huhn: ab 4 % · **reich an** Huhn: ab 14 % · Hühnchen-**Menü**: ab 26 %",
+          "**frisches** Fleisch ganz vorn auf dem Trockenfutter: vor allem Wasser, das beim Trocknen verschwindet",
+          "**ohne Getreide** sagt nichts über Kartoffel, Erbse und Tapioka – rechne nach"
+        ]
+      },
+      "vo": "Jetzt wird es fies. Hühnerfleisch ist Muskelfleisch. Hühnchen ohne das Wort Fleisch darf auch Innereien und Mägen enthalten. Mit Huhn heißt mindestens vier Prozent, reich an Huhn vierzehn, Hühnchen-Menü sechsundzwanzig. Frisches Fleisch ganz vorn auf einem Trockenfutter ist vor allem Wasser, das beim Trocknen verschwindet. Und ohne Getreide sagt nichts darüber, wie viel Kartoffel, Erbse und Tapioka drin steckt.",
+      "captions": [
+        "Jetzt wird es fies. Hühnerfleisch ist Muskelfleisch.",
+        "Hühnchen ohne das Wort Fleisch darf auch Innereien und Mägen enthalten.",
+        "Mit Huhn heißt mindestens vier Prozent, reich an Huhn vierzehn, Hühnchen-Menü sechsundzwanzig.",
+        "Frisches Fleisch ganz vorn auf einem Trockenfutter ist vor allem Wasser,",
+        "das beim Trocknen verschwindet. Und ohne Getreide sagt nichts darüber,",
+        "wie viel Kartoffel, Erbse und Tapioka drin steckt."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Wenn Futter wie Medizin auftritt",
+      "title": "Der Code vom Tierarzt ist *kein* Rezept",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Diätfutter mit Code",
+          "items": [
+            "klingt wie ein Rezept, ist keins",
+            "gleiche Rohstoffe, nur anders zusammengesetzt",
+            "soll ein Problem dämpfen, heilen darf es nicht"
+          ]
+        },
+        "right": {
+          "h": "Was du stattdessen prüfst",
+          "items": [
+            "Ist die Zusammensetzung offen?",
+            "Wie viel Kohlenhydrate, kurz gerechnet?",
+            "Antwortet der Hersteller, oder nur der Inverkehrbringer?"
+          ]
+        }
+      },
+      "vo": "Der Tierarzt hat gesagt, ich soll das füttern. Du bekommst einen Code, nur damit darfst du das Futter kaufen. Das klingt wie ein Rezept, ist aber keins. Drin sind dieselben Rohstoffe wie in anderen Futtern, nur anders zusammengesetzt. Ein Diätfutter soll ein Problem dämpfen. Heilen kann es nicht, und das darf es auch nicht behaupten. Unterstützt das Immunsystem, besonders verträglich: Formulierungen genau an der Grenze.",
+      "captions": [
+        "Der Tierarzt hat gesagt, ich soll das füttern.",
+        "Du bekommst einen Code, nur damit darfst du das Futter kaufen.",
+        "Das klingt wie ein Rezept, ist aber keins.",
+        "Drin sind dieselben Rohstoffe wie in anderen Futtern, nur anders zusammengesetzt.",
+        "Ein Diätfutter soll ein Problem dämpfen. Heilen kann es nicht,",
+        "und das darf es auch nicht behaupten.",
+        "Unterstützt das Immunsystem, besonders verträglich: Formulierungen genau an der Grenze."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Wenn nicht drin ist, was draufsteht",
+      "title": "Single-Protein-Futter unter dem Mikroskop",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "10 von 12",
+            "label": "Trockenfutter für Ausschlussdiäten mit nicht deklarierten Tierarten (Ricci et al. 2013)",
+            "tone": "hot"
+          },
+          {
+            "value": "6 von 11",
+            "label": "Nassfutter für Ausschlussdiäten mit Fremd-DNA (Pagani et al. 2018)",
+            "tone": "hot"
+          },
+          {
+            "value": "60 %",
+            "label": "selbst gemachte BARF-Rationen mit mindestens einer Fehlversorgung (Dillitzer et al. 2011)"
+          }
+        ]
+      },
+      "vo": "Und manchmal ist schlicht nicht drin, was draufsteht. Single-Protein-Futter sollen nur eine Eiweißquelle enthalten. Von zwölf untersuchten Trockenfuttern enthielten zehn Knochenfragmente oder Erbgut nicht deklarierter Tierarten. Bei Nassfutter waren es sechs von elf. Für eine Ausschlussdiät untauglich. Und wer deshalb selbst barft: Sechzig Prozent der selbst gemachten Rationen hatten in einer Münchner Auswertung mindestens eine Fehlversorgung.",
+      "captions": [
+        "Und manchmal ist schlicht nicht drin, was draufsteht.",
+        "Single-Protein-Futter sollen nur eine Eiweißquelle enthalten.",
+        "Von zwölf untersuchten Trockenfuttern enthielten zehn Knochenfragmente oder Erbgut",
+        "nicht deklarierter Tierarten. Bei Nassfutter waren es sechs von elf.",
+        "Für eine Ausschlussdiät untauglich. Und wer deshalb selbst barft:",
+        "Sechzig Prozent der selbst gemachten Rationen hatten in einer Münchner Auswertung",
+        "mindestens eine Fehlversorgung."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Vor dem Regal",
+      "title": "Sechs Fragen in zwei Minuten",
+      "visual": {
+        "type": "check",
+        "stagger": 0.6,
+        "yes": [
+          1,
+          2,
+          3
+        ],
+        "items": [
+          "Traue ich der Vorderseite oder der Rückseite?",
+          "Nachvollziehbare Zutaten?",
+          "Kohlenhydrate einmal gerechnet?",
+          "Deklaration offen genug?",
+          "Antwortet der Hersteller auf Nachfrage?",
+          "Was braucht mein Tier überhaupt?"
+        ]
+      },
+      "vo": "Vor dem Regal reichen sechs Fragen. Traue ich der Vorderseite oder der Rückseite? Sind die Zutaten nachvollziehbar? Habe ich die Kohlenhydrate gerechnet? Ist die Deklaration offen genug? Antwortet der Hersteller auf Nachfrage? Und die Frage, die kein Etikett beantwortet: Was braucht mein Tier überhaupt?",
+      "captions": [
+        "Vor dem Regal reichen sechs Fragen. Traue ich der Vorderseite oder der Rückseite?",
+        "Sind die Zutaten nachvollziehbar? Habe ich die Kohlenhydrate gerechnet?",
+        "Ist die Deklaration offen genug? Antwortet der Hersteller auf Nachfrage?",
+        "Und die Frage, die kein Etikett beantwortet: Was braucht mein Tier überhaupt?"
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Zum Schluss",
+      "title": "Dreh die Packung um. *Rechne* einmal nach.",
+      "sub": "Den ganzen Artikel mit Tabelle, Rechenbeispielen und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Ein Futter, das für alle Tiere gleich ist, funktioniert nicht. Egal ob Sack, Dose oder BARF. Aus Werbung wird erst Wissen, wenn du die Packung umdrehst und einmal nachrechnest.",
+      "captions": [
+        "Ein Futter, das für alle Tiere gleich ist, funktioniert nicht. Egal ob Sack, Dose oder BARF.",
+        "Aus Werbung wird erst Wissen, wenn du die Packung umdrehst und einmal nachrechnest."
+      ]
+    }
+  ]
+}
