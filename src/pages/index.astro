@@ -158,6 +158,24 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
     dlg?.addEventListener('close', () => { if (frame) frame.src = 'about:blank'; });
   </script>
 
+  <!-- Ernährungsberatung -->
+  <section class="section section--line beratung" id="beratung">
+    <div class="container beratung__wrap">
+      <div class="beratung__text">
+        <div class="kicker">Ernährungsberatung für Hunde und Katzen</div>
+        <h2 class="h-display">Wenn es individuell wird: <em>gerechnet statt geraten.</em></h2>
+        <p>Darm, Allergie, Welpen großer Rassen, Senioren, BARF oder Futterumstellung – wir berechnen die Ration deines Tieres gegen NRC 2006 und FEDIAF 2021, arbeiten mit Befunden aus der Tierarztpraxis und liefern einen Plan mit Rechenweg, Einkaufsliste und Kontrollpunkten. Unabhängig, ohne eigene Futtermarke, online in DE, AT und CH.</p>
+        <div class="beratung__cta"><a class="btn btn-primary" href="/ernaehrungsberatung/">Ernährungsberatung</a><a class="btn" href="/ernaehrungsberatung/hund/">Für Hunde</a><a class="btn" href="/ernaehrungsberatung/katze/">Für Katzen</a></div>
+      </div>
+      <ul class="beratung__facts">
+        <li><b>49 €</b><span>Erstberatung, 30 Minuten, Festpreis</span></li>
+        <li><b>69 €</b><span>Rationscheck, schriftlich in 5 Werktagen</span></li>
+        <li><b>149–189 €</b><span>Futterplan mit Gespräch, Rechenweg und Rückfragen</span></li>
+        <li><b>2</b><span>Fachleute: Tierpsychologe &amp; Diätetiker, BARF-Expertin</span></li>
+      </ul>
+    </div>
+  </section>
+
   <!-- Hosts -->
   <section class="section section--line">
     <div class="hosts">
@@ -402,4 +420,13 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
   .contact { background: var(--color-accent); color: #171f27; }
   .contact__inner { max-width: 720px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; gap: var(--space-4); }
   .contact p { font-size: 17px; line-height: 1.6; }
+  .beratung__wrap { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(24px, 5vw, 64px); align-items: center; }
+  .beratung__text { display: flex; flex-direction: column; gap: var(--space-4); }
+  .beratung__text p { font-size: 17px; line-height: 1.65; color: var(--color-neutral-700); max-width: 62ch; }
+  .beratung__cta { display: flex; flex-wrap: wrap; gap: 10px; }
+  .beratung__facts { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); }
+  .beratung__facts li { border: 1px solid var(--color-divider); border-radius: var(--radius-md); padding: 18px; display: flex; flex-direction: column; gap: 6px; }
+  .beratung__facts b { font-family: var(--font-heading); font-size: 28px; color: var(--color-accent-700); line-height: 1; }
+  .beratung__facts span { font-size: 14px; color: var(--color-neutral-700); line-height: 1.45; }
+  @media (max-width: 860px) { .beratung__wrap { grid-template-columns: 1fr; } }
 </style>

@@ -1,0 +1,134 @@
+---
+/** Gemeinsames Layout für /ernaehrungsberatung/, /hund/ und /katze/ */
+import { services } from '../content/leistungen';
+import { credentials, indications, method, principles } from '../content/beratung';
+interface Props { species?: 'dog' | 'cat'; kicker: string; h1: string; lead: string; intro: string[]; faqs: { q: string; a: string }[]; }
+const { species, kicker, h1, lead, intro, faqs } = Astro.props;
+const inds = indications.filter((i) => !species || i.species.includes(species));
+const byId = (id: string) => services.find((s) => s.id === id)!;
+const priced = services.filter((s) => s.id !== 'fachhandel');
+const tier = species === 'dog' ? 'Hund' : species === 'cat' ? 'Katze' : 'Hund und Katze';
+---
+<section class="section container ber">
+  <header class="ber__head">
+    <div class="kicker">{kicker}</div>
+    <h1 class="h-display">{h1}</h1>
+    <p class="ber__lead">{lead}</p>
+    <div class="ber__cta"><a class="btn btn-primary" href="/termin?l=erstgespraech">Erstberatung buchen · 49 €</a><a class="btn" href="/termin?l=rationscheck">Rationscheck · 69 €</a><a class="btn" href="#faq">Häufige Fragen</a></div>
+    <nav class="ber__sub" aria-label="Ernährungsberatung"><a href="/ernaehrungsberatung/" aria-current={!species ? 'page' : undefined}>Übersicht</a><a href="/ernaehrungsberatung/hund/" aria-current={species === 'dog' ? 'page' : undefined}>Hund</a><a href="/ernaehrungsberatung/katze/" aria-current={species === 'cat' ? 'page' : undefined}>Katze</a><a href="/leistungen/">Leistungen &amp; Preise</a></nav>
+    <ul class="ber__proof"><li>Nach NRC 2006 &amp; FEDIAF 2021</li><li>Unabhängig – keine eigene Futtermarke</li><li>Online in DE, AT, CH</li><li>Plan mit Rechenweg als PDF</li></ul>
+  </header>
+
+  <div class="ber__intro">{intro.map((p) => <p>{p}</p>)}</div>
+
+  <section class="ber__block" aria-labelledby="wer">
+    <div class="kicker">Wer berät</div>
+    <h2 id="wer">Zwei Fachleute, zwei Schwerpunkte</h2>
+    <div class="ber__people">
+      {[credentials.joe, credentials.sabine].map((c) => (
+        <article class="card ber__person">
+          <h3>{c.name}</h3>
+          <p class="ber__role">{c.role}</p>
+          <p><strong>Schwerpunkt:</strong> {c.focus}</p>
+          <ul>{c.items.map((i) => <li>{i}</li>)}</ul>
+        </article>
+      ))}
+    </div>
+    <p class="ber__more"><a href="/ueber-uns/">Mehr über Joe und Sabine →</a></p>
+  </section>
+
+  <section class="ber__block" aria-labelledby="wofuer">
+    <div class="kicker">Wofür</div>
+    <h2 id="wofuer">Wann Ernährungsberatung für {species === 'cat' ? 'deine Katze' : species === 'dog' ? 'deinen Hund' : 'dein Tier'} sinnvoll ist</h2>
+    <div class="ber__grid">
+      {inds.map((i) => { const s = byId(i.service); return (
+        <article class="card ber__ind" id={i.id}>
+          <h3>{i.title}</h3>
+          <p>{i.text}</p>
+          <a href={`/leistungen/#${s.id}`} class="ber__link">{s.title} · {s.price} →</a>
+        </article>
+      ); })}
+    </div>
+  </section>
+
+  <section class="ber__block" aria-labelledby="wie">
+    <div class="kicker">Wie wir arbeiten</div>
+    <h2 id="wie">In drei Schritten zum Futterplan</h2>
+    <ol class="ber__steps">
+      {method.map((m, i) => <li><div class="ber__n">{String(i + 1).padStart(2, '0')}</div><h3>{m.title}</h3><p>{m.text}</p></li>)}
+    </ol>
+    <div class="ber__principles">
+      {principles.map((p) => <div class="card"><h3>{p.title}</h3><p>{p.text}</p></div>)}
+    </div>
+  </section>
+
+  <section class="ber__block" aria-labelledby="preise">
+    <div class="kicker">Preise</div>
+    <h2 id="preise">Festpreise, keine Minutenabrechnung</h2>
+    <div class="tablewrap"><table class="ber__prices">
+      <thead><tr><th>Leistung</th><th>Für wen</th><th>Umfang</th><th>Preis</th></tr></thead>
+      <tbody>{priced.map((s) => <tr><td><a href={`/leistungen/#${s.id}`}>{s.title}</a><br /><small>{s.who}</small></td><td>{s.for.split('.')[0]}.</td><td>{s.priceNote ?? s.duration}</td><td><b>{s.price}</b></td></tr>)}</tbody>
+    </table></div>
+    <p class="ber__more">Alle Details, Inhalte und Buchung: <a href="/leistungen/">Leistungen &amp; Preise</a>. Für Zoofachhandel, Hersteller und Verbände: <a href="/leistungen/#fachhandel">Schulung und Fachberatung</a>.</p>
+  </section>
+
+  <section class="ber__block" aria-labelledby="faq-h" id="faq">
+    <div class="kicker">Häufige Fragen</div>
+    <h2 id="faq-h">Ernährungsberatung {tier} – Fragen und Antworten</h2>
+    <div class="ber__faq">{faqs.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+  </section>
+
+  <section class="ber__final card">
+    <h2>Lass uns über {species === 'cat' ? 'deine Katze' : species === 'dog' ? 'deinen Hund' : 'dein Tier'} sprechen.</h2>
+    <p>30 Minuten Erstberatung, Festpreis 49 €. Danach weißt du, was jetzt dran ist, was warten kann und ob ein Plan sinnvoll ist – ohne Verkaufsdruck.</p>
+    <div class="ber__cta"><a class="btn btn-primary" href="/termin?l=erstgespraech">Termin buchen</a><a class="btn" href="/kontakt">Erst eine Frage stellen</a><a class="btn" href="/rechner/">Vorher selbst rechnen</a></div>
+  </section>
+</section>
+
+<style>
+  .ber { max-width: 1100px; display: flex; flex-direction: column; gap: clamp(40px, 6vw, 72px); }
+  .ber__head { max-width: 820px; display: flex; flex-direction: column; gap: var(--space-4); }
+  .ber__lead { font-size: 19px; line-height: 1.6; color: var(--color-neutral-700); }
+  .ber__cta { display: flex; flex-wrap: wrap; gap: 10px; }
+  .ber__sub { display: flex; flex-wrap: wrap; gap: 6px; }
+  .ber__sub a { padding: 8px 14px; border: 1px solid var(--color-divider); border-radius: 999px; text-decoration: none; color: var(--color-neutral-700); font-weight: 600; font-size: 14px; }
+  .ber__sub a[aria-current] { background: var(--color-accent); border-color: var(--color-accent); color: #171f27; }
+  .ber__proof { list-style: none; padding: 0; margin: var(--space-2) 0 0; display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; color: var(--color-neutral-700); }
+  .ber__proof li::before { content: '✓ '; color: var(--color-accent-700); }
+  .ber__intro { max-width: 760px; display: flex; flex-direction: column; gap: var(--space-3); font-size: 17px; line-height: 1.7; }
+  .ber__block { display: flex; flex-direction: column; gap: var(--space-4); }
+  .ber__block h2 { font-size: clamp(24px, 3vw, 34px); }
+  .ber__people { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: var(--space-4); }
+  .ber__person { gap: var(--space-2); }
+  .ber__person h3 { font-size: 22px; }
+  .ber__role { color: var(--color-accent-700); font-weight: 600; }
+  .ber__person ul { padding-left: 1.2em; line-height: 1.6; color: var(--color-neutral-700); font-size: 15px; }
+  .ber__more { color: var(--color-neutral-700); font-size: 15px; }
+  .ber__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: var(--space-4); }
+  .ber__ind { gap: var(--space-2); }
+  .ber__ind h3 { font-size: 19px; }
+  .ber__ind p { line-height: 1.6; color: var(--color-neutral-700); font-size: 15px; flex: 1; }
+  .ber__link { color: var(--color-accent-700); font-weight: 600; text-decoration: none; font-size: 15px; }
+  .ber__steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: var(--space-5); }
+  .ber__steps li { display: flex; flex-direction: column; gap: 8px; }
+  .ber__n { font-family: var(--font-heading); font-weight: 700; font-size: 40px; color: var(--color-accent); line-height: 1; }
+  .ber__steps h3 { font-size: 20px; }
+  .ber__steps p { line-height: 1.6; color: var(--color-neutral-700); }
+  .ber__principles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: var(--space-4); margin-top: var(--space-3); }
+  .ber__principles h3 { font-size: 17px; margin-bottom: 6px; }
+  .ber__principles p { font-size: 14px; line-height: 1.55; color: var(--color-neutral-700); }
+  .tablewrap { overflow-x: auto; }
+  .ber__prices { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .ber__prices th, .ber__prices td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--color-divider); vertical-align: top; line-height: 1.5; }
+  .ber__prices th { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--color-neutral-700); }
+  .ber__prices td:last-child { white-space: nowrap; font-size: 17px; }
+  .ber__prices small { color: var(--color-neutral-700); }
+  .ber__prices a { color: var(--color-text); font-weight: 600; text-decoration: none; }
+  .ber__faq { display: flex; flex-direction: column; gap: 8px; max-width: 820px; }
+  .ber__faq details { border: 1px solid var(--color-divider); border-radius: var(--radius-md); padding: 14px 18px; }
+  .ber__faq summary { cursor: pointer; font-family: var(--font-heading); font-weight: 600; font-size: 17px; }
+  .ber__faq p { margin-top: 10px; line-height: 1.65; color: var(--color-neutral-700); }
+  .ber__final { border: 1px solid var(--color-accent); gap: var(--space-3); }
+  .ber__final h2 { font-size: clamp(22px, 3vw, 30px); }
+  .ber__final p { line-height: 1.6; max-width: 70ch; }
+</style>

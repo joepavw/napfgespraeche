@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import Beratung from '../../components/Beratung.astro';
+import { people, faqSchema } from '../../content/people';
+import { faqCat, faqAll } from '../../content/beratung';
+const faqs = [...faqCat, faqAll[0], faqAll[1], faqAll[2], faqAll[3]];
+const schema = [faqSchema(faqs), people.joe, people.sabine, { '@type': 'Service', '@id': 'https://napfgespraeche.de/ernaehrungsberatung/katze/#service', name: 'Ernährungsberatung für Katzen', serviceType: 'Ernährungsberatung Katze', provider: { '@id': 'https://napfgespraeche.de/ernaehrungsberatung/#service' }, areaServed: ['DE', 'AT', 'CH'], url: 'https://napfgespraeche.de/ernaehrungsberatung/katze/' }];
+---
+<Base title="Ernährungsberatung Katze – online, unabhängig, nach NRC & FEDIAF | Napfgespräche" description="Ernährungsberatung für Katzen: Harnwege und Struvit, Niere (CNI), Übergewicht, Trinkmenge, Kitten und Senioren, Rohfütterung und Kochration, Futterumstellung. Online, Festpreise ab 49 €, Futterplan mit Rechenweg nach Katzenwerten." schema={schema}>
+  <Beratung species="cat" kicker="Ernährungsberatung Katze" h1="Ernährungsberatung für Katzen" lead="Katzen sind keine kleinen Hunde: Taurin, Arachidonsäure, Vitamin A, mehr Protein, weniger Kohlenhydrate und vor allem Flüssigkeit. Gerechnete Futterpläne für Katzen – vom Kitten bis zur Nierenpatientin, unabhängig und nach NRC und FEDIAF." intro={[
+    'Die häufigsten Katzenprobleme im Napf heißen Trockenfutter, Trinkmenge und Übergewicht – und dahinter stehen Harnkristalle, Nierenerkrankungen und Diabetes. Vieles davon lässt sich über die Fütterung steuern: Flüssigkeit ins Futter, Protein hochwertig und bedarfsgerecht, Phosphor und Mineralstoffe nach Befund.',
+    'Wir rechnen Katzenrationen nach den Katzenwerten von NRC 2006 und FEDIAF 2021, nicht abgeleitet vom Hund. Bei Erkrankungen arbeiten wir mit den Blutwerten und stimmen uns auf Wunsch mit der Tierarztpraxis ab. Umstellungen planen wir in kleinen Schritten – Katzen entscheiden selbst, was sie fressen, und das respektiert der Plan.',
+  ]} faqs={faqs} />
+</Base>
