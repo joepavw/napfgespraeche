@@ -8,6 +8,8 @@ pubDate: 2026-12-25
 topics: ["Immunsystem", "Darm & Mikrobiom", "Nahrungsergänzung", "Haut & Fell"]
 species: ["Hund", "Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
+video:
+  duration: 174
 readingTime: 8
 takeaways:
   - "Herbst und Winter treffen drei Systeme gleichzeitig: Darmflora, Immunsystem und Haut. Kälte, trockene Heizungsluft, weniger Bewegung, mehr Keimkontakt in Hundeschule und Pension, weniger Licht und damit ein verschobener Hormonhaushalt."
