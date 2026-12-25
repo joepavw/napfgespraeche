@@ -8,6 +8,8 @@ pubDate: 2026-12-25
 topics: ["Zähne & Maul", "Darm & Mikrobiom", "Katze", "Diagnostik"]
 species: ["Hund", "Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
+video:
+  duration: 174
 readingTime: 8
 takeaways:
   - "Dass Hunde und Katzen Zahnschmerz nicht zeigen, ist keine Tapferkeit, sondern Neurobiologie: Das limbische System dämpft Schmerzsignale, damit das Tier keine Schwäche zeigt. Wer wartet, bis es jammert, wartet zu lange."
