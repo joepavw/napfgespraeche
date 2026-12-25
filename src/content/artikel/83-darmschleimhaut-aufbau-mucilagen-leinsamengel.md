@@ -9,6 +9,8 @@ topics: ["Darm & Mikrobiom", "Leaky Gut", "Ballaststoffe", "Fütterungspraxis"]
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 8
+video:
+  duration: 176
 takeaways:
   - "Schonkost ist ein Anfang, aber Regeneration passiert nicht von allein. Eine gereizte Schleimhaut braucht zuerst Schutz, sonst reißt sie bei jeder Mahlzeit wieder auf."
   - "Mucilagen (Schleimstoffe aus Leinsamen) sind keine Ballaststoffe. Sie wirken nicht übers Mikrobiom, sondern legen sich als Gel direkt auf die Schleimhaut: weniger Reibung, weniger Säure, weniger Alarm fürs Immunsystem."

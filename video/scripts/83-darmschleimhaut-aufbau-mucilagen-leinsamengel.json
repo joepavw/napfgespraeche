@@ -1,0 +1,246 @@
+{
+  "episodeLabel": "Wissen aus Folge #83",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Darmschleimhaut aufbauen: Erst das *Pflaster*, dann das Training",
+      "sub": "Teil 2 zur Schleusenwand im Darm",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Schonkost gegeben, abgewartet, und der Darm grummelt trotzdem weiter? Dann fehlt deinem Hund nicht das richtige Futter, sondern der Schutz für seine Schleimhaut. Drei Minuten, wie der Aufbau wirklich funktioniert.",
+      "captions": [
+        "Schonkost gegeben, abgewartet, und der Darm grummelt trotzdem weiter?",
+        "Dann fehlt deinem Hund nicht das richtige Futter,",
+        "sondern der Schutz für seine Schleimhaut.",
+        "Drei Minuten, wie der Aufbau wirklich funktioniert."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Warum Schonkost nicht reicht",
+      "title": "Eine wunde Stelle heilt nicht, solange etwas darüberreibt",
+      "sub": "Die Mucosa ist keine glatte rosa Tapete. Ist sie aufgerieben, reißt sie bei jeder Mahlzeit wieder auf.",
+      "visual": {
+        "type": "wall",
+        "cells": 7,
+        "openAt": 8
+      },
+      "vo": "Schonkost ist ein Anfang. Aber Regeneration passiert nicht von allein. Stell dir eine wunde Hautstelle vor: Solange ständig etwas darüberreibt, heilt nichts. Genauso ist es mit der Darmschleimhaut. Ist sie aufgerieben, schrammt jede Mahlzeit erneut darüber, und die Schleusentore bleiben offen. Erst wenn sie geschützt ist, kann der Körper reparieren.",
+      "captions": [
+        "Schonkost ist ein Anfang. Aber Regeneration passiert nicht von allein.",
+        "Stell dir eine wunde Hautstelle vor: Solange ständig etwas darüberreibt, heilt nichts.",
+        "Genauso ist es mit der Darmschleimhaut.",
+        "Ist sie aufgerieben, schrammt jede Mahlzeit erneut darüber,",
+        "und die Schleusentore bleiben offen.",
+        "Erst wenn sie geschützt ist, kann der Körper reparieren."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Der Unterschied",
+      "title": "*Mucilagen* sind keine Ballaststoffe",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Ballaststoffe zu früh (Flohsamen, Akazie)",
+          "items": [
+            "bringen Volumen und Bewegung",
+            "trainieren einen Darm, der gerade nicht kann",
+            "mehr Druck auf eine wunde Schleimhaut"
+          ]
+        },
+        "right": {
+          "h": "Mucilagen zuerst (Leinsamengel)",
+          "items": [
+            "wirken direkt an der Schleimhaut",
+            "Gel als Schutzfilm: weniger Reibung, weniger Säure",
+            "beruhigen – der Stoßdämpfer"
+          ]
+        }
+      },
+      "vo": "Leinsamen, Flohsamenschalen, Akazienfaser – alles landet im selben Topf. Mucilagen sind Schleimstoffe. Mit Wasser bilden sie ein Gel, das sich wie ein Film über die Schleimhaut legt: weniger Reibung, weniger Säure, weniger Alarm fürs Immunsystem. Sie beruhigen. Ballaststoffe dagegen bringen Volumen und Bewegung, sie trainieren den Darm. Beides ist richtig, nur nicht gleichzeitig. Erst das Pflaster, dann das Training.",
+      "captions": [
+        "Leinsamen, Flohsamenschalen, Akazienfaser – alles landet im selben Topf.",
+        "Mucilagen sind Schleimstoffe.",
+        "Mit Wasser bilden sie ein Gel, das sich wie ein Film über die Schleimhaut legt:",
+        "weniger Reibung, weniger Säure, weniger Alarm fürs Immunsystem. Sie beruhigen.",
+        "Ballaststoffe dagegen bringen Volumen und Bewegung, sie trainieren den Darm.",
+        "Beides ist richtig, nur nicht gleichzeitig. Erst das Pflaster, dann das Training."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "„Mein Hund hat darauf reagiert“",
+      "title": "Eine Reaktion ist selten ein *Nein*",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "mode": "no",
+        "items": [
+          "**Zu viel** auf einmal",
+          "**Trocken** oder geschrotet statt gemahlen und gequollen",
+          "**Zu früh** – die Schleimhaut war noch zu empfindlich",
+          "Zonulin im Befund bei 800: die Tore stehen weit offen"
+        ]
+      },
+      "vo": "Der häufigste Satz in der Beratung: Ich habe das probiert, es wurde schlimmer. Eine Reaktion heißt aber selten, dass etwas unverträglich ist. Meist war es zu viel, trocken statt gequollen oder zu früh. Steht im Kotbefund ein Zonulin von 800, stehen die Tore weit offen – da hilft kein neues Futter. Der Darm gibt Feedback. Also langsamer, sanfter, kleiner anfangen.",
+      "captions": [
+        "Der häufigste Satz in der Beratung: Ich habe das probiert, es wurde schlimmer.",
+        "Eine Reaktion heißt aber selten, dass etwas unverträglich ist.",
+        "Meist war es zu viel, trocken statt gequollen oder zu früh.",
+        "Steht im Kotbefund ein Zonulin von 800, stehen die Tore weit offen –",
+        "da hilft kein neues Futter.",
+        "Der Darm gibt Feedback. Also langsamer, sanfter, kleiner anfangen."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "So wird's gemacht",
+      "title": "Leinsamengel: gemahlen, gequollen, *lauwarm*",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Gemahlen",
+            "p": "Kein Schrot, nie trocken – trocken wirkt es wie Schmirgelpapier."
+          },
+          {
+            "t": "15 Minuten quellen",
+            "p": "Mit Wasser anrühren, bis ein Gel entsteht."
+          },
+          {
+            "t": "Handrücken-Test",
+            "p": "Lauwarm geben, nicht kalt, nicht heiß."
+          },
+          {
+            "t": "Als Topping",
+            "p": "Mit einer Messerspitze anfangen, langsam steigern."
+          }
+        ]
+      },
+      "vo": "Leinsamen gemahlen, nicht geschrotet, und niemals trocken ins Futter – trocken wirken sie wie Schmirgelpapier. Mit Wasser anrühren und etwa fünfzehn Minuten quellen lassen, bis ein Gel entsteht. Lauwarm geben, der Test ist derselbe wie beim Fläschchen: ein Tropfen auf den Handrücken. Dann als Topping obenauf, mit einer Messerspitze anfangen und langsam steigern.",
+      "captions": [
+        "Leinsamen gemahlen, nicht geschrotet, und niemals trocken ins Futter –",
+        "trocken wirken sie wie Schmirgelpapier.",
+        "Mit Wasser anrühren und etwa fünfzehn Minuten quellen lassen, bis ein Gel entsteht.",
+        "Lauwarm geben, der Test ist derselbe wie beim Fläschchen: ein Tropfen auf den Handrücken.",
+        "Dann als Topping obenauf, mit einer Messerspitze anfangen und langsam steigern."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Während des Aufbaus",
+      "title": "Reize weglassen – die Schleimhaut braucht *Ruhe*",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Regel",
+          "Warum"
+        ],
+        "rows": [
+          [
+            "Eine Proteinquelle, nicht wechseln",
+            "jeder Wechsel ist ein neuer Reiz"
+          ],
+          [
+            "Alles durchgegart, nichts roh",
+            "weich und „schlunzig“ reizt nicht"
+          ],
+          [
+            "Fett bei 10–15 % halten",
+            "fettfrei ist der typische Fehler"
+          ],
+          [
+            "Brühe selbst kochen, 2 h, Fett abnehmen",
+            "Bausteine für die Schleimhaut"
+          ],
+          [
+            "Ballaststoffe reduzieren, nicht streichen",
+            "zu früh zu viel scheuert ab"
+          ]
+        ]
+      },
+      "vo": "Ist der Schutzfilm da, beginnt der Aufbau. Darmzellen erneuern sich ständig, aber nur ohne neue Reize. Also: eine Proteinquelle, nicht wechseln. Alles durchgegart, nichts roh. Fett bei zehn bis fünfzehn Prozent halten, fettfrei ist der typische Fehler. Brühe selbst kochen, zwei Stunden, das überschüssige Fett abnehmen. Ballaststoffe reduzieren, nicht streichen. Die erste Reaktion kommt nach zehn bis vierzehn Tagen.",
+      "captions": [
+        "Ist der Schutzfilm da, beginnt der Aufbau.",
+        "Darmzellen erneuern sich ständig, aber nur ohne neue Reize.",
+        "Also: eine Proteinquelle, nicht wechseln. Alles durchgegart, nichts roh.",
+        "Fett bei zehn bis fünfzehn Prozent halten, fettfrei ist der typische Fehler.",
+        "Brühe selbst kochen, zwei Stunden, das überschüssige Fett abnehmen.",
+        "Ballaststoffe reduzieren, nicht streichen.",
+        "Die erste Reaktion kommt nach zehn bis vierzehn Tagen."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Der richtige Moment",
+      "title": "Wann die Ballaststoffe *zurückdürfen*",
+      "visual": {
+        "type": "check",
+        "stagger": 0.5,
+        "yes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "items": [
+          "Das Quietschen hat aufgehört",
+          "Der Kot ist stabil",
+          "Die Übelkeit lässt nach",
+          "Kein Bauchgrummeln mehr",
+          "Der Hund rollt sich wieder ein, keine Gebetsstellung"
+        ]
+      },
+      "vo": "Wann dürfen Ballaststoffe zurück? Wenn das Quietschen aufgehört hat. Wenn der Kot stabil ist. Wenn die Übelkeit nachlässt und das Bauchgrummeln weg ist. Und wenn der Hund sich im Bauch entspannt: keine Gebetsstellung mehr, er rollt sich wieder ein. Dann langsam starten, wirklich langsam, und beobachten, wie der Darm reagiert.",
+      "captions": [
+        "Wann dürfen Ballaststoffe zurück? Wenn das Quietschen aufgehört hat.",
+        "Wenn der Kot stabil ist. Wenn die Übelkeit nachlässt und das Bauchgrummeln weg ist.",
+        "Und wenn der Hund sich im Bauch entspannt:",
+        "keine Gebetsstellung mehr, er rollt sich wieder ein.",
+        "Dann langsam starten, wirklich langsam, und beobachten, wie der Darm reagiert."
+      ]
+    },
+    {
+      "dur": 16,
+      "kicker": "Probiotika",
+      "title": "Keine *Ersatzteile* – und am besten abends",
+      "visual": {
+        "type": "quote",
+        "text": "Das muss ich innerhalb von 48 Stunden regulieren? Nee. So schnell ist die Biochemie im Hund nicht.",
+        "who": "Joe Rahn, Folge 83"
+      },
+      "vo": "Und das Darmgel einmal gegeben? Da sind Bakterien drin, die müssen sich erst ansiedeln. Das ist kein Symptom-Supplement, sondern etwas, das aufbaut – regelmäßig, über Wochen. Probiotika sind keine Ersatzteile. Tipp aus der Folge: abends geben, dann stört keine Darmbewegung.",
+      "captions": [
+        "Und das Darmgel einmal gegeben? Da sind Bakterien drin, die müssen sich erst ansiedeln.",
+        "Das ist kein Symptom-Supplement, sondern etwas, das aufbaut – regelmäßig, über Wochen.",
+        "Probiotika sind keine Ersatzteile.",
+        "Tipp aus der Folge: abends geben, dann stört keine Darmbewegung."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Merk dir eins",
+      "title": "Regeneration beginnt nicht mit Aktion, sondern mit *Schutz*",
+      "sub": "Den ganzen Artikel mit Brühe-Rezept, Tabelle und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Wenn du dir eins merkst: Regeneration beginnt nicht mit Aktion, sondern mit Schutz. Klein anfangen, dranbleiben, drei bis vier Wochen Geduld. Passt gut auf eure Vierbeiner auf – und noch besser auf deren Schleusenwände.",
+      "captions": [
+        "Wenn du dir eins merkst: Regeneration beginnt nicht mit Aktion, sondern mit Schutz.",
+        "Klein anfangen, dranbleiben, drei bis vier Wochen Geduld.",
+        "Passt gut auf eure Vierbeiner auf – und noch besser auf deren Schleusenwände."
+      ]
+    }
+  ]
+}
