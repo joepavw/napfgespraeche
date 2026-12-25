@@ -1,0 +1,289 @@
+{
+  "episodeLabel": "Wissen aus Folge #87",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "CNI bei Katzen: Warum *Trockenfutter* nicht die Lösung ist",
+      "sub": "Nierendiät aus der Beuteküche – praktisch, nicht theoretisch",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Die Katze hat eine chronische Niereninsuffizienz, der Tierarzt gibt eine Tüte Trockenfutter mit – und die Katze frisst es nicht. Drei Minuten, wie eine Nierendiät wirklich funktioniert.",
+      "captions": [
+        "Die Katze hat eine chronische Niereninsuffizienz,",
+        "der Tierarzt gibt eine Tüte Trockenfutter mit – und die Katze frisst es nicht.",
+        "Drei Minuten, wie eine Nierendiät wirklich funktioniert."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Das fette Aber",
+      "title": "Eine Diät wirkt nur, wenn die Katze sie *frisst*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "12,1 %",
+            "label": "der Katzen sterben an Nierenerkrankungen – nach Trauma die häufigste Ursache",
+            "tone": "hot"
+          },
+          {
+            "value": "−2 kg",
+            "label": "hatte Sabines Kundin-Katze verloren, weil sie das Nierenfutter verweigerte",
+            "tone": "hot"
+          },
+          {
+            "value": "24 h",
+            "label": "ohne Fressen ist bei einer Katze ein Notfall",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Nierenerkrankungen gehören zu den häufigsten Todesursachen bei Katzen. Und fast immer hört Sabine denselben Satz: Meine Katze frisst das Nierenfutter nicht. Katzen sind neophob, was sie als Kitten geprägt hat, bleibt. Eine Zwölfjährige in Stadium 2 hatte so schon zwei Kilo verloren. Und 24 Stunden ohne Fressen sind bei einer Katze ein Notfall.",
+      "captions": [
+        "Nierenerkrankungen gehören zu den häufigsten Todesursachen bei Katzen.",
+        "Und fast immer hört Sabine denselben Satz: Meine Katze frisst das Nierenfutter nicht.",
+        "Katzen sind neophob, was sie als Kitten geprägt hat, bleibt.",
+        "Eine Zwölfjährige in Stadium 2 hatte so schon zwei Kilo verloren.",
+        "Und 24 Stunden ohne Fressen sind bei einer Katze ein Notfall."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Feuchtigkeit zuerst",
+      "title": "Eine kranke Niere braucht *Wasser*, keine Krokette",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Trockenfutter",
+          "items": [
+            "~10 % Wasser",
+            "dehydriert eine Katze, die ohnehin zu viel Urin verliert",
+            "Extrusion unter Hitze: AGEs, Entzündungstreiber"
+          ]
+        },
+        "right": {
+          "h": "Nass, BARF, Gentle Cooked",
+          "items": [
+            "70–80 % Wasser – wie eine Maus",
+            "die Katze trinkt danach weniger: normal",
+            "stadiengerecht zusammensetzbar"
+          ]
+        }
+      },
+      "vo": "Was macht man bei einer kranken Niere? Spülen, Feuchtigkeit. CNI-Katzen verlieren viel Urin und dehydrieren schnell. Trockenfutter hat zehn Prozent Wasser, Nassfutter, BARF oder schonend Gegartes 70 bis 80 – wie eine Maus. Dass sie danach weniger trinkt, ist normal. Dazu Trinkbrunnen, ungewürzte Hühnerbrühe, notfalls subkutane Infusionen.",
+      "captions": [
+        "Was macht man bei einer kranken Niere? Spülen, Feuchtigkeit.",
+        "CNI-Katzen verlieren viel Urin und dehydrieren schnell.",
+        "Trockenfutter hat zehn Prozent Wasser,",
+        "Nassfutter, BARF oder schonend Gegartes 70 bis 80 – wie eine Maus.",
+        "Dass sie danach weniger trinkt, ist normal.",
+        "Dazu Trinkbrunnen, ungewürzte Hühnerbrühe, notfalls subkutane Infusionen."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Das eigentliche Problem",
+      "title": "*Phosphat* stadiengerecht senken",
+      "visual": {
+        "type": "table",
+        "stagger": 0.8,
+        "head": [
+          "IRIS-Stadium",
+          "Phosphat (% des Bedarfs)",
+          "In der Küche"
+        ],
+        "rows": [
+          [
+            "1",
+            "90–100 %",
+            "Frischanteil hoch, Trockenfutter raus"
+          ],
+          [
+            "2",
+            "80–90 %",
+            "Knochen raus, Calciumcarbonat rein, Fett hoch"
+          ],
+          [
+            "3",
+            "70–75 %",
+            "Innereien kürzen, Ca:P 1,5–2:1, 4+ Mahlzeiten"
+          ],
+          [
+            "4",
+            "60–70 %",
+            "palliativ: Akzeptanz vor Nährwerten"
+          ]
+        ]
+      },
+      "vo": "Bei CNI kann die Niere Phosphat nicht mehr ausscheiden. Es sammelt sich im Blut und beschleunigt den Funktionsverlust. Also senken, aber stadiengerecht und nie unter den Bedarf. Stadium 1 und 2: moderat, Knochen raus, Calciumcarbonat rein. Stadium 3 wird streng: Innereien kürzen, mindestens vier Mahlzeiten. Stadium 4 ist Palliativmedizin. Darum zuerst zum Tierarzt: Kreatinin, SDMA, Phosphat, Stadium bestimmen.",
+      "captions": [
+        "Bei CNI kann die Niere Phosphat nicht mehr ausscheiden.",
+        "Es sammelt sich im Blut und beschleunigt den Funktionsverlust.",
+        "Also senken, aber stadiengerecht und nie unter den Bedarf.",
+        "Stadium 1 und 2: moderat, Knochen raus, Calciumcarbonat rein.",
+        "Stadium 3 wird streng: Innereien kürzen, mindestens vier Mahlzeiten.",
+        "Stadium 4 ist Palliativmedizin.",
+        "Darum zuerst zum Tierarzt: Kreatinin, SDMA, Phosphat, Stadium bestimmen."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Der Hebel",
+      "title": "Je mehr *Calcium* im Verhältnis, desto weniger Phosphat kommt an",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "1 : 1",
+            "label": "Ca:P – etwa 70 % des Phosphors werden resorbiert (Sabines Faustzahl)",
+            "tone": "hot"
+          },
+          {
+            "value": "1,3 : 1",
+            "label": "Sabines Einstellung in Stadium 2",
+            "tone": "good"
+          },
+          {
+            "value": "2 : 1",
+            "label": "nur noch rund 30 % – wenn die Blutwerte steigen",
+            "tone": "good"
+          }
+        ]
+      },
+      "vo": "Der Trick aus der Beuteküche: Je mehr Calcium im Verhältnis zum Phosphor, desto weniger Phosphat wird aufgenommen. Sabines Faustzahlen: Bei eins zu eins etwa 70 Prozent, bei zwei zu eins nur noch rund 30. In Stadium 2 stellt sie 1,3 zu 1 ein. Steigen die Werte, weitet sie das Verhältnis mit Calciumcarbonat, das Phosphat besser bindet.",
+      "captions": [
+        "Der Trick aus der Beuteküche: Je mehr Calcium im Verhältnis zum Phosphor,",
+        "desto weniger Phosphat wird aufgenommen.",
+        "Sabines Faustzahlen: Bei eins zu eins etwa 70 Prozent, bei zwei zu eins nur noch rund 30.",
+        "In Stadium 2 stellt sie 1,3 zu 1 ein.",
+        "Steigen die Werte, weitet sie das Verhältnis mit Calciumcarbonat, das Phosphat besser bindet."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Zutaten jonglieren",
+      "title": "Wo das Phosphat steckt",
+      "visual": {
+        "type": "table",
+        "stagger": 0.8,
+        "head": [
+          "Zutat",
+          "Phosphat / 100 g",
+          "Umgang"
+        ],
+        "rows": [
+          [
+            "Fleischige Knochen, Hälse",
+            "sehr hoch",
+            "raus – ersetzt durch Calciumsupplement"
+          ],
+          [
+            "Leber",
+            "250–450 mg",
+            "so lange wie möglich drin (Vitamin A)"
+          ],
+          [
+            "Herz",
+            "150–200 mg",
+            "bleibt in Stadium 1–2"
+          ],
+          [
+            "Muskelfleisch",
+            "130–300 mg",
+            "Basis, Fettanteil hoch"
+          ],
+          [
+            "Gekochtes Eiklar",
+            "~15 mg",
+            "ersetzt einen Teil des Fleischs"
+          ]
+        ]
+      },
+      "vo": "Mit diesen Zahlen jongliert Sabine. Knochen und Hälse liegen weit vorn, also raus. Leber bleibt so lange wie möglich drin, wegen des Vitamin A. Gekochtes Eiklar hat nur etwa 15 Milligramm, das mögen Katzen, es ersetzt einen Teil des Fleischs. Den Fettgehalt erhöht sie, auf 22 Prozent bei ihrer Kundin. Fett schmeckt, die Futtermenge sinkt, und damit Phosphat.",
+      "captions": [
+        "Mit diesen Zahlen jongliert Sabine. Knochen und Hälse liegen weit vorn, also raus.",
+        "Leber bleibt so lange wie möglich drin, wegen des Vitamin A.",
+        "Gekochtes Eiklar hat nur etwa 15 Milligramm, das mögen Katzen, es ersetzt einen Teil des Fleischs.",
+        "Den Fettgehalt erhöht sie, auf 22 Prozent bei ihrer Kundin.",
+        "Fett schmeckt, die Futtermenge sinkt, und damit Phosphat."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Wenn sie trotzdem nicht frisst",
+      "title": "Futterakzeptanz steht an *erster* Stelle",
+      "visual": {
+        "type": "list",
+        "stagger": 0.6,
+        "items": [
+          "**Butter oder Lammfett** darüberreiben – Fett ist lecker",
+          "Auf **Körpertemperatur** bringen, im Wasserbad, nicht in der Mikrowelle",
+          "**Proteine rotieren**: Huhn, Pute, Kaninchen, helles Fleisch, Fisch",
+          "**B-Vitamin-Paste** auf die Pfote – Katzen putzen sich",
+          "Wenn gar nichts geht: **Mirtazapin** – nur über den Tierarzt"
+        ]
+      },
+      "vo": "Nierenkranken Katzen ist oft schlecht, und ein perfekter Plan ist nichts wert, wenn er im Napf bleibt. Sabines Tricks: etwas Butter oder Lammfett darüberreiben. Auf Körpertemperatur bringen, im Wasserbad. Proteine rotieren: Huhn, Pute, Kaninchen. Joes Katze kam mit B-Vitamin-Paste auf der Pfote zurück. Und wenn gar nichts geht: Appetitanreger wie Mirtazapin, nur über den Tierarzt.",
+      "captions": [
+        "Nierenkranken Katzen ist oft schlecht,",
+        "und ein perfekter Plan ist nichts wert, wenn er im Napf bleibt.",
+        "Sabines Tricks: etwas Butter oder Lammfett darüberreiben.",
+        "Auf Körpertemperatur bringen, im Wasserbad. Proteine rotieren: Huhn, Pute, Kaninchen.",
+        "Joes Katze kam mit B-Vitamin-Paste auf der Pfote zurück.",
+        "Und wenn gar nichts geht: Appetitanreger wie Mirtazapin, nur über den Tierarzt."
+      ]
+    },
+    {
+      "dur": 16,
+      "kicker": "Für alle, die sich BARF nicht zutrauen",
+      "title": "*Gentle Cooked* in drei Schritten",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Garen",
+            "p": "mageres, helles Fleisch bei 80–100 °C langsam durchköcheln"
+          },
+          {
+            "t": "Öl dazu",
+            "p": "nach dem Abkühlen etwas Öl oder eine marine Ölmischung"
+          },
+          {
+            "t": "Calcium",
+            "p": "Calciumcarbonat nach Plan – fertig"
+          }
+        ]
+      },
+      "vo": "Wer sich BARF nicht zutraut: Gentle Cooked. Mageres, helles Fleisch bei 80 bis 100 Grad schonend garen, abkühlen lassen, Öl darüber, Calciumsupplement dazu. Fertig. Rezepte aus dem Internet reichen dafür nicht: Von 114 geprüften Katzenrezepten deckte keines alle Bedarfswerte.",
+      "captions": [
+        "Wer sich BARF nicht zutraut: Gentle Cooked.",
+        "Mageres, helles Fleisch bei 80 bis 100 Grad schonend garen, abkühlen lassen,",
+        "Öl darüber, Calciumsupplement dazu. Fertig.",
+        "Rezepte aus dem Internet reichen dafür nicht:",
+        "Von 114 geprüften Katzenrezepten deckte keines alle Bedarfswerte."
+      ]
+    },
+    {
+      "dur": 14,
+      "kicker": "Zum Schluss",
+      "title": "CNI ist kein *Todesurteil*",
+      "sub": "Den ganzen Artikel mit Stadien-Tabelle, Phosphatwerten und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "CNI ist kein Todesurteil, sondern eine chronische Erkrankung, die man managen kann. Sabine hat Katzen begleitet, die in Stadium 2 noch fünf bis sechs gute Jahre hatten. Also testen lassen, nicht verzweifeln, und Trockenfutter ist nicht die einzige Lösung.",
+      "captions": [
+        "CNI ist kein Todesurteil, sondern eine chronische Erkrankung, die man managen kann.",
+        "Sabine hat Katzen begleitet, die in Stadium 2 noch fünf bis sechs gute Jahre hatten.",
+        "Also testen lassen, nicht verzweifeln, und Trockenfutter ist nicht die einzige Lösung."
+      ]
+    }
+  ]
+}

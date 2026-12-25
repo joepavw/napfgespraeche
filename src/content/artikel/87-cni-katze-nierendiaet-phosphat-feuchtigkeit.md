@@ -9,6 +9,8 @@ topics: ["Katze", "Senior & Krankheit", "Calcium & Mineralstoffe", "Fütterungsp
 species: ["Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 10
+video:
+  duration: 172
 takeaways:
   - "Eine Nierendiät funktioniert nur, wenn die Katze sie frisst. Futterakzeptanz steht an erster Stelle, dann kommen die Zahlen. Eine CNI-Katze, die 24 Stunden nichts frisst, ist ein Notfall."
   - "Eine kranke Niere braucht Flüssigkeit. Nassfutter, BARF oder Gentle Cooked liefern 70–80 % Wasser, Trockenfutter etwa 10 %. Allein der Wechsel nimmt der Katze eine Riesenlast ab, und wenn sie danach weniger trinkt, ist das normal."
