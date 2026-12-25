@@ -8,6 +8,8 @@ pubDate: 2026-12-25
 topics: ["Katze", "Nahrungsergänzung", "Fütterungspraxis", "Stress & Verhalten"]
 species: ["Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
+video:
+  duration: 174
 readingTime: 8
 takeaways:
   - "Katzen sind geborene Chemiescanner. Alles, was anders riecht als das, was die Mutter als sicher beigebracht hat, gilt als potenzielles Gift. Das heißt Neophobie und ist Überlebensstrategie, keine Zickigkeit."
