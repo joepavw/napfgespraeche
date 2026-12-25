@@ -8,6 +8,8 @@ pubDate: 2026-12-25
 topics: ["Darm & Mikrobiom", "Ballaststoffe", "Fütterungspraxis", "Diagnostik"]
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
+video:
+  duration: 172
 readingTime: 7
 takeaways:
   - "Die Analdrüsen sind kein Konstruktionsfehler, sondern ein Kommunikationsorgan: zwei Beutel auf vier und acht Uhr neben dem After, deren Sekret beim Kotabsatz die Duftvisitenkarte des Hundes setzt."
