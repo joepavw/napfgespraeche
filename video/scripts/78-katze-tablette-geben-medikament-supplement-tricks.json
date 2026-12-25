@@ -1,0 +1,244 @@
+{
+  "episodeLabel": "Wissen aus Folge #78",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Tabletten, Öle, Supplemente: So kommen sie *in die Katze*",
+      "sub": "Ohne Drama, ohne Kratzer, ohne verbranntes Futter",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Kaum öffnest du den Schrank mit den Tabletten, ist die Katze weg. Wie ein Ninja. Das ist keine Zickigkeit, das ist Biologie. Drei Minuten darüber, warum Katzen verweigern und wie das Medikament trotzdem ankommt.",
+      "captions": [
+        "Kaum öffnest du den Schrank mit den Tabletten, ist die Katze weg. Wie ein Ninja.",
+        "Das ist keine Zickigkeit, das ist Biologie.",
+        "Drei Minuten darüber, warum Katzen verweigern – und wie das Medikament trotzdem ankommt."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Warum sie verweigert",
+      "title": "Geborene *Chemiescanner*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "200 Mio.",
+            "label": "Geruchsrezeptoren hat eine Katze – je nach Quelle 45 bis 200 Millionen",
+            "tone": "good"
+          },
+          {
+            "value": "5 Mio.",
+            "label": "haben wir Menschen",
+            "tone": "neutral"
+          },
+          {
+            "value": "1×",
+            "label": "Fehlversuch reicht – das Futter ist für immer verbrannt",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Katzen riechen auf molekularer Ebene, mit bis zu zweihundert Millionen Geruchsrezeptoren, wir haben etwa fünf. Ihr Geschmackssinn ist auf Bitterstoffe geeicht, und fast jede Tablette ist bitter. Süß schmecken sie gar nicht. Dazu Neophobie: Alles, was anders riecht als Mamas sicheres Futter, gilt als Risiko. Und ein Fehlversuch reicht. Das Futter mit der Tablette ist für immer verbrannt.",
+      "captions": [
+        "Katzen riechen auf molekularer Ebene, mit bis zu zweihundert Millionen Geruchsrezeptoren.",
+        "Wir haben etwa fünf Millionen.",
+        "Ihr Geschmackssinn ist auf Bitterstoffe geeicht – und fast jede Tablette ist bitter.",
+        "Dazu Neophobie: Alles, was anders riecht als Mamas sicheres Futter, gilt als Risiko.",
+        "Und ein Fehlversuch reicht. Das Futter mit der Tablette ist für immer verbrannt."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Die drei Fehler",
+      "title": "So verlierst du garantiert",
+      "visual": {
+        "type": "list",
+        "mode": "no",
+        "stagger": 0.9,
+        "items": [
+          "**Ins Hauptfutter mischen** – ruiniert das Vertrauen in das ganze Futter",
+          "**Zu viel auf einmal** – neues Öl, neues Pulver, neue Sorte: ein halber Tropfen reicht",
+          "**Dein Stress** – sie riecht deine Stresshormone, bevor du im Zimmer bist"
+        ]
+      },
+      "vo": "Fehler eins: Medikamente oder Öle ins Hauptfutter kippen. Sabine hat das mit Lachsöl bei einer Urlaubskatze gemacht. Ergebnis bekannt. Fehler zwei: zu viel auf einmal, ein halber Tropfen reicht für Misstrauen. Fehler drei: dein Stress. Sie riecht deine Stresshormone schon auf der Treppe.",
+      "captions": [
+        "Fehler eins: Medikamente oder Öle ins Hauptfutter kippen.",
+        "Sabine hat das mit Lachsöl bei einer Urlaubskatze gemacht. Ergebnis bekannt.",
+        "Fehler zwei: zu viel auf einmal, ein halber Tropfen reicht für Misstrauen.",
+        "Fehler drei: dein Stress. Sie riecht deine Stresshormone schon auf der Treppe."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Tabletten",
+      "title": "Drei Methoden, die funktionieren",
+      "visual": {
+        "type": "table",
+        "stagger": 0.8,
+        "head": [
+          "Methode",
+          "So geht's",
+          "Worauf achten"
+        ],
+        "rows": [
+          [
+            "Pill Pocket",
+            "Leckerli mit Tasche, Pulver in Leerkapsel",
+            "vorher klären: bitter? zerdrücken erlaubt?"
+          ],
+          [
+            "Pillengeber",
+            "Applikator setzt die Tablette hinten ab",
+            "Maul kurz zuhalten, Kinn kraulen"
+          ],
+          [
+            "Burrito",
+            "Katze im Handtuch, Tablette auf den Zungengrund",
+            "Nase anpusten löst den Schluckreflex"
+          ]
+        ]
+      },
+      "vo": "Erstens das Pill Pocket, ein Leckerli mit Tasche. Vorher klären, ob die Tablette bitter ist oder zerdrückt werden darf. Zweitens der Pillengeber, der die Tablette hinten im Maul platziert, ohne dass du gebissen wirst. Drittens die Burrito-Methode: Katze sanft ins Handtuch, Kopf leicht nach oben, Tablette weit hinten auf die Zunge, Maul schließen, Hals streicheln, kurz auf die Nase pusten. Das löst den Schluckreflex. Danach belohnen.",
+      "captions": [
+        "Erstens das Pill Pocket, ein Leckerli mit Tasche.",
+        "Vorher klären, ob die Tablette bitter ist oder zerdrückt werden darf.",
+        "Zweitens der Pillengeber, der die Tablette hinten im Maul platziert.",
+        "Drittens die Burrito-Methode: Katze sanft ins Handtuch, Kopf leicht nach oben,",
+        "Tablette weit hinten auf die Zunge, Maul schließen, Hals streicheln, auf die Nase pusten.",
+        "Das löst den Schluckreflex. Danach belohnen."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Der unterschätzte Schritt",
+      "title": "Nach jeder Tablette: *Wasser*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "0 %",
+            "label": "der trocken geschluckten Tabletten waren nach 60 Sekunden im Magen",
+            "tone": "hot"
+          },
+          {
+            "value": "37 %",
+            "label": "nach fünf Minuten – der Rest klebte in der Speiseröhre",
+            "tone": "hot"
+          },
+          {
+            "value": "100 %",
+            "label": "mit Wasser nachgespült nach 90 Sekunden",
+            "tone": "good"
+          }
+        ]
+      },
+      "vo": "Dieser Punkt ist besser belegt, als in der Folge erwähnt. Bei dreißig Katzen wurde unter Durchleuchtung verfolgt, wo die Tablette bleibt. Trocken geschluckt war nach einer Minute keine einzige im Magen, nach fünf Minuten ein Drittel. Der Rest klebte in der Speiseröhre, wo Tabletten Entzündungen auslösen. Mit Wasser waren alle nach neunzig Sekunden unten. Also: ein bis zwei Milliliter aus der Spritze in die Backentasche, pusten, fertig.",
+      "captions": [
+        "Dieser Punkt ist besser belegt, als in der Folge erwähnt.",
+        "Bei dreißig Katzen wurde unter Durchleuchtung verfolgt, wo die Tablette bleibt.",
+        "Trocken geschluckt war nach einer Minute keine einzige im Magen, nach fünf Minuten ein Drittel.",
+        "Der Rest klebte in der Speiseröhre, wo Tabletten Entzündungen auslösen.",
+        "Mit Wasser waren alle nach neunzig Sekunden unten.",
+        "Also: ein bis zwei Milliliter aus der Spritze in die Backentasche, pusten, fertig."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Flüssiges und Öle",
+      "title": "Seitlich, langsam, *nie frontal*",
+      "visual": {
+        "type": "list",
+        "mode": "ok",
+        "stagger": 0.8,
+        "items": [
+          "Spritze ohne Nadel in die **Backentasche**, kleine Mengen, schlucken lassen",
+          "Von hinten kommen, nie frontal – sonst droht Aspiration",
+          "Öle **frisch, geruchsneutral, aus der Pipettenflasche**",
+          "Einschleichen: lieber täglich ein Tropfen als einmal die volle Dosis",
+          "Wehrt sie sich: abbrechen, Pause, später neu – nie mit Gewalt"
+        ]
+      },
+      "vo": "Flüssiges immer seitlich: Spritze ohne Nadel in die Backentasche, kleine Mengen, schlucken lassen. Nie frontal, sonst droht Aspiration. Öle frisch, geruchsneutral, aus der Pipettenflasche, und einschleichen. Lieber jeden Tag ein Tropfen als einmal die volle Dosis. Wehrt sie sich: abbrechen, Pause, später neu. Nie mit Gewalt.",
+      "captions": [
+        "Flüssiges immer seitlich: Spritze ohne Nadel in die Backentasche, kleine Mengen.",
+        "Nie frontal, sonst droht Aspiration.",
+        "Öle frisch, geruchsneutral, aus der Pipettenflasche – und einschleichen.",
+        "Lieber jeden Tag ein Tropfen als einmal die volle Dosis.",
+        "Wehrt sie sich: abbrechen, Pause, später neu. Nie mit Gewalt."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Wenn gar nichts geht",
+      "title": "Pfote, Paste, Pflaster, Spritze",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.9,
+        "items": [
+          {
+            "t": "Pfote",
+            "p": "Lachs- oder Leberwurstpaste mit Supplement auf die Pfote – sie leckt es ab"
+          },
+          {
+            "t": "Wechseln",
+            "p": "vom Öl auf Pulver oder Paste"
+          },
+          {
+            "t": "Transdermal",
+            "p": "Gele über die Haut an der Ohrinnenseite"
+          },
+          {
+            "t": "Injektion",
+            "p": "subkutan – lernen lassen, nicht selbst probieren"
+          }
+        ]
+      },
+      "vo": "Manchmal reicht ein Wechsel: vom Öl auf Pulver oder Paste. Oder Lachspaste mit dem Supplement auf die Pfote, Katzen wollen die sauber haben. So hat Sabine den Immun-Booster in ihre Katze bekommen. Geht gar nichts: transdermale Gele fürs Ohr, aromatisierte Präparate oder Injektionen. Subkutan spritzen kann man lernen, aber beibringen lassen.",
+      "captions": [
+        "Manchmal reicht ein Wechsel: vom Öl auf Pulver oder Paste.",
+        "Oder Lachspaste mit dem Supplement auf die Pfote – Katzen wollen die sauber haben.",
+        "So hat Sabine den Immun-Booster in ihre Katze bekommen.",
+        "Geht gar nichts: transdermale Gele fürs Ohr, aromatisierte Präparate oder Injektionen.",
+        "Subkutan spritzen kann man lernen – aber beibringen lassen."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Das Ritual",
+      "title": "Wer *Ruhe* füttert, bekommt Vertrauen zurück",
+      "visual": {
+        "type": "quote",
+        "text": "Gleiche Uhrzeit, gleiche Stimme, gleicher Ablauf. *Routine statt Drama.* Und beim Kitten anfangen – wie Transportbox und Autofahren."
+      },
+      "vo": "Katzen lesen Körpersprache, Herzschlag, Atmung, Geruch. Bleibst du ruhig, bleibt sie hoffentlich auch ruhig. Deshalb ein Ritual: gleiche Uhrzeit, gleiche Stimme, gleicher Ablauf. Und schon beim Kitten anfangen, damit es normal wird. Wie Transportbox, Autofahren, Tierarzt.",
+      "captions": [
+        "Katzen lesen Körpersprache, Herzschlag, Atmung, Geruch.",
+        "Bleibst du ruhig, bleibt sie hoffentlich auch ruhig.",
+        "Deshalb ein Ritual: gleiche Uhrzeit, gleiche Stimme, gleicher Ablauf.",
+        "Und schon beim Kitten anfangen, damit es normal wird. Wie Transportbox, Autofahren, Tierarzt."
+      ]
+    },
+    {
+      "dur": 14,
+      "kicker": "Zum Schluss",
+      "title": "Die Katze ist kein *Labrador*",
+      "sub": "Den ganzen Artikel mit allen Methoden und der Studie: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Katzen, die verweigern, sind keine Hater. Sie schützen sich, mit einem Reflex, der bei ihnen viel stärker ist als beim Hund. Deine Aufgabe: in kleinen Schritten beweisen, dass du am Ende doch cleverer bist. Die Katze ist kein Labrador.",
+      "captions": [
+        "Katzen, die verweigern, sind keine Hater. Sie schützen sich.",
+        "Deine Aufgabe: in kleinen Schritten beweisen, dass du am Ende doch cleverer bist.",
+        "Die Katze ist kein Labrador."
+      ]
+    }
+  ]
+}

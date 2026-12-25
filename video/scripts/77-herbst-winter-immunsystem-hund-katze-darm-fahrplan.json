@@ -1,0 +1,258 @@
+{
+  "episodeLabel": "Wissen aus Folge #77",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Hund und Katze *herbst- und winterfest* machen",
+      "sub": "Der Fahrplan für Darm, Abwehr, Haut und Fell",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Draußen regnet es wie Sau, Hund und Katze liegen am Fenster, und plötzlich häufen sich die kleinen Infekte, der Magen spielt verrückt. Drei Minuten über das, was der Winter mit dem Körper macht, und einen Fahrplan in der richtigen Reihenfolge.",
+      "captions": [
+        "Draußen regnet es wie Sau, Hund und Katze liegen am Fenster,",
+        "und plötzlich häufen sich die kleinen Infekte, der Magen spielt verrückt.",
+        "Drei Minuten über das, was der Winter mit dem Körper macht –",
+        "und einen Fahrplan in der richtigen Reihenfolge."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Was im Winter anders ist",
+      "title": "Fünf Dinge, die gleichzeitig zuschlagen",
+      "visual": {
+        "type": "list",
+        "stagger": 0.8,
+        "items": [
+          "**Trockene Heizungsluft** – Schleimhäute trocknen aus, Erreger kommen leichter rein",
+          "**Weniger Bewegung** – oft, weil wir keine Lust auf Nieselregen haben",
+          "**Mehr Keimkontakt** – Hundeschule, Pension, Büro, überall wird geleckt",
+          "**Weniger Licht** – Melatonin und Serotonin geraten durcheinander",
+          "**Cortisol** durch Kälte und Dunkelheit bremst die Immunreaktion"
+        ]
+      },
+      "vo": "Trockene Heizungsluft trocknet die Schleimhäute aus, der Wechsel zwischen nass-kalt draußen und warm-trocken drinnen macht sie anfälliger. Weniger Bewegung, oft weil wir keine Lust auf Nieselregen haben. Mehr Keimkontakt in Hundeschule und Pension. Weniger Licht, Melatonin und Serotonin geraten durcheinander. Und Cortisol bremst die Immunreaktion. Joes Bild: Das Immunsystem kommt ins Schwimmen wie auf Glatteis.",
+      "captions": [
+        "Trockene Heizungsluft trocknet die Schleimhäute aus,",
+        "der Wechsel zwischen nass-kalt draußen und warm-trocken drinnen macht sie anfälliger.",
+        "Weniger Bewegung, oft weil wir keine Lust auf Nieselregen haben.",
+        "Mehr Keimkontakt in Hundeschule und Pension. Weniger Licht, der Hormonhaushalt kippt.",
+        "Und Cortisol bremst die Immunreaktion.",
+        "Joes Bild: Das Immunsystem kommt ins Schwimmen wie auf Glatteis."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Eine Korrektur",
+      "title": "Wintersonne und *Vitamin D*: gilt für uns, nicht für Hund und Katze",
+      "visual": {
+        "type": "quote",
+        "text": "Hunde und Katzen bilden über die Haut *praktisch kein Vitamin D*. Sie beziehen es aus dem Futter – im Juli wie im Januar."
+      },
+      "vo": "Eine Korrektur. In der Folge wird Vitamin-D-Mangel durch weniger Sonne genannt. Das gilt für uns Menschen. Hunde und Katzen haben in der Haut kaum den Vorläuferstoff, aus dem UV-Licht Vitamin D macht. Sie beziehen es aus dem Futter, im Juli wie im Januar.",
+      "captions": [
+        "Eine Korrektur. In der Folge wird Vitamin-D-Mangel durch weniger Sonne genannt.",
+        "Das gilt für uns Menschen.",
+        "Hunde und Katzen haben in der Haut kaum den Vorläuferstoff, aus dem UV-Licht Vitamin D macht.",
+        "Sie beziehen es aus dem Futter – im Juli wie im Januar."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Schritt eins",
+      "title": "Erst der *Darm*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "Großteil",
+            "label": "des Immunsystems sitzt im Darm – kippt die Flora, kippt die Abwehr",
+            "tone": "good"
+          },
+          {
+            "value": "IgA ↑",
+            "label": "Welpen mit Enterococcus faecium: mehr Darm-Antikörper, stärkere Impfantwort",
+            "tone": "good"
+          },
+          {
+            "value": "24 Hunde",
+            "label": "40 Wochen Kolostrum: höhere Impfantwort, stabilere Darmflora",
+            "tone": "good"
+          }
+        ]
+      },
+      "vo": "Der Großteil des Immunsystems sitzt im Darm. Kippt die Flora, kippt die Abwehr. Deshalb steht der Darm am Anfang: Joe setzt das Darm-Gel mit Enterococcus faecium ein, sein Schutzschild für die Schleimhaut. Eine Welpenstudie zeigt für den Stamm mehr Antikörper im Darm und eine stärkere Impfantwort. Ähnliches gilt für Kolostrum im Immun-Booster. Beide Studien sind herstellerfinanziert.",
+      "captions": [
+        "Der Großteil des Immunsystems sitzt im Darm. Kippt die Flora, kippt die Abwehr.",
+        "Deshalb steht der Darm am Anfang: Joe setzt das Darm-Gel mit Enterococcus faecium ein,",
+        "sein Schutzschild für die Schleimhaut.",
+        "Eine Welpenstudie zeigt mehr Antikörper im Darm und eine stärkere Impfantwort.",
+        "Ähnliches gilt für Kolostrum im Immun-Booster. Beide Studien sind herstellerfinanziert."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Warum gerade der Magen",
+      "title": "Schnee, Eis, Cortisol, Fett",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.9,
+        "items": [
+          {
+            "t": "Schnee & Eis",
+            "p": "Gefäße ziehen sich zusammen, Schleimhaut schlechter durchblutet"
+          },
+          {
+            "t": "Cortisol",
+            "p": "Kälte und Dunkelheit treiben die Säureproduktion"
+          },
+          {
+            "t": "Fettreicher",
+            "p": "mehr Fett im Winterfutter bei weniger Bewegung"
+          },
+          {
+            "t": "Futterpausen",
+            "p": "länger als im Sommer – reizt zusätzlich"
+          }
+        ]
+      },
+      "vo": "Warum ausgerechnet der Magen im Winter? Hunde fressen Schnee und kauen Eis, die Gefäße ziehen sich zusammen, die Säure hat leichtes Spiel. Cortisol treibt die Säureproduktion zusätzlich. Dann der Klassiker: Es ist kalt, also mehr Fett ins Futter, bei weniger Bewegung und längeren Futterpausen. Dagegen die Magen-Balance, ein Schutzfilm über der Schleimhaut. Keine Galle am Morgen.",
+      "captions": [
+        "Warum ausgerechnet der Magen im Winter?",
+        "Hunde fressen Schnee und kauen Eis, die Gefäße ziehen sich zusammen, die Säure hat leichtes Spiel.",
+        "Cortisol treibt die Säureproduktion zusätzlich.",
+        "Dann der Klassiker: mehr Fett ins Winterfutter, bei weniger Bewegung und längeren Futterpausen.",
+        "Dagegen die Magen-Balance, ein Schutzfilm über der Schleimhaut. Keine Galle am Morgen."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Der Fahrplan",
+      "title": "Sechs Schritte in der richtigen *Reihenfolge*",
+      "visual": {
+        "type": "table",
+        "stagger": 0.6,
+        "head": [
+          "Schritt",
+          "Ziel",
+          "Aus der Folge"
+        ],
+        "rows": [
+          [
+            "1. Darm stabilisieren",
+            "Schleimhaut schützen, Säure puffern",
+            "Darm-Gel, Magen-Balance"
+          ],
+          [
+            "2. Darm aufbauen",
+            "mehrere Stämme, Dickdarm füttern",
+            "Caniflora Vital"
+          ],
+          [
+            "3. Nährstoffaufnahme",
+            "Enzyme, Hefen, Appetit",
+            "Bio-Aktivator"
+          ],
+          [
+            "4. Abwehr füttern",
+            "Vitamine, Antioxidantien, Kolostrum",
+            "Immun-Booster, Vitamin-Tabs"
+          ],
+          [
+            "5. Energie bei Bedarf",
+            "sofort über die Schleimhaut",
+            "Energy-Gel"
+          ],
+          [
+            "6. Haut und Fell",
+            "Fettfilm, Barriere",
+            "Fell & Haut, Hanföl"
+          ]
+        ]
+      },
+      "vo": "Der Fahrplan in sechs Schritten. Eins: Darm stabilisieren, Schleimhaut schützen, Säure puffern. Zwei: Darm aufbauen mit mehreren Bakterienstämmen und Ballaststoffen. Drei: Nährstoffaufnahme mit Enzymen und Hefen, für Tiere, die nach Krankheit nicht fressen wollen. Vier: Abwehr füttern, Vitamine, Antioxidantien, Kolostrum, B-Vitamine. Fünf: Energie-Gel in die Lefze, wenn das Tier schlapp ist. Sechs: Haut und Fell. Und jetzt anfangen, nicht erst beim ersten Infekt.",
+      "captions": [
+        "Der Fahrplan in sechs Schritten. Eins: Darm stabilisieren, Schleimhaut schützen, Säure puffern.",
+        "Zwei: Darm aufbauen mit mehreren Bakterienstämmen und Ballaststoffen.",
+        "Drei: Nährstoffaufnahme mit Enzymen und Hefen – für Tiere, die nach Krankheit nicht fressen.",
+        "Vier: Abwehr füttern. Vitamine, Antioxidantien, Kolostrum, B-Vitamine.",
+        "Fünf: Energie-Gel in die Lefze, wenn das Tier schlapp ist. Sechs: Haut und Fell.",
+        "Und jetzt anfangen, nicht erst beim ersten Infekt."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Haut und Fell",
+      "title": "Glänzendes Fell ist *kein* Indikator",
+      "visual": {
+        "type": "list",
+        "mode": "ok",
+        "stagger": 0.8,
+        "items": [
+          "Haut und Fell sind Barrieren – sie gehören zum Immunsystem",
+          "Heizungsluft trocknet den Fettfilm aus: Kratzen, kleine Ekzeme",
+          "**Omega-3 und -6, Zink, Biotin, Selen** für die Regeneration",
+          "Sabines Tipp: ein Drittel **Hanföl**, zwei Drittel lauwarmes Wasser, schütteln, einreiben"
+        ]
+      },
+      "vo": "Haut und Fell sind Barrieren und gehören zum Immunsystem. Heizungsluft trocknet den Fettfilm aus, dann kommen Kratzen und kleine Ekzeme. Dagegen Omega-3 und -6, Zink, Biotin, Selen. Glänzendes Fell ist dabei kein Indikator, sagt Joe. Sabines Tipp von außen: ein Drittel Hanföl, zwei Drittel lauwarmes Wasser, schütteln, einreiben. Klebt nicht.",
+      "captions": [
+        "Haut und Fell sind Barrieren und gehören zum Immunsystem.",
+        "Heizungsluft trocknet den Fettfilm aus, dann kommen Kratzen und kleine Ekzeme.",
+        "Dagegen Omega-3 und -6, Zink, Biotin, Selen. Glänzendes Fell ist dabei kein Indikator, sagt Joe.",
+        "Sabines Tipp: ein Drittel Hanföl, zwei Drittel lauwarmes Wasser, schütteln, einreiben.",
+        "Klebt nicht."
+      ]
+    },
+    {
+      "dur": 16,
+      "kicker": "Mantel oder nicht?",
+      "title": "Winterreifen für Huskys braucht keiner",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Braucht keinen Mantel",
+          "items": [
+            "Husky: Unterwolle verdoppelt sich in drei Tagen",
+            "dichte Rassen mit viel Unterwolle"
+          ]
+        },
+        "right": {
+          "h": "Braucht einen",
+          "items": [
+            "wenig Unterwolle – der Wind fegt durch",
+            "Regenmantel und Jacke, auch wenn er ihn hasst"
+          ]
+        }
+      },
+      "vo": "Ob ein Hund einen Mantel braucht, ist eine Rassefrage. Joes Huskys nicht, deren Unterwolle verdoppelt sich in drei Tagen bei minus zwanzig Grad. Seine anderen Hunde bekommen Jacke und Regenmantel. Innen aber gilt der Fahrplan für alle.",
+      "captions": [
+        "Ob ein Hund einen Mantel braucht, ist eine Rassefrage.",
+        "Joes Huskys nicht, deren Unterwolle verdoppelt sich in drei Tagen bei minus zwanzig Grad.",
+        "Seine anderen Hunde bekommen Jacke und Regenmantel.",
+        "Innen aber gilt der Fahrplan für alle."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Zum Schluss",
+      "title": "Nicht jeder Hund braucht sechs Dosen. Jeder braucht einen *stabilen Darm*.",
+      "sub": "Den ganzen Artikel mit Tabelle, Studien und FAQ: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Die Folge ist mit Canina entstanden, die Produkte heißen entsprechend. Was dahintersteckt, gilt auch ohne Markennamen: Nicht jeder Hund braucht sechs Dosen. Jeder Hund braucht einen stabilen Darm. Und der braucht Zeit.",
+      "captions": [
+        "Die Folge ist mit Canina entstanden, die Produkte heißen entsprechend.",
+        "Was dahintersteckt, gilt auch ohne Markennamen:",
+        "Nicht jeder Hund braucht sechs Dosen. Jeder Hund braucht einen stabilen Darm.",
+        "Und der braucht Zeit."
+      ]
+    }
+  ]
+}

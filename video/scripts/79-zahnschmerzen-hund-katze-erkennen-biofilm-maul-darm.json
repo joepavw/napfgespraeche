@@ -1,0 +1,251 @@
+{
+  "episodeLabel": "Wissen aus Folge #79",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Wenn Zähne *schweigen*: Zahnschmerz bei Hund und Katze erkennen",
+      "sub": "Sie jammern nicht. Sie fressen anders.",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Hunde und Katzen jammern nicht, wenn ein Zahn wehtut. Sie kauen einseitig, lassen Futter fallen, ziehen sich zurück. Und gelten dann als wählerisch oder alt. Drei Minuten darüber, warum sie schweigen und woran du es trotzdem erkennst.",
+      "captions": [
+        "Hunde und Katzen jammern nicht, wenn ein Zahn wehtut.",
+        "Sie kauen einseitig, lassen Futter fallen, ziehen sich zurück.",
+        "Und gelten dann als wählerisch oder alt.",
+        "Drei Minuten darüber, warum sie schweigen und woran du es trotzdem erkennst."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Warum sie schweigen",
+      "title": "Keine Tapferkeit, sondern *Neurobiologie*",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.9,
+        "items": [
+          {
+            "t": "Amygdala",
+            "p": "dämpft Schmerzsignale – keine Schwäche zeigen"
+          },
+          {
+            "t": "Stressachse",
+            "p": "Cortisol hoch, Atmung flach, Herz schneller"
+          },
+          {
+            "t": "Chronisch",
+            "p": "feuert dauerhaft, auch ohne akute Gefahr"
+          },
+          {
+            "t": "Folge",
+            "p": "Immunsystem unter Druck, Verdauung langsamer, Verhalten verändert"
+          }
+        ]
+      },
+      "vo": "Im limbischen System dämpft die Amygdala Schmerzsignale, damit das Tier keine Schwäche zeigt. Gleichzeitig läuft die Stressachse an: Cortisol hoch, Atmung flach. Bleibt der Schmerz chronisch, feuert sie dauerhaft. Das Immunsystem gerät unter Druck, die Verdauung wird langsamer. Ein mürrischer Hund hat kein Verhaltensproblem. Er hat Schmerzen.",
+      "captions": [
+        "Im limbischen System dämpft die Amygdala Schmerzsignale, damit das Tier keine Schwäche zeigt.",
+        "Gleichzeitig läuft die Stressachse an: Cortisol hoch, Atmung flach.",
+        "Bleibt der Schmerz chronisch, feuert sie dauerhaft.",
+        "Das Immunsystem gerät unter Druck, die Verdauung wird langsamer.",
+        "Ein mürrischer Hund hat kein Verhaltensproblem. Er hat Schmerzen."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Die Warnzeichen",
+      "title": "Woran du es erkennst",
+      "visual": {
+        "type": "check",
+        "stagger": 0.4,
+        "yes": [
+          0,
+          1,
+          4,
+          6
+        ],
+        "items": [
+          "Kaut nur auf einer Seite, lässt Futter fallen",
+          "Verweigert harte Snacks, frisst nur noch weich oder aus der Hand",
+          "Leckt Lefzen oder Nase, speichelt, riecht aus dem Maul",
+          "Zuckt mit dem Kopf bei Berührung, schläft unruhig",
+          "Katze: lutscht Futter, neigt den Kopf, schmatzt, Zunge seitlich raus",
+          "Katze: verändertes Putzverhalten, zieht sich zurück",
+          "Katze: nimmt ab – Gefahr der hepatischen Lipidose"
+        ]
+      },
+      "vo": "Beim Hund: Er kaut nur auf einer Seite, lässt Futter fallen, verweigert harte Snacks, frisst nur noch weich oder aus der Hand. Er speichelt, riecht aus dem Maul, zuckt bei Berührung. Bei der Katze: Sie lutscht das Futter, neigt den Kopf, schmatzt, streckt die Zunge seitlich raus, putzt sich anders. Und sie nimmt ab. Eine Katze, die aufhört zu fressen, kann in eine Fettleber rutschen.",
+      "captions": [
+        "Beim Hund: Er kaut nur auf einer Seite, lässt Futter fallen, verweigert harte Snacks,",
+        "frisst nur noch weich oder aus der Hand.",
+        "Er speichelt, riecht aus dem Maul, zuckt bei Berührung.",
+        "Bei der Katze: Sie lutscht das Futter, neigt den Kopf, schmatzt, Zunge seitlich raus,",
+        "putzt sich anders. Und sie nimmt ab.",
+        "Eine Katze, die aufhört zu fressen, kann in eine Fettleber rutschen."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Aus Joes Beratung",
+      "title": "Der Hund, der nur noch aus der Hand fraß",
+      "visual": {
+        "type": "quote",
+        "text": "Die Halter sagten: *Der mag das Futter nicht.* Beim Blick ins Maul: Zahnfleisch rot, darüber Zahnstein. Zahn für Zahn gedrückt – *einer bewegte sich.*"
+      },
+      "vo": "Joe hat gerade so einen Patienten. Die Halter sagten: Der mag das Futter nicht, frisst nur klein gemacht aus der Hand. Dann die Zähne angeschaut: Zahnfleisch rot, darüber Zahnstein. Und als sie Zahn für Zahn gedrückt haben, bewegte sich einer.",
+      "captions": [
+        "Joe hat gerade so einen Patienten.",
+        "Die Halter sagten: Der mag das Futter nicht, frisst nur klein gemacht aus der Hand.",
+        "Dann die Zähne angeschaut: Zahnfleisch rot, darüber Zahnstein.",
+        "Und als sie Zahn für Zahn gedrückt haben, bewegte sich einer."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Was Plaque wirklich ist",
+      "title": "*Biofilm* ist kein Dreck. Er lebt.",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.9,
+        "items": [
+          {
+            "t": "Stunden",
+            "p": "nach jeder Mahlzeit: dünner Film aus Zucker, Eiweiß, Bakterien"
+          },
+          {
+            "t": "Ungestört",
+            "p": "verdickt sich, anaerobe Bakterien übernehmen"
+          },
+          {
+            "t": "Mineralien",
+            "p": "aus Plaque wird Zahnstein – zerstört Gewebe"
+          },
+          {
+            "t": "Speichel",
+            "p": "antibakteriell, mineralisierend, hält den pH – braucht Kaudruck"
+          }
+        ]
+      },
+      "vo": "Biofilm ist keine Schmutzschicht, sondern ein lebendes Bakterien-Ökosystem. Wenige Stunden nach jeder Mahlzeit liegt er auf jedem Zahn. Weich lässt er sich wegputzen oder wegkauen. Bleibt er ungestört, wird aus Plaque Zahnstein, der Gewebe zerstört. Der Speichel hält dagegen, aber er braucht Kaudruck. Und den liefert weiches Futter nicht.",
+      "captions": [
+        "Biofilm ist keine Schmutzschicht, sondern ein lebendes Bakterien-Ökosystem.",
+        "Wenige Stunden nach jeder Mahlzeit liegt er auf jedem Zahn.",
+        "Weich lässt er sich wegputzen oder wegkauen.",
+        "Bleibt er ungestört, wird aus Plaque Zahnstein, der Gewebe zerstört.",
+        "Der Speichel hält dagegen, aber er braucht Kaudruck. Und den liefert weiches Futter nicht."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Zwei Enden einer Straße",
+      "title": "Maul und *Darm* hängen zusammen",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Von oben nach unten",
+          "items": [
+            "Entzündungsbakterien aus dem Maul werden geschluckt",
+            "verschieben die Darmflora",
+            "belasten das Immunsystem"
+          ]
+        },
+        "right": {
+          "h": "Von unten nach oben",
+          "items": [
+            "gesunder Dickdarm bildet Butyrat",
+            "wirkt entzündungshemmend",
+            "festigt die Schleimhaut – auch im Maul"
+          ]
+        }
+      },
+      "vo": "Im Zoofachhandel hat Joe auf die Frage nach Zahnpflege das Darmgel empfohlen. Die Beraterin: Schwierig, wenn wir für vorne gefragt werden und hinten erklären müssen. Aber so ist es. Entzündungsbakterien aus dem Maul werden geschluckt und verschieben die Darmflora. Umgekehrt bildet ein gesunder Dickdarm Butyrat, das die Schleimhaut festigt, auch im Maul. Wer den Darm stärkt, stärkt das Maul.",
+      "captions": [
+        "Im Zoofachhandel hat Joe auf die Frage nach Zahnpflege das Darmgel empfohlen.",
+        "Die Beraterin: Schwierig, wenn wir für vorne gefragt werden und hinten erklären müssen.",
+        "Aber so ist es. Entzündungsbakterien aus dem Maul werden geschluckt",
+        "und verschieben die Darmflora.",
+        "Umgekehrt bildet ein gesunder Dickdarm Butyrat, das die Schleimhaut festigt – auch im Maul.",
+        "Wer den Darm stärkt, stärkt das Maul."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Wie häufig das ist",
+      "title": "Was Tierärzte sehen – und was unter dem Zahnfleisch liegt",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "15 %",
+            "label": "der Katzen in britischen Praxen bekommen binnen eines Jahres die Diagnose Parodontitis",
+            "tone": "hot"
+          },
+          {
+            "value": "98 %",
+            "label": "von 109 vollständig untersuchten Katzen hatten Knochenabbau an mindestens einem Zahn",
+            "tone": "hot"
+          },
+          {
+            "value": "29 %",
+            "label": "klinisch gesunder Katzen hatten eine FORL – der Körper löst den eigenen Zahn auf",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Wie häufig ist das? In britischen Praxen bekommen fünfzehn Prozent der Katzen binnen eines Jahres die Diagnose Parodontitis. Als hundertneun Katzen mit Sonde und Röntgen untersucht wurden, hatten achtundneunzig Prozent Knochenabbau. Und fast jede dritte gesunde Katze hatte eine FORL, bei der der Körper den eigenen Zahn auflöst. Die Lücke dazwischen ist das, was niemand sieht.",
+      "captions": [
+        "Wie häufig ist das? In britischen Praxen bekommen fünfzehn Prozent der Katzen",
+        "binnen eines Jahres die Diagnose Parodontitis.",
+        "Bei hundertneun Katzen mit Sonde und Röntgen untersucht: achtundneunzig Prozent Knochenabbau.",
+        "Und fast jede dritte gesunde Katze hatte eine FORL – der Körper löst den eigenen Zahn auf.",
+        "Die Lücke dazwischen ist das, was niemand sieht."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Was wirklich hilft",
+      "title": "Kontrolle, Kaudruck, Bürste",
+      "visual": {
+        "type": "list",
+        "mode": "ok",
+        "stagger": 0.8,
+        "items": [
+          "**Früh anfangen**, kurz, loben – auch Katzen lernen Zähneputzen",
+          "Fingerhandschuh, Enzympaste, Enzymspray, Ultraschallbürste",
+          "**Kaudruck**: Knochen, Sehnen, Fasern, gebackenes statt extrudiertes Futter",
+          "Trockenfutter reinigt **nicht** automatisch – es wird zu Einfachzucker",
+          "Fauliger, schwefliger Maulgeruch: zum Zahnarzt"
+        ]
+      },
+      "vo": "Prävention beginnt früh: Kontrolle, Ernährung, Kaubelastung. Sabine kennt Katzen, die beim Zähneputzen stillsitzen, weil sie es von klein auf gelernt haben. Fingerhandschuh, Enzympaste, Ultraschallbürste. Kaudruck kommt von Knochen, Sehnen, Fasern. Trockenfutter reinigt nicht automatisch, es ist weich und wird zu Einfachzucker. Riecht es faulig aus dem Maul: zum Zahnarzt.",
+      "captions": [
+        "Prävention beginnt früh: Kontrolle, Ernährung, Kaubelastung.",
+        "Sabine kennt Katzen, die beim Zähneputzen stillsitzen, weil sie es von klein auf gelernt haben.",
+        "Fingerhandschuh, Enzympaste, Ultraschallbürste. Kaudruck kommt von Knochen, Sehnen, Fasern.",
+        "Trockenfutter reinigt nicht automatisch – es ist weich und wird zu Einfachzucker.",
+        "Riecht es faulig aus dem Maul: zum Zahnarzt."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Zum Schluss",
+      "title": "Einmal mehr ins Maul schauen als einmal zu wenig",
+      "sub": "Den ganzen Artikel mit Warnzeichen, Studien und FAQ: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Rückzug, Gereiztheit, ein Hund, der sich nicht mehr anfassen lässt, eine Katze, die anders putzt. Das sind Alarmsysteme. Einmal mehr die Zähne anschauen lassen als einmal zu wenig. Das Tier wird es dir nicht sagen.",
+      "captions": [
+        "Rückzug, Gereiztheit, ein Hund, der sich nicht mehr anfassen lässt,",
+        "eine Katze, die anders putzt. Das sind Alarmsysteme.",
+        "Einmal mehr die Zähne anschauen lassen als einmal zu wenig.",
+        "Das Tier wird es dir nicht sagen."
+      ]
+    }
+  ]
+}

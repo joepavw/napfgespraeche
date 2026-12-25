@@ -1,0 +1,256 @@
+{
+  "episodeLabel": "Wissen aus Folge #80",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Analdrüsen: Warum *Ausdrücken* das Problem nicht löst",
+      "sub": "Wenn's hinten kneift, stimmt vorne was nicht",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Schlittenfahren auf dem Teppich, Lecken, alle paar Wochen zum Ausdrücken. Für viele gehört das zum Hund wie die Wurmkur. Joe sagt: Gehört es nicht. Wenn eine Drüse ständig von außen entleert werden muss, ist im System etwas gestört. Drei Minuten über ein Organ, das leise arbeiten sollte.",
+      "captions": [
+        "Schlittenfahren auf dem Teppich, Lecken, alle paar Wochen zum Ausdrücken.",
+        "Für viele gehört das zum Hund wie die Wurmkur. Joe sagt: Gehört es nicht.",
+        "Wenn eine Drüse ständig von außen entleert werden muss, ist im System etwas gestört.",
+        "Drei Minuten über ein Organ, das leise arbeiten sollte."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Wofür sie da ist",
+      "title": "Das *olfaktorische Facebook* des Hundes",
+      "visual": {
+        "type": "list",
+        "stagger": 0.8,
+        "items": [
+          "Zwei Drüsen, links und rechts vom After – auf **vier und acht Uhr**",
+          "Das Sekret wird beim Kotabsatz in den Enddarm abgegeben",
+          "Eine Duftvisitenkarte: **Geschlecht, Stimmung, Hormonstatus, Stress**",
+          "Deshalb geht jeder Hund bei jeder Begegnung zuerst hinten dran"
+        ]
+      },
+      "vo": "Jeder Hund hat zwei davon, links und rechts vom After, auf vier und acht Uhr. Sie produzieren ein Sekret, das beim Kotabsatz abgegeben wird. Die Visitenkarte des Hundes: Geschlecht, Stimmung, Hormonstatus, Stress. Deshalb geht jeder Hund bei jeder Begegnung zuerst hinten dran. Joe nennt es das olfaktorische Facebook. Kein Fehler der Natur, ein Kommunikationsorgan.",
+      "captions": [
+        "Jeder Hund hat zwei davon, links und rechts vom After, auf vier und acht Uhr.",
+        "Sie produzieren ein Sekret, das beim Kotabsatz abgegeben wird.",
+        "Die Visitenkarte des Hundes: Geschlecht, Stimmung, Hormonstatus, Stress.",
+        "Deshalb geht jeder Hund bei jeder Begegnung zuerst hinten dran.",
+        "Joe nennt es das olfaktorische Facebook. Kein Fehler der Natur, ein Kommunikationsorgan."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Warum es staut",
+      "title": "Ohne *Druck* keine Entleerung",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.9,
+        "items": [
+          {
+            "t": "Weicher Kot",
+            "p": "drückt beim Absetzen nicht auf die Drüsen"
+          },
+          {
+            "t": "Sekret staut",
+            "p": "bleibt liegen, verdickt sich"
+          },
+          {
+            "t": "Bakterien kippen",
+            "p": "die Zusammensetzung verändert sich"
+          },
+          {
+            "t": "Entzündung",
+            "p": "chronisch drohen Fisteln"
+          }
+        ]
+      },
+      "vo": "Die Drüsen entleeren sich durch Druck. Eine geformte Wurst drückt beim Absetzen auf beide Beutel, das Sekret kommt mit raus. Ist der Kot kurz, weich oder dünn, fehlt dieser Druck. Das Sekret bleibt liegen, verdickt sich, die Bakterien kippen, dann kommt die Entzündung. Chronisch drohen Fisteln. Die Analdrüse ist nicht das Problem. Sie ist das Symptom einer gestörten Verdauung.",
+      "captions": [
+        "Die Drüsen entleeren sich durch Druck.",
+        "Eine geformte Wurst drückt beim Absetzen auf beide Beutel, das Sekret kommt mit raus.",
+        "Ist der Kot kurz, weich oder dünn, fehlt dieser Druck.",
+        "Das Sekret bleibt liegen, verdickt sich, die Bakterien kippen – dann Entzündung.",
+        "Chronisch drohen Fisteln.",
+        "Die Analdrüse ist nicht das Problem. Sie ist das Symptom einer gestörten Verdauung."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Die Überraschung der Folge",
+      "title": "Die Analdrüse hat ein *eigenes Mikrobiom*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "15 Hunde",
+            "label": "gesunde Hunde sequenziert: Analbeutel-Flora unterscheidet sich klar vom Rektum",
+            "tone": "good"
+          },
+          {
+            "value": "4,4 %",
+            "label": "aller Hunde in britischen Praxen hatten binnen eines Jahres ein Analbeutelproblem",
+            "tone": "hot"
+          },
+          {
+            "value": "20 %",
+            "label": "dieser Fälle bekamen Antibiotika",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Sabine hat Joe hier unterbrochen: Mikrobiom der Analdrüse? Ja. Eine kleine Bakteriengemeinschaft, die sich vom Darm unterscheidet und das Sekret in der richtigen Konsistenz hält. Eine kanadische Gruppe hat das bei fünfzehn gesunden Hunden gezeigt. Kippt die Darmflora durch Futter, Zusätze oder Antibiotika, kippt auch dieses Ökosystem. In britischen Praxen hatte jeder zwanzigste Hund binnen eines Jahres ein Analbeutelproblem.",
+      "captions": [
+        "Sabine hat Joe hier unterbrochen: Mikrobiom der Analdrüse? Ja.",
+        "Eine kleine Bakteriengemeinschaft, die sich vom Darm unterscheidet",
+        "und das Sekret in der richtigen Konsistenz hält.",
+        "Eine kanadische Gruppe hat das bei fünfzehn gesunden Hunden gezeigt.",
+        "Kippt die Darmflora durch Futter, Zusätze oder Antibiotika, kippt auch dieses Ökosystem.",
+        "In britischen Praxen hatte jeder zwanzigste Hund binnen eines Jahres ein Analbeutelproblem."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Das andere Extrem",
+      "title": "Weder Durchfall noch *Betonkot*",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "",
+          "Zu weich",
+          "Zu hart"
+        ],
+        "rows": [
+          [
+            "Beim Absetzen",
+            "kein Druck auf die Drüsen",
+            "Hund muss pressen"
+          ],
+          [
+            "Was passiert",
+            "Sekret staut sich, verdickt",
+            "kleine Verletzungen am Gewebe"
+          ],
+          [
+            "Woher",
+            "dünner, kurzer Kot",
+            "zu viel Knochen, zu wenig Wasser – graue Steinchen"
+          ],
+          [
+            "Ende",
+            "Entzündung",
+            "Bakterien setzen sich, Entzündung"
+          ]
+        ]
+      },
+      "vo": "Das andere Extrem ist genauso ein Problem. Muss der Hund fürchterlich pressen, entstehen kleine Verletzungen am Gewebe, und in die setzen sich wieder Bakterien. Joe kennt das Bild: zu viel Knochen, zu wenig getrunken, harte, graue Steinchen. Sabine nennt es Betonkot. Gesucht ist die Wurst dazwischen: formstabil, aber nicht hart.",
+      "captions": [
+        "Das andere Extrem ist genauso ein Problem.",
+        "Muss der Hund fürchterlich pressen, entstehen kleine Verletzungen am Gewebe –",
+        "und in die setzen sich wieder Bakterien.",
+        "Joe kennt das Bild: zu viel Knochen, zu wenig getrunken, harte, graue Steinchen.",
+        "Sabine nennt es Betonkot. Gesucht ist die Wurst dazwischen: formstabil, aber nicht hart."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Was in den Napf gehört",
+      "title": "Kot in Form bringen",
+      "visual": {
+        "type": "list",
+        "mode": "ok",
+        "stagger": 0.8,
+        "items": [
+          "**Ballaststoffe**: Flohsamenschalen, Akazienfaser, Leinsamen – als Mix oder einzeln",
+          "Flohsamen binden Wasser, Akazienfaser füttert die Dickdarmbakterien",
+          "**Wenig Fett**, keine versteckten Zucker",
+          "Keine ständigen Futterwechsel – Stabilität ist Gold wert",
+          "**Bewegung**: Beckenmuskulatur und Peristaltik helfen beim Entleeren"
+        ]
+      },
+      "vo": "Ein gesunder Kot ist das beste Training für die Analdrüse. Dafür Ballaststoffe: Flohsamenschalen, Akazienfaser, Leinsamen, als Mix oder einzeln. Die Flohsamen binden Wasser, die Akazienfaser füttert die Bakterien, die die Wurst formen. Dazu wenig Fett, keine versteckten Zucker, keine ständigen Futterwechsel. Und Bewegung: Ein aktiver Hund mit kräftiger Beckenmuskulatur entleert die Drüse selbst. Bei Couchpotatoes muss die Fütterung umso mehr leisten.",
+      "captions": [
+        "Ein gesunder Kot ist das beste Training für die Analdrüse.",
+        "Dafür Ballaststoffe: Flohsamenschalen, Akazienfaser, Leinsamen – als Mix oder einzeln.",
+        "Die Flohsamen binden Wasser, die Akazienfaser füttert die Bakterien, die die Wurst formen.",
+        "Dazu wenig Fett, keine versteckten Zucker, keine ständigen Futterwechsel.",
+        "Und Bewegung: Ein aktiver Hund mit kräftiger Beckenmuskulatur entleert die Drüse selbst.",
+        "Bei Couchpotatoes muss die Fütterung umso mehr leisten."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Warum der Daumen schadet",
+      "title": "Ausdrücken trainiert der Drüse ihren *Job* ab",
+      "visual": {
+        "type": "list",
+        "mode": "no",
+        "stagger": 0.9,
+        "items": [
+          "Jede Manipulation reizt die Drüse – da entstehen die Entzündungen",
+          "Wer ständig von außen entleert, macht die Drüse träge",
+          "Gilt beim Tierarzt genauso wie beim Groomer"
+        ]
+      },
+      "vo": "Viele lassen regelmäßig ausdrücken, beim Tierarzt oder beim Groomer. Harmlos ist das nicht, sagt Joe dreimal. Jede Manipulation reizt die Drüse, und genau da entstehen die Entzündungen. Und wer ständig von außen entleert, trainiert der Drüse ihren Job ab. Sie wird träge. Wie ein Muskel, den man nicht benutzt.",
+      "captions": [
+        "Viele lassen regelmäßig ausdrücken, beim Tierarzt oder beim Groomer.",
+        "Harmlos ist das nicht, sagt Joe dreimal.",
+        "Jede Manipulation reizt die Drüse, und genau da entstehen die Entzündungen.",
+        "Und wer ständig von außen entleert, trainiert der Drüse ihren Job ab.",
+        "Sie wird träge. Wie ein Muskel, den man nicht benutzt."
+      ]
+    },
+    {
+      "dur": 16,
+      "kicker": "Die Reihenfolge",
+      "title": "Einmal sauber behandeln, dann aufbauen",
+      "visual": {
+        "type": "flow",
+        "stagger": 1.0,
+        "items": [
+          {
+            "t": "Akut",
+            "p": "medizinisch behandeln: Entzündung raus, ggf. Sekretkultur"
+          },
+          {
+            "t": "Dann",
+            "p": "über Fütterung und Mikrobiom aufbauen"
+          },
+          {
+            "t": "Ziel",
+            "p": "die Drüse entleert sich wieder selbst – leise, ohne Termin"
+          }
+        ]
+      },
+      "vo": "Wenn es akut ist: einmal medizinisch sauber behandeln lassen. Entzündung raus, gegebenenfalls eine Sekretkultur. Und dann über Ernährung und Mikrobiom aufbauen, statt alle vier Wochen den nächsten Termin zu machen.",
+      "captions": [
+        "Wenn es akut ist: einmal medizinisch sauber behandeln lassen.",
+        "Entzündung raus, gegebenenfalls eine Sekretkultur.",
+        "Und dann über Ernährung und Mikrobiom aufbauen –",
+        "statt alle vier Wochen den nächsten Termin zu machen."
+      ]
+    },
+    {
+      "dur": 10,
+      "kicker": "Zum Schluss",
+      "title": "Wenn's hinten kneift, stimmt *vorne* was nicht",
+      "sub": "Den ganzen Artikel mit Studien und FAQ: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Analdrüsenprobleme sind ein Zeichen, dass im Verdauungssystem etwas nicht läuft. Kein Ekelthema, sondern ein Hinweis. Dein Hund sagt dir gerade, dass mit seiner Ernährung etwas nicht stimmt.",
+      "captions": [
+        "Analdrüsenprobleme sind ein Zeichen, dass im Verdauungssystem etwas nicht läuft.",
+        "Kein Ekelthema, sondern ein Hinweis.",
+        "Dein Hund sagt dir gerade, dass mit seiner Ernährung etwas nicht stimmt."
+      ]
+    }
+  ]
+}

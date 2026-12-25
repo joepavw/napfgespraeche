@@ -8,6 +8,8 @@ pubDate: 2026-12-25
 topics: ["Ballaststoffe", "Darm & Mikrobiom", "Fütterungspraxis", "Katze"]
 species: ["Hund", "Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
+video:
+  duration: 176
 readingTime: 8
 takeaways:
   - "Flohsamenschalen binden Wasser und bilden ein Gel. Bei Durchfall wird der Kot fester, bei Verstopfung bekommt er Volumen und die Peristaltik kommt in Gang – sie arbeiten in beide Richtungen."
