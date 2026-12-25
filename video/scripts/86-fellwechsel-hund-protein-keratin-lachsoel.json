@@ -1,0 +1,260 @@
+{
+  "episodeLabel": "Wissen aus Folge #86",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Fellwechsel: Warum *Lachsöl allein* nicht reicht",
+      "sub": "Protein ist das Fundament, Öl der Feinschliff",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Das Wohnzimmer sieht aus wie nach einer Schafschur, das Fell ist stumpf, und alle sagen: Gib Lachsöl. Sabine hat es probiert und sieht keinen Unterschied. Drei Minuten, warum das so ist.",
+      "captions": [
+        "Das Wohnzimmer sieht aus wie nach einer Schafschur, das Fell ist stumpf,",
+        "und alle sagen: Gib Lachsöl.",
+        "Sabine hat es probiert und sieht keinen Unterschied. Drei Minuten, warum das so ist."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Haar ist Protein",
+      "title": "Hundehaar besteht fast nur aus *Keratin*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "~95 %",
+            "label": "des Haars sind Protein, vor allem Keratin",
+            "tone": "good"
+          },
+          {
+            "value": "25–30 %",
+            "label": "des täglichen Proteins gehen in Haut und Fell",
+            "tone": "hot"
+          },
+          {
+            "value": "zuletzt",
+            "label": "wird das Fell versorgt – Muskeln, Herz, Leber zuerst",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Hundehaar besteht zu rund 95 Prozent aus Protein, vor allem Keratin. Haut und Fell beanspruchen etwa 25 bis 30 Prozent des täglichen Proteins, im Fellwechsel noch mehr. Wird knapp oder minderwertig gefüttert, priorisiert der Körper: Muskeln, Herz, Leber, Immunsystem zuerst. Das Fell kommt als Letztes. Stumpf, spröde, schuppig – das sind die Zeichen.",
+      "captions": [
+        "Hundehaar besteht zu rund 95 Prozent aus Protein, vor allem Keratin.",
+        "Haut und Fell beanspruchen etwa 25 bis 30 Prozent des täglichen Proteins,",
+        "im Fellwechsel noch mehr. Wird knapp oder minderwertig gefüttert, priorisiert der Körper:",
+        "Muskeln, Herz, Leber, Immunsystem zuerst. Das Fell kommt als Letztes.",
+        "Stumpf, spröde, schuppig – das sind die Zeichen."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Nicht jedes Protein ist gleich",
+      "title": "Keratin braucht *Methionin* und Cystein",
+      "visual": {
+        "type": "table",
+        "stagger": 0.8,
+        "head": [
+          "Quelle",
+          "Für Keratin"
+        ],
+        "rows": [
+          [
+            "Ei",
+            "die Topquelle – schwefelhaltige Aminosäuren, hohe Bioverfügbarkeit"
+          ],
+          [
+            "Muskelfleisch (Rind, Huhn, Lamm)",
+            "sehr gut"
+          ],
+          [
+            "Leber, Niere",
+            "sehr gut, in kleinen Portionen"
+          ],
+          [
+            "Pflanzliche Proteine",
+            "ungünstigeres Aminosäureprofil"
+          ],
+          [
+            "Bindegewebe, undefinierte Nebenerzeugnisse",
+            "füllen die Prozentzahl, nicht das Fell"
+          ]
+        ]
+      },
+      "vo": "Für Keratin braucht der Körper schwefelhaltige Aminosäuren: Methionin und Cystein. Methionin ist essenziell, der Hund muss es fressen, er kann es nicht selbst herstellen. Die Topquelle ist Ei, danach Muskelfleisch, Leber und Niere. Pflanzliche Proteine haben ein ungünstigeres Profil. Und 27 Prozent Rohprotein auf der Packung sagen nichts über die Qualität: Auf die Zahl kommt man auch mit Bindegewebe.",
+      "captions": [
+        "Für Keratin braucht der Körper schwefelhaltige Aminosäuren: Methionin und Cystein.",
+        "Methionin ist essenziell, der Hund muss es fressen, er kann es nicht selbst herstellen.",
+        "Die Topquelle ist Ei, danach Muskelfleisch, Leber und Niere.",
+        "Pflanzliche Proteine haben ein ungünstigeres Profil.",
+        "Und 27 Prozent Rohprotein auf der Packung sagen nichts über die Qualität:",
+        "Auf die Zahl kommt man auch mit Bindegewebe."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Deklaration lesen",
+      "title": "Benannte Quellen statt *Sammelbegriffe*",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Vorsicht",
+          "items": [
+            "„Fleisch und tierische Nebenerzeugnisse“",
+            "undefiniertes Geflügelmehl",
+            "vorne „viel Fleisch“, hinten nur „Fleisch“ – und dann Kartoffelmehl"
+          ]
+        },
+        "right": {
+          "h": "Besser",
+          "items": [
+            "40 % Hühnerfleisch, 10 % Hühnerleber",
+            "benannte Quellen mit Prozentangabe",
+            "Nassfutter oder gebackenes Futter mit hohem Proteinanteil"
+          ]
+        }
+      },
+      "vo": "Also auf die Deklaration schauen. Im Idealfall steht da: 40 Prozent Hühnerfleisch, 10 Prozent Hühnerleber. Kritisch wird es bei Fleisch und tierischen Nebenerzeugnissen oder undefiniertem Geflügelmehl – das kann hochwertig sein, muss aber nicht. Lieber transparent deklariertes Futter wählen, als ein schlechtes mit Öl auszugleichen. Das belastet die Leber.",
+      "captions": [
+        "Also auf die Deklaration schauen.",
+        "Im Idealfall steht da: 40 Prozent Hühnerfleisch, 10 Prozent Hühnerleber.",
+        "Kritisch wird es bei Fleisch und tierischen Nebenerzeugnissen oder undefiniertem Geflügelmehl –",
+        "das kann hochwertig sein, muss aber nicht.",
+        "Lieber transparent deklariertes Futter wählen, als ein schlechtes mit Öl auszugleichen.",
+        "Das belastet die Leber."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Was Lachsöl kann",
+      "title": "Protein ist das Fundament, Öl die *Farbe*",
+      "visual": {
+        "type": "quote",
+        "text": "Wenn das Fundament fehlt, kannst du streichen, wie du willst – das Haus steht nicht.",
+        "who": "Joe Rahn, Folge 86"
+      },
+      "vo": "Lachsöl liefert EPA und DHA. Die stabilisieren die Hautbarriere, wirken entzündungshemmend und machen das Fell geschmeidiger – das ist belegt. Aber Lachsöl verbessert das vorhandene Fell. Es liefert kein Baumaterial. Protein ist das Fundament, Ziegel und Balken. Lachsöl ist Farbe, Dämmung, Feinschliff. Fehlt das Fundament, kannst du streichen, wie du willst.",
+      "captions": [
+        "Lachsöl liefert EPA und DHA. Die stabilisieren die Hautbarriere, wirken entzündungshemmend",
+        "und machen das Fell geschmeidiger – das ist belegt.",
+        "Aber Lachsöl verbessert das vorhandene Fell. Es liefert kein Baumaterial.",
+        "Protein ist das Fundament, Ziegel und Balken. Lachsöl ist Farbe, Dämmung, Feinschliff.",
+        "Fehlt das Fundament, kannst du streichen, wie du willst."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Butter bei die Fische",
+      "title": "Wie viel *Öl* wirklich?",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "1 TL",
+            "label": "Lachsöl, 2–3× die Woche – für 15–20 kg beim normalen Fellwechsel",
+            "tone": "good"
+          },
+          {
+            "value": "mehr",
+            "label": "bringt nicht mehr: Durchfall, Übergewicht, Leberbelastung",
+            "tone": "hot"
+          },
+          {
+            "value": "Konzentrat",
+            "label": "hochdosiertes Omega-3 nur therapeutisch: Atopie, Juckreiz, Entzündung",
+            "tone": "good"
+          }
+        ]
+      },
+      "vo": "Für einen Hund mit 15 bis 20 Kilo reicht ein Teelöffel Lachsöl, zwei- bis dreimal die Woche. Mehr bringt nicht mehr, nur Durchfall oder Übergewicht. Ein Husky draußen in der Kälte hat einen anderen Bedarf als der Hund an der Fußbodenheizung. Hochdosierte Omega-3-Konzentrate sind für therapeutische Ziele: atopische Dermatitis, Juckreiz, chronische Entzündung. Dann zählt der echte Omega-3-Gehalt.",
+      "captions": [
+        "Für einen Hund mit 15 bis 20 Kilo reicht ein Teelöffel Lachsöl, zwei- bis dreimal die Woche.",
+        "Mehr bringt nicht mehr, nur Durchfall oder Übergewicht.",
+        "Ein Husky draußen in der Kälte hat einen anderen Bedarf als der Hund an der Fußbodenheizung.",
+        "Hochdosierte Omega-3-Konzentrate sind für therapeutische Ziele:",
+        "atopische Dermatitis, Juckreiz, chronische Entzündung. Dann zählt der echte Omega-3-Gehalt."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Die Helfer",
+      "title": "*Zink* und Biotin – und ihre Fallen",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "items": [
+          "**Zink**: Zellteilung – Millionen Haarfollikel teilen sich gleichzeitig",
+          "Zu viel **Knochen** bremst die Zinkaufnahme",
+          "Zu viel **Zink** macht Kupfermangel – Kur nur begrenzt und abgesprochen",
+          "**Biotin (B7)**: an der Keratinbildung beteiligt – Mangel: brüchiges Fell, rissige Krallen"
+        ]
+      },
+      "vo": "Zink ist für die Zellteilung unverzichtbar, und im Fellwechsel teilen sich Millionen Haarfollikel gleichzeitig. Zu viel Knochen bremst die Zinkaufnahme. Zu viel Zink macht Kupfermangel, deshalb eine Kur nur begrenzt und abgesprochen. Biotin ist an der Keratinbildung beteiligt, ein Mangel zeigt sich an brüchigem Fell und rissigen Krallen. Ein gutes Futter deckt das normalerweise ab.",
+      "captions": [
+        "Zink ist für die Zellteilung unverzichtbar,",
+        "und im Fellwechsel teilen sich Millionen Haarfollikel gleichzeitig.",
+        "Zu viel Knochen bremst die Zinkaufnahme.",
+        "Zu viel Zink macht Kupfermangel, deshalb eine Kur nur begrenzt und abgesprochen.",
+        "Biotin ist an der Keratinbildung beteiligt,",
+        "ein Mangel zeigt sich an brüchigem Fell und rissigen Krallen.",
+        "Ein gutes Futter deckt das normalerweise ab."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Der Plan",
+      "title": "Drei Säulen – und *Geduld*",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.8,
+        "items": [
+          {
+            "t": "Proteinfundament",
+            "p": "benanntes Fleisch als Hauptzutat, sonst 2–3× pro Woche ein rohes Eigelb oder 1× Leber"
+          },
+          {
+            "t": "Omega-3",
+            "p": "1 TL Lachsöl 2–3× pro Woche; therapeutisch das Konzentrat nach Berechnung"
+          },
+          {
+            "t": "Mikronährstoffe",
+            "p": "bei Bedarf: Vitaminstatus, dann begrenzte Kur mit Zink und B-Vitaminen"
+          },
+          {
+            "t": "4–8 Wochen warten",
+            "p": "Haar wächst 1–1,5 cm im Monat – das alte muss erst raus"
+          }
+        ]
+      },
+      "vo": "Der Plan hat drei Säulen. Eins: das Proteinfundament – benanntes Fleisch als Hauptzutat, sonst zwei- bis dreimal die Woche ein rohes Eigelb, Joes Methionin-Bombe. Zwei: Omega-3, moderat dosiert. Drei: Mikronährstoffe nur bei Bedarf, nach Vitaminstatus. Und dann Geduld. Hundehaar wächst etwa ein bis anderthalb Zentimeter im Monat. Beurteile das Fell frühestens nach vier bis sechs Wochen.",
+      "captions": [
+        "Der Plan hat drei Säulen. Eins: das Proteinfundament – benanntes Fleisch als Hauptzutat,",
+        "sonst zwei- bis dreimal die Woche ein rohes Eigelb, Joes Methionin-Bombe.",
+        "Zwei: Omega-3, moderat dosiert. Drei: Mikronährstoffe nur bei Bedarf, nach Vitaminstatus.",
+        "Und dann Geduld. Hundehaar wächst etwa ein bis anderthalb Zentimeter im Monat.",
+        "Beurteile das Fell frühestens nach vier bis sechs Wochen."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Zum Schluss",
+      "title": "Lachsöl ist nicht gleich Lachsöl",
+      "sub": "Den ganzen Artikel mit Deklarations-Check, Dosierungen und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Wer klug ist, fängt an, bevor die Heizung läuft. Lachsöl ist nicht gleich Lachsöl, und Omega-3 ist nicht gleich Omega-3. Bleibt neugierig und bleibt kritisch.",
+      "captions": [
+        "Wer klug ist, fängt an, bevor die Heizung läuft.",
+        "Lachsöl ist nicht gleich Lachsöl, und Omega-3 ist nicht gleich Omega-3.",
+        "Bleibt neugierig und bleibt kritisch."
+      ]
+    }
+  ]
+}

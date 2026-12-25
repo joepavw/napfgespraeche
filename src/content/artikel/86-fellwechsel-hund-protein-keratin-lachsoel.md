@@ -9,6 +9,8 @@ topics: ["Haut & Fell", "Fette & Öle", "Futterdeklaration", "Nahrungsergänzung
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 8
+video:
+  duration: 174
 takeaways:
   - "Hundehaar besteht zu rund 95 % aus Keratin, einem Strukturprotein. Ohne die passenden Aminosäuren wächst das neue Fell dünn, spröde oder gar nicht nach, egal wie viel Öl im Napf ist."
   - "Haut und Fell beanspruchen etwa 25–30 % des täglichen Proteins. Wird knapp oder minderwertig gefüttert, priorisiert der Körper: Muskeln, Herz, Leber, Immunsystem zuerst. Das Fell kommt zuletzt."
