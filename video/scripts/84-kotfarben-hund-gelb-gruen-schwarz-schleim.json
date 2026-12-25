@@ -1,0 +1,269 @@
+{
+  "episodeLabel": "Wissen aus Folge #84",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Kotfarben beim Hund: Was gelb, grün, schwarz und Schleim *wirklich* bedeuten",
+      "sub": "Jeder Haufen erzählt eine Geschichte",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Solange der Haufen braun ist, fühlen sich alle sicher. Wird er gelb, grün oder schleimig, bricht Panik aus. Beides ist falsch. Drei Minuten, wie du den Kot deines Hundes liest.",
+      "captions": [
+        "Solange der Haufen braun ist, fühlen sich alle sicher.",
+        "Wird er gelb, grün oder schleimig, bricht Panik aus. Beides ist falsch.",
+        "Drei Minuten, wie du den Kot deines Hundes liest."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Der tägliche Statusbericht",
+      "title": "Kot ist kein Zufallsprodukt",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.7,
+        "items": [
+          {
+            "t": "Futter",
+            "p": "was gefressen wurde"
+          },
+          {
+            "t": "Enzyme & Galle",
+            "p": "Pankreas, Gallenfluss"
+          },
+          {
+            "t": "Nervensystem",
+            "p": "Vagus, Stressachsen"
+          },
+          {
+            "t": "Dünn- & Dickdarm",
+            "p": "Aufnahme, Wasserentzug, Form"
+          },
+          {
+            "t": "Der Haufen",
+            "p": "das Endergebnis"
+          }
+        ]
+      },
+      "vo": "Kot ist das Endergebnis aus allem: aus dem Futter, der Enzymleistung und dem Gallenfluss, dem Nervensystem im Darm und den Stressachsen. Ein täglicher Statusbericht, nur leiser als ein Wetterbericht. Und er verändert sich manchmal, obwohl das Futter gleich bleibt – weil der Darm auf Stress, Emotionen und Überforderung reagiert.",
+      "captions": [
+        "Kot ist das Endergebnis aus allem: aus dem Futter, der Enzymleistung und dem Gallenfluss,",
+        "dem Nervensystem im Darm und den Stressachsen.",
+        "Ein täglicher Statusbericht, nur leiser als ein Wetterbericht.",
+        "Und er verändert sich manchmal, obwohl das Futter gleich bleibt –",
+        "weil der Darm auf Stress, Emotionen und Überforderung reagiert."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Normal",
+      "title": "Braun heißt: Der *Dickdarm* macht seinen Job",
+      "sub": "Mittel- bis dunkelbraun, gut geformt, nicht schmierig, nicht bröselig. Mehr sagt die Farbe nicht.",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "braun",
+            "label": "Gallenfarbstoffe abgebaut, Wasser entzogen, Form hergestellt",
+            "tone": "good"
+          },
+          {
+            "value": "≠ gesund",
+            "label": "Magen, Dünndarm oder Galle können trotzdem gereizt sein",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Normal ist mittel- bis dunkelbraun, gut geformt, nicht schmierig, nicht bröselig. Die Farbe entsteht beim Abbau von Gallenfarbstoffen. Braun heißt aber nur, dass der Dickdarm funktioniert. Magen, Dünndarm oder Galle können trotzdem gereizt sein. Das siehst du nicht am Haufen, sondern am Hund.",
+      "captions": [
+        "Normal ist mittel- bis dunkelbraun, gut geformt, nicht schmierig, nicht bröselig.",
+        "Die Farbe entsteht beim Abbau von Gallenfarbstoffen.",
+        "Braun heißt aber nur, dass der Dickdarm funktioniert.",
+        "Magen, Dünndarm oder Galle können trotzdem gereizt sein.",
+        "Das siehst du nicht am Haufen, sondern am Hund."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Gelb und grün",
+      "title": "Zu schnell durch den *Dünndarm*",
+      "visual": {
+        "type": "table",
+        "stagger": 0.8,
+        "head": [
+          "Farbe",
+          "Was dahintersteckt",
+          "Typische Auslöser"
+        ],
+        "rows": [
+          [
+            "Gelb",
+            "Passage zu schnell, Fett und Eiweiß nicht aufgeschlossen",
+            "Futterwechsel, Stress, Pankreas überfordert"
+          ],
+          [
+            "Außen braun, innen gelb",
+            "im Dickdarm nachgereift, innen Dünndarm-Output",
+            "Enzyme, Galle, Stress"
+          ],
+          [
+            "Grün",
+            "Gallenfarbstoffe nicht umgewandelt – keine Entgiftung",
+            "schnelle Passage, Stress, gestörte Darmflora"
+          ]
+        ]
+      },
+      "vo": "Gelber Kot heißt meist: Der Darminhalt läuft zu schnell durch den Dünndarm, Fett, Stärke und Eiweiß werden nicht aufgeschlossen. Klassisch nach Futterumstellung, bei Stress oder überforderter Bauchspeicheldrüse. Außen braun, innen gelb? Außen im Dickdarm nachgereift, innen der echte Dünndarm-Output. Grün entsteht, wenn Gallenfarbstoffe nicht umgewandelt werden – bei schneller Passage, Stress, gestörter Darmflora. Keine Entgiftung. Darm oder Leber kommen gerade nicht hinterher.",
+      "captions": [
+        "Gelber Kot heißt meist: Der Darminhalt läuft zu schnell durch den Dünndarm,",
+        "Fett, Stärke und Eiweiß werden nicht aufgeschlossen.",
+        "Klassisch nach Futterumstellung, bei Stress oder überforderter Bauchspeicheldrüse.",
+        "Außen braun, innen gelb? Außen im Dickdarm nachgereift, innen der echte Dünndarm-Output.",
+        "Grün entsteht, wenn Gallenfarbstoffe nicht umgewandelt werden –",
+        "bei schneller Passage, Stress, gestörter Darmflora.",
+        "Keine Entgiftung. Darm oder Leber kommen gerade nicht hinterher."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Abklären, nicht beobachten",
+      "title": "Grau, schwarz, rot",
+      "visual": {
+        "type": "table",
+        "stagger": 0.8,
+        "head": [
+          "Farbe",
+          "Was dahintersteckt",
+          "Was tun"
+        ],
+        "rows": [
+          [
+            "Grau, lehmfarben",
+            "kaum Galle im Darm, Fettverdauung gestört",
+            "Blut + Kotscreening"
+          ],
+          [
+            "Schwarz, teerartig",
+            "verdautes Blut von weiter oben, Vergiftung",
+            "zeitnah zum Tierarzt"
+          ],
+          [
+            "Hellrot, frisch",
+            "Enddarm, Analdrüse, Pressarbeit",
+            "einordnen, beobachten"
+          ]
+        ]
+      },
+      "vo": "Grauer, lehmfarbener Kot heißt: Kaum Galle kommt im Darm an, die Fettverdauung stimmt nicht. Das gehört abgeklärt, mit Blut und Kotscreening. Schwarzer, teerartiger Kot ist immer ein Alarmsignal – verdautes Blut aus dem oberen Verdauungstrakt oder eine Vergiftung, etwa durch Rattengift. Zeitnah zum Tierarzt. Hellrotes, frisches Blut kommt dagegen meist aus dem Enddarm: Schleimhautreizung, Analdrüse, Pressarbeit. Ein Schreck, aber von weiter unten.",
+      "captions": [
+        "Grauer, lehmfarbener Kot heißt: Kaum Galle kommt im Darm an, die Fettverdauung stimmt nicht.",
+        "Das gehört abgeklärt, mit Blut und Kotscreening.",
+        "Schwarzer, teerartiger Kot ist immer ein Alarmsignal –",
+        "verdautes Blut aus dem oberen Verdauungstrakt oder eine Vergiftung, etwa durch Rattengift.",
+        "Zeitnah zum Tierarzt.",
+        "Hellrotes, frisches Blut kommt dagegen meist aus dem Enddarm:",
+        "Schleimhautreizung, Analdrüse, Pressarbeit. Ein Schreck, aber von weiter unten."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Weiß und kreidig",
+      "title": "Der *Knochenkot*",
+      "sub": "Zu viel Mineralanteil, zu wenig Restfeuchte. Kein Krankheitszeichen, aber auf Dauer eine Belastung für Darm und Wasserhaushalt.",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "items": [
+          "**Hoher Knochenanteil** – der Dickdarm bekommt die Masse nicht eingeweicht",
+          "**Kleine harte Kügelchen** – tut dem Hund beim Absetzen weh",
+          "**Hell wie Schlamm**, bröselig",
+          "Pressarbeit verletzt die Schleimhaut – Katzen landen damit auf dem OP-Tisch"
+        ]
+      },
+      "vo": "Weißer, kreidiger Kot kommt fast immer von zu viel Knochen: hoher Mineralanteil, kaum Restfeuchte, der Dickdarm bekommt die Masse nicht eingeweicht. Hinten kommen kleine harte Kügelchen, und das tut weh. Ein Hund löst das notfalls nach drei Stunden am Fahrrad. Eine Katze oft nicht – Sabine hat Katzen deswegen auf dem OP-Tisch gesehen.",
+      "captions": [
+        "Weißer, kreidiger Kot kommt fast immer von zu viel Knochen:",
+        "hoher Mineralanteil, kaum Restfeuchte, der Dickdarm bekommt die Masse nicht eingeweicht.",
+        "Hinten kommen kleine harte Kügelchen, und das tut weh.",
+        "Ein Hund löst das notfalls nach drei Stunden am Fahrrad.",
+        "Eine Katze oft nicht – Sabine hat Katzen deswegen auf dem OP-Tisch gesehen."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Schleim",
+      "title": "Der Dickdarm *schützt* sich",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "items": [
+          "Glasige Schicht oben drauf, manchmal ein Pfropf, manchmal etwas Blut",
+          "Auslöser: **Futterwechsel, Stress, falsche Ballaststoffe**, überlastetes Nervensystem",
+          "Dem Dickdarm fehlen die passenden Fasern für seine Fermentation",
+          "Nicht automatisch Entzündung – aber ein Hinweis, dass etwas nicht stimmt"
+        ]
+      },
+      "vo": "Schleimiger, glasiger Kot ist die Schutzreaktion des Dickdarms. Eine glasige Schicht obenauf, manchmal ein ganzer Pfropf, manchmal mit etwas Blut. Auslöser sind Futterwechsel, Stress, falsche Ballaststoffe oder ein überlastetes Nervensystem. Dem Dickdarm fehlen dann die passenden Fasern für seinen Hauptjob, die Fermentation. Nicht automatisch eine Entzündung, aber ein Hinweis.",
+      "captions": [
+        "Schleimiger, glasiger Kot ist die Schutzreaktion des Dickdarms.",
+        "Eine glasige Schicht obenauf, manchmal ein ganzer Pfropf, manchmal mit etwas Blut.",
+        "Auslöser sind Futterwechsel, Stress, falsche Ballaststoffe oder ein überlastetes Nervensystem.",
+        "Dem Dickdarm fehlen dann die passenden Fasern für seinen Hauptjob, die Fermentation.",
+        "Nicht automatisch eine Entzündung, aber ein Hinweis."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Nie die Farbe allein",
+      "title": "Eine Woche lang *fotografieren*",
+      "visual": {
+        "type": "check",
+        "stagger": 0.5,
+        "yes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "items": [
+          "Farbe",
+          "Konsistenz: erst fest, dann weich?",
+          "Geruch – Giardien und Gasbildner riechen anders",
+          "Häufigkeit und Tageszeit",
+          "Was war vorher: Stress, Futter, Leckerli?"
+        ]
+      },
+      "vo": "Betrachte die Farbe nie isoliert. Farbe, Konsistenz, Geruch, Häufigkeit und Kontext gehören zusammen. Joes Rat: eine Woche lang jeden Haufen fotografieren, zu jeder Tageszeit. Oft kommt morgens eine geformte Wurst und dann etwas Weiches hinterher. Solche Muster verraten mehr als jede Einzelbeobachtung. Dann nicht hysterisch werden, sondern fundiert suchen – mit Blut und Kotscreening.",
+      "captions": [
+        "Betrachte die Farbe nie isoliert.",
+        "Farbe, Konsistenz, Geruch, Häufigkeit und Kontext gehören zusammen.",
+        "Joes Rat: eine Woche lang jeden Haufen fotografieren, zu jeder Tageszeit.",
+        "Oft kommt morgens eine geformte Wurst und dann etwas Weiches hinterher.",
+        "Solche Muster verraten mehr als jede Einzelbeobachtung.",
+        "Dann nicht hysterisch werden, sondern fundiert suchen – mit Blut und Kotscreening."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Zum Schluss",
+      "title": "Jeder Haufen erzählt eine *Geschichte*",
+      "sub": "Den ganzen Artikel mit allen Farben, FAQ und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Kot ist kein ekliges Randthema, sondern eines der ehrlichsten Feedback-Systeme, die wir haben. Wer ihn lesen lernt, versteht den Hund als Ganzes. Was du konkret änderst, erfährst du in Teil zwei.",
+      "captions": [
+        "Kot ist kein ekliges Randthema,",
+        "sondern eines der ehrlichsten Feedback-Systeme, die wir haben.",
+        "Wer ihn lesen lernt, versteht den Hund als Ganzes.",
+        "Was du konkret änderst, erfährst du in Teil zwei."
+      ]
+    }
+  ]
+}

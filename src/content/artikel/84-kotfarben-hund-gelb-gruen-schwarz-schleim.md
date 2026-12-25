@@ -9,6 +9,8 @@ topics: ["Darm & Mikrobiom", "Diagnostik", "Fütterungspraxis", "Stress & Verhal
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 8
+video:
+  duration: 172
 takeaways:
   - "Kot ist der tägliche Statusbericht des Körpers: das Ergebnis aus Verdauung, Enzymen, Gallenfluss, Darmnervensystem und Stress. Er wird entweder verharmlost oder dramatisiert, selten verstanden."
   - "Normal ist mittel- bis dunkelbraun, gut geformt, nicht schmierig, nicht bröselig. Braun zeigt nur, dass der Dickdarm seinen Job macht. Der Hund kann trotzdem Magen-, Dünndarm- oder Gallenprobleme haben."
