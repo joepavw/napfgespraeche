@@ -9,6 +9,8 @@ topics: ["Darm & Mikrobiom", "Diagnostik", "Ballaststoffe", "BARF"]
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 9
+video:
+  duration: 174
 takeaways:
   - "Auf Panik folgt blinder Aktionismus am Napf. Futterhopping (heute Huhn, morgen Lamm, übermorgen die teuerste Dose) irritiert den Darm zusätzlich und löst nichts."
   - "Weißer, harter Knochenkot: Knochen sofort raus, weiches Calcium (Citrat, Eierschalenpulver nach Dosierempfehlung) rein, Wasser oder salzlose Brühe ins Futter. Knochen erst zurück, wenn der Kot wieder dunkel und geschmeidig ist, dann mit Hühner- oder Putenhälsen."
