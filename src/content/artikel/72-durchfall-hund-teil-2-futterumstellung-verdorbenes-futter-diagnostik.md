@@ -9,6 +9,8 @@ topics: ["Darm & Mikrobiom", "Fütterungspraxis", "Diagnostik"]
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 9
+video:
+  duration: 180
 takeaways:
   - "Durchfall ist ein Symptom, keine Diagnose. Joe sortiert die Ursachen in drei Gruppen: fütterungsbedingt, infektiös und nicht-infektiös (Medikamente, Stress, IBD, Tumore)."
   - "Der häufigste hausgemachte Auslöser ist der zu schnelle Futterwechsel. Darmflora und Bauchspeicheldrüse brauchen Zeit, sich an ein neues Nährstoffprofil anzupassen. Sieben bis zehn Tage, in vier Stufen."

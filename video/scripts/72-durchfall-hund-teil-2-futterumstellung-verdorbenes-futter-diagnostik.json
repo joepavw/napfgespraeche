@@ -1,0 +1,284 @@
+{
+  "episodeLabel": "Wissen aus Folge #72",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Durchfall beim Hund: Wann *Schonkost* nicht mehr reicht",
+      "sub": "Alarmzeichen, Blutfarben, Diagnostik – und der Plan, der das meiste verhindert",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Dein Hund hat Durchfall. Seit gestern. Oder seit drei Wochen, mal besser, mal schlechter. Wann reicht Schonkost, und wann muss jemand richtig hinschauen? Drei Minuten dazu, was Joe und Sabine in Folge 72 besprochen haben.",
+      "captions": [
+        "Dein Hund hat Durchfall. Seit gestern.",
+        "Oder seit drei Wochen, mal besser, mal schlechter.",
+        "Wann reicht Schonkost, und wann muss jemand richtig hinschauen?",
+        "Drei Minuten dazu, was Joe und Sabine in Folge 72 besprochen haben."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Drei Gruppen",
+      "title": "Durchfall ist ein *Symptom*, keine Diagnose",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.9,
+        "items": [
+          {
+            "t": "Fütterungsbedingt",
+            "p": "Zu schneller Wechsel, Unverträglichkeit, verdorbenes Futter"
+          },
+          {
+            "t": "Infektiös",
+            "p": "Giardien, Würmer, Parvovirose, Coronavirus, Salmonellen"
+          },
+          {
+            "t": "Nicht-infektiös",
+            "p": "Medikamente, Stress, IBD, Tumore"
+          }
+        ]
+      },
+      "vo": "Joe sortiert das Durchfallgeschehen in drei Gruppen. Fütterungsbedingt: der zu schnelle Futterwechsel, Unverträglichkeiten, verdorbenes Futter. Infektiös: Giardien, Würmer, Parvovirose, Salmonellen. Und nicht-infektiös: Medikamente, Stress, chronische Darmentzündung, Tumore. Die erste Gruppe ist fast immer selbst gemacht. Die zweite braucht den Tierarzt. Die dritte eine ganz andere Diagnostik.",
+      "captions": [
+        "Joe sortiert das Durchfallgeschehen in drei Gruppen.",
+        "Fütterungsbedingt: zu schneller Futterwechsel, Unverträglichkeiten, verdorbenes Futter.",
+        "Infektiös: Giardien, Würmer, Parvovirose, Salmonellen.",
+        "Nicht-infektiös: Medikamente, Stress, chronische Darmentzündung, Tumore.",
+        "Die erste Gruppe ist fast immer selbst gemacht. Die zweite braucht den Tierarzt.",
+        "Die dritte eine ganz andere Diagnostik."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Der häufigste Fehler",
+      "title": "Futter umstellen: *sieben bis zehn Tage*, nicht über Nacht",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Tag",
+          "Altes Futter",
+          "Neues Futter"
+        ],
+        "rows": [
+          [
+            "1–2",
+            "75 %",
+            "25 %"
+          ],
+          [
+            "3–4",
+            "50 %",
+            "50 %"
+          ],
+          [
+            "5–6",
+            "25 %",
+            "75 %"
+          ],
+          [
+            "ab 7",
+            "–",
+            "100 %"
+          ]
+        ]
+      },
+      "vo": "Im Darm leben Milliarden Bakterien, spezialisiert auf bestimmte Nährstoffe. Wechselst du über Nacht, sterben die alten ab, bevor die neuen da sind. Und die Bauchspeicheldrüse drosselt ihre Enzyme nach dem, was ankommt. Kommt plötzlich Stärke, fehlt die Amylase, und es plätschert hinten raus. Deshalb sieben bis zehn Tage, in vier Stufen. Wird der Kot weicher, eine Stufe länger bleiben. Und vor dem Urlaub zu Hause anfangen.",
+      "captions": [
+        "Im Darm leben Milliarden Bakterien, spezialisiert auf bestimmte Nährstoffe.",
+        "Wechselst du über Nacht, sterben die alten ab, bevor die neuen da sind.",
+        "Und die Bauchspeicheldrüse drosselt ihre Enzyme nach dem, was ankommt.",
+        "Kommt plötzlich Stärke, fehlt die Amylase, und es plätschert hinten raus.",
+        "Deshalb sieben bis zehn Tage, in vier Stufen.",
+        "Wird der Kot weicher, eine Stufe länger bleiben. Und vor dem Urlaub zu Hause anfangen."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Verdorben riecht man nicht immer",
+      "title": "Wo die Keime wirklich herkommen",
+      "visual": {
+        "type": "list",
+        "mode": "no",
+        "stagger": 0.6,
+        "items": [
+          "Offene Dose länger als **48 Stunden** im Kühlschrank – mit dem Blechdeckel",
+          "Trockenfutter im Papiersack auf dem **klammen Boden**",
+          "Reis vom Vortag, drei Tage im Topf – **Bacillus cereus**",
+          "Näpfe, in die sich im Sommer die **Fliegen** setzen",
+          "BARF mit Eiskristallen – die **Kühlkette** war unterbrochen"
+        ]
+      },
+      "vo": "Zweiter Klassiker: verdorbenes Futter. Die offene Dose, die mit dem Blechdeckel drei Tage im Kühlschrank steht. Der Papiersack auf dem klammen Boden. Reis, der seit drei Tagen im Topf wartet. Näpfe, in die sich im Sommer die Fliegen setzen. BARF mit Eiskristallen. Sabine hatte eine Dose im Schatten stehen. Dann wanderte die Sonne.",
+      "captions": [
+        "Zweiter Klassiker: verdorbenes Futter.",
+        "Die offene Dose, die mit dem Blechdeckel drei Tage im Kühlschrank steht.",
+        "Der Papiersack auf dem klammen Boden. Reis, der seit drei Tagen im Topf wartet.",
+        "Näpfe, in die sich im Sommer die Fliegen setzen. BARF mit Eiskristallen.",
+        "Sabine hatte eine Dose im Schatten stehen. Dann wanderte die Sonne."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Alarmzeichen",
+      "title": "Wann die Ohren *klingeln* müssen",
+      "visual": {
+        "type": "check",
+        "stagger": 0.5,
+        "yes": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "items": [
+          "Durchfall länger als 24 Stunden",
+          "Blut oder Schleim im Kot",
+          "Fieber, Erbrechen, Apathie",
+          "Welpe oder Senior",
+          "Verdacht auf Fremdkörper oder Gift"
+        ]
+      },
+      "vo": "Wann wird es ernst? Wenn der Durchfall länger als 24 Stunden anhält, denn dann schwimmen Elektrolyte mit raus. Bei Blut oder Schleim. Bei Fieber, Erbrechen, Apathie. Bei Welpen und Senioren sofort, die kompensieren schlechter. Und bei jedem Verdacht auf Fremdkörper oder Gift. Lieber einmal zu viel als einmal zu spät.",
+      "captions": [
+        "Wann wird es ernst? Wenn der Durchfall länger als 24 Stunden anhält –",
+        "dann schwimmen Elektrolyte mit raus.",
+        "Bei Blut oder Schleim. Bei Fieber, Erbrechen, Apathie.",
+        "Bei Welpen und Senioren sofort, die kompensieren schlechter.",
+        "Und bei jedem Verdacht auf Fremdkörper oder Gift.",
+        "Lieber einmal zu viel als einmal zu spät."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Blut ist nicht gleich Blut",
+      "title": "Hellrot oder *schwarz* – die Farbe sagt, wo es herkommt",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "",
+          "Hellrot, obenauf",
+          "Schwarz, klebrig, glänzend"
+        ],
+        "rows": [
+          [
+            "Woher",
+            "Enddarm, unterer Dickdarm",
+            "Magen, Zwölffingerdarm, Dünndarm"
+          ],
+          [
+            "Warum so",
+            "frisch",
+            "verdaut – schon lange unterwegs"
+          ],
+          [
+            "Ursachen",
+            "Analfissur, Analdrüse, Peitschenwürmer, Colitis",
+            "Magengeschwür, Rattengift, Hakenwürmer"
+          ],
+          [
+            "Dringlichkeit",
+            "abklären, meist nicht dramatisch",
+            "Notfall, bis das Gegenteil bewiesen ist"
+          ]
+        ]
+      },
+      "vo": "Blut auf dem Kot sagt auch, wo das Problem sitzt. Hellrot und leuchtend, sichtbar obenauf: Das kommt aus dem Enddarm oder dem unteren Dickdarm. Analfissuren, entzündete Analdrüsen, Peitschenwürmer, Colitis. Abklären, aber meist nicht dramatisch. Schwarz, klebrig, glänzend: Das ist verdautes Blut aus Magen oder Dünndarm. Magengeschwür, Rattengift, Hakenwürmer beim Welpen. Das ist ein Notfall, bis das Gegenteil bewiesen ist.",
+      "captions": [
+        "Blut auf dem Kot sagt auch, wo das Problem sitzt.",
+        "Hellrot und leuchtend, sichtbar obenauf: Enddarm oder unterer Dickdarm.",
+        "Analfissuren, entzündete Analdrüsen, Peitschenwürmer, Colitis.",
+        "Abklären, aber meist nicht dramatisch.",
+        "Schwarz, klebrig, glänzend: verdautes Blut aus Magen oder Dünndarm.",
+        "Magengeschwür, Rattengift, Hakenwürmer beim Welpen.",
+        "Das ist ein Notfall, bis das Gegenteil bewiesen ist."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Diagnostik hat eine Reihenfolge",
+      "title": "Was der Tierarzt *wann* macht",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.7,
+        "items": [
+          {
+            "t": "Anamnese",
+            "p": "Fütterung, Impfungen, Wurmkuren, wo wart ihr unterwegs"
+          },
+          {
+            "t": "Klinik",
+            "p": "Bauch abtasten, Temperatur, Kreislauf, Schleimhäute"
+          },
+          {
+            "t": "Kot & Blut",
+            "p": "Mehrere Proben über 3 Tage; Blutbild mit CRP"
+          },
+          {
+            "t": "Ultraschall",
+            "p": "Fremdkörper, chronische Veränderungen"
+          },
+          {
+            "t": "Endoskopie",
+            "p": "Nur bei chronischen, therapieresistenten Fällen"
+          }
+        ]
+      },
+      "vo": "Diagnostik beginnt im Gespräch. Was frisst der Hund, wo wart ihr unterwegs, und bitte ehrlich: alles, was er bekommen hat. Dann Bauch abtasten, Temperatur, Kreislauf. Kotproben über drei Tage sammeln, weil Giardien nicht jeden Tag ausgeschieden werden. Blutbild mit CRP. Ultraschall für Fremdkörper, die berühmte Socke. Und erst ganz am Ende, bei chronischen Fällen, Endoskopie und Biopsie.",
+      "captions": [
+        "Diagnostik beginnt im Gespräch.",
+        "Was frisst der Hund, wo wart ihr unterwegs – und bitte ehrlich: alles, was er bekommen hat.",
+        "Dann Bauch abtasten, Temperatur, Kreislauf.",
+        "Kotproben über drei Tage sammeln, weil Giardien nicht jeden Tag ausgeschieden werden.",
+        "Blutbild mit CRP. Ultraschall für Fremdkörper, die berühmte Socke.",
+        "Und erst ganz am Ende, bei chronischen Fällen, Endoskopie und Biopsie."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Therapie",
+      "title": "Nichts „mal eben“ aus der Hausapotheke",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "items": [
+          "**Schonkost**: helles, mageres Fleisch, Reis oder Kartoffel sehr weich gekocht, Elektrolyte",
+          "**Antiparasitika** nur bei Nachweis – Resistenzen sind real",
+          "**Antibiotika** nur bei Bestätigung, immer mit Probiotika, zwei Stunden Abstand",
+          "**Probiotika und Fasern** nicht überdosieren – zu viel macht selbst dünnen Kot"
+        ]
+      },
+      "vo": "Die Therapie richtet sich nach dem Befund. Schonkost: helles, mageres Fleisch mit Reis oder Kartoffeln, sehr weich gekocht. Antiparasitika nur bei Nachweis. Antibiotika nur bei Bestätigung, immer mit Probiotika, zwei Stunden Abstand. Und nicht übertreiben: Zu viel Probiotikum oder Faser macht selbst dünnen Kot. Jeder Eingriff ins Mikrobiom ist auch ein Eingriff ins Verhalten.",
+      "captions": [
+        "Die Therapie richtet sich nach dem Befund.",
+        "Schonkost: helles, mageres Fleisch mit Reis oder Kartoffeln, sehr weich gekocht.",
+        "Antiparasitika nur bei Nachweis.",
+        "Antibiotika nur bei Bestätigung, immer mit Probiotika, zwei Stunden Abstand.",
+        "Zu viel Probiotikum oder Faser macht selbst dünnen Kot.",
+        "Jeder Eingriff ins Mikrobiom ist auch ein Eingriff ins Verhalten."
+      ]
+    },
+    {
+      "dur": 10,
+      "kicker": "Das Fazit",
+      "title": "Beobachten, nicht raten. *Diagnostik* vor Therapie.",
+      "sub": "Der ganze Artikel mit Umstellungsplan und Lager-Checkliste: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Durchfall ist kein Schicksal, sondern ein Signal. Hinschauen, hinriechen, nicht raten. Und wer den Kot versteht, versteht den Hund.",
+      "captions": [
+        "Durchfall ist kein Schicksal, sondern ein Signal.",
+        "Hinschauen, hinriechen, nicht raten.",
+        "Und wer den Kot versteht, versteht den Hund."
+      ]
+    }
+  ]
+}
