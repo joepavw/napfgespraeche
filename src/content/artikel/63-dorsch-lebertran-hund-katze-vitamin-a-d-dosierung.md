@@ -9,6 +9,8 @@ topics: ["Nahrungsergänzung", "Fette & Öle", "BARF", "Katze"]
 species: ["Hund", "Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 8
+video:
+  duration: 180
 takeaways:
   - "Lebertran kommt nur aus der Leber, Fischöl aus dem ganzen Fisch. Lebertran hat weniger Omega-3, dafür viel Vitamin A und D. Wer Omega-3 will, nimmt Lachs- oder Krillöl; wer Vitamin A und D zuführen muss, Dorsch-Lebertran."
   - "Dorsch und Kabeljau sind derselbe Fisch, nur regional anders benannt. Hai-Lebertran bringt Schwermetalle und Artenschutzprobleme mit, Schellfisch-Lebertran weniger Omega-3. Die Wahl fällt auf Dorsch."

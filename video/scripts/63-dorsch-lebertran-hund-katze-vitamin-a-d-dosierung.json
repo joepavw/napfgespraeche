@@ -1,0 +1,296 @@
+{
+  "episodeLabel": "Wissen aus Folge #63",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Dorsch-Lebertran: *Vitamin A und D*, und warum die Dosis alles ist",
+      "sub": "Für Hund und Katze – kein Lachsöl-Ersatz, sondern ein eigenes Werkzeug",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Lebertran. Bei dem Wort verziehen viele das Gesicht, der Löffel aus der Kindheit. Für Barfer ist er ein präzises Werkzeug für Vitamin A und D. Für Katzen ein Werkzeug mit sehr kurzer Leine.",
+      "captions": [
+        "Lebertran. Bei dem Wort verziehen viele das Gesicht, der Löffel aus der Kindheit.",
+        "Für Barfer ist er ein präzises Werkzeug für Vitamin A und D.",
+        "Für Katzen ein Werkzeug mit sehr kurzer Leine."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Der Unterschied",
+      "title": "Lebertran ist *kein* Lachsöl",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Fischöl, z. B. Lachsöl",
+          "items": [
+            "Aus dem ganzen Fisch",
+            "Sehr viel Omega-3",
+            "Kaum Vitamin A und D"
+          ]
+        },
+        "right": {
+          "h": "Lebertran",
+          "items": [
+            "Nur aus der Leber",
+            "Weniger Omega-3",
+            "Viel Vitamin A und D"
+          ]
+        }
+      },
+      "vo": "Die Frage, die Sabine am häufigsten hört: Ist das nicht dasselbe wie Lachsöl? Nein. Fischöl kommt aus dem ganzen Fisch, bringt viel Omega-3 und kaum Vitamine. Lebertran kommt nur aus der Leber: weniger Omega-3, dafür reichlich Vitamin A und D. Wer Omega-3 will, nimmt Lachs- oder Krillöl. Wer Vitamin A und D braucht, nimmt Dorsch-Lebertran. Er regelt nicht alles. Er regelt genau das.",
+      "captions": [
+        "Die Frage, die Sabine am häufigsten hört: Ist das nicht dasselbe wie Lachsöl? Nein.",
+        "Fischöl kommt aus dem ganzen Fisch, bringt viel Omega-3 und kaum Vitamine.",
+        "Lebertran kommt nur aus der Leber: weniger Omega-3, dafür reichlich Vitamin A und D.",
+        "Wer Omega-3 will, nimmt Lachs- oder Krillöl.",
+        "Wer Vitamin A und D braucht, nimmt Dorsch-Lebertran.",
+        "Er regelt nicht alles. Er regelt genau das."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Welcher Lebertran",
+      "title": "Dorsch ja, Hai nein",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Lebertran",
+          "Omega-3",
+          "Vitamin A / D",
+          "Besonderheit"
+        ],
+        "rows": [
+          [
+            "Dorsch / Kabeljau",
+            "mittel–hoch",
+            "sehr hoch / hoch",
+            "derselbe Fisch, beste Balance"
+          ],
+          [
+            "Hai",
+            "niedrig",
+            "extrem hoch / variabel",
+            "Schwermetalle, Artenschutz"
+          ],
+          [
+            "Schellfisch",
+            "mittel",
+            "mittel / mittel",
+            "selten im Handel"
+          ]
+        ]
+      },
+      "vo": "Dorsch und Kabeljau sind derselbe Fisch, nur regional anders benannt, das Öl ist ausgewogen. Hai-Lebertran enthält viel Squalen, aber Haie stehen am Ende der Nahrungskette, reichern Schwermetalle an, und viele Arten sind geschützt. Für Joe ist das eine Tierschutzfrage. Schellfisch-Lebertran hat weniger Omega-3 und ist selten. Die Wahl fällt auf Dorsch.",
+      "captions": [
+        "Dorsch und Kabeljau sind derselbe Fisch, nur regional anders benannt, das Öl ist ausgewogen.",
+        "Hai-Lebertran enthält viel Squalen, aber Haie stehen am Ende der Nahrungskette,",
+        "reichern Schwermetalle an, und viele Arten sind geschützt.",
+        "Für Joe ist das eine Tierschutzfrage.",
+        "Schellfisch-Lebertran hat weniger Omega-3 und ist selten. Die Wahl fällt auf Dorsch."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Was drinsteckt",
+      "title": "Ein Teelöffel Lebertran",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "~4.500 IE",
+            "label": "Vitamin A in einem Teelöffel (4,5 g)",
+            "tone": "neutral"
+          },
+          {
+            "value": "~450 IE",
+            "label": "Vitamin D in einem Teelöffel",
+            "tone": "neutral"
+          },
+          {
+            "value": "3×/Woche",
+            "label": "für einen großen Hund sinnvoll – für eine Katze täglich eine Überdosis",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Zur Einordnung: Ein Gramm Lebertran liefert rund tausend Einheiten Vitamin A und hundert Einheiten Vitamin D. Ein Teelöffel also etwa viertausendfünfhundert Einheiten A und vierhundertfünfzig D. Für einen großen Hund dreimal die Woche sinnvoll. Für eine Vier-Kilo-Katze täglich eine Überdosis mit Ansage.",
+      "captions": [
+        "Zur Einordnung: Ein Gramm Lebertran liefert rund tausend Einheiten Vitamin A",
+        "und hundert Einheiten Vitamin D.",
+        "Ein Teelöffel also etwa viertausendfünfhundert Einheiten A und vierhundertfünfzig D.",
+        "Für einen großen Hund dreimal die Woche sinnvoll.",
+        "Für eine Vier-Kilo-Katze täglich eine Überdosis mit Ansage."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Katzen",
+      "title": "Wertvoll und riskant *zugleich*",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "items": [
+          "**Katzen bilden kein Vitamin A aus Beta-Carotin** – sie müssen es fressen",
+          "**Fettlösliche Vitamine werden gespeichert** – die Speicher laufen schnell voll",
+          "**Zu viel A:** steife Gelenke, springt nicht mehr, Knochenzubildungen an der Halswirbelsäule",
+          "**Zu viel D:** Calcium im Blut steigt, Nieren und Gelenke verkalken",
+          "**Maximal 2–3 Tropfen pro Woche**, nicht täglich"
+        ]
+      },
+      "vo": "Katzen können Vitamin A nicht aus Beta-Carotin herstellen, sie müssen es fressen. Das spricht für Lebertran. Aber fettlösliche Vitamine werden gespeichert, und Katzen speichern besonders gut. Zu viel Vitamin A zeigt sich schleichend: steife Gelenke, die Katze springt nicht mehr, Knochenzubildungen an der Halswirbelsäule. Zu viel Vitamin D treibt das Calcium hoch, Nieren und Gelenke verkalken. Deshalb Sabines Regel: maximal zwei bis drei Tropfen pro Woche. Nicht täglich.",
+      "captions": [
+        "Katzen können Vitamin A nicht aus Beta-Carotin herstellen, sie müssen es fressen.",
+        "Das spricht für Lebertran.",
+        "Aber fettlösliche Vitamine werden gespeichert, und Katzen speichern besonders gut.",
+        "Zu viel Vitamin A zeigt sich schleichend: steife Gelenke, die Katze springt nicht mehr,",
+        "Knochenzubildungen an der Halswirbelsäule.",
+        "Zu viel Vitamin D treibt das Calcium hoch, Nieren und Gelenke verkalken.",
+        "Deshalb Sabines Regel: maximal zwei bis drei Tropfen pro Woche. Nicht täglich."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Hunde",
+      "title": "Dosierung aus der Folge, *kurweise*",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Hund",
+          "Lebertran",
+          "Schwarzkümmelöl",
+          "Wie oft"
+        ],
+        "rows": [
+          [
+            "bis 10 kg",
+            "¼ Teelöffel",
+            "1 Tropfen",
+            "max. 3× pro Woche"
+          ],
+          [
+            "10–25 kg",
+            "½ Teelöffel",
+            "2 Tropfen",
+            "max. 3× pro Woche"
+          ],
+          [
+            "über 25 kg",
+            "1 Teelöffel",
+            "3 Tropfen",
+            "max. 3× pro Woche"
+          ],
+          [
+            "Kur",
+            "3 Wochen geben",
+            "1 Woche Pause",
+            ""
+          ]
+        ]
+      },
+      "vo": "Beim Hund passt die Kombination mit Schwarzkümmelöl: Lebertran für Vitamine und Fettsäuren, Schwarzkümmelöl für Thymochinon, entzündungshemmend und als Zeckenschutz. Die Dosierung aus der Folge: bis zehn Kilo ein Viertel Teelöffel und ein Tropfen, bis fünfundzwanzig Kilo ein halber Teelöffel und zwei Tropfen, darüber ein Teelöffel und drei Tropfen. Maximal dreimal pro Woche, drei Wochen geben, eine Woche Pause. Im Barf-Plan gehört der Lebertran in die Kalkulation.",
+      "captions": [
+        "Beim Hund passt die Kombination mit Schwarzkümmelöl:",
+        "Lebertran für Vitamine und Fettsäuren, Schwarzkümmelöl für Thymochinon und Zeckenschutz.",
+        "Die Dosierung aus der Folge: bis zehn Kilo ein Viertel Teelöffel und ein Tropfen,",
+        "bis fünfundzwanzig Kilo ein halber Teelöffel und zwei Tropfen, darüber ein Teelöffel und drei.",
+        "Maximal dreimal pro Woche, drei Wochen geben, eine Woche Pause.",
+        "Im Barf-Plan gehört der Lebertran in die Kalkulation."
+      ]
+    },
+    {
+      "dur": 16,
+      "kicker": "Achtung",
+      "title": "Was *nicht* zusammengeht",
+      "visual": {
+        "type": "list",
+        "mode": "no",
+        "stagger": 0.7,
+        "items": [
+          "Schwarzkümmelöl für Katzen – Thymochinon wird nicht abgebaut",
+          "Lebertran täglich für Katzen",
+          "Lebertran als Omega-3-Ersatz",
+          "Billiger Lebertran ohne Schwermetallprüfung",
+          "Ranziger Lebertran – wenn er stinkt, weg damit"
+        ]
+      },
+      "vo": "Was nicht geht: Schwarzkümmelöl für Katzen, ihnen fehlen die Leberenzyme für Thymochinon. Lebertran täglich für Katzen. Lebertran als Omega-3-Ersatz. Billiger Lebertran kann Quecksilber enthalten, also laborgeprüfte Produkte. Und wenn er stinkt, ist er ranzig.",
+      "captions": [
+        "Was nicht geht: Schwarzkümmelöl für Katzen, ihnen fehlen die Leberenzyme für Thymochinon.",
+        "Lebertran täglich für Katzen. Lebertran als Omega-3-Ersatz.",
+        "Billiger Lebertran kann Quecksilber enthalten, also laborgeprüfte Produkte.",
+        "Und wenn er stinkt, ist er ranzig."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Welches Öl wofür",
+      "title": "Joes Übersicht",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Ziel",
+          "Erste Wahl"
+        ],
+        "rows": [
+          [
+            "Omega-3: Gelenke, Gehirn, Entzündung",
+            "Lachsöl oder Dorsch-Lebertran"
+          ],
+          [
+            "Haut, Fell, Allergien, Ekzeme",
+            "Hanföl oder Lachsöl"
+          ],
+          [
+            "Immunsystem, Entzündungshemmung",
+            "Schwarzkümmelöl oder Hanföl (Hund)"
+          ],
+          [
+            "Herz, Kreislauf, Blutdruck",
+            "Lachsöl oder Leinöl"
+          ],
+          [
+            "Zecken, Parasiten",
+            "Schwarzkümmelöl (Hund)"
+          ],
+          [
+            "Vitamin A und D im Barf",
+            "Dorsch-Lebertran, berechnet"
+          ]
+        ]
+      },
+      "vo": "Zum Schluss Joes Übersicht. Omega-3 für Gelenke, Gehirn und Entzündung: Lachsöl oder Dorsch-Lebertran. Haut, Fell und Allergien: Hanföl oder Lachsöl. Immunsystem: Schwarzkümmelöl oder Hanföl, beim Hund. Herz und Kreislauf: Lachsöl oder Leinöl. Zecken: Schwarzkümmelöl, beim Hund. Und Vitamin A und D im Barf: Dorsch-Lebertran, berechnet, nicht geschätzt.",
+      "captions": [
+        "Zum Schluss Joes Übersicht.",
+        "Omega-3 für Gelenke, Gehirn und Entzündung: Lachsöl oder Dorsch-Lebertran.",
+        "Haut, Fell und Allergien: Hanföl oder Lachsöl.",
+        "Immunsystem: Schwarzkümmelöl oder Hanföl, beim Hund.",
+        "Herz und Kreislauf: Lachsöl oder Leinöl. Zecken: Schwarzkümmelöl, beim Hund.",
+        "Und Vitamin A und D im Barf: Dorsch-Lebertran, berechnet, nicht geschätzt."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Napfgespräche",
+      "title": "Die Dosis macht den *Unterschied*",
+      "sub": "Der ganze Artikel mit Dosierungstabelle und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Dorsch-Lebertran ist ein gutes Werkzeug, wenn man weiß, wofür. Berechnet auf die Ration, kurweise beim Hund, tropfenweise bei der Katze. Sonst hat man, wie Sabine sagt, eine gesunde tote Katze.",
+      "captions": [
+        "Dorsch-Lebertran ist ein gutes Werkzeug, wenn man weiß, wofür.",
+        "Berechnet auf die Ration, kurweise beim Hund, tropfenweise bei der Katze.",
+        "Sonst hat man, wie Sabine sagt, eine gesunde tote Katze."
+      ]
+    }
+  ]
+}
