@@ -1,0 +1,257 @@
+{
+  "episodeLabel": "Wissen aus Folge #64",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Tipps & Tricks beim Füttern, Teil 1: Leckerli, *Monoprotein*, Urlaub, Fett und Jod",
+      "sub": "Fünf Dinge, die in der Beratung ständig schiefgehen",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Der kriegt fast nichts außer seinem Hauptfutter. Diesen Satz hört Sabine jede Woche. Und dann kommt raus: jeden Tag getrocknetes Herz und ein Ohr. Fünf Dinge, die beim Füttern ständig schiefgehen.",
+      "captions": [
+        "Der kriegt fast nichts außer seinem Hauptfutter. Diesen Satz hört Sabine jede Woche.",
+        "Und dann kommt raus: jeden Tag getrocknetes Herz und ein Ohr.",
+        "Fünf Dinge, die beim Füttern ständig schiefgehen."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Die unsichtbare Kalorienfalle",
+      "title": "Leckerli sind *Ration*, kein Bonus",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "100 g",
+            "label": "getrocknetes Fleisch entsprechen etwa 400 g Frischfleisch",
+            "tone": "hot"
+          },
+          {
+            "value": "× 5",
+            "label": "bei gefriergetrockneten Snacks",
+            "tone": "hot"
+          },
+          {
+            "value": "½ Ration",
+            "label": "ein Herzstreifen beim Zehn-Kilo-Hund – oben drauf",
+            "tone": "neutral"
+          }
+        ]
+      },
+      "vo": "Hundert Gramm getrocknetes Herz entsprechen ungefähr vierhundert Gramm Frischfleisch. Gefriergetrocknetes muss mal fünf gerechnet werden. Ein Zehn-Kilo-Hund frisst vielleicht 250 Gramm am Tag. Ein Herzstreifen ist dann fast die halbe Tagesration, oben drauf. Leckerli gehören in die Wochenration, mit Energie, Proteinsorte und Häufigkeit.",
+      "captions": [
+        "Hundert Gramm getrocknetes Herz entsprechen ungefähr vierhundert Gramm Frischfleisch.",
+        "Gefriergetrocknetes muss mal fünf gerechnet werden.",
+        "Ein Zehn-Kilo-Hund frisst vielleicht 250 Gramm am Tag.",
+        "Ein Herzstreifen ist dann fast die halbe Tagesration, oben drauf.",
+        "Leckerli gehören in die Wochenration, mit Energie, Proteinsorte und Häufigkeit."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Monoprotein",
+      "title": "Wenn Rind im Leckerli *und* im Napf steckt",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.9,
+        "items": [
+          {
+            "t": "Dasselbe Protein, monatelang",
+            "p": "Leckerli und Hauptfutter aus einer Quelle"
+          },
+          {
+            "t": "Toleranz geht verloren",
+            "p": "Das Immunsystem sieht harmloses Eiweiß als Bedrohung: Sensibilisierung"
+          },
+          {
+            "t": "Schleimhaut wird durchlässig",
+            "p": "Größere Eiweißmoleküle gelangen ins Blut"
+          },
+          {
+            "t": "Juckreiz, Ohren, Pfoten",
+            "p": "Erst leicht, dann chronisch"
+          }
+        ]
+      },
+      "vo": "Die meisten Leckerli sind Monoprotein, meistens Rind. Steckt Rind auch im Hauptfutter, bekommt der Hund über Monate dieselben Eiweißbausteine. Nicht das Eiweiß ist das Problem, die Einseitigkeit ist es. Das Immunsystem kann die Toleranz verlieren und ein harmloses Protein als Bedrohung sehen. Die Darmschleimhaut wird durchlässig. Sabine kennt den Verlauf: erst Juckreiz, dann Ohrenentzündung, dann nächtliches Pfotenlecken.",
+      "captions": [
+        "Die meisten Leckerli sind Monoprotein, meistens Rind.",
+        "Steckt Rind auch im Hauptfutter, bekommt der Hund über Monate dieselben Eiweißbausteine.",
+        "Nicht das Eiweiß ist das Problem, die Einseitigkeit ist es.",
+        "Das Immunsystem kann die Toleranz verlieren und ein harmloses Protein als Bedrohung sehen.",
+        "Die Darmschleimhaut wird durchlässig.",
+        "Sabine kennt den Verlauf: erst Juckreiz, dann Ohrenentzündung, dann nächtliches Pfotenlecken."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Der Barcode",
+      "title": "Warum Ziege geht, wenn Rind nicht geht",
+      "visual": {
+        "type": "quote",
+        "text": "Das Immunsystem scannt bei jeder Mahlzeit einen *Barcode*: Epitope, 6 bis 20 Aminosäuren lang. Ziege hat einen anderen als Rind."
+      },
+      "vo": "Wie unterscheidet das Immunsystem Rind von Ziege? Über Epitope: kleine Abschnitte auf dem Eiweißmolekül, sechs bis zwanzig Aminosäuren lang, die exakt in die Bindungstasche eines Antikörpers passen. Wie ein Barcode, der bei jeder Mahlzeit gescannt wird. Ziege hat einen anderen als Rind. Deshalb funktionieren Ausschlussdiäten mit seltenen Proteinen. Und deshalb: eine Sorte bewusst nie füttern, das Opferfleisch für den Ernstfall.",
+      "captions": [
+        "Wie unterscheidet das Immunsystem Rind von Ziege? Über Epitope:",
+        "kleine Abschnitte auf dem Eiweißmolekül, sechs bis zwanzig Aminosäuren lang,",
+        "die exakt in die Bindungstasche eines Antikörpers passen.",
+        "Wie ein Barcode, der bei jeder Mahlzeit gescannt wird. Ziege hat einen anderen als Rind.",
+        "Deshalb funktionieren Ausschlussdiäten mit seltenen Proteinen.",
+        "Und deshalb: eine Sorte bewusst nie füttern, das Opferfleisch für den Ernstfall."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Urlaub",
+      "title": "Trockenfutter braucht *zehn Tage* Vorlauf",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Von heute auf morgen",
+          "items": [
+            "Gebarfter Hund hat Amylase heruntergefahren",
+            "Stärke trifft auf fehlende Enzyme",
+            "Weicher Kot, Blähungen, Durchfall im Wohnmobil"
+          ]
+        },
+        "right": {
+          "h": "Mit Vorlauf",
+          "items": [
+            "Mindestens 10 Tage vorher zu Hause beginnen",
+            "Neuen Anteil langsam untermischen",
+            "Vorher testen, ob er es überhaupt frisst"
+          ]
+        }
+      },
+      "vo": "Im Urlaub geben viele Trockenfutter. In Ordnung, wenn man eines weiß: Ein gebarfter Hund bekommt kaum Stärke, seine Bauchspeicheldrüse hat die Amylase heruntergefahren. Kommt plötzlich Trockenfutter, fehlt das Enzym. Weicher Kot, Blähungen, Durchfall. Andersherum fehlen die Proteasen. Deshalb mindestens zehn Tage vorher zu Hause umstellen, langsam untermischen, Kot beobachten. Keine Experimente im Wohnmobil.",
+      "captions": [
+        "Im Urlaub geben viele Trockenfutter. In Ordnung, wenn man eines weiß:",
+        "Ein gebarfter Hund bekommt kaum Stärke,",
+        "seine Bauchspeicheldrüse hat die Amylase heruntergefahren.",
+        "Kommt plötzlich Trockenfutter, fehlt das Enzym. Weicher Kot, Blähungen, Durchfall.",
+        "Andersherum fehlen die Proteasen.",
+        "Deshalb mindestens zehn Tage vorher zu Hause umstellen, langsam untermischen, Kot beobachten.",
+        "Keine Experimente im Wohnmobil."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Mehr Energie",
+      "title": "Nicht mehr Futter, sondern mehr *Fett*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "15 %",
+            "label": "Fett im Barf – der Standard",
+            "tone": "neutral"
+          },
+          {
+            "value": "25–30 %",
+            "label": "bei Sport-, Dienst- und Schlittenhunden, schrittweise",
+            "tone": "good"
+          },
+          {
+            "value": "A D E K",
+            "label": "fettlöslich – ohne Fett landen sie ungenutzt im Kot",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Sporthunde, Diensthunde, Huskys im Winter brauchen mehr Energie. Der häufigste Fehler: einfach mehr vom normalen Futter. Der Napf wird voller, aber gezielt Energie kommt nicht. Die steckt beim Hund im Fett. Beim Barfen sind fünfzehn Prozent Standard, bei Bedarf schrittweise auf fünfundzwanzig bis dreißig, sonst gibt es Fettstuhl. Und fettarm funktioniert nicht, weil die Vitamine A, D, E und K Fett brauchen.",
+      "captions": [
+        "Sporthunde, Diensthunde, Huskys im Winter brauchen mehr Energie.",
+        "Der häufigste Fehler: einfach mehr vom normalen Futter.",
+        "Der Napf wird voller, aber gezielt Energie kommt nicht. Die steckt beim Hund im Fett.",
+        "Beim Barfen sind fünfzehn Prozent Standard,",
+        "bei Bedarf schrittweise auf fünfundzwanzig bis dreißig, sonst gibt es Fettstuhl.",
+        "Und fettarm funktioniert nicht, weil die Vitamine A, D, E und K Fett brauchen."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Ausschlussdiät",
+      "title": "Wie lange ohne Zusätze?",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Wer",
+          "Ohne Zusätze",
+          "Warum"
+        ],
+        "rows": [
+          [
+            "Erwachsener Hund",
+            "etwa 10–12 Wochen",
+            "hat Vitamin- und Mineralstoffspeicher"
+          ],
+          [
+            "Welpe",
+            "nur wenige Tage",
+            "keine Reserven, Mangel zeigt sich später am Skelett"
+          ],
+          [
+            "Katze",
+            "gar nicht",
+            "Taurin und Arachidonsäure fehlen sofort"
+          ]
+        ]
+      },
+      "vo": "Ausschlussdiät: zwei Zutaten, damit das Immunsystem zur Ruhe kommt. Aber nicht zu lange ohne Zusätze. Der erwachsene Hund schafft zehn bis zwölf Wochen aus seinen Speichern. Welpen haben keine Reserven, da wird es nach wenigen Tagen eng. Katzen brauchen Taurin und Arachidonsäure, für sie gibt es das gar nicht.",
+      "captions": [
+        "Ausschlussdiät: zwei Zutaten, damit das Immunsystem zur Ruhe kommt.",
+        "Aber nicht zu lange ohne Zusätze.",
+        "Der erwachsene Hund schafft zehn bis zwölf Wochen aus seinen Speichern.",
+        "Welpen haben keine Reserven, da wird es nach wenigen Tagen eng.",
+        "Katzen brauchen Taurin und Arachidonsäure, für sie gibt es das gar nicht."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Jod",
+      "title": "Der Mangel, den beim Barfen fast *jeder* hat",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "items": [
+          "**Jod steckt in Schilddrüse und Algen** – beides fehlt im klassischen Barf",
+          "**T3 und T4** steuern Stoffwechsel, Wachstum, Nerven",
+          "**Mangel:** Mattheit, Gewichtszunahme, trockene Haut, Fruchtbarkeitsprobleme, Kropf",
+          "**Seealgenmehl** – nach Jodgehalt der Packung rechnen",
+          "**Bedarf:** rund 280 µg am Tag für einen 20-kg-Hund"
+        ]
+      },
+      "vo": "Jod braucht die Schilddrüse für T3 und T4, die Stoffwechsel, Wachstum und Nerven steuern. In der Natur steckt es in Schilddrüsengewebe und Meeresalgen. Schilddrüse wird beim Barfen aus gutem Grund nicht gefüttert, Innereien enthalten kaum Jod. Bei Mangel: Mattheit, Gewichtszunahme, trockene Haut, Kropf. Seealgenmehl ist die einfachste Lösung, aber nach dem Jodgehalt der Packung rechnen.",
+      "captions": [
+        "Jod braucht die Schilddrüse für T3 und T4, die Stoffwechsel, Wachstum und Nerven steuern.",
+        "In der Natur steckt es in Schilddrüsengewebe und Meeresalgen.",
+        "Schilddrüse wird beim Barfen aus gutem Grund nicht gefüttert, Innereien enthalten kaum Jod.",
+        "Bei Mangel: Mattheit, Gewichtszunahme, trockene Haut, Kropf.",
+        "Seealgenmehl ist die einfachste Lösung, aber nach dem Jodgehalt der Packung rechnen."
+      ]
+    },
+    {
+      "dur": 10,
+      "kicker": "Napfgespräche",
+      "title": "Mitrechnen, rotieren, *eine Sorte aufheben*",
+      "sub": "Der ganze Artikel mit Zahlen und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Leckerli mitrechnen. Proteine rotieren. Eine Sorte aufheben. Zehn Tage Vorlauf, Fett statt Volumen, Jod nicht vergessen. Teil zwei: Nudelreste, Morosche Suppe, Knochenmehl und Eier.",
+      "captions": [
+        "Leckerli mitrechnen. Proteine rotieren. Eine Sorte aufheben.",
+        "Zehn Tage Vorlauf, Fett statt Volumen, Jod nicht vergessen.",
+        "Teil zwei: Nudelreste, Morosche Suppe, Knochenmehl und Eier."
+      ]
+    }
+  ]
+}

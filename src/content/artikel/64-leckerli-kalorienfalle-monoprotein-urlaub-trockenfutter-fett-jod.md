@@ -9,6 +9,8 @@ topics: ["Fütterungspraxis", "BARF", "Allergie & Ausschlussdiät", "Nahrungserg
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 9
+video:
+  duration: 180
 takeaways:
   - "Leckerli sind Teil der Ration. 100 g getrocknetes Fleisch entsprechen etwa 400 g Frischfleisch, gefriergetrocknetes bis zum Fünffachen. Bei kleinen Hunden ist das schnell die halbe Tagesration."
   - "Die meisten Leckerli sind Monoprotein, meist Rind. Steckt dasselbe Protein auch im Hauptfutter, wird das Immunsystem dauerhaft mit denselben Eiweißbausteinen konfrontiert und kann die Toleranz verlieren: erst Juckreiz, dann Ohren, dann Pfotenlecken."
