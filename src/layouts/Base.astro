@@ -259,7 +259,8 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
     </script>
 
     <footer class="site-footer">
-      <span>© {new Date().getFullYear()} Napfgespräche · Beuteküche<br />Ein Podcast von <strong>PetNewsFM</strong></span>
+      <span>© {new Date().getFullYear()} Napfgespräche · Beuteküche</span>
+      <span class="publisher"><span>Ein Podcast von</span><img src="/images/petnewsfm-logo.webp" alt="PetNewsFM" width="115" height="44" loading="lazy" /></span>
       <a class="sponsor" href="https://canina.de/" target="_blank" rel="noopener sponsored" aria-label="Sponsor: Canina pharma GmbH"><span>Mit Unterstützung von</span><img src="/images/canina-logo.svg" alt="Canina pharma" width="60" height="28" loading="lazy" /></a>
       <div><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a><a href="#cookie-einstellungen">Cookies</a></div>
     </footer>
@@ -306,13 +307,15 @@ const current = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || 
   .site-footer {
     border-top: 1px solid var(--color-divider);
     padding: var(--space-6) var(--gutter);
-    display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-4);
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-4); align-items: center;
     font-size: 14px; color: var(--color-neutral-700);
   }
   .site-footer div { display: flex; gap: var(--space-6); }
   .site-footer .sponsor { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--color-neutral-700); font-size: 12px; }
   .site-footer .sponsor img { height: 28px; width: auto; opacity: .85; transition: opacity .2s; }
   .site-footer .sponsor:hover img { opacity: 1; }
+  .site-footer .publisher { display: inline-flex; align-items: center; gap: 10px; font-size: 12px; }
+  .site-footer .publisher img { height: 44px; width: auto; }
   .consent { position: fixed; left: 16px; bottom: 16px; z-index: 9000; max-width: 420px; }
   .consent__box { background: var(--color-surface); border: 1px solid var(--color-accent); border-radius: var(--radius-md); padding: 18px 20px; box-shadow: 0 20px 60px rgba(0,0,0,.5); display: flex; flex-direction: column; gap: 10px; font-size: 14px; line-height: 1.5; }
   .consent__box strong { font-family: var(--font-heading); font-size: 17px; }
