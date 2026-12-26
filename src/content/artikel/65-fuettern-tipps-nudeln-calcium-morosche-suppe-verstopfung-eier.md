@@ -9,6 +9,8 @@ topics: ["Fütterungspraxis", "BARF", "Calcium & Mineralstoffe", "Darm & Mikrobi
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 8
+video:
+  duration: 180
 takeaways:
   - "Nudeln, Reis und Hafer sind phosphorreich und calciumarm. Wer regelmäßig Getreide zufüttert, verschiebt das Calcium-Phosphor-Verhältnis (Ziel etwa 1,2 : 1) und muss den Knochenanteil um etwa 5 % anheben oder Eierschale/Knochenmehl ergänzen. Bei Junghunden geht es sonst an die Knochen."
   - "Die Morosche Karottensuppe (Möhren 1,5–2 Stunden kochen, pürieren) bildet Oligogalakturonsäuren, die Darmzellen nachahmen und Keimen wie E. coli das Andocken erschweren. Dazu bringt sie Flüssigkeit in den Hund."

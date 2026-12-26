@@ -1,0 +1,273 @@
+{
+  "episodeLabel": "Wissen aus Folge #65",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Tipps & Tricks beim Füttern, Teil 2: Nudeln, *Morosche Suppe*, Knochenmehl und Eier",
+      "sub": "Fünf Alltagsfragen aus der Beratung",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Darf der Hund die Nudelreste? Was hilft bei Durchfall wirklich? Und wie viel Calcium braucht er am Tag? Fünf Fragen, die Joe und Sabine jede Woche hören. Drei Minuten Antworten.",
+      "captions": [
+        "Darf der Hund die Nudelreste? Was hilft bei Durchfall wirklich?",
+        "Und wie viel Calcium braucht er am Tag?",
+        "Fünf Fragen, die Joe und Sabine jede Woche hören. Drei Minuten Antworten."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Der Nudelfresser",
+      "title": "Getreide kippt das *Calcium-Phosphor*-Verhältnis",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "1,2 : 1",
+            "label": "Calcium zu Phosphor – das Ziel in der Ration",
+            "tone": "good"
+          },
+          {
+            "value": "+ 5 %",
+            "label": "Knochenanteil, wenn regelmäßig Getreide dazukommt",
+            "tone": "neutral"
+          },
+          {
+            "value": "Knochen",
+            "label": "zahlen die Rechnung, wenn Phosphor dauerhaft überwiegt",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Nudeln, Reis und Hafer bringen viel Phosphor und kaum Calcium. Jeden Abend oben drauf, und das Verhältnis kippt, das bei etwa eins Komma zwei zu eins liegen soll. Der Körper holt sich das fehlende Calcium aus den Knochen. Beim Junghund sieht man das an X-Beinen und Wachstumsstörungen. Also Knochenanteil um etwa fünf Prozent erhöhen oder Eierschale und Knochenmehl ergänzen. Die Nudel darf bleiben, als Ausnahme.",
+      "captions": [
+        "Nudeln, Reis und Hafer bringen viel Phosphor und kaum Calcium.",
+        "Jeden Abend oben drauf, und das Verhältnis kippt,",
+        "das bei etwa eins Komma zwei zu eins liegen soll.",
+        "Der Körper holt sich das fehlende Calcium aus den Knochen.",
+        "Beim Junghund sieht man das an X-Beinen und Wachstumsstörungen.",
+        "Also Knochenanteil um etwa fünf Prozent erhöhen oder Eierschale und Knochenmehl ergänzen.",
+        "Die Nudel darf bleiben, als Ausnahme."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Durchfall-Hausapotheke",
+      "title": "Warum Omas *Morosche Karottensuppe* funktioniert",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.9,
+        "items": [
+          {
+            "t": "500 g Möhren",
+            "p": "in etwa 1 Liter Wasser aufkochen"
+          },
+          {
+            "t": "1,5–2 Stunden köcheln",
+            "p": "erst dann entstehen die wirksamen Oligogalakturonsäuren"
+          },
+          {
+            "t": "pürieren, Prise Salz",
+            "p": "zwei, drei Tage in kleinen Portionen"
+          },
+          {
+            "t": "Wirkung",
+            "p": "Keime docken an die Zuckerketten statt an die Darmwand"
+          }
+        ]
+      },
+      "vo": "Oma sagt Möhrchen, und Oma hat recht. Beim langen Kochen entstehen aus dem Pektin der Möhre Oligogalakturonsäuren, kleine Zuckerketten, die der Oberfläche von Darmzellen ähneln. Keime wie E. coli docken daran an statt an die Schleimhaut und werden ausgeschieden. 500 Gramm Möhren, anderthalb bis zwei Stunden köcheln, pürieren, eine Prise Salz. Nebenbei kommt viel Flüssigkeit in den Hund.",
+      "captions": [
+        "Oma sagt Möhrchen, und Oma hat recht.",
+        "Beim langen Kochen entstehen aus dem Pektin der Möhre Oligogalakturonsäuren,",
+        "kleine Zuckerketten, die der Oberfläche von Darmzellen ähneln.",
+        "Keime wie E. coli docken daran an statt an die Schleimhaut und werden ausgeschieden.",
+        "500 Gramm Möhren, anderthalb bis zwei Stunden köcheln, pürieren, eine Prise Salz.",
+        "Nebenbei kommt viel Flüssigkeit in den Hund."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Schleim hilft",
+      "title": "Ulmenrinde und Leinsamen, aber *richtig*",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "So bringt es nichts",
+          "items": [
+            "Trockenes Pulver übers Futter",
+            "Leinsamen ganz oder als Mehl",
+            "Schneckenschleim (hilft der Haut, nicht dem Darm)"
+          ]
+        },
+        "right": {
+          "h": "So wirkt es",
+          "items": [
+            "Ulmenrinde kalt anrühren, 10 Minuten quellen",
+            "Mit kleiner Spritze seitlich in die Lefze",
+            "Leinsamen einweichen, kurz köcheln, schleimig füttern"
+          ]
+        }
+      },
+      "vo": "Ulmenrinde und Leinsamen bilden beim Quellen Schleimstoffe, die sich wie ein Film über die gereizte Schleimhaut legen. Ideal bei Reizdarm, Übersäuerung, leichter Gastritis. Nur muss der Schleim auch da sein. Ulmenrinde kalt anrühren, zehn Minuten quellen lassen, mit einer kleinen Spritze seitlich in die Lefze. Leinsamen einweichen, kurz köcheln, schleimig füttern. Als Pulver bringt beides wenig.",
+      "captions": [
+        "Ulmenrinde und Leinsamen bilden beim Quellen Schleimstoffe,",
+        "die sich wie ein Film über die gereizte Schleimhaut legen.",
+        "Ideal bei Reizdarm, Übersäuerung, leichter Gastritis. Nur muss der Schleim auch da sein.",
+        "Ulmenrinde kalt anrühren, zehn Minuten quellen lassen,",
+        "mit einer kleinen Spritze seitlich in die Lefze.",
+        "Leinsamen einweichen, kurz köcheln, schleimig füttern. Als Pulver bringt beides wenig."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Proteinsorten",
+      "title": "Zwei bis drei reichen. Und eine bleibt *tabu*.",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "items": [
+          "**2–3 Proteinquellen** im Wechsel – das Aminosäureprofil ist rund",
+          "**5–6 Sorten** durcheinander – unübersichtlich, der Darm muss sich ständig umstellen",
+          "**Eine Sorte nie füttern** – das Opferfleisch für die Ausschlussdiät",
+          "**Nicht Rind, nicht Huhn** aufheben – die stecken fast überall drin"
+        ]
+      },
+      "vo": "Wie viele Fleischsorten braucht ein Hund? Zwei bis drei im Wechsel reichen. Fünf oder sechs durcheinander werden unübersichtlich. Und eine Sorte wird bewusst nie gefüttert. Sabine nennt es das Opferfleisch: das unverbrauchte Protein für den Tag, an dem eine Ausschlussdiät nötig wird. Nicht Rind, nicht Huhn, die stecken fast überall drin.",
+      "captions": [
+        "Wie viele Fleischsorten braucht ein Hund? Zwei bis drei im Wechsel reichen.",
+        "Fünf oder sechs durcheinander werden unübersichtlich.",
+        "Und eine Sorte wird bewusst nie gefüttert. Sabine nennt es das Opferfleisch:",
+        "das unverbrauchte Protein für den Tag, an dem eine Ausschlussdiät nötig wird.",
+        "Nicht Rind, nicht Huhn, die stecken fast überall drin."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Verstopfung",
+      "title": "Wenn der Korken drinsteckt",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Ursache",
+          "Was hilft"
+        ],
+        "rows": [
+          [
+            "zu wenig unlösliche Faser",
+            "Zellulose: mehr Volumen, mehr Bewegung, bindet Wasser"
+          ],
+          [
+            "zu wenig Flüssigkeit, zu wenig Bewegung",
+            "trinken lassen, laufen"
+          ],
+          [
+            "zu viel Knochen",
+            "Knochenanteil senken oder Knochenmehl"
+          ],
+          [
+            "Medikamente, Schmerz, Stress",
+            "Ursache suchen"
+          ],
+          [
+            "hält an",
+            "Prostata, Wirbelsäule, Enddarm abklären"
+          ]
+        ]
+      },
+      "vo": "Das Gegenteil heißt Obstipation. Der Kot bleibt zu lange im Dickdarm, wird hart und trocken, das Absetzen tut weh. Zellulose hilft: Sie erhöht das Volumen, regt die Peristaltik an und bindet Wasser. Sie reguliert in beide Richtungen, auch bei zu weichem Kot. Hält die Verstopfung an: Prostata, Wirbelsäule, Enddarm abklären.",
+      "captions": [
+        "Das Gegenteil heißt Obstipation.",
+        "Der Kot bleibt zu lange im Dickdarm, wird hart und trocken, das Absetzen tut weh.",
+        "Zellulose hilft: Sie erhöht das Volumen, regt die Peristaltik an und bindet Wasser.",
+        "Sie reguliert in beide Richtungen, auch bei zu weichem Kot.",
+        "Hält die Verstopfung an: Prostata, Wirbelsäule, Enddarm abklären."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Knochenersatz",
+      "title": "Calcium: *60–90 mg* pro Kilo und Tag",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "60–90 mg",
+            "label": "Calcium je kg Körpergewicht am Tag, nicht pro Ration",
+            "tone": "good"
+          },
+          {
+            "value": "1 Schale",
+            "label": "Eierschale, fein gemahlen, deckt etwa 1 kg Fleisch",
+            "tone": "neutral"
+          },
+          {
+            "value": "exakt",
+            "label": "Knochenmehl berechnet oder nach Herstellerangabe – nie Pi mal Daumen",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Knochen werden schnell zu viel: steinharter Kot, Schmerzen beim Absetzen, Splitter in Zahntaschen. Knochenmehl ist die berechenbare Alternative. Die Faustregel für erwachsene Hunde: sechzig bis neunzig Milligramm Calcium pro Kilo Körpergewicht am Tag. Eine fein gemahlene Eierschale deckt etwa ein Kilo Fleisch ab. Zu viel Calcium schadet wie zu wenig. Nach Angabe dosieren, nicht schätzen.",
+      "captions": [
+        "Knochen werden schnell zu viel:",
+        "steinharter Kot, Schmerzen beim Absetzen, Splitter in Zahntaschen.",
+        "Knochenmehl ist die berechenbare Alternative.",
+        "Die Faustregel für erwachsene Hunde:",
+        "sechzig bis neunzig Milligramm Calcium pro Kilo Körpergewicht am Tag.",
+        "Eine fein gemahlene Eierschale deckt etwa ein Kilo Fleisch ab.",
+        "Zu viel Calcium schadet wie zu wenig. Nach Angabe dosieren, nicht schätzen."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Eier & Co.",
+      "title": "Hochwertiges Eiweiß ohne Fleisch",
+      "visual": {
+        "type": "check",
+        "stagger": 0.5,
+        "yes": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          "Ei gekocht: täglich möglich, passend zur Ration",
+          "Ei roh: nicht täglich, Avidin bindet Biotin",
+          "Körniger Frischkäse: fettarm, kaum Laktose, Trägerstoff",
+          "Harzer: viele Milchsäurebakterien, als Leckerli"
+        ]
+      },
+      "vo": "Eier liefern hochwertiges Protein, fettlösliche Vitamine, B12, Eisen, Selen und Lecithin. Gekocht ohne Risiko, roh nicht täglich, weil Avidin Biotin bindet. Körniger Frischkäse ist Joes Favorit für fleischreduzierte Rationen: fettarm, kaum Laktose, Trägerstoff für Zusätze. Und Harzer mit seinen Milchsäurebakterien ist Sabines Leckerli-Tipp.",
+      "captions": [
+        "Eier liefern hochwertiges Protein, fettlösliche Vitamine, B12, Eisen, Selen und Lecithin.",
+        "Gekocht ohne Risiko, roh nicht täglich, weil Avidin Biotin bindet.",
+        "Körniger Frischkäse ist Joes Favorit für fleischreduzierte Rationen:",
+        "fettarm, kaum Laktose, Trägerstoff für Zusätze.",
+        "Und Harzer mit seinen Milchsäurebakterien ist Sabines Leckerli-Tipp."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Napfgespräche",
+      "title": "Füttern mit Plan geht, *ohne verrückt zu werden*",
+      "sub": "Der ganze Artikel mit Rezept, Faustregeln und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Ob Nudelfresser, Fettfan oder Allergieermittler: Füttern mit Plan geht, ohne verrückt zu werden. Rezept, Faustregeln und Quellen stehen im Artikel auf napfgespraeche.de.",
+      "captions": [
+        "Ob Nudelfresser, Fettfan oder Allergieermittler:",
+        "Füttern mit Plan geht, ohne verrückt zu werden.",
+        "Rezept, Faustregeln und Quellen stehen im Artikel auf napfgespraeche.de."
+      ]
+    }
+  ]
+}
