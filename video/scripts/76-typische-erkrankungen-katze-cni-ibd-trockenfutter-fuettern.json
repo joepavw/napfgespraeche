@@ -1,0 +1,285 @@
+{
+  "episodeLabel": "Wissen aus Folge #76",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Typische Katzenkrankheiten – und was bei jeder in den *Napf* gehört",
+      "sub": "Niere, Leber, IBD, Juckreiz, Trockenfutter und die Vegan-Frage",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Katzen haben ein klares Krankheitsprofil. Niere, Leber, Darm, Haut. Und bei fast jeder dieser Erkrankungen ist die Ernährung die erste Stellschraube. Drei Minuten dazu, was Joe und Sabine in Folge 76 besprochen haben.",
+      "captions": [
+        "Katzen haben ein klares Krankheitsprofil. Niere, Leber, Darm, Haut.",
+        "Und bei fast jeder dieser Erkrankungen ist die Ernährung die erste Stellschraube.",
+        "Drei Minuten dazu, was Joe und Sabine in Folge 76 besprochen haben."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Keine kleinen Hunde",
+      "title": "Gebaut für *Fleisch*, nicht für Stärke",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "items": [
+          "**Obligater Carnivor** – reiner Fleischfresser",
+          "**Kurzer Darm, kleiner Dickdarm** – kaum Fermentation von Pflanzenfasern",
+          "**Praktisch keine Amylase im Speichel** – Stärke ist schwer verdaulich",
+          "**Energie aus Eiweiß und Fett** – Kohlenhydrate braucht sie nicht"
+        ]
+      },
+      "vo": "Die Katze ist obligater Carnivor. Kurzer Darm, kleiner Dickdarm, kaum Fermentation von Pflanzenfasern. Im Speichel praktisch keine Amylase, also kein Enzym für Stärke. Ihre Energie kommt aus Eiweiß und Fett. Nix mit Getreide und großen Mengen Gemüse, sagt Sabine. Und wenn dieses Gleichgewicht nicht passt, wird es an zwei Organen zuerst kritisch.",
+      "captions": [
+        "Die Katze ist obligater Carnivor.",
+        "Kurzer Darm, kleiner Dickdarm, kaum Fermentation von Pflanzenfasern.",
+        "Im Speichel praktisch keine Amylase, also kein Enzym für Stärke.",
+        "Ihre Energie kommt aus Eiweiß und Fett. Nix mit Getreide und großen Mengen Gemüse.",
+        "Und wenn dieses Gleichgewicht nicht passt, wird es an zwei Organen zuerst kritisch."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Niere und Leber",
+      "title": "Die zwei Organe, an denen es zuerst *kippt*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "30–40 %",
+            "label": "der Katzen über zehn Jahre haben eine chronische Nierenerkrankung",
+            "tone": "hot"
+          },
+          {
+            "value": "bis 80 %",
+            "label": "der sehr alten Katzen – Nierenversagen ist eine der Haupttodesursachen",
+            "tone": "hot"
+          },
+          {
+            "value": "24 h",
+            "label": "Joes Regel: länger darf eine Katze nie ohne Futter sein – sonst droht die Leberverfettung",
+            "tone": "warm"
+          }
+        ]
+      },
+      "vo": "Die chronische Nierenerkrankung trifft dreißig bis vierzig Prozent der Katzen über zehn, bei sehr alten bis zu achtzig Prozent. Deshalb Feuchtigkeit, moderates hochwertiges Protein, wenig Phosphor. Und die Leber: Katzen stellen ständig Glucose aus Aminosäuren her, das schaltet nie ab. Frisst eine Katze nicht, wird die Leber mit Fett überschwemmt. Joes Regel: nie länger als 24 Stunden ohne Futter.",
+      "captions": [
+        "Die chronische Nierenerkrankung trifft dreißig bis vierzig Prozent der Katzen über zehn,",
+        "bei sehr alten bis zu achtzig Prozent.",
+        "Deshalb Feuchtigkeit, moderates hochwertiges Protein, wenig Phosphor.",
+        "Und die Leber: Katzen stellen ständig Glucose aus Aminosäuren her, das schaltet nie ab.",
+        "Frisst eine Katze nicht, wird die Leber mit Fett überschwemmt.",
+        "Joes Regel: nie länger als 24 Stunden ohne Futter."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Anders als beim Hund",
+      "title": "Die Katze *juckt*, der Hund hat Durchfall",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Futterallergie",
+          "Hund",
+          "Katze"
+        ],
+        "rows": [
+          [
+            "Zeigt sich",
+            "im Darm",
+            "auf der Haut"
+          ],
+          [
+            "Typisch",
+            "Durchfall, Erbrechen, Blähungen",
+            "Juckreiz an Kopf, Hals, Gesicht, Bauch"
+          ],
+          [
+            "Folgen",
+            "weicher Kot",
+            "Wundkratzen, Überputzen, kahle Stellen"
+          ],
+          [
+            "Verwechselt mit",
+            "Infekt, Futterwechsel",
+            "Flöhen, Pollen"
+          ],
+          [
+            "Diagnose",
+            "Ausschlussdiät",
+            "Ausschlussdiät, 6–8 Wochen, eine Proteinquelle"
+          ]
+        ]
+      },
+      "vo": "Bei Futtermittelallergien reagiert der Hund über den Darm. Die Katze über die Haut. Juckreiz an Kopf, Hals, Gesicht und Bauch, Wundkratzen, Überputzen bis zu kahlen Stellen. Das wird schnell mit Flöhen oder Pollen verwechselt. Die Diagnose geht nur über eine Ausschlussdiät: eine hochverdauliche Proteinquelle, sechs bis acht Wochen, mit Mineralstoffen und Elektrolyten. Freigängerinnen bleiben so lange drin.",
+      "captions": [
+        "Bei Futtermittelallergien reagiert der Hund über den Darm. Die Katze über die Haut.",
+        "Juckreiz an Kopf, Hals, Gesicht und Bauch, Wundkratzen, Überputzen bis zu kahlen Stellen.",
+        "Das wird schnell mit Flöhen oder Pollen verwechselt.",
+        "Die Diagnose geht nur über eine Ausschlussdiät: eine hochverdauliche Proteinquelle,",
+        "sechs bis acht Wochen, mit Mineralstoffen und Elektrolyten.",
+        "Freigängerinnen bleiben so lange drin."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Joes Lieblingsthema",
+      "title": "Trockenfutter: Es ist *trocken*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "75 %",
+            "label": "Wasser steckt in einer Maus – Wildkatzen decken 80–90 % ihres Bedarfs über die Beute",
+            "tone": "good"
+          },
+          {
+            "value": "7–10 %",
+            "label": "Wasser in Trockenfutter – und Katzen trinken von Natur aus ungern",
+            "tone": "hot"
+          },
+          {
+            "value": "1957",
+            "label": "Purina Dog Chow – der Extruder kam aus der Cerealienproduktion",
+            "tone": "warm"
+          }
+        ]
+      },
+      "vo": "Passt Trockenfutter zur Katze? Biologisch gar nicht. Eine Maus besteht zu 75 Prozent aus Wasser, Trockenfutter zu sieben bis zehn. Wildkatzen decken achtzig bis neunzig Prozent ihres Flüssigkeitsbedarfs über die Beute und trinken ungern. Die Folge ist eine chronische leichte Dehydration, und die geht auf Nieren und Harnwege. Erfunden in den Fünfzigern, mit einem Extruder aus der Cerealienproduktion. Für die Industrie perfekt. Für die Katze Wüste.",
+      "captions": [
+        "Passt Trockenfutter zur Katze? Biologisch gar nicht.",
+        "Eine Maus besteht zu 75 Prozent aus Wasser, Trockenfutter zu sieben bis zehn.",
+        "Wildkatzen decken achtzig bis neunzig Prozent ihres Flüssigkeitsbedarfs über die Beute.",
+        "Die Folge ist eine chronische leichte Dehydration, und die geht auf Nieren und Harnwege.",
+        "Erfunden in den Fünfzigern, mit einem Extruder aus der Cerealienproduktion.",
+        "Für die Industrie perfekt. Für die Katze Wüste."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Die Vegan-Frage",
+      "title": "Geht, aber nur als *Hightech*",
+      "visual": {
+        "type": "quote",
+        "text": "Für die Katze selbst ist es kein Vorteil. Für Klima und Tierwohl kann es einer sein. Es ist *Hightech*, nicht Natur."
+      },
+      "vo": "Und vegan? Andrew Knights Befragung von 1.369 Katzenhaltern fand bei vegan ernährten Katzen keine signifikanten Nachteile. Joes Einordnung: Technologisch kann man pflanzliches Futter heute vollständig bilanzieren. Für die Katze selbst kein Vorteil, für Klima und Tierwohl vielleicht. Hightech, nicht Natur, und nur mit geprüftem Fertigfutter. Selbst zusammenstellen ist brandgefährlich.",
+      "captions": [
+        "Und vegan? Andrew Knights Befragung von 1.369 Katzenhaltern",
+        "fand bei vegan ernährten Katzen keine signifikanten Nachteile.",
+        "Technologisch kann man pflanzliches Futter heute vollständig bilanzieren.",
+        "Für die Katze selbst kein Vorteil, für Klima und Tierwohl vielleicht.",
+        "Hightech, nicht Natur, und nur mit geprüftem Fertigfutter.",
+        "Selbst zusammenstellen ist brandgefährlich."
+      ],
+      "sub": "Knight et al. 2023: Halterbefragung zu 1.369 Katzen, keine signifikanten Nachteile – selbst zusammenstellen bleibt brandgefährlich"
+    },
+    {
+      "dur": 28,
+      "kicker": "Die Tabelle für den Kühlschrank",
+      "title": "Wer bekommt *was* in den Napf",
+      "visual": {
+        "type": "table",
+        "stagger": 0.6,
+        "head": [
+          "Erkrankung",
+          "Ernährung",
+          "Zusätze"
+        ],
+        "rows": [
+          [
+            "Akuter Magen-Darm",
+            "leicht verdauliches Nassfutter, nicht fasten",
+            "Elektrolyte"
+          ],
+          [
+            "IBD",
+            "Ausschlussdiät oder hydrolysiertes Protein",
+            "Omega-3, Pro-/Präbiotika, lösliche Fasern"
+          ],
+          [
+            "Parasiten",
+            "leicht verdaulich, wenig Fett, Hygiene",
+            "Pro-/Präbiotika nach Medikamenten"
+          ],
+          [
+            "Tumor",
+            "hochkalorisch, keine Kohlenhydrate, mit Tierarzt",
+            "Omega-3, Vitamin E, C, Selen"
+          ],
+          [
+            "Colitis",
+            "moderate lösliche Fasern",
+            "Ballaststoffmix, Omega-3"
+          ],
+          [
+            "Pankreasinsuffizienz",
+            "hochverdaulich, erst Kotscreening",
+            "Enzyme nach Befund"
+          ]
+        ]
+      },
+      "vo": "Die Kurzfassung für den Kühlschrank. Akuter Magen-Darm: leicht verdauliches Nassfutter, Elektrolyte, nicht fasten. IBD: Ausschlussdiät oder hydrolysiertes Protein, dazu Omega-3, Pro- und Präbiotika. Parasiten: leicht verdaulich, wenig Fett, Hygiene. Tumor: hochkalorisch, keine Kohlenhydrate, und immer mit dem Tierarzt. Colitis: moderate lösliche Fasern. Pankreasinsuffizienz: erst Kotscreening, dann Enzyme. Flohsamen überall mit Bedacht, sie funktionieren in zwei Richtungen.",
+      "captions": [
+        "Die Kurzfassung für den Kühlschrank.",
+        "Akuter Magen-Darm: leicht verdauliches Nassfutter, Elektrolyte, nicht fasten.",
+        "IBD: Ausschlussdiät oder hydrolysiertes Protein, dazu Omega-3, Pro- und Präbiotika.",
+        "Parasiten: leicht verdaulich, wenig Fett, Hygiene.",
+        "Tumor: hochkalorisch, keine Kohlenhydrate, und immer mit dem Tierarzt.",
+        "Colitis: moderate lösliche Fasern. Pankreasinsuffizienz: erst Kotscreening, dann Enzyme.",
+        "Flohsamen überall mit Bedacht, sie funktionieren in zwei Richtungen."
+      ]
+    },
+    {
+      "dur": 16,
+      "kicker": "Die Frage einer Kundin",
+      "title": "Wird die Bauchspeicheldrüse vom hydrolysierten Eiweiß *faul*?",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.9,
+        "items": [
+          {
+            "t": "Normales Eiweiß",
+            "p": "Bankdrücken – harte Arbeit"
+          },
+          {
+            "t": "Hydrolysiertes Eiweiß",
+            "p": "Aufwärmprogramm – leichter"
+          },
+          {
+            "t": "Nach der Diät",
+            "p": "Eine erfahrene Sportlerin verlernt das Training nicht"
+          }
+        ]
+      },
+      "vo": "Zum Schluss die Frage einer Kundin: Wird die Bauchspeicheldrüse faul, wenn sie nur noch hydrolysiertes Eiweiß bekommt? Joes Bild ist das Fitnessstudio. Normales Eiweiß ist Bankdrücken, hydrolysiertes ist Aufwärmprogramm. Aber eine erfahrene Sportlerin verlernt das Training nicht. Kommt normales Protein zurück, ist sie sofort da.",
+      "captions": [
+        "Zum Schluss die Frage einer Kundin:",
+        "Wird die Bauchspeicheldrüse faul, wenn sie nur noch hydrolysiertes Eiweiß bekommt?",
+        "Normales Eiweiß ist Bankdrücken, hydrolysiertes ist Aufwärmprogramm.",
+        "Aber eine erfahrene Sportlerin verlernt das Training nicht.",
+        "Kommt normales Protein zurück, ist sie sofort da."
+      ]
+    },
+    {
+      "dur": 10,
+      "kicker": "Das Fazit",
+      "title": "Ernährung ist die erste *Stellschraube*.",
+      "sub": "Der ganze Artikel mit Fütterungstabelle und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Katzen überspielen Krankheiten lange. Wenn du die Zeichen siehst, ist es Zeit zu handeln. Und das Erste, was du drehen kannst, steht im Napf.",
+      "captions": [
+        "Katzen überspielen Krankheiten lange. Wenn du die Zeichen siehst, ist es Zeit zu handeln.",
+        "Und das Erste, was du drehen kannst, steht im Napf."
+      ]
+    }
+  ]
+}

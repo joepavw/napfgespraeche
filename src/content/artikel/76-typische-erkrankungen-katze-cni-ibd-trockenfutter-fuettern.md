@@ -9,6 +9,8 @@ topics: ["Katze", "Senior & Krankheit", "Fütterungspraxis", "Darm & Mikrobiom"]
 species: ["Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 9
+video:
+  duration: 176
 takeaways:
   - "Die Katze ist obligater Carnivor: kurzer Darm, kleiner Dickdarm, kaum Fermentation von Pflanzenfasern, praktisch keine Amylase im Speichel. Energie kommt aus Eiweiß und Fett, Kohlenhydrate sind schwer verdaulich."
   - "Chronische Nierenerkrankung (CKD) betrifft bis zu 30–40 % der Katzen über zehn Jahre und bis zu 80 % der sehr alten. Nierenversagen gehört zu den Haupttodesursachen. Deshalb: Feuchtigkeit, moderates hochwertiges Protein, niedriger Phosphor."
