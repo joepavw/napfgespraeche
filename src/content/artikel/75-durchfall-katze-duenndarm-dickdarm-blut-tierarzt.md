@@ -9,6 +9,8 @@ topics: ["Katze", "Darm & Mikrobiom", "Diagnostik"]
 species: ["Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 8
+video:
+  duration: 176
 takeaways:
   - "Akut heißt kürzer als eine Woche, chronisch länger als drei Wochen oder immer wiederkehrend. Die Ursachen und das Vorgehen sind unterschiedlich."
   - "Dünndarm-Durchfall: viel, wässrig, Gewichtsverlust, die Katze wirkt krank. Dickdarm-Durchfall: ständig aufs Klo, kleine Mengen unter Pressen, Schleim obenauf, manchmal frisches Blut. Diese Unterscheidung ist für den Halter die wichtigste."
