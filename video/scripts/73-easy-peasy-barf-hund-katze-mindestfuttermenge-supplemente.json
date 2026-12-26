@@ -1,0 +1,292 @@
+{
+  "episodeLabel": "Wissen aus Folge #73",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Easy Peasy Barf: Schnell füttern, ohne dass etwas *fehlt*",
+      "sub": "Was in selbst gemachten Rationen fast immer fehlt – und die Abkürzungen, die funktionieren",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Leere Truhe, Urlaub morgen, keine Zeit für ein perfekt geplantes Barfmenü. Geht das auch schnell und bleibt trotzdem sicher? Ja. Aber nur, wenn du weißt, was in selbst gemachten Rationen fast immer fehlt.",
+      "captions": [
+        "Leere Truhe, Urlaub morgen, keine Zeit für ein perfekt geplantes Barfmenü.",
+        "Geht das auch schnell und bleibt trotzdem sicher? Ja.",
+        "Aber nur, wenn du weißt, was in selbst gemachten Rationen fast immer fehlt."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Satt ist nicht versorgt",
+      "title": "Was die Studien sagen, wenn man sie *liest*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "95 %",
+            "label": "von 200 Hunde-Rezepten mit mindestens einem Nährstoffmangel (UC Davis 2013)",
+            "tone": "hot"
+          },
+          {
+            "value": "0 von 114",
+            "label": "Katzen-Rezepte aus Büchern und Internet erfüllten alle Bedarfswerte (2019)",
+            "tone": "hot"
+          },
+          {
+            "value": "5",
+            "label": "Rezepte erreichten alle NRC-Werte – alle fünf von Tierärzten geschrieben",
+            "tone": "good"
+          }
+        ]
+      },
+      "vo": "Die Zahlen sind unbequem. Von 200 Hunde-Rezepten aus Lehrbüchern und Websites hatten 95 Prozent mindestens einen Nährstoffmangel. Nur fünf erreichten alle Bedarfswerte, alle von Tierärzten. Bei 114 Katzenrezepten erfüllte kein einziges alle Vorgaben. Und das Dog Aging Project fand 2025 bei selbst gekochten Rationen mehr Magen-Darm-, Nieren- und Lebererkrankungen. Hausgemacht heißt nicht vollwertig.",
+      "captions": [
+        "Die Zahlen sind unbequem.",
+        "Von 200 Hunde-Rezepten hatten 95 Prozent mindestens einen Nährstoffmangel.",
+        "Nur fünf erreichten alle Bedarfswerte, alle von Tierärzten.",
+        "Bei 114 Katzenrezepten erfüllte kein einziges alle Vorgaben.",
+        "Und das Dog Aging Project fand 2025 bei selbst gekochten Rationen",
+        "mehr Magen-Darm-, Nieren- und Lebererkrankungen. Hausgemacht heißt nicht vollwertig."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Die üblichen Verdächtigen",
+      "title": "Was fast immer *fehlt*",
+      "visual": {
+        "type": "list",
+        "mode": "no",
+        "stagger": 0.55,
+        "items": [
+          "**Vitamin D3** – ohne Leber oder Lebertran fast immer zu wenig",
+          "**Calcium** – und das Verhältnis zu Phosphor, Fleisch bringt nur Phosphor",
+          "**Jod, Zink, Kupfer, Mangan, Selen** – nicht über Fleisch gedeckt",
+          "**EPA und DHA** – Fischöl fehlt in über 60 % der Rationen",
+          "**Taurin** bei der Katze, **Cholin** und der ganze B-Komplex"
+        ]
+      },
+      "vo": "Was fehlt, ist überall ähnlich. Vitamin D3, fast immer. Calcium, und zwar das Verhältnis zu Phosphor, denn Muskelfleisch bringt viel Phosphor und kaum Calcium. Jod, Zink, Kupfer, Mangan, Selen. Vitamin E. EPA und DHA aus Fischöl. Taurin bei der Katze. Cholin für die Leber. Und der komplette B-Komplex.",
+      "captions": [
+        "Was fehlt, ist überall ähnlich. Vitamin D3, fast immer.",
+        "Calcium, und zwar das Verhältnis zu Phosphor –",
+        "denn Muskelfleisch bringt viel Phosphor und kaum Calcium.",
+        "Jod, Zink, Kupfer, Mangan, Selen. Vitamin E. EPA und DHA aus Fischöl.",
+        "Taurin bei der Katze. Cholin für die Leber. Und der komplette B-Komplex."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Wie lange geht das gut?",
+      "title": "Drei Tage, ein paar Wochen, zwei Tage",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "3 Tage",
+            "label": "Welpe ohne vollständige Versorgung – dann drohen Dehydration und Unterzuckerung",
+            "tone": "hot"
+          },
+          {
+            "value": "5–15 Wo.",
+            "label": "erwachsener Hund kompensiert aus Reserven – dann schleichende Mängel",
+            "tone": "warm"
+          },
+          {
+            "value": "2–3 Tage",
+            "label": "Katze: kein Depotfresser, Taurinmangel schadet Herz und Netzhaut",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Wie schnell es gefährlich wird, hängt davon ab, wer im Napf steht. Ein Welpe hat etwa drei Tage, dann drohen Dehydration, Unterzuckerung, Organschäden. Ein erwachsener Hund kompensiert einige Wochen aus seinen Reserven. Dann kommen die schleichenden Mängel, die man nicht sieht. Und die Katze braucht ihre Nährstoffe innerhalb von zwei, drei Tagen. Sie ist kein Depotfresser.",
+      "captions": [
+        "Wie schnell es gefährlich wird, hängt davon ab, wer im Napf steht.",
+        "Ein Welpe hat etwa drei Tage – dann drohen Dehydration, Unterzuckerung, Organschäden.",
+        "Ein erwachsener Hund kompensiert einige Wochen aus seinen Reserven.",
+        "Dann kommen die schleichenden Mängel, die man nicht sieht.",
+        "Und die Katze braucht ihre Nährstoffe innerhalb von zwei, drei Tagen.",
+        "Sie ist kein Depotfresser."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Die Faustformeln",
+      "title": "Wie viel und wie *aufgeteilt*",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "",
+          "Hund (10 kg, erwachsen)",
+          "Katze"
+        ],
+        "rows": [
+          [
+            "Mindestmenge",
+            "2–3 % KG → ca. 300 g/Tag",
+            "30 g/kg, aktiv 50 g/kg"
+          ],
+          [
+            "Tierisch : pflanzlich",
+            "80/20 bis 60/40",
+            "95/5"
+          ],
+          [
+            "Fleischsorten",
+            "hell, dunkel, Fisch",
+            "Muskel, Herz, Leber"
+          ],
+          [
+            "Muskelfleisch",
+            "mindestens 60 %",
+            "Basis"
+          ],
+          [
+            "Innereien",
+            "ca. 15 %",
+            "Herz für Taurin, Leber für Vitamin A"
+          ]
+        ]
+      },
+      "vo": "Die Faustformel für den Hund: zwei bis drei Prozent vom Körpergewicht pro Tag. Beim 10-Kilo-Hund rund 300 Gramm, und das ist die Mindestmenge, kein Ziel. Aufgeteilt 80 zu 20, tierisch zu pflanzlich, je nach Hund bis 60 zu 40. Drei Fleischsorten: hell, dunkel, Fisch. Mindestens 60 Prozent Muskelfleisch, etwa 15 Prozent Innereien. Die Katze: mindestens 30 Gramm pro Kilo, aktiv eher 50, 95 Prozent tierisch.",
+      "captions": [
+        "Die Faustformel für den Hund: zwei bis drei Prozent vom Körpergewicht pro Tag.",
+        "Beim 10-Kilo-Hund rund 300 Gramm – und das ist die Mindestmenge, kein Ziel.",
+        "Aufgeteilt 80 zu 20, tierisch zu pflanzlich, je nach Hund bis 60 zu 40.",
+        "Drei Fleischsorten: hell, dunkel, Fisch.",
+        "Mindestens 60 Prozent Muskelfleisch, etwa 15 Prozent Innereien.",
+        "Die Katze: mindestens 30 Gramm pro Kilo, aktiv eher 50, 95 Prozent tierisch."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Das Beutetier im Kopf",
+      "title": "Was im Napf fehlt, wenn nur *Fleisch* drin ist",
+      "visual": {
+        "type": "table",
+        "stagger": 0.6,
+        "head": [
+          "Im Beutetier",
+          "Liefert",
+          "Im Napf ersetzt durch"
+        ],
+        "rows": [
+          [
+            "Knochen",
+            "Calcium, Phosphor",
+            "Knochen, Eierschale, Algenkalk"
+          ],
+          [
+            "Innereien",
+            "Vitamin A, Kupfer, Eisen",
+            "Leber 0,5–1 g/kg oder Lebertran"
+          ],
+          [
+            "Beutemagen, Algen",
+            "Jod",
+            "Seealgenmehl"
+          ],
+          [
+            "Haut, Sehnen",
+            "Zink, Mangan",
+            "Zink-Präparat, Bierhefe"
+          ],
+          [
+            "Blut",
+            "Natrium, Kalium",
+            "Blutpulver, kurweise"
+          ],
+          [
+            "Fett, Sonne",
+            "Vitamin E, Vitamin D3",
+            "Lebertran, Vitamin-E-Quelle"
+          ]
+        ]
+      },
+      "vo": "Sabine hatte einen Hund in der Beratung, zweieinhalb Jahre nur Fleisch, und schon eine Gelenkverformung am Hinterbein. Denn im Beutetier steckt mehr als Muskel. Knochen für Calcium. Innereien für Vitamin A, Kupfer, Eisen. Der Beutemagen für Jod. Haut und Sehnen für Zink und Mangan. Blut für Natrium und Kalium. Fett und Sonne für Vitamin E und D. Das alles muss im Napf ersetzt werden.",
+      "captions": [
+        "Sabine hatte einen Hund in der Beratung, zweieinhalb Jahre nur Fleisch –",
+        "und schon eine Gelenkverformung am Hinterbein. Denn im Beutetier steckt mehr als Muskel.",
+        "Knochen für Calcium. Innereien für Vitamin A, Kupfer, Eisen. Der Beutemagen für Jod.",
+        "Haut und Sehnen für Zink und Mangan. Blut für Natrium und Kalium.",
+        "Fett und Sonne für Vitamin E und D. Das alles muss im Napf ersetzt werden."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Gegenspieler",
+      "title": "Zu viel von einem *blockiert* das andere",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.9,
+        "items": [
+          {
+            "t": "Zu viel Calcium",
+            "p": "Der tägliche Knochen zum Alleinfutter"
+          },
+          {
+            "t": "blockiert Zink",
+            "p": "Juckreiz, Fellprobleme, brüchige Krallen"
+          },
+          {
+            "t": "zu viel Zink",
+            "p": "blockiert Kupfer"
+          }
+        ]
+      },
+      "vo": "Und die Nährstoffe arbeiten gegeneinander. Der Hund, der zu seinem Alleinfutter jeden Tag einen großen Knochen bekommt, weil er so schön beschäftigt ist: zu viel Calcium blockiert die Zinkaufnahme. Juckreiz, Fellprobleme, brüchige Krallen. Zu viel Zink wiederum blockiert Kupfer. Deshalb nach Vorlage füttern, nicht nach Gefühl.",
+      "captions": [
+        "Und die Nährstoffe arbeiten gegeneinander.",
+        "Der Hund, der zu seinem Alleinfutter jeden Tag einen großen Knochen bekommt:",
+        "Zu viel Calcium blockiert die Zinkaufnahme. Juckreiz, Fellprobleme, brüchige Krallen.",
+        "Zu viel Zink wiederum blockiert Kupfer.",
+        "Deshalb nach Vorlage füttern, nicht nach Gefühl."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Easy peasy",
+      "title": "Die Abkürzungen für Alltag und *Urlaub*",
+      "visual": {
+        "type": "list",
+        "mode": "ok",
+        "stagger": 0.55,
+        "items": [
+          "**Trockenbarf**, luft- oder gefriergetrocknet; kaltgepresstes oder gebackenes Trockenfutter",
+          "**Kalt abgefüllte Dosen**, im Kern durchgegart – oder Würste (nicht unterm Autositz vergessen)",
+          "**Supplemente in Reisegröße**: Öl, Mineralmix, Seealgenmehl",
+          "**Zellulosepulver** statt Gemüse, wenn nichts gewaschen werden kann",
+          "**Darmgel** bei fremdem Wasser und fremden Sitten"
+        ]
+      },
+      "vo": "Und wenn es wirklich schnell gehen muss? Trockenbarf, luft- oder gefriergetrocknet. Kaltgepresstes oder gebackenes Trockenfutter. Dosen, die kalt abgefüllt und im Kern durchgegart wurden. Würste, die man unter den Autositz schieben kann, und dort bitte nicht vergisst. Supplemente in Reisegröße. Zellulosepulver statt Gemüse, wenn nichts gewaschen werden kann. Und bei fremdem Wasser ein Darmgel. Zack, fertig.",
+      "captions": [
+        "Und wenn es wirklich schnell gehen muss? Trockenbarf, luft- oder gefriergetrocknet.",
+        "Kaltgepresstes oder gebackenes Trockenfutter.",
+        "Dosen, die kalt abgefüllt und im Kern durchgegart wurden.",
+        "Würste, die man unter den Autositz schieben kann – und dort bitte nicht vergisst.",
+        "Supplemente in Reisegröße. Zellulosepulver statt Gemüse, wenn nichts gewaschen werden kann.",
+        "Und bei fremdem Wasser ein Darmgel. Zack, fertig."
+      ]
+    },
+    {
+      "dur": 10,
+      "kicker": "Das Fazit",
+      "title": "Satt ist nicht *versorgt*.",
+      "sub": "Der ganze Artikel mit Faustformeln, Beutetier-Tabelle und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Die zweieinhalb Jahre nur Fleisch sieht man dem Hund irgendwann an. Die zehn Minuten fürs Gerüst auch. Nur anders.",
+      "captions": [
+        "Die zweieinhalb Jahre nur Fleisch sieht man dem Hund irgendwann an.",
+        "Die zehn Minuten fürs Gerüst auch. Nur anders."
+      ]
+    }
+  ]
+}

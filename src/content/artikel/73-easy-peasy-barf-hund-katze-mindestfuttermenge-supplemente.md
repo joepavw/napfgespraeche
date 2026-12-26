@@ -9,6 +9,8 @@ topics: ["BARF", "Fütterungspraxis", "Nahrungsergänzung"]
 species: ["Hund", "Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 9
+video:
+  duration: 178
 takeaways:
   - "Hausgemacht heißt nicht vollwertig: In der UC-Davis-Auswertung von 200 Hunde-Rezepten fehlte bei 95 % mindestens ein Nährstoff, nur 5 Rezepte erfüllten die NRC-Werte komplett – alle von Tierärzten. Bei Katzenrezepten (114 geprüft) erfüllte kein einziges alle Vorgaben."
   - "Was fast immer fehlt: Vitamin D3, Calcium (und das Verhältnis zu Phosphor), Jod, Zink, Vitamin E, EPA/DHA, Taurin bei der Katze, Cholin, der B-Komplex. Selbst Rationen mit tierärztlichem Ursprung oder „Menü“ auf der Truhenpackung sind nicht automatisch komplett."
