@@ -1,0 +1,290 @@
+{
+  "episodeLabel": "Wissen aus Folge #74",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Katzen barfen: Warum „Fleisch hinstellen, fertig“ *krank* macht",
+      "sub": "Taurin, Calcium, Vitamin A und D – und das Gerüst für eine Ration, die funktioniert",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Du stellst deiner Katze rohes Fleisch hin und erwartest eine Löwin. Sie leckt einmal drüber und geht. Und selbst wenn sie frisst: Fleisch allein macht eine Katze krank. Drei Minuten dazu, was wirklich in den Napf gehört.",
+      "captions": [
+        "Du stellst deiner Katze rohes Fleisch hin und erwartest eine Löwin.",
+        "Sie leckt einmal drüber und geht.",
+        "Und selbst wenn sie frisst: Fleisch allein macht eine Katze krank.",
+        "Drei Minuten dazu, was wirklich in den Napf gehört."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Keine kleinen Hunde",
+      "title": "Was die Katze *nicht* selbst bilden kann",
+      "visual": {
+        "type": "list",
+        "stagger": 0.55,
+        "items": [
+          "**Taurin** – Herz, Netzhaut, Nerven",
+          "**Arginin** – entgiftet das Ammoniak aus viel Fleisch",
+          "**Arachidonsäure** – Hormone, Haut, Immunsystem",
+          "**Vitamin A** nur aus tierischer Quelle, **Vitamin D** nicht über die Haut",
+          "**Niacin** in fertiger Form, dazu viel **Protein** für die ständige Gluconeogenese"
+        ]
+      },
+      "vo": "Katzen sind keine kleinen Hunde. Ihre Liste essenzieller Nährstoffe ist länger. Taurin für Herz, Netzhaut und Nerven. Arginin, um das Ammoniak aus viel Fleisch zu entgiften. Arachidonsäure. Vitamin A nur aus tierischer Quelle. Vitamin D, das sie nicht über die Haut bildet, auch die Nacktkatze nicht. Niacin in fertiger Form. Und viel Protein, weil sie ständig Glucose aus Aminosäuren herstellt.",
+      "captions": [
+        "Katzen sind keine kleinen Hunde. Ihre Liste essenzieller Nährstoffe ist länger.",
+        "Taurin für Herz, Netzhaut und Nerven. Arginin, um das Ammoniak aus viel Fleisch zu entgiften.",
+        "Arachidonsäure. Vitamin A nur aus tierischer Quelle.",
+        "Vitamin D, das sie nicht über die Haut bildet, auch die Nacktkatze nicht.",
+        "Niacin in fertiger Form. Und viel Protein, weil sie ständig Glucose aus Aminosäuren herstellt."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Nach Gefühl fehlt immer etwas",
+      "title": "*Kein einziges* Rezept war komplett",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "0 von 114",
+            "label": "Katzenrezepte aus Büchern und Internet erfüllten alle Bedarfsempfehlungen (JAVMA 2019)",
+            "tone": "hot"
+          },
+          {
+            "value": "1975",
+            "label": "Taurinmangel entdeckt – Katzen mit getreidereichem Dosenfutter erblindeten",
+            "tone": "warm"
+          },
+          {
+            "value": "1,1–1,4:1",
+            "label": "Calcium zu Phosphor – etwas mehr Calcium als Phosphor",
+            "tone": "good"
+          }
+        ]
+      },
+      "vo": "Wer nach Gefühl barft, dem fehlt immer etwas. Von 114 Katzenrezepten aus Büchern und Internet erfüllte kein einziges alle Bedarfsempfehlungen. Die größten Fallen: Einseitigkeit, nur Hühnerbrust macht krank. Taurinmangel, entdeckt, als Katzen mit getreidereichem Dosenfutter erblindeten. Und Calcium. Fleisch bringt viel Phosphor und kaum Calcium. Ohne Knochen oder Eierschale holt sich die Katze das Calcium aus den eigenen Knochen.",
+      "captions": [
+        "Wer nach Gefühl barft, dem fehlt immer etwas.",
+        "Von 114 Katzenrezepten aus Büchern und Internet erfüllte kein einziges alle Empfehlungen.",
+        "Die größten Fallen: Einseitigkeit, nur Hühnerbrust macht krank.",
+        "Taurinmangel – entdeckt, als Katzen mit getreidereichem Dosenfutter erblindeten.",
+        "Und Calcium. Fleisch bringt viel Phosphor und kaum Calcium.",
+        "Ohne Knochen oder Eierschale holt sich die Katze das Calcium aus den eigenen Knochen."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Praktisch",
+      "title": "So kommt das *Calcium* in den Napf",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "",
+          "Eierschale",
+          "Rohe fleischige Knochen"
+        ],
+        "rows": [
+          [
+            "Menge",
+            "etwa 2 g auf 200 g Fleisch",
+            "rund 10 % am tierischen Anteil"
+          ],
+          [
+            "Form",
+            "fein gemahlen",
+            "immer roh – gegart splittern sie"
+          ],
+          [
+            "Für wen",
+            "Katzen, die keine Knochen fressen",
+            "Katzen, die sicher knabbern"
+          ],
+          [
+            "Vorsicht",
+            "nicht nach Gefühl, abwiegen",
+            "nichts unters Sofa tragen lassen"
+          ]
+        ]
+      },
+      "vo": "Calcium zu Phosphor sollte bei 1,1 bis 1,4 zu 1 liegen. Praktisch: etwa zwei Gramm fein gemahlene Eierschale auf 200 Gramm Fleisch. Oder rund zehn Prozent rohe fleischige Knochen am tierischen Anteil. Immer roh, nie gegart. Und nur, wenn die Katze sicher knabbert und das Stück nicht unters Sofa trägt.",
+      "captions": [
+        "Calcium zu Phosphor sollte bei 1,1 bis 1,4 zu 1 liegen.",
+        "Praktisch: etwa zwei Gramm fein gemahlene Eierschale auf 200 Gramm Fleisch.",
+        "Oder rund zehn Prozent rohe fleischige Knochen am tierischen Anteil.",
+        "Immer roh, nie gegart.",
+        "Und nur, wenn die Katze sicher knabbert und das Stück nicht unters Sofa trägt."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Truhe oder Dose",
+      "title": "Wenn Dose, dann die *kleine*",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "",
+          "Tiefgekühltes BARF",
+          "BARF aus der Dose"
+        ],
+        "rows": [
+          [
+            "Nährstoffe",
+            "schonend, wenn Kühlkette unter –18 °C",
+            "Autoklav: außen heißer als innen"
+          ],
+          [
+            "Größe",
+            "Portionen selbst einteilen",
+            "200-g-Dose kürzer erhitzt als 400er"
+          ],
+          [
+            "Unterwegs",
+            "Kühlkette kaum zu halten",
+            "die sicherere Wahl"
+          ],
+          [
+            "Prüfen",
+            "Quelle, Auftauen, Hygiene",
+            "„Alleinfuttermittel“ muss draufstehen"
+          ]
+        ]
+      },
+      "vo": "Frisch tiefgekühlt ist nährstoffschonender, wenn die Kühlkette unter minus 18 Grad lag. Die Dose geht durch den Autoklaven, außen heißer als innen. Unterwegs ist sie trotzdem die sicherere Wahl, und dann die kleine: Die 200-Gramm-Dose wird kürzer erhitzt als die 400er. Sabine kennt viele Katzen, die nur die kleine Dose fressen. Es ist die Garzeit.",
+      "captions": [
+        "Frisch tiefgekühlt ist nährstoffschonender, wenn die Kühlkette unter minus 18 Grad lag.",
+        "Die Dose geht durch den Autoklaven, außen heißer als innen.",
+        "Unterwegs ist sie trotzdem die sicherere Wahl – und dann die kleine:",
+        "Die 200-Gramm-Dose wird kürzer erhitzt als die 400er.",
+        "Sabine kennt viele Katzen, die nur die kleine Dose fressen. Es ist die Garzeit."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Wie viel, wie oft, wie warm",
+      "title": "Katzen sind *Snacker*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "40–50<small> kcal</small>",
+            "label": "pro Kilo Katze und Tag – nach Energie rechnen, nicht nach Gramm Fleisch",
+            "tone": "good"
+          },
+          {
+            "value": "10–20",
+            "label": "kleine Mahlzeiten am Tag in freier Wildbahn, auch nachts",
+            "tone": "good"
+          },
+          {
+            "value": "38 °C",
+            "label": "hat ein frisches Beutetier – körperwarmes Futter wird eher angenommen",
+            "tone": "warm"
+          }
+        ]
+      },
+      "vo": "Die Menge richtet sich nach Energie: 40 bis 50 Kilokalorien pro Kilo Katze und Tag. Katzen sind Snacker, zehn bis zwanzig kleine Mahlzeiten. Ein Beutetier hat 38 Grad, also das Futter erwärmen. Neue Sorten langsam einschleichen. Und nie hungern lassen, sonst droht die Leberverfettung. Joes Regel: innerhalb von 24 Stunden muss gefressen worden sein.",
+      "captions": [
+        "Die Menge richtet sich nach Energie: 40 bis 50 Kilokalorien pro Kilo Katze und Tag.",
+        "Katzen sind Snacker, zehn bis zwanzig kleine Mahlzeiten.",
+        "Ein Beutetier hat 38 Grad, also das Futter erwärmen. Neue Sorten langsam einschleichen.",
+        "Und nie hungern lassen, sonst droht die Leberverfettung.",
+        "Joes Regel: innerhalb von 24 Stunden muss gefressen worden sein."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Joes Gerüst",
+      "title": "Was in ein Katzen-BARF-Rezept gehört",
+      "visual": {
+        "type": "table",
+        "stagger": 0.6,
+        "head": [
+          "Baustein",
+          "Wofür"
+        ],
+        "rows": [
+          [
+            "Muskelfleisch",
+            "Basis, Protein"
+          ],
+          [
+            "Herz",
+            "Taurin"
+          ],
+          [
+            "Leber",
+            "Vitamin A"
+          ],
+          [
+            "Knochen oder Eierschale",
+            "Calcium"
+          ],
+          [
+            "Tierisches Fett",
+            "Energie, Arachidonsäure"
+          ],
+          [
+            "Taurin, Omega-3, B-Vitamine",
+            "extra dazu"
+          ]
+        ]
+      },
+      "vo": "Joe hat keinen Rezeptblock dabei, aber ein Gerüst. Muskelfleisch als Basis. Herz für Taurin. Leber für Vitamin A. Knochen oder Eierschale für Calcium. Tierisches Fett, denn zu mager ist ein häufiger Fehler. Dazu Taurin extra, Omega-3 wie Lachsöl, und B-Vitamine. Eine Maus am Tag deckt bei der Freigängerin das Taurin. Zunge vom Metzger auch. Katzenzungen aus Schokolade nicht.",
+      "captions": [
+        "Joe hat keinen Rezeptblock dabei, aber ein Gerüst.",
+        "Muskelfleisch als Basis. Herz für Taurin. Leber für Vitamin A.",
+        "Knochen oder Eierschale für Calcium. Tierisches Fett, denn zu mager ist ein häufiger Fehler.",
+        "Dazu Taurin extra, Omega-3 wie Lachsöl, und B-Vitamine.",
+        "Eine Maus am Tag deckt bei der Freigängerin das Taurin. Zunge vom Metzger auch.",
+        "Katzenzungen aus Schokolade nicht."
+      ]
+    },
+    {
+      "dur": 18,
+      "kicker": "Lieber nicht",
+      "title": "Wann du *nicht* auf eigene Faust barfen solltest",
+      "visual": {
+        "type": "list",
+        "mode": "no",
+        "stagger": 0.6,
+        "items": [
+          "**Kranke oder alte Katzen** – anderer Bedarf, nur mit Begleitung",
+          "**Kleine Kinder oder Immungeschwächte** im Haushalt – Keime, dann lieber durchgaren",
+          "**Keine Lust auf Rechnen und Abwiegen** – dann hochwertiges Nassfutter oder geprüfte Komplettmischung",
+          "**„Reine Fleischdose“** und Thunfisch aus der Dose sind kein Alleinfutter"
+        ]
+      },
+      "vo": "Für wen ist es nichts? Kranke oder alte Katzen nur mit Begleitung. Mit kleinen Kindern oder Immungeschwächten im Haushalt lieber durchgaren. Und wer nicht rechnen und abwiegen will, nimmt hochwertiges Nassfutter oder eine Mischung, auf der Alleinfuttermittel steht. Eine reine Fleischdose ist das nicht. Thunfisch aus der Dose auch nicht.",
+      "captions": [
+        "Für wen ist es nichts? Kranke oder alte Katzen nur mit Begleitung.",
+        "Mit kleinen Kindern oder Immungeschwächten im Haushalt lieber durchgaren.",
+        "Und wer nicht rechnen und abwiegen will, nimmt hochwertiges Nassfutter",
+        "oder eine Mischung, auf der Alleinfuttermittel steht.",
+        "Eine reine Fleischdose ist das nicht. Thunfisch aus der Dose auch nicht."
+      ]
+    },
+    {
+      "dur": 10,
+      "kicker": "Das Fazit",
+      "title": "BARF ist kein Impro-Theater. Es ist *Präzisionsarbeit*.",
+      "sub": "Der ganze Artikel mit Nährstoffliste, Rezeptgerüst und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Barfen funktioniert bei der Katze. Aber es ist Mathematik, nicht Kochkunst. Katze bleibt Katze. Sie braucht spezielle Nährstoffe, und die müssen wir liefern.",
+      "captions": [
+        "Barfen funktioniert bei der Katze. Aber es ist Mathematik, nicht Kochkunst.",
+        "Katze bleibt Katze. Sie braucht spezielle Nährstoffe, und die müssen wir liefern."
+      ]
+    }
+  ]
+}

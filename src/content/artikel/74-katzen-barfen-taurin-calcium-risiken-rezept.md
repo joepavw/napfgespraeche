@@ -9,6 +9,8 @@ topics: ["BARF", "Katze", "Calcium & Mineralstoffe"]
 species: ["Katze"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 9
+video:
+  duration: 178
 takeaways:
   - "Katzen sind hochspezialisierte Carnivoren mit eigenen essenziellen Nährstoffen: Taurin (Herz, Netzhaut, Nerven), Arginin (Ammoniak-Entgiftung), Arachidonsäure, Vitamin A nur aus tierischer Quelle, Vitamin D ohne Hautsynthese, Niacin in fertiger Form, dazu ein hoher Proteinbedarf für die ständige Gluconeogenese."
   - "Die größten Stolperfallen: Einseitigkeit (nur Hühnerbrust), fehlendes Calcium (Fleisch hat viel Phosphor, ohne Knochen oder Eierschale entkalkt das Skelett), Taurinmangel, zu magere Fütterung und Hygiene."
