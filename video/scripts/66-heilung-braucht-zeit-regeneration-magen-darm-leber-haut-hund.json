@@ -1,0 +1,259 @@
+{
+  "episodeLabel": "Wissen aus Folge #66",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Heilung ist kein *Notfallknopf*",
+      "sub": "Wie lange Magen, Darm, Leber und Haut beim Hund wirklich brauchen",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Drei Tage Futterumstellung, und es ist nicht besser. Also war das Futter falsch? Nein. So arbeitet kein Körper. Joe und Sabine gehen Organ für Organ durch, wie lange Heilung wirklich dauert.",
+      "captions": [
+        "Drei Tage Futterumstellung, und es ist nicht besser. Also war das Futter falsch?",
+        "Nein. So arbeitet kein Körper.",
+        "Joe und Sabine gehen Organ für Organ durch, wie lange Heilung wirklich dauert."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Die Ausgangslage",
+      "title": "Was Jahre brauchte, geht nicht in Tagen weg",
+      "visual": {
+        "type": "quote",
+        "text": "Eine chronische Gastritis entsteht nicht über Nacht. Oft hat sie *drei, vier Jahre* vorher angefangen."
+      },
+      "vo": "Wenn ein Hund zu Joe und Sabine kommt, hat er meist eine lange Geschichte hinter sich. Mehrere Tierärzte, Cortison, drei Futtersorten. Eine chronische Gastritis entsteht nicht über Nacht. Oft hat sie drei, vier Jahre vorher angefangen. Und genauso lange kann es dauern, bis Ruhe einkehrt. Keine Magie, nur Biologie.",
+      "captions": [
+        "Wenn ein Hund zu Joe und Sabine kommt, hat er meist eine lange Geschichte hinter sich.",
+        "Mehrere Tierärzte, Cortison, drei Futtersorten.",
+        "Eine chronische Gastritis entsteht nicht über Nacht.",
+        "Oft hat sie drei, vier Jahre vorher angefangen.",
+        "Und genauso lange kann es dauern, bis Ruhe einkehrt. Keine Magie, nur Biologie."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Der Magen",
+      "title": "Kein dummer Sack, sondern eine *Hormonfabrik*",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "items": [
+          "**Gastrin** – lässt Säure produzieren, zu viel fördert Gastritis",
+          "**Ghrelin** – das Hungerhormon, stark stressabhängig",
+          "**Somatostatin** – bremst Gastrin und Säure",
+          "**Histamin** – kurbelt Säure an, darum wirken H2-Blocker",
+          "**Serotonin, Motilin, GLP-1** – Stimmung, Bewegung, Sättigung"
+        ]
+      },
+      "vo": "Der Magen zuerst. Gereizt durch Cortison oder Schmerzmittel braucht er acht Wochen und länger. Und er ist keine Tüte, sondern eine Hormonfabrik. Gastrin lässt Säure produzieren. Ghrelin, das Hungerhormon, bleibt bei Dauerstress hoch. Somatostatin bremst, Histamin kurbelt an, Serotonin wirkt bis ins Verhalten. Jeder Futterwechsel stört diese Prozesse, während sie sich einpendeln.",
+      "captions": [
+        "Der Magen zuerst. Gereizt durch Cortison oder Schmerzmittel braucht er acht Wochen und länger.",
+        "Und er ist keine Tüte, sondern eine Hormonfabrik.",
+        "Gastrin lässt Säure produzieren. Ghrelin, das Hungerhormon, bleibt bei Dauerstress hoch.",
+        "Somatostatin bremst, Histamin kurbelt an, Serotonin wirkt bis ins Verhalten.",
+        "Jeder Futterwechsel stört diese Prozesse, während sie sich einpendeln."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Organ für Organ",
+      "title": "Realistische Zeiten aus der Praxis",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Organ",
+          "Regeneration",
+          "Voraussetzung"
+        ],
+        "rows": [
+          [
+            "Magen",
+            "8 Wochen und länger",
+            "Schonkost, kein neuer Reiz"
+          ],
+          [
+            "Galle",
+            "4–8 Wochen",
+            "10–15 % Fett, nicht darunter"
+          ],
+          [
+            "Leber",
+            "8–12 Wochen, chronisch 6 Monate+",
+            "Entlastung von Medikamenten"
+          ],
+          [
+            "Darm",
+            "3–6 Monate",
+            "Probiotika, Präbiotika, Konsequenz"
+          ],
+          [
+            "Haut",
+            "3–6 Monate bis über 1 Jahr",
+            "Darm parallel aufbauen"
+          ],
+          [
+            "Niere",
+            "regeneriert nicht",
+            "viel trinken, Phosphat senken"
+          ]
+        ]
+      },
+      "vo": "Die Zahlen aus der Beratung: Magen acht Wochen und länger. Galle vier bis acht Wochen, und nicht unter zehn Prozent Fett, sonst kommen die fettlöslichen Vitamine nicht an. Leber acht bis zwölf Wochen, chronisch ein halbes Jahr und mehr, sie kann das, wenn man sie entlastet. Darm drei bis sechs Monate. Haut bis über ein Jahr. Und die Niere regeneriert gar nicht. Was weg ist, ist weg.",
+      "captions": [
+        "Die Zahlen aus der Beratung: Magen acht Wochen und länger.",
+        "Galle vier bis acht Wochen, und nicht unter zehn Prozent Fett,",
+        "sonst kommen die fettlöslichen Vitamine nicht an.",
+        "Leber acht bis zwölf Wochen, chronisch ein halbes Jahr und mehr, wenn man sie entlastet.",
+        "Darm drei bis sechs Monate. Haut bis über ein Jahr.",
+        "Und die Niere regeneriert gar nicht. Was weg ist, ist weg."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Die Haut",
+      "title": "Apoquel schaltet das *Symptom* aus, nicht die Ursache",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "h": "Juckreiz unterdrücken",
+          "items": [
+            "Apoquel, Atopica, Cytopoint",
+            "Kratzen hört auf",
+            "Hautmikrobiom bleibt gestört"
+          ]
+        },
+        "right": {
+          "h": "Von innen aufräumen",
+          "items": [
+            "Darm sanieren, Zucker und Stärke raus",
+            "Hanföl, Omega-3, Zink, Biotin",
+            "Medikament begleitet ausschleichen"
+          ]
+        }
+      },
+      "vo": "Bei der Haut sitzt fast immer ein Darm dahinter, der Toxine durchlässt. Hefen siedeln sich an, der Hund kratzt, leckt, es wird schlimmer. Der Tierarzt schaltet den Juckreiz aus: Apoquel, Atopica, Cytopoint. Verständlich. Aber das Hautmikrobiom wird dabei nicht korrigiert. Deshalb von innen arbeiten: Darm sanieren, Hanföl äußerlich, Omega-3, Zink, Biotin. Und das Medikament nur begleitet über Wochen ausschleichen, mit dem Tierarzt.",
+      "captions": [
+        "Bei der Haut sitzt fast immer ein Darm dahinter, der Toxine durchlässt.",
+        "Hefen siedeln sich an, der Hund kratzt, leckt, es wird schlimmer.",
+        "Der Tierarzt schaltet den Juckreiz aus: Apoquel, Atopica, Cytopoint. Verständlich.",
+        "Aber das Hautmikrobiom wird dabei nicht korrigiert.",
+        "Deshalb von innen arbeiten: Darm sanieren, Hanföl äußerlich, Omega-3, Zink, Biotin.",
+        "Und das Medikament nur begleitet über Wochen ausschleichen, mit dem Tierarzt."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Drei Phasen",
+      "title": "So lange dauert eine Haut",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.9,
+        "items": [
+          {
+            "t": "Akut",
+            "p": "0–6 Wochen: Ernährung umstellen, Waschlotion, Hanföl auf die Stellen, Ausschleichen beginnen."
+          },
+          {
+            "t": "Aufbau",
+            "p": "2–6 Monate: Hautbarriere mit Omega-3 und -6, Zink, B-Vitaminen, Biotin. Darm parallel."
+          },
+          {
+            "t": "Stabilisierung",
+            "p": "6–12 Monate, manchmal 14: verträgliches Futter, Leber und Niere entlasten, Rückfälle kontrollieren."
+          }
+        ]
+      },
+      "vo": "Drei Phasen. Akut, die ersten sechs Wochen: Ernährung umstellen, antimykotische Waschlotion, Hanföl auf die Stellen. Aufbau, zwei bis sechs Monate: Hautbarriere mit Fettsäuren, Zink, B-Vitaminen und Biotin, parallel der Darm. Stabilisierung, sechs bis zwölf Monate: zurück zu verträglichem Futter, Leber und Niere entlasten. Das Ziel ist eine Haut, die nicht mehr sofort kippt.",
+      "captions": [
+        "Drei Phasen. Akut, die ersten sechs Wochen:",
+        "Ernährung umstellen, antimykotische Waschlotion, Hanföl auf die Stellen.",
+        "Aufbau, zwei bis sechs Monate: Hautbarriere mit Fettsäuren, Zink, B-Vitaminen und Biotin.",
+        "Stabilisierung, sechs bis zwölf Monate:",
+        "zurück zu verträglichem Futter, Leber und Niere entlasten.",
+        "Das Ziel ist eine Haut, die nicht mehr sofort kippt."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Erstverschlimmerung",
+      "title": "Warum es manchmal erst *schlechter* wird",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "Toxine",
+            "label": "Zellwandreste absterbender Keime reizen das Immunsystem",
+            "tone": "hot"
+          },
+          {
+            "value": "1–2 Wo.",
+            "label": "typisches Fenster nach Start von Probiotika oder Diät",
+            "tone": "neutral"
+          },
+          {
+            "value": "langsam",
+            "label": "einschleichen, viel trinken, Leber stützen",
+            "tone": "good"
+          }
+        ]
+      },
+      "vo": "Und dann kommen die Anrufe: Es wird immer schlimmer. Oft kurz nach dem Start mit Probiotika oder Ausschlussdiät. Absterbende Keime setzen Endotoxine frei, die reizen das Immunsystem, belasten die Leber, machen Juckreiz, Durchfall, Unruhe. Das ist keine gescheiterte Therapie. Langsam einschleichen, viel trinken lassen, Leber stützen. Nicht beim ersten Rückschlag alles umwerfen.",
+      "captions": [
+        "Und dann kommen die Anrufe: Es wird immer schlimmer.",
+        "Oft kurz nach dem Start mit Probiotika oder Ausschlussdiät.",
+        "Absterbende Keime setzen Endotoxine frei, die reizen das Immunsystem, belasten die Leber,",
+        "machen Juckreiz, Durchfall, Unruhe. Das ist keine gescheiterte Therapie.",
+        "Langsam einschleichen, viel trinken lassen, Leber stützen.",
+        "Nicht beim ersten Rückschlag alles umwerfen."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Jungtiere",
+      "title": "Wo die meisten Geschichten anfangen",
+      "visual": {
+        "type": "check",
+        "stagger": 0.5,
+        "yes": [
+          0,
+          1,
+          2
+        ],
+        "items": [
+          "Gastritis beginnt oft vor dem 8. Monat",
+          "Leber und Niere erst mit 10–12 Monaten voll fit",
+          "Jedes Pülverchen mehr überfordert zusätzlich"
+        ]
+      },
+      "vo": "Die meisten dieser Geschichten beginnen im Jungtieralter. Leber und Niere sind erst mit zehn bis zwölf Monaten voll leistungsfähig. Jedes gut gemeinte Pülverchen mehr überfordert ein junges Immunsystem zusätzlich.",
+      "captions": [
+        "Die meisten dieser Geschichten beginnen im Jungtieralter.",
+        "Leber und Niere sind erst mit zehn bis zwölf Monaten voll leistungsfähig.",
+        "Jedes gut gemeinte Pülverchen mehr überfordert ein junges Immunsystem zusätzlich."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Napfgespräche",
+      "title": "Wir heilen nicht. Wir *begleiten*.",
+      "sub": "Der ganze Artikel mit allen Regenerationszeiten und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Sabine sagt: Ich kann deinem Hund den Weg zeigen, aber laufen muss er selbst. Nicht die Produkte heilen. Der Körper heilt sich, wenn die Belastung wegfällt und er Zeit bekommt.",
+      "captions": [
+        "Sabine sagt: Ich kann deinem Hund den Weg zeigen, aber laufen muss er selbst.",
+        "Nicht die Produkte heilen.",
+        "Der Körper heilt sich, wenn die Belastung wegfällt und er Zeit bekommt."
+      ]
+    }
+  ]
+}

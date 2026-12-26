@@ -9,6 +9,8 @@ topics: ["Darm & Mikrobiom", "Haut & Fell", "Senior & Krankheit", "Stress & Verh
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 9
+video:
+  duration: 180
 takeaways:
   - "Eine chronische Gastritis, eine Dysbiose oder eine Hefehaut entstehen über Monate bis Jahre. Sie verschwinden nicht in drei Tagen, egal wie gut das neue Futter ist."
   - "Realistische Zeiträume aus Joes und Sabines Praxis: Magen 8 Wochen und länger, Galle 4–8 Wochen, Leber 8–12 Wochen (chronisch 6 Monate+), Darm 3–6 Monate, Haut 3–6 Monate bis über ein Jahr. Die Niere regeneriert nicht, sie lässt sich nur entlasten."
