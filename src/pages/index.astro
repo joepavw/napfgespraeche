@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import HeroTour from '../components/HeroTour.astro';
 import { site } from '../content/site';
 import { fetchLatestEpisode } from '../lib/podigee';
+import PodigeePlayer from '../components/PodigeePlayer.astro';
 import { people, podcastSeries, faqSchema } from '../content/people';
 
 const { steps, sources, faqs } = site;
@@ -56,7 +57,7 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
         <a href="/folgen/">Weitere Folgen und Wissen →</a>
         <div class="player">
           {playerSrc ? (
-            <iframe title={`Podigee Player – Folge #${episode.number}`} src={playerSrc} allow="autoplay; encrypted-media" loading="lazy"></iframe>
+            <PodigeePlayer src={playerSrc} title={`Folge #${episode.number}`} />
           ) : (
             <div class="player__placeholder">
               <strong>Podigee Player</strong>
@@ -180,14 +181,14 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
   <section class="section section--line">
     <div class="hosts">
       <div class="host">
-        <div class="plate host__image"><picture><source srcset="/images/joe-rahn.webp" type="image/webp" /><img src="/images/joe-rahn.jpg" alt="Porträt Joe Rahn" loading="lazy" width="1000" height="1000" /></picture></div>
+        <div class="plate host__image"><picture><source type="image/avif" srcset="/images/joe-rahn-400.avif 400w, /images/joe-rahn-800.avif 800w" sizes="(max-width: 700px) 70vw, 360px" /><source type="image/webp" srcset="/images/joe-rahn-400.webp 400w, /images/joe-rahn-800.webp 800w" sizes="(max-width: 700px) 70vw, 360px" /><img src="/images/joe-rahn-800.webp" srcset="/images/joe-rahn-400.webp 400w, /images/joe-rahn-800.webp 800w" sizes="(max-width: 700px) 70vw, 360px" alt="Porträt Joe Rahn" loading="lazy" width="800" height="800" decoding="async" /></picture></div>
         <h3>Joe Rahn</h3>
         <div class="host__role">Host · Diätetiker, Ernährungsberater, Tierpsychologe</div>
         <p lang="de">Verbindet fundiertes Wissen über Ernährung mit einem genauen Blick auf Verdauung, Gesundheit und Verhalten – und hinterfragt Werbeversprechen und Futtermythen. Ausgebildet in Tierpsychologie, Diätetik und Tierernährungsberatung, weitergebildet in Mikrobiomforschung, Entgiftungstherapie und Allergiediagnostik. Als Berater begleitet er Hunde und Katzen mit Darm-, Haut- und Stoffwechselproblemen, als Dozent und investigativer Journalist bringt er Forschung in den Alltag – in Kooperation mit Fachverbänden wie ZZF, WZF und VDT.</p>
         <p class="host__quote">„Wer das Futter versteht, versteht den Hund.“</p>
       </div>
       <div class="host">
-        <div class="plate host__image"><picture><source srcset="/images/sabine.webp" type="image/webp" /><img src="/images/sabine.jpg" alt="Porträt Sabine Thöne-Groß" loading="lazy" width="1000" height="1000" /></picture></div>
+        <div class="plate host__image"><picture><source type="image/avif" srcset="/images/sabine-400.avif 400w, /images/sabine-800.avif 800w" sizes="(max-width: 700px) 70vw, 360px" /><source type="image/webp" srcset="/images/sabine-400.webp 400w, /images/sabine-800.webp 800w" sizes="(max-width: 700px) 70vw, 360px" /><img src="/images/sabine-800.webp" srcset="/images/sabine-400.webp 400w, /images/sabine-800.webp 800w" sizes="(max-width: 700px) 70vw, 360px" alt="Porträt Sabine Thöne-Groß" loading="lazy" width="800" height="800" decoding="async" /></picture></div>
         <h3>Sabine Thöne-Groß</h3>
         <div class="host__role">Co-Host · Ernährungsberaterin BARF</div>
         <p lang="de">Bringt die Fragen in die Sendung, die Tierhalter im Alltag beschäftigen – und hakt nach, bis es verständlich ist. Sie ist der Profi für BARF und selbst zusammengestellte Rationen, bekannt auch als Trainerin und Beraterin im Zoofachhandel.</p>
@@ -307,8 +308,8 @@ const schema = [podcastSeries, people.joe, people.sabine, faqSchema(faqs),
   .episode__teaser { font-style: italic; line-height: 1.55; }
   .episode__link { color: inherit; text-decoration: none; }
   .episode__link:hover { color: var(--color-accent-700); }
-  .player { margin-top: var(--space-2); border: 1px solid var(--color-divider); border-radius: var(--radius-lg); overflow: hidden; background: #fff; }
-  .player iframe { width: 100%; height: 180px; border: 0; display: block; }
+  .player { margin-top: var(--space-2); }
+  .player :global(.pp) { --pp-h: 180px; } .player :global(iframe) { background: #fff; }
   .player__placeholder {
     height: 180px; display: flex; flex-direction: column; align-items: center; justify-content: center;
     gap: var(--space-2); color: #3a383d; font-size: 14px; text-align: center; padding: var(--space-4);

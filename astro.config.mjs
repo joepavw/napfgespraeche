@@ -7,5 +7,6 @@ export default defineConfig({
   site: 'https://napfgespraeche.de',
   integrations: [preact(), sitemap({ filter: (page) => !/\/(community|impressum|datenschutz|app)\/?$/.test(page) })],
   output: 'static',
+  build: { inlineStylesheets: 'always' },
   redirects: { '/blog': '/folgen/' },
 });

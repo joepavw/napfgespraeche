@@ -13,12 +13,12 @@ const schema = [{ '@type': 'AboutPage', name: 'Über uns – Napfgespräche', ma
   </div>
 
   <div class="plate about__studio">
-    <picture><source srcset="/images/hero.webp" type="image/webp" /><img src="/images/hero.jpg" alt="Joe Rahn und Sabine Thöne-Groß im Studio der Napfgespräche" loading="eager" /></picture>
+    <picture><source type="image/avif" srcset="/images/hero-480.avif 480w, /images/hero-800.avif 800w, /images/hero-1200.avif 1200w" sizes="(max-width: 900px) 100vw, 1100px" /><source type="image/webp" srcset="/images/hero-480.webp 480w, /images/hero-800.webp 800w, /images/hero-1200.webp 1200w" sizes="(max-width: 900px) 100vw, 1100px" /><img src="/images/hero-1200.webp" srcset="/images/hero-480.webp 480w, /images/hero-800.webp 800w, /images/hero-1200.webp 1200w" sizes="(max-width: 900px) 100vw, 1100px" alt="Joe Rahn und Sabine Thöne-Groß im Studio der Napfgespräche" loading="eager" width="1200" height="1200" fetchpriority="high" /></picture>
   </div>
 
   <!-- Joe -->
   <article class="person">
-    <div class="plate person__image"><picture><source srcset="/images/joe-rahn.webp" type="image/webp" /><img src="/images/joe-rahn.jpg" alt="Porträt Joe Rahn" loading="lazy" width="1000" height="1000" /></picture></div>
+    <div class="plate person__image"><picture><source type="image/avif" srcset="/images/joe-rahn-400.avif 400w, /images/joe-rahn-800.avif 800w" sizes="(max-width: 700px) 70vw, 360px" /><source type="image/webp" srcset="/images/joe-rahn-400.webp 400w, /images/joe-rahn-800.webp 800w" sizes="(max-width: 700px) 70vw, 360px" /><img src="/images/joe-rahn-800.webp" alt="Porträt Joe Rahn" loading="lazy" width="800" height="800" decoding="async" /></picture></div>
     <div class="person__text" lang="de">
       <div class="kicker">Host · Wissensvermittlung</div>
       <h2>Joe Rahn</h2>
@@ -32,7 +32,7 @@ const schema = [{ '@type': 'AboutPage', name: 'Über uns – Napfgespräche', ma
 
   <!-- Sabine -->
   <article class="person person--flip">
-    <div class="plate person__image"><picture><source srcset="/images/sabine.webp" type="image/webp" /><img src="/images/sabine.jpg" alt="Porträt Sabine Thöne-Groß" loading="lazy" width="1000" height="1000" /></picture></div>
+    <div class="plate person__image"><picture><source type="image/avif" srcset="/images/sabine-400.avif 400w, /images/sabine-800.avif 800w" sizes="(max-width: 700px) 70vw, 360px" /><source type="image/webp" srcset="/images/sabine-400.webp 400w, /images/sabine-800.webp 800w" sizes="(max-width: 700px) 70vw, 360px" /><img src="/images/sabine-800.webp" alt="Porträt Sabine Thöne-Groß" loading="lazy" width="800" height="800" decoding="async" /></picture></div>
     <div class="person__text" lang="de">
       <div class="kicker">Co-Host · Die Stimme der Tierhalter</div>
       <h2>Sabine Thöne-Groß</h2>

@@ -1,0 +1,36 @@
+---
+/** Podigee-Player als Fassade: lädt das iframe (und dessen Fonts/CSS) erst nach Klick. */
+interface Props { src: string; title: string; cover?: string; height?: number }
+const { src, title, cover, height = 160 } = Astro.props;
+---
+<div class="pp" data-src={src} data-title={title} style={`--pp-h:${height}px`}>
+  <button type="button" class="pp__btn" aria-label={`${title} abspielen`}>
+    {cover && <img src={cover} alt="" width="96" height="96" loading="lazy" decoding="async" />}
+    <span class="pp__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+    <span class="pp__text"><strong>Folge abspielen</strong><small>Podigee-Player wird erst beim Klick geladen – keine Daten vorher.</small></span>
+  </button>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('.pp').forEach((box) => {
+    box.querySelector('.pp__btn')?.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = box.dataset.src! + (box.dataset.src!.includes('?') ? '&' : '?') + 'autoplay=1';
+      f.title = 'Podigee Player – ' + box.dataset.title;
+      f.allow = 'autoplay; encrypted-media';
+      f.setAttribute('loading', 'eager');
+      box.replaceChildren(f);
+      box.classList.add('pp--on');
+    }, { once: true });
+  });
+</script>
+<style is:global>
+  .pp { min-height: var(--pp-h); }
+  .pp iframe { width: 100%; height: var(--pp-h); border: 0; border-radius: var(--radius-md); background: var(--color-surface); display: block; }
+  .pp__btn { width: 100%; min-height: var(--pp-h); display: flex; align-items: center; gap: 16px; padding: 16px 18px; border: 1px solid var(--color-divider); border-radius: var(--radius-md); background: var(--color-surface); color: var(--color-text); cursor: pointer; text-align: left; font: inherit; }
+  .pp__btn:hover { border-color: var(--color-accent); }
+  .pp__btn img { width: 72px; height: 72px; border-radius: 8px; object-fit: cover; flex: none; }
+  .pp__play { width: 52px; height: 52px; border-radius: 50%; background: var(--color-accent); color: #171f27; display: grid; place-items: center; flex: none; }
+  .pp__text { display: flex; flex-direction: column; gap: 4px; }
+  .pp__text strong { font-family: var(--font-heading); font-size: 17px; }
+  .pp__text small { color: var(--color-neutral-700); font-size: 13px; line-height: 1.4; }
+</style>

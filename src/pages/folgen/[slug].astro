@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import PodigeePlayer from '../../components/PodigeePlayer.astro';
 import Base from '../../layouts/Base.astro';
 import CommunityInvite from '../../components/CommunityInvite.astro';
 import { fetchEpisodes, type Episode } from '../../lib/podigee';
@@ -47,7 +48,7 @@ const schema: Record<string, unknown>[] = [
     </header>
 
     <div class="ep__player" id="player">
-      {e.playerSrc ? <iframe title={`Podigee Player – ${title}`} src={e.playerSrc} allow="autoplay; encrypted-media" loading="lazy"></iframe> : <a href={e.link} rel="noopener">Bei Podigee hören</a>}
+      {e.playerSrc ? <PodigeePlayer src={e.playerSrc} title={title} /> : <a href={e.link} rel="noopener">Bei Podigee hören</a>}
       <p class="ep__links">Auch bei <a href={e.link} rel="noopener">Podigee</a>{e.audioUrl && <> · <a href={e.audioUrl} rel="noopener">MP3</a></>} · <a href="https://napfgespraeche.podigee.io/feed/mp3" rel="noopener">RSS</a></p>
     </div>
 
