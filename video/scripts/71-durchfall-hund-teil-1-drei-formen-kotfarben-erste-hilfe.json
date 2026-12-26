@@ -1,0 +1,272 @@
+{
+  "episodeLabel": "Wissen aus Folge #71",
+  "posterAt": 3,
+  "scenes": [
+    {
+      "dur": 14,
+      "kicker": "Napfgespräche · Erklärvideo",
+      "title": "Durchfall beim Hund: Was du in den ersten *24 Stunden* tust",
+      "sub": "Drei Formen, fünf Kotfarben, ein Plan für den ersten Tag",
+      "visual": {
+        "type": "title",
+        "hosts": true
+      },
+      "vo": "Halb sechs, der Hund kratzt an der Tür. Und was draußen liegt, ist flüssig. Vielleicht mit Schleim, vielleicht mit etwas Blut. Wie schlimm ist das, und was tust du jetzt? Drei Minuten für den ersten Tag.",
+      "captions": [
+        "Halb sechs, der Hund kratzt an der Tür. Und was draußen liegt, ist flüssig.",
+        "Vielleicht mit Schleim, vielleicht mit etwas Blut.",
+        "Wie schlimm ist das, und was tust du jetzt? Drei Minuten für den ersten Tag."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Drei Formen",
+      "title": "Durchfall ist ein *Symptom*, keine Krankheit",
+      "visual": {
+        "type": "flow",
+        "stagger": 0.9,
+        "items": [
+          {
+            "t": "Osmotisch",
+            "p": "Futter zieht Wasser in den Darm. Breiig, viel. Meist harmlos."
+          },
+          {
+            "t": "Sekretorisch",
+            "p": "Die Schleimhaut produziert selbst Flüssigkeit. Wässrig, große Mengen, oft Infektion."
+          },
+          {
+            "t": "Exsudativ",
+            "p": "Die Darmwand ist geschädigt. Schleim, Blut, übler Geruch."
+          }
+        ]
+      },
+      "vo": "Durchfall ist keine Krankheit, sondern ein Zeichen, dass im Darm etwas aus dem Gleichgewicht ist. Joe unterscheidet drei Formen. Osmotisch: Futterbestandteile ziehen Wasser in den Darm, der Kot wird breiig und voluminös. Sekretorisch: Die Schleimhaut produziert selbst Flüssigkeit, meist durch Viren, Bakterien oder Parasiten. Exsudativ: Die Darmwand ist so geschädigt, dass Schleim und Blut austreten.",
+      "captions": [
+        "Durchfall ist keine Krankheit, sondern ein Zeichen,",
+        "dass im Darm etwas aus dem Gleichgewicht ist. Joe unterscheidet drei Formen.",
+        "Osmotisch: Futterbestandteile ziehen Wasser in den Darm, der Kot wird breiig und voluminös.",
+        "Sekretorisch: Die Schleimhaut produziert selbst Flüssigkeit,",
+        "meist durch Viren, Bakterien oder Parasiten.",
+        "Exsudativ: Die Darmwand ist so geschädigt, dass Schleim und Blut austreten."
+      ]
+    },
+    {
+      "dur": 24,
+      "kicker": "Die Auslöser",
+      "title": "Was dahinterstecken kann",
+      "visual": {
+        "type": "list",
+        "stagger": 0.7,
+        "items": [
+          "**Infektionen** – Parvovirose, Salmonellen, Giardien",
+          "**Fütterungsfehler** – zu schneller Wechsel, verdorbenes Futter",
+          "**Enzyme im Tiefschlaf** – nach Umstellung fehlt die Amylase",
+          "**Stress** – Umzug, Tierarzt, neues Tier im Haus",
+          "**Erkrankungen** – Bauchspeicheldrüse, Leber, Galle, SIBO, IBD"
+        ]
+      },
+      "vo": "Dahinter stecken Infektionen wie Parvovirose, Salmonellen oder Giardien. Fütterungsfehler: zu schneller Wechsel, verdorbenes Futter. Und ein Mechanismus, den kaum jemand kennt: Wer plötzlich auf Trockenfutter umstellt, trifft eine Bauchspeicheldrüse, die ihre Amylase heruntergefahren hat. Bis sie wieder hochfährt, gibt es Durchfall. Dazu Stress und Erkrankungen von Bauchspeicheldrüse, Leber und Galle bis zur IBD.",
+      "captions": [
+        "Dahinter stecken Infektionen wie Parvovirose, Salmonellen oder Giardien.",
+        "Fütterungsfehler: zu schneller Wechsel, verdorbenes Futter.",
+        "Und ein Mechanismus, den kaum jemand kennt: Wer plötzlich auf Trockenfutter umstellt,",
+        "trifft eine Bauchspeicheldrüse, die ihre Amylase heruntergefahren hat.",
+        "Bis sie wieder hochfährt, gibt es Durchfall.",
+        "Dazu Stress und Erkrankungen von Bauchspeicheldrüse, Leber und Galle bis zur IBD."
+      ]
+    },
+    {
+      "dur": 26,
+      "kicker": "Kotkunde",
+      "title": "Fünf Farben, die du kennen solltest",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Farbe",
+          "Meist dahinter",
+          "Was tun"
+        ],
+        "rows": [
+          [
+            "Rot, hell",
+            "frisches Blut aus dem Dickdarm",
+            "abklären, meist gut behandelbar"
+          ],
+          [
+            "Grün",
+            "Gras, Übelkeit, selten Galle",
+            "beobachten"
+          ],
+          [
+            "Grau, fettig",
+            "Bauchspeicheldrüse",
+            "zum Tierarzt"
+          ],
+          [
+            "Orange",
+            "Galle oder Leber",
+            "zum Tierarzt"
+          ],
+          [
+            "Schwarz, teerig",
+            "verdautes Blut von weit oben",
+            "Notfall, sofort"
+          ]
+        ]
+      },
+      "vo": "Dann die Farbe. Hellrot ist frisches Blut aus dem Dickdarm: abklären, aber meist gut behandelbar. Grün heißt oft nur Gras, manchmal Galle. Grau und fettig deutet auf die Bauchspeicheldrüse, orange auf Galle oder Leber. Und schwarz, teerig: Das ist verdautes Blut aus Magen oder Dünndarm. Das ist ein Notfall. Und wenn es sauer riecht, war es meist zu viel Stärke auf einmal.",
+      "captions": [
+        "Dann die Farbe. Hellrot ist frisches Blut aus dem Dickdarm:",
+        "abklären, aber meist gut behandelbar.",
+        "Grün heißt oft nur Gras, manchmal Galle.",
+        "Grau und fettig deutet auf die Bauchspeicheldrüse, orange auf Galle oder Leber.",
+        "Und schwarz, teerig: Das ist verdautes Blut aus Magen oder Dünndarm. Das ist ein Notfall.",
+        "Und wenn es sauer riecht, war es meist zu viel Stärke auf einmal."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Der erste Tag",
+      "title": "Futterpause, Wasser, Elektrolyte *ohne Süßstoff*",
+      "visual": {
+        "type": "stats",
+        "items": [
+          {
+            "value": "12–24 h",
+            "label": "Futterpause – nur bei fitten, erwachsenen Hunden",
+            "tone": "good"
+          },
+          {
+            "value": "immer",
+            "label": "Wasser bereitstellen, Dehydrieren geht schnell",
+            "tone": "good"
+          },
+          {
+            "value": "0 Xylit",
+            "label": "Elektrolyte nur für Hunde – Süßstoff ist Gift",
+            "tone": "hot"
+          }
+        ]
+      },
+      "vo": "Ist der Hund fit, munter und weder Welpe noch Senior, gilt: zwölf bis vierundzwanzig Stunden Futterpause. Das gibt dem Darm Ruhe. Wasser steht die ganze Zeit bereit, dazu Elektrolyte für Hunde. Und bitte auf die Zutaten schauen: Elektrolytpulver für Menschen ist oft mit Xylit gesüßt. Xylit lässt beim Hund den Blutzucker einbrechen und kann die Leber zerstören.",
+      "captions": [
+        "Ist der Hund fit, munter und weder Welpe noch Senior, gilt:",
+        "zwölf bis vierundzwanzig Stunden Futterpause. Das gibt dem Darm Ruhe.",
+        "Wasser steht die ganze Zeit bereit, dazu Elektrolyte für Hunde.",
+        "Und bitte auf die Zutaten schauen: Elektrolytpulver für Menschen ist oft mit Xylit gesüßt.",
+        "Xylit lässt beim Hund den Blutzucker einbrechen und kann die Leber zerstören."
+      ]
+    },
+    {
+      "dur": 22,
+      "kicker": "Danach",
+      "title": "Schonkost, die *langweilig* sein darf",
+      "visual": {
+        "type": "table",
+        "stagger": 0.7,
+        "head": [
+          "Was",
+          "Warum"
+        ],
+        "rows": [
+          [
+            "Hühnchen, mager, gekocht",
+            "leicht verdaulich; roh sitzen Keime drauf"
+          ],
+          [
+            "Reis oder Kartoffeln vom Vortag",
+            "abgekühlt entsteht resistente Stärke für den Dickdarm"
+          ],
+          [
+            "Kein Fett, keine Gewürze",
+            "nichts, was zusätzlich belastet"
+          ],
+          [
+            "Probiotikum",
+            "stabilisiert die Darmflora"
+          ]
+        ]
+      },
+      "vo": "Danach Schonkost. Gekochtes, mageres Hühnchen, weil es wenig Muskelstränge hat und weil auf rohem Geflügel aus dem Handel regelmäßig Keime sitzen. Dazu Reis oder Kartoffeln, die du schon gestern gekocht hast: Beim Abkühlen entsteht resistente Stärke, die erst im Dickdarm verarbeitet wird und ihn unterstützt. Kein Fett, keine Gewürze. Und ein Probiotikum, das die Darmflora stabilisiert.",
+      "captions": [
+        "Danach Schonkost. Gekochtes, mageres Hühnchen, weil es wenig Muskelstränge hat",
+        "und weil auf rohem Geflügel aus dem Handel regelmäßig Keime sitzen.",
+        "Dazu Reis oder Kartoffeln, die du schon gestern gekocht hast:",
+        "Beim Abkühlen entsteht resistente Stärke, die erst im Dickdarm verarbeitet wird.",
+        "Kein Fett, keine Gewürze.",
+        "Und ein Probiotikum, das die Darmflora stabilisiert."
+      ]
+    },
+    {
+      "dur": 20,
+      "kicker": "Was du lässt",
+      "title": "Nichts auf Verdacht",
+      "visual": {
+        "type": "list",
+        "mode": "no",
+        "stagger": 0.7,
+        "items": [
+          "Medikamente aus der eigenen Hausapotheke",
+          "Welpen oder alte Hunde fasten lassen",
+          "Elektrolyte für Menschen",
+          "Rohes Huhn als Schonkost",
+          "Am zweiten Tag gleich die volle Ration"
+        ]
+      },
+      "vo": "Was du lässt: Keine Medikamente auf Verdacht. Welpen und alte Hunde fasten nicht, die gehören in Rücksprache mit dem Tierarzt, weil ihnen die Reserven fehlen. Keine Elektrolyte für Menschen, kein rohes Huhn. Und nach der Pause nicht gleich die volle Ration, sondern langsam aufbauen. Und Stress vermeiden, der schlägt auf den Darm.",
+      "captions": [
+        "Was du lässt: Keine Medikamente auf Verdacht.",
+        "Welpen und alte Hunde fasten nicht, die gehören in Rücksprache mit dem Tierarzt.",
+        "Keine Elektrolyte für Menschen, kein rohes Huhn.",
+        "Und nach der Pause nicht gleich die volle Ration, sondern langsam aufbauen.",
+        "Und Stress vermeiden, der schlägt auf den Darm."
+      ]
+    },
+    {
+      "dur": 14,
+      "kicker": "Zum Tierarzt",
+      "title": "Wann du nicht mehr wartest",
+      "visual": {
+        "type": "check",
+        "stagger": 0.5,
+        "yes": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "items": [
+          "Schwarzer Kot",
+          "Wässrig in großen Mengen, Fieber, Apathie",
+          "Keine Besserung nach 24 bis 48 Stunden",
+          "Welpe, Senior, Vorerkrankung"
+        ]
+      },
+      "vo": "Zum Tierarzt bei schwarzem Kot sofort. Bei wässrigem Durchfall in großen Mengen, Fieber oder Apathie. Wenn nach ein, zwei Tagen nichts besser wird. Und immer bei Welpen, Senioren und Vorerkrankten. Foto und Kotprobe mitnehmen.",
+      "captions": [
+        "Zum Tierarzt bei schwarzem Kot sofort.",
+        "Bei wässrigem Durchfall in großen Mengen, Fieber oder Apathie.",
+        "Wenn nach ein, zwei Tagen nichts besser wird. Und immer bei Welpen, Senioren und Vorerkrankten.",
+        "Foto und Kotprobe mitnehmen."
+      ]
+    },
+    {
+      "dur": 12,
+      "kicker": "Napfgespräche",
+      "title": "Wer Kot versteht, versteht den *Hund*",
+      "sub": "Der ganze Artikel mit Kotfarben-Tabelle und Quellen: napfgespraeche.de/wissen",
+      "visual": {
+        "type": "title",
+        "logo": true,
+        "url": "napfgespraeche.de/wissen"
+      },
+      "vo": "Sabine sagt, Kotkunde gehört in jede Hundeschule. Wer den Kot seines Hundes lesen kann, weiß, wann beobachten reicht und wann es ernst wird. Teil zwei: Was der Tierarzt dann prüft.",
+      "captions": [
+        "Sabine sagt, Kotkunde gehört in jede Hundeschule.",
+        "Wer den Kot seines Hundes lesen kann, weiß, wann beobachten reicht und wann es ernst wird.",
+        "Teil zwei: Was der Tierarzt dann prüft."
+      ]
+    }
+  ]
+}

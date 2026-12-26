@@ -9,6 +9,8 @@ topics: ["Darm & Mikrobiom", "Fütterungspraxis", "Diagnostik"]
 species: ["Hund"]
 author: "Joe Rahn & Sabine Thöne-Groß"
 readingTime: 8
+video:
+  duration: 180
 takeaways:
   - "Durchfall ist keine Krankheit, sondern ein Symptom. Joe unterscheidet drei Formen: osmotisch (Futter zieht Wasser in den Darm), sekretorisch (die Schleimhaut produziert selbst Flüssigkeit, meist bei Infektionen) und exsudativ (die Darmwand ist so geschädigt, dass Schleim, Gewebsflüssigkeit und Blut austreten)."
   - "Hellrotes Blut mit Schleim kommt aus dem Dickdarm und ist meist gut behandelbar. Schwarzer Kot ist verdautes Blut aus dem oberen Verdauungstrakt und gehört sofort zum Tierarzt."
